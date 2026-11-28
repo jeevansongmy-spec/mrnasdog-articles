@@ -1,6 +1,6 @@
 ---
 title:         "CFX Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "Conflux pays stakers and miners in new CFX: 22.99M CFX in 90 days against a 10,377 CFX burn, supply up 0.44%. No vesting left, no supply cap, no buyback."
+description:   "Conflux pays miners and stakers in new CFX: 22.74M CFX in 90 days against an 8,059 CFX burn, supply up 0.43%. No vesting left, no supply cap, no buyback."
 canonical_url: "https://mrnasdog.com/research/cfx/inflation"
 tags:          ["crypto", "cfx", "conflux", "layer1"]
 published:     true
@@ -12,64 +12,62 @@ This is the long supply read. For the signal, the price drivers and the question
 
 # CFX Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
-**CFX** supply is growing slowly and steadily. Conflux has no supply cap and pays its stakers and miners in newly created coins, while two small burns take a few coins back. From Aug 20 to Nov 18 2026 the network created **22.99M CFX** and burned **10,377 CFX**, so supply rose about **0.44%**. Other trackers show about **+0.41%** for the same stretch.
+CFX supply keeps rising at a slow, steady pace. From Aug 30 to Nov 27 2026 Conflux paid its miners and stakers **22,742,321 CFX** in new coins, while fee and storage burns destroyed only **8,059 CFX**, so supply grew a net **+0.43%** in 90 days. CFX has no supply cap and nothing left to vest, and other supply trackers show almost the same figure, **+0.43%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 18 2026, CFX supply grew by about **0.44%**, and the next 90 days should look almost the same, because nothing in the way Conflux pays or burns is set to change. Other supply trackers show about **+0.41%**, only a few hundredths of a point away from our figure, so the coin page carries no warning note. We call this **mixed flows, supply roughly steady**: new coins arrive every day, but at well under 2% a year they add a thin layer rather than a flood.
+In the 90 days to Nov 27 2026, Conflux added a net **22.73M CFX**, or **+0.43%** on a circulating supply of **5.26B CFX**, and the next 90 days should look about the same at **+0.43%**. Other supply trackers show **+0.43%** for the same stretch, a difference of less than **0.01 percentage points**, so the coin page carries no warning note. Over a year that pace works out to roughly **1.75%** more CFX. The label that fits CFX today is **mildly inflationary by design**: two steady payouts to the people who run the chain, with burns too small to make a dent.
 
 ## Sell pressure: where new CFX comes from
 
-**Protocol inflation** is the only source of new CFX right now. Conflux runs two kinds of block producers on one chain, and both are paid in fresh coins. Stakers received about **16.92M CFX** between Aug 20 and Nov 18 2026, paid out roughly once an hour, and miners received about **6.05M CFX** at a base of about 0.4 CFX a block. Together that is **22,989,222 CFX**, close to 255,000 every day.
+**Protocol inflation is 22,742,321 CFX.** Conflux is secured twice: miners produce blocks about twice a second, and stakers finalize them. Both groups are paid in brand-new CFX. Stakers took the larger share, **16,911,279 CFX** in 90 days, which works out to about **7.6% a year** on the roughly **907.5M CFX** they have locked. Miners took **5,831,042 CFX**. The miners' base reward is **0.4013 CFX** a block, and the base staking rate is **3.26% a year**; both have stayed at those levels since holders voted to halve the mining reward, a change that took effect on Apr 7 2026. One thing moved inside the window: from Nov 8 2026 the miners' daily pay slipped from about **69,500 CFX** to about **43,000 CFX**, even though about as many blocks were made each day. Conflux pays less for blocks that compete with many others at once, and since early November more blocks have been landing side by side. The pay rules themselves did not change, so the next 90 days are shown at the full-window pace; if the lower pay holds, new CFX will come in a little under that.
 
-The staking pay depends on how much CFX is staked: the more that joins, the more new CFX the network hands out. The staked total climbed from about **872M** to **905M CFX** over the same 90 days, so this part of the payout edges up slowly. The miner reward was halved on Apr 7 2026 after a holder vote and has not changed since.
+**Vesting unlocks are zero.** Conflux launched in October 2020 with two lock-up pools for early backers and the team, one that opened over two years and one over four. Both pools now read empty, so there is no locked batch left to release and no unlock calendar to watch.
 
-**Vesting unlocks** add nothing. The 5 billion CFX created when Conflux started in 2020 finished unlocking years ago, and the chain's own counters for the old two-year and four-year launch pools read zero.
+**Foundation and unscheduled unlocks are zero.** Large fund contracts paid out **28.39M CFX** between Aug 30 and Nov 27 2026, but those coins were already counted as circulating, so the payouts move CFX around without adding to the supply. They are covered in the overhang section below.
 
-**Foundation and unscheduled unlocks** also add nothing new, though coins do move. Old fund contracts paid out **28.39M CFX** in the window, but those coins already counted as circulating, so the payouts change who holds CFX, not how much exists. More on them below.
-
-**Long-term locked or bankruptcy** is empty. No court case, failed company or multi-year lock is holding CFX back for a later release.
+**Long-term locked or bankruptcy supply is zero.** No court case, bankrupt lender or frozen estate is sitting on CFX for a later payout, and no long lock-up is due to end in the next 90 days.
 
 ## Buy pressure: where new CFX goes
 
-**Programmatic buyback** is zero. No contract or fund buys CFX back. The last big removal was a one-time burn of 76M CFX from the ecosystem fund in May 2025, and nothing like it happened in this window.
+**Programmatic buyback is zero.** Conflux has no buyback. No contract or treasury uses income to buy CFX on the open market, so the burns below are the only built-in way CFX leaves circulation.
 
-**Protocol fee burn** is the only thing taking CFX out, and it is tiny. A slice of every transaction's base fee is destroyed, and so is most of the CFX that apps put up to pay for storage on the chain. From Aug 20 to Nov 18 2026 the fee burn removed **1,404 CFX** and the storage burn **8,973 CFX**, the storage part in seven separate lumps. Together that is **10,377 CFX**, roughly one coin burned for every 2,200 created.
+**The protocol fee burn is 8,059 CFX.** Conflux burns about **37%** of every base fee and hands the rest to miners. It also burns about **78%** of the CFX that apps put up to pay for their users' storage, turning that deposit into storage credit. From Aug 30 to Nov 27 2026 the fee burn came to **1,416 CFX** and the storage burn to **6,643 CFX**, most of it in a few bursts on Sep 3, Oct 12 and Oct 15. Together the burns cancel about **0.04%** of the new CFX paid out, roughly one coin in every 2,800.
 
-**Foundation buy** is zero. Nobody connected to the project has a plan to buy CFX on the market, and no such purchase showed up in the window.
+**Foundation buying is zero.** No foundation or company has announced a plan to buy CFX back. The last large removal was a one-off burn of **76M CFX** on May 7 2025, long before this window, and nothing similar has been announced since.
 
-**New long-term lock** is zero. About **32.85M CFX** joined staking during the window, but staked CFX still counts as circulating and can come back out, so it takes nothing off the count.
+**New long-term locks are zero.** About **907.5M CFX** is staked to run the network, but staked CFX still counts as circulating supply and can be withdrawn, so a larger stake removes nothing from the count.
 
 ## Foundation and overhang
 
-Four fund contracts from the launch era, built from the same code and paying one wallet about once a month, hold **2.29B CFX** between them: about **1.35B**, **546M**, **297M** and **105M**. They look like the project's own funds, but nobody labels them publicly. Between Aug 20 and Nov 18 2026 three of them sent out **28.39M CFX**, with the latest round on Nov 9 2026.
+Conflux has no vesting overhang left, but it does have large funds. Four big contracts that pay one wallet about once a month hold about **2.29B CFX** between them, the pattern of the project's own funds. The largest holds **1.35B CFX**; the next three hold **545.66M**, **297.00M** and **104.68M CFX**. Between Aug 30 and Nov 27 2026 three of them sent a combined **28.39M CFX** to that one wallet, on Sep 16, Oct 18 and Nov 9; the smallest sent nothing.
 
-A fifth contract holds **665M CFX** and has not moved since June 2023; we cannot say who controls it. All of these coins already count as circulating, so a payout or a sale from them adds no new CFX. What it can do is add selling on the market, and a steady 28M CFX every 90 days from one wallet is worth keeping an eye on.
+All of these coins already count as circulating, so a payout from them does not change the supply figure on this page. That does not make them harmless for price: if the paid-out CFX is sold, it is real selling, and the funds together hold about **44%** of all circulating CFX. A further **572.96M CFX** sits in the network's zero address, where coins can never be spent; that pile did not grow in the window.
 
-## How CFX compares to other Layer 1 chains
+## How CFX compares to other hybrid proof-of-work and proof-of-stake chains
 
-Most Layer 1 chains pay the people who secure them in new coins, and Conflux does the same. What sets it apart is that it pays two groups at once, miners and stakers, and that its holders vote on the pay rates every two months instead of following a fixed schedule written at launch.
+Conflux is one of the few large chains that pays both miners and stakers. Pure proof-of-work coins such as Bitcoin pay only miners, on a fixed schedule that halves every four years and ends at a hard cap. Conflux has no cap and no automatic halving; instead its holders can vote to change the mining reward and the staking rate, as they did when they halved the mining reward in April 2026. That makes its supply path a choice made by voters, not a schedule fixed at launch.
 
-Compared with Bitcoin, Conflux has no hard cap and no built-in halving dates: its April 2026 cut came from a vote, not a timetable. Compared with Ethereum, Conflux also burns part of every base fee, but traffic and fees are so low that the burn barely registers next to new supply. Ethereum's burn can at times cancel a meaningful part of its new issue; Conflux's burn cancelled about one coin in 2,200 in this window.
-
-The storage burn is unusual. Apps that want a sponsor to cover their storage lock up CFX, and the network burns most of that deposit in exchange for storage credit. It only fires when someone sets up or tops up a sponsor, which is why it shows up in lumps rather than every day.
+Against proof-of-stake chains such as Ethereum, the difference is the burn. Ethereum also has no cap, but its fee burn takes back a visible share of new coins when the network is busy. On Conflux the fee burn is a rounding error next to the payouts, because fees are low and only part of each base fee is destroyed. A net **+0.43%** every 90 days puts CFX in the middle of the pack: well below young coins still working through team and investor unlocks, and above coins whose supply is fixed.
 
 ## What to watch in the next 90 days
 
-**Around Dec 3 2026**, the current holder vote on the pay rates settles. The votes cast so far total only about **99,000 CFX**, leaning toward halving both the miner reward and the staking rate. Votes that small have not changed anything since April 2026, but a sudden rush of large voters could.
+**The vote round that closes around Dec 3 2026.** The current on-chain round leans toward halving both the mining reward and the staking rate. If it counted, new CFX would drop sharply from around Feb 1 2027. But only about **99,000 votes** have been cast, against a minimum of about **46.5M** (5% of the staked CFX), and rounds that miss the minimum change nothing. We do not count it unless far more holders join before the round closes.
 
-**Around Feb 1 2027**, the following round settles, inside the next 90 days. If enough CFX ever backs a cut, new supply could drop by a few million CFX a quarter.
+**Whether the lower mining pay holds.** Miners have earned nearly 40% less per day since Nov 8 2026. If that lasts through February 2027, new CFX will come in below the **22.74M** we expect for the next 90 days.
 
-**Mid-December 2026** is when the next monthly payout from the old fund contracts would land if the pattern of Sep 16, Oct 18 and Nov 9 holds. A larger payout, or coins going straight to exchanges, would be the signal to watch.
+**The monthly fund payouts.** The big fund contracts paid out on Sep 16, Oct 18 and Nov 9 2026. Payouts in December 2026 and January 2027 do not add supply, but large ones can show up as selling.
 
-**Through February 2027**, watch the staked total, which stood at **905M CFX** on Nov 18 2026. Community hubs launched in October 2026 promise new staking rewards, and more staking means a slightly bigger payout to stakers.
+**Storage burn bursts.** Most of the CFX burned in this window came from a handful of days when apps topped up their storage deposits. Another burst would still be tiny next to the payouts.
 
 ## Summary
 
-CFX supply grew about **0.44%** from Aug 20 to Nov 18 2026, and the next 90 days look the same. Conflux paid **22.99M** new CFX to stakers and miners, while fee and storage burns removed only **10,377 CFX**.
+Conflux paid **22,742,321 new CFX** to its miners and stakers from Aug 30 to Nov 27 2026, and burned only **8,059 CFX**, so CFX supply grew a net **+0.43%** in 90 days.
 
-No CFX vests any more, and the **28.39M CFX** paid out by old fund contracts in the window moved coins that were already circulating.
+CFX has no supply cap and nothing left to vest; stakers receive about three of every four new CFX.
 
-The biggest swing factor is the holder vote on pay rates, which settles around Dec 3 2026 and again around Feb 1 2027, though current votes are far too small to change anything.
+Large Conflux fund contracts hold about **2.29B CFX** that already counts as circulating; their payouts do not add supply but can add selling.
 
-*Checked Nov 18 2026. Data and explanation only, not financial advice.*
+The next 90 days should look about the same at **+0.43%**, with a little less if the lower mining pay since Nov 8 2026 holds, and much less only if a far bigger vote to halve the rewards ever passes.
+
+*Checked Nov 28 2026. Data and explanation only, not financial advice.*

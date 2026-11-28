@@ -1,6 +1,6 @@
 ---
 title:         "XRP Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description: "XRP supply is growing: Ripple paid 996.64M XRP into the market in 90 days against an 80.9K XRP fee burn, +1.57% net. Nothing is minted; the cap is 100B."
+description: "XRP supply is growing: Ripple sent 954.20M XRP into the market in 90 days against an 89,973 XRP fee burn, +1.50% net. Nothing is minted; the cap is 100B."
 canonical_url: "https://mrnasdog.com/research/xrp/inflation"
 tags: ["crypto", "xrp", "ripple", "escrow"]
 published: true
@@ -12,60 +12,58 @@ Originally published at [https://mrnasdog.com/research/xrp/inflation](https://mr
 <!-- main-page -->
 **Main page:** the full XRP coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/xrp](https://mrnasdog.com/research/xrp)
 
-XRP supply is growing: about **+1.57%** of the circulating coins were added between Aug 20 and Nov 18 2026, and about **+1.42%** is expected in the next 90 days. The XRP Ledger never creates new XRP, so the growth comes from Ripple paying out the reserve it has held since launch. Ripple sent **996.64M XRP** into the market in the window, while transaction fees destroyed only **80,872 XRP**; total XRP can never go above the 100B made on day one.
+XRP supply is growing, even though the XRP Ledger has never minted a single new coin. Between Aug 30 and Nov 28 2026 Ripple sent **954.20M XRP** from its escrow-fed wallets into the market, while fees burned only **89,973 XRP**, so the circulating supply grew a net **+1.50%** in 90 days, against **+1.38%** on the monitor. The ceiling is the fixed 100B XRP made at the start; Ripple still holds **31.1B** of it in escrow, opening 1B every month until July 2029.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 18 2026, XRP's circulating supply grew by a net **+1.57%**. Other supply trackers show **+1.48%** for the same stretch, a gap of **0.09 percentage points**, so the coin page carries no warning note. For the next 90 days the expected figure is **+1.42%**, set by three Ripple escrow openings on Dec 1 2026, Jan 1 2027 and Feb 1 2027. In one line: XRP is a fixed-supply coin that still inflates its float, because the company that holds most of the unsold XRP keeps paying it out every month.
+Over the 90 days from Aug 30 to Nov 28 2026, XRP's circulating supply grew a net **+1.50%**, and the next 90 days point to about **+1.42%**. The monitor reads **+1.38%** for the same window, a gap of **0.12 percentage points**, small enough that the coin page carries no warning note. Almost all of the growth is one thing: XRP leaving Ripple's hands. The ledger itself issues nothing, and the fee burn is far too small to matter. XRP is best described as a fixed-supply coin with a large company-held reserve that is being released into the market on a steady monthly clock.
 
 ## Sell pressure: where new XRP comes from
 
-The XRP Ledger adds **zero** new coins. All 100B XRP were created when the ledger launched, and there is no block reward, no staking reward and no transaction that mints XRP. Validators run the XRP Ledger without being paid in new coins.
+Protocol inflation on the XRP Ledger is **0**. All 100B XRP were created when the ledger launched in 2012, there is no mining, no staking reward and no validator pay, and no transaction type can create XRP. Every XRP that reaches the market therefore comes from someone who already holds it, and for new supply that someone is Ripple.
 
-No XRP vests straight into buyers' hands, even though the Ripple escrow opened 1B XRP on Sep 1, Oct 1 and Nov 1 2026. Each opening lands in Ripple's own wallets, and those wallets are not part of the circulating supply, so the opening alone puts nothing in front of buyers. Each time, Ripple locked 700M XRP straight back into a new escrow, 2.1B XRP across the three months.
+Vesting unlocks book **0** on their own, and the reason is where the coins go. Ripple's on-ledger escrow opened 1B XRP on Sep 1, Oct 1 and Nov 1 2026, and each time Ripple locked 700M straight back into new escrow contracts. The opened XRP lands in Ripple's own wallets, which sit outside the circulating count, so an escrow opening is a move from one Ripple pocket to another. The XRP only counts when Ripple pays it out, and that payout is the next row. Escrow held 32.0B XRP on Aug 30 2026 and 31.1B XRP on Nov 28 2026.
 
-Ripple's payouts are where XRP's supply growth sits: **996.64M XRP** left Ripple's hands between Aug 20 and Nov 18 2026. About 900M of it was the 300M XRP Ripple kept from each monthly escrow opening, passed through a Ripple treasury wallet to a payout wallet that sends XRP out almost every day. The rest came from Ripple's spare wallets, including 190M XRP two of them moved into the payout wallet on Oct 30 2026. For the next 90 days we expect the same 300M per opening, **900M XRP** in total.
+Foundation and unscheduled unlocks are the whole story: **954.20M XRP** went from Ripple's known wallets to outside accounts between Aug 30 and Nov 28 2026. About 900M of it is the 300M Ripple keeps from each of the three monthly openings; the other 54.20M came out of Ripple's spare wallet balance. Most of the XRP left through a single Ripple payout wallet, often in lots of about 5M XRP a day. For the next 90 days the same pattern gives about **900M XRP**: three openings, on Dec 1 2026, Jan 1 2027 and Feb 1 2027, with about 300M kept from each. The extra drawdown of Ripple's spare balance has no schedule, so it is not carried forward.
 
-No bankrupt firm adds XRP either: **zero**. No court, trustee or failed exchange holds XRP for a later payout; Ripple's escrow is the company's own reserve and is counted above.
+Long-term locked or bankruptcy supply is **0**. No court case or bankrupt company is holding XRP for a later payout, and none was found for the next 90 days.
 
 ## Buy pressure: where new XRP goes
 
-Nothing buys XRP back on a schedule. Ripple's 2026 buyback was of its own company shares, and no contract or treasury buys XRP back for the network.
+There is no programmatic buyback, so that row is **0**. Nothing on the XRP Ledger buys XRP back, and Ripple's 2026 buyback was a purchase of its own company shares, not of XRP.
 
-Transaction fees destroyed **80,872 XRP** in the window. Every XRP Ledger transaction burns its small fee, and across 1,988,117 ledgers from Aug 20 to Nov 18 2026 that came to 80,773 XRP, about 900 a day. Another 98 XRP was sent to addresses no one can spend from. Set against the 996.64M XRP Ripple paid out, the burn offsets less than a hundredth of one percent of the new float.
+The protocol fee burn is the only way XRP disappears, and it removed **89,973 XRP** in the window: 89,875 XRP of fees destroyed by the ledger plus 98 XRP sent to addresses no one can spend from. The burn is rising, with November alone burning 42,242 XRP as activity picked up, but it is still roughly one ten-thousandth of what Ripple paid out. The next 90 days are projected at the same **89,973 XRP**.
 
-Ripple's own buying is **zero**: Ripple sells XRP and does not buy it back. Spot XRP funds and listed XRP treasury companies trade coins that already circulate, so their flows move XRP between holders without changing the count.
+A foundation buy is **0**. Ripple does not buy XRP on the market. Spot XRP funds and XRP treasury companies such as Evernorth trade XRP that already circulates, so their buying changes who holds XRP, not how much is in the market.
 
-New locks take out **zero** as well. The 2.1B XRP Ripple re-locked in the window never left Ripple's hands, so the re-locks remove nothing from circulation; they only slow how fast the escrow empties.
+A new long-term lock is also **0**. The 2.1B XRP that Ripple re-locked during the window never left Ripple's hands, so locking it again removes nothing from circulation. On Nov 16 2026 a group of holders asked Ripple to burn the entire 31.1B XRP escrow by Mar 31 2027; there is no plan, amendment or vote to do it, so nothing is booked.
 
 ## Foundation and overhang
 
-Ripple is the one large team-controlled holder of XRP. Its on-ledger escrow held **31.1B XRP** on Nov 18 2026, spread over eight Ripple escrow wallets. The escrow opens 1B XRP on the first day of every month through Jun 2029 and a last 100M XRP in Jul 2029, unless Ripple re-locks part of each opening, as it has done every month in this window.
+Ripple is the only team-controlled holder that matters for XRP, and its stake is large. The biggest piece is the on-ledger escrow: **31.1B XRP** in 99 escrow contracts, scheduled to open 1B XRP on the first day of every month from Dec 1 2026 to Jun 1 2029 and a final 0.1B on Jul 1 2029. The escrow is read straight from the XRP Ledger at every rebuild.
 
-Outside the escrow, Ripple's labelled wallets held about **4.03B XRP**. The largest single balance is about 1.33B XRP that did not move in the window, then about 798M XRP in another wallet that sent 14M XRP out, two wallets holding the 500M XRP each from the Nov 1 2026 opening, the payout wallet with about 246M XRP, and a treasury wallet with about 101M XRP. Ripple's own supply figures put roughly another 1B XRP in wallets that carry no public label.
-
-If the escrow shrinks without a matching re-lock, or any Ripple wallet balance falls, those coins join the circulating supply and show up at the next check. Wallets tied to Ripple's co-founder hold about 2.53B XRP and did not move in the window; they sit with individual holders, so they are watched but not counted as Ripple's.
+The second piece is Ripple's spendable XRP: about **3.97B XRP** across its publicly known wallets, the largest holding 1.33B, plus roughly 1B more in Ripple wallets without a public label. This balance has no release schedule; it fills up after each escrow opening and drains as Ripple pays XRP out. Founders' own holdings, exchange wallets, spot funds and treasury companies are not team-controlled and are not counted here. If the escrow or Ripple's wallets fall faster than the monthly pattern between rebuilds, the extra outflow enters the foundation and unscheduled unlocks row at the next rebuild.
 
 ## How XRP compares to other pre-mined payment chains
 
-XRP belongs to the family of payment chains whose full supply was created at launch, with a company or foundation holding the unsold part. On such chains the protocol prints nothing, and the real supply question is how fast the issuer releases its reserve. XRP answers it with a public, on-ledger escrow that opens a fixed 1B XRP a month, which makes the ceiling on releases easy to read but leaves the actual amount up to Ripple each month.
+XRP belongs to the group of payment chains whose whole supply was created on day one and handed to a company or foundation to release over time. That makes XRP the opposite of proof-of-work coins such as Bitcoin, which mint new coins with every block on a fixed halving schedule, and of proof-of-stake chains such as Ethereum, which pay validators in new coins. On the XRP Ledger the protocol adds nothing; the growth in circulating XRP is a release decision by Ripple, paced by an escrow anyone can read.
 
-Stellar, built by a co-founder of Ripple, uses the same pre-mined design but ended its built-in inflation in 2019 and burned about half of its supply, so its float now grows only as its foundation spends from its own wallets, with no fixed monthly schedule. Hedera also minted its full supply at launch and releases coins from a treasury. XRP's monthly escrow is the most rule-bound of the three, and at about 300M XRP kept per month it is also a steady source of new float.
+Among pre-mined payment coins, XRP stands out for how public its release clock is. Many treasury-funded chains release reserve coins when their foundation chooses, with only periodic reports. Ripple's escrow opens a fixed 1B XRP on a fixed date each month, and every re-lock and payout is visible on the ledger, so the 90-day supply growth of XRP can be forecast more precisely than for most reserve-held coins. The trade-off is size: a 31.1B XRP escrow is close to half of the circulating supply, so the release continues for years.
 
-Against proof-of-stake chains such as Ethereum or Solana, XRP's mechanism is the reverse: those chains pay validators in newly created coins forever, while XRP creates none and can only shrink through its fee burn. The difference is that XRP's burn is tiny, about 900 XRP a day, while its reserve release is large, so in practice XRP's float grows faster than many staking chains even with a hard cap.
+XRP also differs from fee-burn chains that can turn deflationary. Ethereum's fee burn can outpace issuance when the network is busy; the XRP Ledger's fee burn is real but tiny, and with no issuance to offset, it can never balance Ripple's payouts. For XRP, the only things that could flip the supply trend are Ripple keeping less from each opening or a vote to burn the escrow.
 
 ## What to watch in the next 90 days
 
-**Dec 1 2026**: the Ripple escrow opens 1B XRP; the size of the re-lock that follows decides how much of it can reach the market.
+**Dec 1 2026:** Ripple's escrow opens 1B XRP. Watch how much Ripple locks back; anything below 700M raises the forward figure above the projected 900M XRP.
 
-**Jan 1 2027** and **Feb 1 2027**: the next two escrow openings, 1B XRP each. A re-lock smaller than 700M XRP would push the next-90-day figure above +1.42%.
+**Dec 9 and Dec 11 2026:** the earliest dates the XRP Ledger's single-asset vault and lending amendments can switch on, after reaching validator majority on Nov 25 and Nov 27 2026. They let XRP be lent for yield but do not create or burn XRP.
 
-Ripple's spare wallets, about 4.03B XRP: a large move like the 190M XRP sent to the payout wallet on Oct 30 2026 adds to the float on top of the escrow schedule.
+**Jan 1 2027 and Feb 1 2027:** the next two 1B XRP escrow openings. Three openings with about 300M kept each make up the whole next-90-day projection.
 
-XRP treasury companies: their holdings already circulate, but a company that turns seller can add selling into the same weeks as the escrow openings.
+**Mar 31 2027:** the date holders set for Ripple to burn its 31.1B XRP escrow. A burn would need a change Ripple has not proposed, and it falls just outside this window, but any move toward it would cut the overhang at once.
 
 ## Summary
 
-XRP supply grew **+1.57%** in the 90 days to Nov 18 2026 and is projected to grow about **+1.42%** in the next 90 days. The XRP Ledger mints no new XRP; the growth is Ripple paying out its reserve, about 300M XRP a month from a 1B XRP monthly escrow opening, with the rest re-locked. The key risk is that Ripple keeps more of an opening or draws on its 4.03B XRP of spare wallets, while the fee burn of about 900 XRP a day is far too small to offset either. The hard ceiling stays at 100B XRP, with 31.1B XRP still in escrow until Jul 2029.
+XRP's circulating supply grew **+1.50%** from Aug 30 to Nov 28 2026 and is projected to grow about **+1.42%** over the next 90 days, against **+1.38%** on the monitor. The XRP Ledger mints no new XRP; the growth is Ripple paying out about 300M XRP from each monthly 1B escrow opening, **954.20M XRP** in the last 90 days, while the fee burn removed only **89,973 XRP**. The key risk is the size of what is still to come: Ripple holds **31.1B XRP** in escrow plus about 3.97B XRP in known wallets. The cap is the fixed 100B XRP, and the escrow keeps opening every month until July 2029.
 
-*MrNasDog Pressure Framework analysis of XRP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 18 2026.*
+*MrNasDog Pressure Framework analysis of XRP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 28 2026.*

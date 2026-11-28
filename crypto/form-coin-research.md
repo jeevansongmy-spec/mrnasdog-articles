@@ -8,9 +8,9 @@ published:     true
 ---
 # Four (FORM) Inflation Rate: +0.01% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/form — numbers checked Nov 25 2026*
+*Source: https://mrnasdog.com/research/form — numbers checked Nov 28 2026*
 
-**+0.01%** in 90 days, **+0.05%** in a year: that is how fast Four (FORM) supply changes as of Nov 18 2026.
+**+0.01%** in 90 days, **+0.05%** in a year: that is how fast Four (FORM) supply changes as of Nov 28 2026.
 
 - **Signal:** negative — FORM, read by supply and demand
 - **Score:** 4/10 — supply 3.5/5, demand 0.5/5
@@ -30,16 +30,16 @@ Wins share back → price up · Flap keeps winning → price down. Right now it 
 
 | Date | Four.meme share of BNB launchpad fees |
 |---|---|
-| Oct 20 2026 | 0.6% |
 | Oct 30 2026 | 0.7% |
 | Nov 8 2026 | 0.8% |
 | Nov 18 2026 | 1% |
+| Nov 28 2026 | 1.3% |
 
-*Checked Nov 18 2026*
+*Checked Nov 28 2026*
 
 ### ▼ Four.meme trading volume
 
-Four.meme trading is far below its Oct 2025 peak.
+Four.meme trading is about 99% below its Oct 2025 peak.
 
 Good for the price: More trading. Bad for it: Less trading. Now: ▼ down side.
 
@@ -48,19 +48,19 @@ Good for the price: More trading. Bad for it: Less trading. Now: ▼ down side.
 | Aug 31 2026 | $52.3M |
 | Sep 30 2026 | $33.4M |
 | Oct 31 2026 | $21.8M |
-| Nov 25 2026 | $18.3M |
+| Nov 29 2026 | $19.6M |
 
-*Checked Nov 18 2026*
+*Checked Nov 28 2026*
 
 ## Supply: how much new FORM is coming
 
-Four (FORM) supply fell about 0.09% in 90 days: a one-off buyback burn of 408,602 FORM outweighed 49,625 BNX of team payouts and old-coin swaps. A 580M cap, no unlock calendar, and about 190M BNX still in team wallets.
+Four's FORM pays no new coins. Small team payouts and old-coin swaps added 49,625 in 90 days, while a one-time buyback burned 408,602 FORM, so supply shrank 0.09%.
 
 Expect +0.01% more FORM in 90 days (+0.05% over the year). On supply alone Four gets 3.5/5 — steady, #75 of 100 for new supply.
 
 ## Demand: how much people want FORM
 
-How much do people want FORM? **very low** — 0.5 out of 5, #100 of 109.
+How much do people want FORM? **very low** — 0.5 out of 5, #99 of 109.
 
 The members-only part of FORM's demand section is not included.
 
@@ -68,31 +68,31 @@ The members-only part of FORM's demand section is not included.
 
 ### Is Four (FORM) inflationary or deflationary?
 
-As of Nov 18 2026, Four (FORM) supply moves +0.01% in 90 days and +0.05% in a year, so FORM is inflationary. New FORM outweighs what is burned or bought back.
+As of Nov 28 2026, Four (FORM) supply moves +0.01% in 90 days and +0.05% in a year, so FORM is inflationary. New FORM outweighs what is burned or bought back.
 
 ### What is the FORM inflation rate in 2026?
 
-Four (FORM) supply grows +0.05% over the next 12 months and +0.01% over the next 90 days (checked Nov 18 2026). That puts FORM #75 of 100 coins we track for new supply (#1 = the most new supply).
+Four (FORM) supply grows +0.05% over the next 12 months and +0.01% over the next 90 days (checked Nov 28 2026). That puts FORM #75 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FORM token unlock?
 
-No dated Four (FORM) unlock is scheduled in the next 90 days (checked Nov 18 2026). New FORM still arrives: about 49.6K FORM in 90 days.
+No dated Four (FORM) unlock is scheduled in the next 90 days (checked Nov 28 2026). New FORM still arrives: about 49.6K FORM in 90 days.
 
 ### Does Four burn or buy back FORM?
 
-Not in a way that removes FORM today: nothing takes FORM off the market over the next 90 days (checked Nov 18 2026). On Sep 21 2026 Four used platform profit to buy 408,602 FORM on the market and burn it, its first FORM burn. No schedule, so the next 90 days count 0.
+Not in a way that removes FORM today: nothing takes FORM off the market over the next 90 days (checked Nov 28 2026). On Sep 21 2026 the Four team bought back 408,602 FORM on the market and burned it. It is the only buyback so far, with no amount or date set for the next one.
 
 ### Where does new FORM supply come from?
 
-In our count, about 49.6K new FORM reaches the market over the next 90 days (checked Nov 18 2026). How it works: No FORM is minted as rewards. A team wallet paid 20,547 BNX to the game reward pool (Sep 23, Oct 14, Nov 10 2026) and holders swapped in 29,078 BNX from the oldest BNX coin; about the same next 90 days.
+In our count, about 49.6K new FORM reaches the market over the next 90 days (checked Nov 28 2026). How it works: No new FORM is paid out. A team wallet sends about 6,849 coins a month to a payout contract (20,547 in 90 days), and swaps of the first 2021 BinaryX coin added 29,078 more. Team wallets still hold 179.12M coins.
 
 ### How much FORM is in circulation?
 
-Four (FORM) has about 382M coins in circulation as of Nov 18 2026; the next 90 days change that by +0.01% (+0.05% over a year).
+Four (FORM) has about 382M coins in circulation as of Nov 28 2026; the next 90 days change that by +0.01% (+0.05% over a year).
 
-### Does FORM have more new supply than PONS, HNT or IMX?
+### Does FORM have more new supply than IMX, PONS or HNT?
 
-Over the next 90 days (checked Nov 18 2026): FORM +0.01%, PONS −33.56%, HNT +9.11%, IMX +2.12%. FORM sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 28 2026): FORM +0.01%, IMX +2.12%, PONS −33.56%, HNT +9.11%. FORM sits in the middle of these 4 coins.
 
 ## Go deeper on Four
 

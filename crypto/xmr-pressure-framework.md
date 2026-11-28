@@ -1,6 +1,6 @@
 ---
 title:         "XMR Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "Monero pays miners 0.6 new XMR a block, forever: 38,856 XMR in 90 days to Nov 18 2026, nothing burned, no unlocks, supply up 0.21%. What to watch next."
+description:   "Monero pays miners 0.6 new XMR a block, forever: 38,852 XMR in the 90 days to Nov 28 2026, nothing burned, no unlocks, supply up 0.21%. What to watch."
 canonical_url: "https://mrnasdog.com/research/xmr/inflation"
 tags:          ["crypto", "xmr", "monero", "privacy"]
 published:     true
@@ -12,60 +12,56 @@ Looking for the buy-or-sell answer? It is on the XMR coin page, with demand and 
 
 # XMR Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
-*Checked Nov 18 2026*
+*Checked Nov 28 2026*
 
-**TL;DR:** Monero pays its miners **0.6 new XMR** for every block, with no end date and no cap, and nothing ever leaves the supply. From Aug 20 to Nov 18 2026 that added **38,856 XMR** to a circulating supply of **18.83M XMR**, a net rise of **+0.21%**, and the next 90 days should look almost the same. Other trackers show **+0.23%** for the same stretch, close enough that the coin page carries no warning note.
+Monero's supply is roughly steady: it grows a little every day and never shrinks. Miners received **38,852 XMR** of new coins between Aug 30 and Nov 28 2026, while **0 XMR** was burned or bought back, so supply rose **+0.21%** in 90 days; other trackers show **+0.24%**. Monero has no supply cap: every block pays 0.6 new XMR, forever, and there is no premine, no team allocation and nothing waiting to unlock.
 
 ## The verdict, in one paragraph
 
-Monero's supply grew **+0.21%** in the 90 days to Nov 18 2026, and the 90 days to Feb 16 2027 should add about the same. That is a slow, steady drip: every new coin comes from mining, none comes from a team, a fund or an unlock, and no burn or buyback takes any of it back. Other trackers put the same window at **+0.23%**, a gap of about **0.03 points**, so the coin page shows no warning. We label XMR **supply roughly steady**: new coins keep arriving at a fixed pace, but that pace is small next to the 18.83M XMR already out there, and it gets a little smaller in percentage terms every year because the reward stays flat while the supply grows.
+Monero's net supply change over the 90 days to Nov 28 2026 was **+0.21%**, and the next 90 days should look the same at **+0.21%**. Other trackers put the last 90 days at **+0.24%**, a difference of **0.04 points**, so the coin page carries no warning note. All of the change comes from one source, the fixed reward paid to miners; nothing on the other side takes coins away. The label that fits Monero is a small, permanent drip: inflationary by design, at a rate that slowly falls every year because the same 0.6 XMR per block is spread over a growing supply.
 
 ## Sell pressure: where new XMR comes from
 
-**Mining reward.** Monero aims for one block every two minutes, about 720 a day, and the miner who finds each block receives 0.6 freshly created XMR. This flat reward, called the tail emission, began in June 2022, when the original shrinking schedule reached its floor, and it is designed to last forever. Between Aug 20 and Nov 18 2026 miners found **64,763 blocks**, a hair under the 64,800 the two-minute target would give. Some blocks were heavier than the normal size limit, and Monero trims the reward on those. The biggest trim came on Nov 5 2026, when one nearly empty but oversized block paid its miner only 0.004 XMR. Across the window those trims held back about **1.9 XMR**, so the network created **38,856 XMR**, close to 432 a day.
+Protocol inflation is the only real source. Monero's original emission curve ran down in 2022, and since then every block has paid its miner a flat 0.6 XMR, a rule called tail emission that has no end date. From Aug 30 to Nov 28 2026 the network produced **64,757 blocks**, just short of the 64,800 a perfect two-minute pace would give, and they minted **38,852 XMR**, about **432 XMR a day**. Monero trims the reward of any block that grows past the normal size, and blocks are filling up: more than 2,000 blocks in November alone went past it. Most of them were only slightly over, so the trimming kept back just **1.9 XMR** in the whole window, and most of that came from a single padded, nearly empty block on Nov 5 2026 that paid its miner less than a hundredth of a coin.
 
-**Vesting unlocks.** Zero. Monero launched in April 2014 without a pre-mine, a token sale or a team allocation, so no locked batch of coins exists to be released.
+Vesting unlocks are zero. Monero launched in April 2014 with no premine and no coins held back for founders, developers or investors, so there is no schedule of locked coins to open. Every XMR that exists was mined in public.
 
-**Foundation and unscheduled unlocks.** Zero. Monero has no foundation treasury. Its donation-funded community fund pays developers when they finish agreed work, and those payouts come from coins that were donated out of the circulating supply, so spending them creates nothing new.
+Foundation and unscheduled unlocks are zero. Monero has no company and no treasury of its own. A community fund collects donations and pays developers one finished job at a time; its two open requests ask for about **40 XMR**. Those coins were mined years ago and already circulate, so a payout moves coins without making new ones.
 
-**Long-term locked or bankruptcy coins.** Zero. No court, exchange estate or bankrupt lender is holding XMR for a later payout. Stolen money that thieves turn into XMR, like the funds taken from the Lighter exchange on Nov 16 2026, buys coins that already exist and leaves the count alone.
+Long-term locked or bankruptcy supply is zero. No court case, bankrupt lender or government sale is holding XMR for a later release. KuCoin ends XMR trading on Nov 30 2026 and lets users withdraw until Dec 31 2026, but the coins on the exchange are already part of circulating supply, so the delisting moves them without adding any.
 
 ## Buy pressure: where new XMR goes
 
-**Programmatic buyback.** Zero. Monero is not a company and has no revenue, so there is no contract or treasury that buys XMR back.
+Programmatic buyback is zero. Monero has no company profits, no treasury and no contract that buys XMR from the market, and none has been proposed.
 
-**Fee burn.** Zero. Users paid about **652 XMR** in transaction fees from Aug 20 to Nov 18 2026, and every one of those coins went to the miners on top of their block reward. Nothing is destroyed, which makes Monero different from chains that burn part of each fee.
+Protocol fee burn is zero. Users paid about **646 XMR** in fees over the 90 days, and every coin of it went to the miner of the block, so fees change hands but never leave circulation. The coins held back from oversized blocks are simply never created, which is why they appear as a smaller mint above rather than as a burn here.
 
-**Foundation buy.** Zero. No organisation buys XMR for the network. The community fund only takes in donations and hands them out as pay.
+Foundation buy is zero. There is no foundation that buys XMR; the community fund only spends what people donate.
 
-**New long-term lock.** Zero. Monero is secured by mining, not staking, so holders never lock coins away to earn a reward. The upcoming privacy upgrade, FCMP++, changes how transactions hide their sender and leaves the block reward exactly where it is.
+New long-term lock is zero. Monero is secured by mining, not staking, so there is nothing to lock. The coming FCMP++ upgrade changes how payments are hidden on the chain, not how many coins are made or where they go.
 
 ## Foundation and overhang
 
-Monero has no team wallet, no investor allocation and no foundation stockpile waiting to be sold. The closest thing to a project purse is the **Monero General Fund**, which collects donations and pays contributors through the community crowdfunding system. Its balance is not published, because Monero hides amounts on chain. On Nov 18 2026 the fund had three open requests asking for **170 XMR** in total, for work on a second node program, its security and the funding website. Even if the fund paid all of that at once, the coins would only move from one holder to another inside the existing supply, so the overhang that matters for Monero is zero. The real long-run seller is the mining industry itself, which receives about 432 new XMR a day and sells much of it to pay for power.
+Monero has one fund close to a team treasury: the General Fund behind the community fundraising system, which pays developers and researchers as their work is delivered. Its balance is not published, because Monero hides amounts by design, and its two open requests total about **40 XMR**, roughly two hours of new coins at today's pace. The fund sits inside circulating supply, so its payouts book nothing, and we read the fund page again at every check. There are no founder wallets, investor allocations or exchange-held reserves that could be released into the market as new supply. If the community fund's balance were ever seen to fall between checks in a way that put new coins on the market, that outflow would be added as an extra sell row at the next check.
 
 ## How XMR compares to other proof-of-work chains
 
-Bitcoin pays miners a reward that halves about every four years toward a hard cap of 21M coins, so its new supply keeps shrinking until it stops. Right now the two coins grow at roughly the same speed, a little over 0.2% every 90 days, but Bitcoin's pace halves again in 2028 while Monero's stays where it is. That is the key difference: Monero chose a small, permanent reward so miners are always paid to secure the chain, even when fees are low.
+Bitcoin and Zcash both use a hard cap with halvings: the block reward is cut in half every four years until it reaches zero, so new supply keeps shrinking and eventually stops, and miners must then live on fees alone. Monero chose the other path. Its reward stopped falling at 0.6 XMR and will stay there, so miners always have a base income and the chain never depends only on fees for its security. Today the two designs give similar numbers: Monero adds about **0.84%** a year, close to Bitcoin's current pace before its next halving. After that halving Bitcoin will issue less than Monero, but Monero's rate will keep falling slowly too, because a fixed number of new coins is a smaller share of a bigger supply each year.
 
-Dogecoin made the same choice with a fixed 10,000 DOGE per block, but because its reward is large next to its supply, Dogecoin grows a little over 3% a year. Monero's fixed 0.6 XMR per block works out to about **0.84%** a year today, and that rate drifts lower each year as the supply grows. Unlike Ethereum, Monero has no fee burn, so busy periods on the network do not slow its supply growth at all.
+Dogecoin also pays a fixed reward per block forever, but its reward is far larger relative to its supply, so it inflates several times faster than Monero. Ethereum issues new coins to stakers and burns part of every fee, so its net supply can move either way; Monero burns nothing, so its supply only ever rises, but by a small and predictable amount. Among privacy coins, Monero is the one with no premine, no founders' reward and no development tax on mining, which is why its sell side has a single row and every other line on its ledger is zero.
 
 ## What to watch in the next 90 days
 
-**The block count.** From Nov 18 2026 to Feb 16 2027 the chain should produce about 64,800 blocks, which means roughly **38,880 XMR** of new supply. Only a big swing in mining power that the difficulty adjustment cannot keep up with would change that by more than a few blocks.
+**Nov 30 2026:** KuCoin ends XMR spot trading, and XMR withdrawals there close on **Dec 31 2026**. This moves where coins sit and how easy XMR is to buy, but it creates or removes none.
 
-**FCMP++.** The privacy upgrade ran on a public test network that forked on Oct 5 2026, and it still has no date for the main network. When it does arrive, it changes privacy, not the 0.6 XMR reward.
+**Early December 2026:** the next stage of the security audit of the FCMP++ privacy upgrade. The second stage began on Nov 23 2026 and developers hoped to start the third a week later. No mainnet date has been set, and the upgrade does not change the 0.6 XMR reward.
 
-**Exchange access.** MEXC removed its XMR markets on Nov 13 2026, and a European Union rule bars licensed crypto firms from holding or offering privacy coins from Jul 10 2027. Fewer places to trade XMR can weigh on demand, but none of it changes how many coins exist.
+**Weekly developer and research meetings (next on Nov 30 2026):** a proposal to change the way Monero sets mining difficulty is under discussion. It would change how steadily blocks arrive, not the reward per block, so a change would barely move the 90-day count.
 
-**Swap routes.** A cross-chain swap network finished its Monero work in early November 2026, and native XMR swaps there were still in testing on Nov 18 2026. A new route to buy XMR moves demand, not supply.
+**Block size through February 2027:** the number of blocks over the normal size has grown every month since August. If blocks keep filling, the normal size itself can rise; either way the effect on new supply stays a matter of a few XMR.
 
 ## Summary
 
-Monero added **38,856 XMR** in the 90 days to Nov 18 2026, all of it from the 0.6 XMR miners earn for each block, for a net supply rise of **+0.21%**.
+Monero's supply grew **+0.21%** in the 90 days to Nov 28 2026, from **38,852 XMR** paid to miners and nothing burned or bought back. The rule behind it is tail emission: 0.6 new XMR in every block, forever, with no cap, no premine, no vesting and no treasury to sell. The main risk on the supply side is not a hidden unlock but the slow, certain drip itself, about 432 new XMR a day that buyers have to absorb. That drip is small, roughly as fast as Bitcoin's today, and shrinks a little in percent every year as the supply grows.
 
-Monero has no vesting, no team treasury, no burn and no buyback, so mining is the only thing that moves its supply.
-
-The Monero reward never ends, but because it is a fixed number of coins, its yearly rate keeps edging down from about 0.84% today.
-
-The next 90 days should add about the same 38,880 XMR, and the coin page shows no warning because other trackers agree within a few hundredths of a point.
+*MrNasDog Pressure Framework analysis of XMR, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 28 2026.*
