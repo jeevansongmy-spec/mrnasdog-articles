@@ -8,7 +8,7 @@ published:     true
 ---
 # DASH Supply & Demand: +0.70% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/dash · checked Nov 25 2026*
+*Live page: https://mrnasdog.com/research/dash · checked Nov 29 2026*
 
 DASH supply changes **+0.70%** over the next 90 days and **+2.81%** over a year (checked Nov 24 2026).
 
@@ -22,7 +22,7 @@ DASH supply changes **+0.70%** over the next 90 days and **+2.81%** over a year 
 
 Dash pays new coins every block and burns almost none. Supply rose 0.36% in 90 days, held down by a 44K DASH move into Platform, and should rise about 0.70% next.
 
-Over the next 90 days DASH supply changes +0.70%; across a full year, +2.81%. That puts supply at 2.5/5 (moderate) (place 55 of 100).
+Over the next 90 days DASH supply changes +0.70%; across a full year, +2.81%. That puts supply at 2.5/5 (moderate) (place 53 of 100).
 
 ## DASH demand
 
@@ -80,7 +80,7 @@ As of Nov 24 2026, DASH supply moves +0.70% in 90 days and +2.81% in a year, so 
 
 ### What is the DASH inflation rate in 2026?
 
-DASH supply grows +2.81% over the next 12 months and +0.70% over the next 90 days (checked Nov 24 2026). That puts DASH #55 of 100 coins we track for new supply (#1 = the most new supply).
+DASH supply grows +2.81% over the next 12 months and +0.70% over the next 90 days (checked Nov 24 2026). That puts DASH #53 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next DASH token unlock?
 
@@ -98,9 +98,9 @@ In our count, about 132K new DASH reaches the market over the next 90 days (chec
 
 DASH has about 12.9M coins in circulation as of Nov 24 2026; the next 90 days change that by +0.70% (+2.81% over a year).
 
-### Does DASH have more new supply than ETHFI, PYTH or FLR?
+### Does DASH have more new supply than BLIFE, FLR or STABLE?
 
-Over the next 90 days (checked Nov 24 2026): DASH +0.70%, ETHFI 0.00%, PYTH 0.00%, FLR +1.01%. DASH sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): DASH +0.70%, BLIFE 0.00%, FLR +1.00%, STABLE 0.00%. DASH sits in the middle of these 4 coins.
 
 ## Read more on DASH
 

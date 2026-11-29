@@ -8,12 +8,12 @@ published:     true
 ---
 # Polygon (POL) Tokenomics: −0.31% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/pol (checked Nov 25 2026)*
+*Originally published at https://mrnasdog.com/research/pol (checked Nov 29 2026)*
 
 As of Nov 23 2026, new Polygon supply runs at **−0.31%** over 90 days and **+0.03%** over 12 months.
 
-- **Long-run signal:** mixed (Nov 25 2026)
-- **Score:** 7.5/10 — supply 5/5, demand 2.5/5
+- **Long-run signal:** mixed (Nov 29 2026)
+- **Score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **New supply:** −0.31% in 90 days · +0.03% in a year
 - **Demand:** modest (2.5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
@@ -22,7 +22,7 @@ As of Nov 23 2026, new Polygon supply runs at **−0.31%** over 90 days and **+0
 
 Polygon mints about 2% a year, but one 100M POL fee burn on Sep 23 2026 cut supply 0.45% in 90 days. Another 85.93M POL can burn from Dec 22 2026.
 
-New POL: −0.31% in 90 days, +0.03% in a year. Supply score 5/5, "shrinking".
+New POL: −0.31% in 90 days, +0.03% in a year. Supply score 4.5/5, "shrinking".
 
 ## The things that move Polygon
 
@@ -39,7 +39,7 @@ Dollars on Polygon grew about 2.5x since 2024, slipping since May.
 | Aug 31 2026 | $3.53B |
 | Sep 30 2026 | $3.42B |
 | Oct 31 2026 | $3.34B |
-| Nov 25 2026 | $3.41B |
+| Nov 29 2026 | $3.37B |
 
 *Checked Nov 23 2026*
 
@@ -76,7 +76,7 @@ Polygon (POL) is deflationary right now: its supply changes −0.31% over the ne
 
 ### What is the POL inflation rate in 2026?
 
-About +0.03% a year: that is how much Polygon (POL) supply changes over the next 12 months, with −0.31% in the next 90 days (checked Nov 23 2026). That puts POL #100 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.03% a year: that is how much Polygon (POL) supply changes over the next 12 months, with −0.31% in the next 90 days (checked Nov 23 2026). That puts POL #99 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next POL token unlock?
 

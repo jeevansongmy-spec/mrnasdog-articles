@@ -8,7 +8,7 @@ published:     true
 ---
 # PEPE Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/pepe · checked Nov 25 2026*
+*Live page: https://mrnasdog.com/research/pepe · checked Nov 29 2026*
 
 PEPE supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Nov 21 2026).
 

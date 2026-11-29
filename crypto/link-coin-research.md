@@ -8,7 +8,7 @@ published:     true
 ---
 # Chainlink (LINK) Supply & Demand: +1.47% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/link · checked Nov 25 2026*
+*Live page: https://mrnasdog.com/research/link · checked Nov 29 2026*
 
 Chainlink (LINK) supply changes **+1.47%** over the next 90 days and **+9.13%** over a year (checked Nov 19 2026).
 
@@ -22,7 +22,7 @@ Chainlink (LINK) supply changes **+1.47%** over the next 90 days and **+9.13%** 
 
 Fixed 1B supply with no minting and no burn, but the team releases about 70M held-back LINK a year; 18.75M came out on Oct 9 2026.
 
-Over the next 90 days LINK supply changes +1.47%; across a full year, +9.13%. That puts supply at 1.5/5 (heavy) (place 36 of 100).
+Over the next 90 days LINK supply changes +1.47%; across a full year, +9.13%. That puts supply at 1.5/5 (heavy) (place 35 of 100).
 
 ## Demand: how much people want LINK
 
@@ -75,7 +75,7 @@ As of Nov 19 2026, Chainlink (LINK) supply moves +1.47% in 90 days and +9.13% in
 
 ### What is the LINK inflation rate in 2026?
 
-Chainlink (LINK) supply grows +9.13% over the next 12 months and +1.47% over the next 90 days (checked Nov 19 2026). That puts LINK #36 of 100 coins we track for new supply (#1 = the most new supply).
+Chainlink (LINK) supply grows +9.13% over the next 12 months and +1.47% over the next 90 days (checked Nov 19 2026). That puts LINK #35 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LINK token unlock?
 
@@ -93,9 +93,9 @@ In our count, about 11.3M new LINK reaches the market over the next 90 days (che
 
 Chainlink (LINK) has about 767M coins in circulation as of Nov 19 2026; the next 90 days change that by +1.47% (+9.13% over a year).
 
-### Does LINK have more new supply than LEO, ADA or XLM?
+### Does LINK have more new supply than XMR, ADA or XLM?
 
-Over the next 90 days (checked Nov 19 2026): LINK +1.47%, LEO −0.06%, ADA +0.29%, XLM +2.45%. LINK sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 19 2026): LINK +1.47%, XMR +0.21%, ADA +0.29%, XLM +2.45%. LINK sits in the middle of these 4 coins.
 
 ## Next steps for LINK
 

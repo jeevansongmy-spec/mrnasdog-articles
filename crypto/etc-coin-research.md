@@ -8,7 +8,7 @@ published:     true
 ---
 # Ethereum Classic (ETC) Supply & Demand: +0.59% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/etc · checked Nov 25 2026*
+*Live page: https://mrnasdog.com/research/etc · checked Nov 29 2026*
 
 Ethereum Classic (ETC) supply changes **+0.59%** over the next 90 days and **+2.41%** over a year (checked Nov 22 2026).
 
@@ -22,11 +22,11 @@ Ethereum Classic (ETC) supply changes **+0.59%** over the next 90 days and **+2.
 
 Ethereum Classic is a mined chain with a capped supply near 210.7M: miners get 944K new ETC every 90 days and nothing is burned, so supply grows about 0.59% a quarter.
 
-Over the next 90 days ETC supply changes +0.59%; across a full year, +2.41%. That puts supply at 2.5/5 (moderate), #57 of 100 for new supply.
+Over the next 90 days ETC supply changes +0.59%; across a full year, +2.41%. That puts supply at 2.5/5 (moderate), #56 of 100 for new supply.
 
 ## How strong is Ethereum Classic demand?
 
-People's appetite for Ethereum Classic is **very weak**: 1.5/5, ranked #77 of 109.
+People's appetite for Ethereum Classic is **very weak**: 1.5/5, ranked #76 of 109.
 
 A deeper ETC demand breakdown is on the page for members.
 
@@ -60,7 +60,7 @@ More mining power → price up · Miners leave → price down. Today: the price-
 | Aug 31 2026 | 186 TH/s |
 | Sep 30 2026 | 182 TH/s |
 | Oct 31 2026 | 198 TH/s |
-| Nov 25 2026 | 160 TH/s |
+| Nov 29 2026 | 169 TH/s |
 
 *Checked Nov 22 2026*
 
@@ -90,7 +90,7 @@ As of Nov 22 2026, Ethereum Classic (ETC) supply moves +0.59% in 90 days and +2.
 
 ### What is the ETC inflation rate in 2026?
 
-Ethereum Classic (ETC) supply grows +2.41% over the next 12 months and +0.59% over the next 90 days (checked Nov 22 2026). That puts ETC #57 of 100 coins we track for new supply (#1 = the most new supply).
+Ethereum Classic (ETC) supply grows +2.41% over the next 12 months and +0.59% over the next 90 days (checked Nov 22 2026). That puts ETC #56 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ETC token unlock?
 

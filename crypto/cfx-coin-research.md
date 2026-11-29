@@ -8,11 +8,11 @@ published:     true
 ---
 # Conflux (CFX) Tokenomics: +0.43% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/cfx (checked Nov 28 2026)*
+*Originally published at https://mrnasdog.com/research/cfx (checked Nov 29 2026)*
 
 As of Nov 28 2026, new Conflux supply runs at **+0.43%** over 90 days and **+1.75%** over 12 months.
 
-- **Signal:** negative (Nov 28 2026)
+- **Signal:** negative (Nov 29 2026)
 - **Score:** 3.5/10 — supply 3/5, demand 0.5/5
 - **Supply growth:** +0.43% in 90 days · +1.75% in a year
 - **How much people want it:** very low (0.5/5)

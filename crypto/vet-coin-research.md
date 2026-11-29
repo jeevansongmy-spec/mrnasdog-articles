@@ -8,11 +8,11 @@ published:     true
 ---
 # VeChain (VET) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/vet (checked Nov 25 2026)*
+*Originally published at https://mrnasdog.com/research/vet (checked Nov 29 2026)*
 
 As of Nov 24 2026, new VeChain supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Signal today:** positive (Nov 25 2026)
+- **Signal today:** positive (Nov 29 2026)
 - **MrNasDog score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **New coins:** 0.00% in 90 days · 0.00% in a year
 - **Demand:** modest (2.5/5)
@@ -91,9 +91,9 @@ Almost no new VET reaches the market over the next 90 days (checked Nov 24 2026)
 
 About 86B VET is in circulation (checked Nov 24 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does VET have more new supply than STABLE, AERO or RAY?
+### Does VET have more new supply than STABLE, AERO or PYTH?
 
-Over the next 90 days (checked Nov 24 2026): VET 0.00%, STABLE 0.00%, AERO +5.10%, RAY +0.16%. VET sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): VET 0.00%, STABLE 0.00%, AERO +5.10%, PYTH 0.00%. VET sits in the middle of these 4 coins.
 
 ## More on VeChain
 

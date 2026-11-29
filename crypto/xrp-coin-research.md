@@ -8,7 +8,7 @@ published:     true
 ---
 # XRP Supply & Demand: +1.42% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/xrp · checked Nov 28 2026*
+*Live page: https://mrnasdog.com/research/xrp · checked Nov 29 2026*
 
 XRP supply changes **+1.42%** over the next 90 days and **+5.67%** over a year (checked Nov 28 2026).
 
@@ -78,7 +78,7 @@ Over the next 90 days XRP supply changes +1.42%; across a full year, +5.67%. Tha
 
 ## How strong is XRP demand?
 
-People's appetite for XRP is **strong**: 4/5, ranked #10 of 109.
+People's appetite for XRP is **strong**: 4/5, ranked #11 of 109.
 
 (Members see more XRP demand detail on the page; it is not repeated here.)
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Celestia (TIA) Supply & Demand: +2.30% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/tia · checked Nov 25 2026*
+*Live page: https://mrnasdog.com/research/tia · checked Nov 29 2026*
 
 Celestia (TIA) supply changes **+2.30%** over the next 90 days and **+8.82%** over a year (checked Nov 25 2026).
 
@@ -44,9 +44,9 @@ In our count, about 22.8M new TIA reaches the market over the next 90 days (chec
 
 Celestia (TIA) has about 994M coins in circulation as of Nov 25 2026; the next 90 days change that by +2.30% (+8.82% over a year).
 
-### Does TIA have more new supply than APT, FET or KITE?
+### Does TIA have more new supply than APT, BSV or BTT?
 
-Over the next 90 days (checked Nov 25 2026): TIA +2.30%, APT +2.02%, FET +7.55%, KITE +22.04%. TIA sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 25 2026): TIA +2.30%, APT +2.02%, BSV +0.20%, BTT −2.62%. TIA has the most new supply of these 4 coins.
 
 ## Supply: how much new TIA is coming
 

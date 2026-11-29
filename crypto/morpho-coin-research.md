@@ -8,7 +8,7 @@ published:     true
 ---
 # Is MORPHO Inflationary? +6.03% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/morpho, updated Nov 25 2026*
+*From https://mrnasdog.com/research/morpho, updated Nov 29 2026*
 
 How much new MORPHO is coming? **+6.03%** in the next 90 days, **+24.33%** in the next year — checked Nov 22 2026.
 
@@ -22,11 +22,11 @@ How much new MORPHO is coming? **+6.03%** in the next 90 days, **+24.33%** in th
 
 Morpho's lending network is busy, but MORPHO keeps taking on new supply: 42.58M in 90 days (+6.03%) from founder unlocks and Association payouts, with no buyback or burn.
 
-Morpho adds +6.03% new supply in the next 90 days and +24.33% over a year — supply scores 0.5/5 (flooding), #14 of 100 for new supply.
+Morpho adds +6.03% new supply in the next 90 days and +24.33% over a year — supply scores 0.5/5 (flooding), #13 of 100 for new supply.
 
 ## MORPHO demand
 
-Demand reads **very weak** (1.5/5), #77 of 109 coins we track — that is how much people want MORPHO now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #76 of 109 coins we track — that is how much people want MORPHO now and how much buying could still come.
 
 Extra Morpho demand detail for members stays on the live page.
 
@@ -45,7 +45,7 @@ More Coinbase loans → price up · Coinbase pulls back → price down. Now: ▼
 | Aug 31 2026 | $1,353M |
 | Sep 30 2026 | $1,496M |
 | Oct 31 2026 | $1,616M |
-| Nov 25 2026 | $1,412M |
+| Nov 29 2026 | $1,411M |
 
 *Checked Nov 22 2026*
 
@@ -76,7 +76,7 @@ MORPHO is inflationary right now: its supply changes +6.03% over the next 90 day
 
 ### What is the MORPHO inflation rate in 2026?
 
-About +24.33% a year: that is how much MORPHO supply changes over the next 12 months, with +6.03% in the next 90 days (checked Nov 22 2026). That puts MORPHO #14 of 100 coins we track for new supply (#1 = the most new supply).
+About +24.33% a year: that is how much MORPHO supply changes over the next 12 months, with +6.03% in the next 90 days (checked Nov 22 2026). That puts MORPHO #13 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next MORPHO token unlock?
 

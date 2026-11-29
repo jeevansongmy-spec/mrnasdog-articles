@@ -8,14 +8,14 @@ published:     true
 ---
 # Sei Network (SEI) Tokenomics: +4.97% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/sei (checked Nov 25 2026)*
+*Originally published at https://mrnasdog.com/research/sei (checked Nov 29 2026)*
 
 As of Nov 25 2026, new Sei Network supply runs at **+4.97%** over 90 days and **+16.29%** over 12 months.
 
-- **Long-run signal:** negative (Nov 25 2026)
-- **Score:** 1.5/10 — supply 0.5/5, demand 1/5
+- **Long-run signal:** negative (Nov 29 2026)
+- **Score:** 2/10 — supply 0.5/5, demand 1.5/5
 - **New supply:** +4.97% in 90 days · +16.29% in a year
-- **Demand:** low (1/5)
+- **Demand:** very weak (1.5/5)
 - **Price drivers:** 1 ▲ price up · 2 ▼ price down
 
 ## Is SEI inflationary? Questions about Sei Network supply
@@ -26,7 +26,7 @@ Sei Network (SEI) is inflationary right now: its supply changes +4.97% over the 
 
 ### What is the SEI inflation rate in 2026?
 
-About +16.29% a year: that is how much Sei Network (SEI) supply changes over the next 12 months, with +4.97% in the next 90 days (checked Nov 25 2026). That puts SEI #16 of 100 coins we track for new supply (#1 = the most new supply).
+About +16.29% a year: that is how much Sei Network (SEI) supply changes over the next 12 months, with +4.97% in the next 90 days (checked Nov 25 2026). That puts SEI #17 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SEI token unlock?
 
@@ -44,9 +44,9 @@ In our count, about 335M new SEI reaches the market over the next 90 days (check
 
 About 6.73B SEI is in circulation (checked Nov 25 2026). Over the next 90 days that changes +4.97%, and over a year +16.29%.
 
-### Does SEI have more new supply than LUNC, XPL or BONK?
+### Does SEI have more new supply than GNO, PENDLE or BONK?
 
-Over the next 90 days (checked Nov 25 2026): SEI +4.97%, LUNC −0.17%, XPL +14.35%, BONK 0.00%. SEI sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 25 2026): SEI +4.97%, GNO 0.00%, PENDLE +2.62%, BONK 0.00%. SEI has the most new supply of these 4 coins.
 
 ## How fast Sei Network supply grows
 
@@ -56,7 +56,7 @@ New SEI: +4.97% in 90 days, +16.29% in a year. Supply score 0.5/5, "flooding".
 
 ## Demand: how much people want SEI
 
-Sei Network demand: 1/5 (**low**), place #92 among 109 coins — interest today plus the buying that could come later.
+Sei Network demand: 1.5/5 (**very weak**), place #76 among 109 coins — interest today plus the buying that could come later.
 
 The members-only part of SEI's demand section is not included.
 
@@ -112,7 +112,7 @@ Dollars on Sei are down about 60% since Dec 31 2025.
 | Aug 31 2026 | $44.7M |
 | Sep 30 2026 | $48M |
 | Oct 31 2026 | $34.6M |
-| Nov 26 2026 | $39.8M |
+| Nov 29 2026 | $39.6M |
 
 *Checked Nov 25 2026*
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Aerodrome (AERO) Tokenomics: +5.10% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aero (checked Nov 25 2026)*
+*Originally published at https://mrnasdog.com/research/aero (checked Nov 29 2026)*
 
 As of Nov 24 2026, new Aerodrome supply runs at **+5.10%** over 90 days and **+20.68%** over 12 months.
 
-- **Long-run signal:** mixed (Nov 25 2026)
-- **Score:** 4.5/10 — supply 0.5/5, demand 4/5
+- **Long-run signal:** mixed (Nov 29 2026)
+- **Score:** 4/10 — supply 0.5/5, demand 3.5/5
 - **New supply:** +5.10% in 90 days · +20.68% in a year
-- **Demand:** strong (4/5)
+- **Demand:** strong (3.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## The things that move Aerodrome
@@ -64,7 +64,7 @@ New AERO: +5.10% in 90 days, +20.68% in a year. Supply score 0.5/5, "flooding" (
 
 ## How strong is Aerodrome demand?
 
-Aerodrome demand: 4/5 (**strong**), place #10 among 109 coins — interest today plus the buying that could come later.
+Aerodrome demand: 3.5/5 (**strong**), place #20 among 109 coins — interest today plus the buying that could come later.
 
 A deeper AERO demand breakdown is on the page for members.
 
@@ -94,9 +94,9 @@ In our count, about 73.5M new AERO reaches the market over the next 90 days (che
 
 About 1.01B AERO is in circulation (checked Nov 24 2026). Over the next 90 days that changes +5.10%, and over a year +20.68%.
 
-### Does AERO have more new supply than VET, RAY or FF?
+### Does AERO have more new supply than VET, PYTH or RAY?
 
-Over the next 90 days (checked Nov 24 2026): AERO +5.10%, VET 0.00%, RAY +0.16%, FF +17.18%. AERO sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): AERO +5.10%, VET 0.00%, PYTH 0.00%, RAY +0.16%. AERO has the most new supply of these 4 coins.
 
 ## More on Aerodrome
 

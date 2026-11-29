@@ -8,7 +8,7 @@ published:     true
 ---
 # UNUS SED LEO (LEO) Inflation Rate: −0.06% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/leo — numbers checked Nov 25 2026*
+*Source: https://mrnasdog.com/research/leo — numbers checked Nov 29 2026*
 
 **−0.06%** in 90 days, **−0.25%** in a year: that is how fast UNUS SED LEO (LEO) supply changes as of Nov 19 2026.
 
@@ -61,7 +61,7 @@ Expect −0.06% more LEO in 90 days (−0.25% over the year). On supply alone UN
 
 ## How strong is UNUS SED LEO demand?
 
-How much do people want LEO? **very low** — 0.5 out of 5, #100 of 109.
+How much do people want LEO? **very low** — 0.5 out of 5, #99 of 109.
 
 Extra UNUS SED LEO demand detail for members stays on the live page.
 
@@ -91,9 +91,9 @@ Almost no new LEO reaches the market over the next 90 days (checked Nov 19 2026)
 
 UNUS SED LEO (LEO) has about 920M coins in circulation as of Nov 19 2026; the next 90 days change that by −0.06% (−0.25% over a year).
 
-### Does LEO have more new supply than DOGE, LINK or ADA?
+### Does LEO have more new supply than DOGE, XMR or LINK?
 
-Over the next 90 days (checked Nov 19 2026): LEO −0.06%, DOGE +0.78%, LINK +1.47%, ADA +0.29%. LEO has the least new supply of these 4 coins.
+Over the next 90 days (checked Nov 19 2026): LEO −0.06%, DOGE +0.78%, XMR +0.21%, LINK +1.47%. LEO has the least new supply of these 4 coins.
 
 ## More on UNUS SED LEO
 

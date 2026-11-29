@@ -8,11 +8,11 @@ published:     true
 ---
 # Jupiter (JUP) Tokenomics: −0.01% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/jup (checked Nov 25 2026)*
+*Originally published at https://mrnasdog.com/research/jup (checked Nov 29 2026)*
 
 As of Nov 19 2026, new Jupiter supply runs at **−0.01%** over 90 days and **−0.05%** over 12 months.
 
-- **Long-run signal:** positive (Nov 25 2026)
+- **Long-run signal:** positive (Nov 29 2026)
 - **Score:** 8/10 — supply 4.5/5, demand 3.5/5
 - **New supply:** −0.01% in 90 days · −0.05% in a year
 - **Demand:** strong (3.5/5)
@@ -60,7 +60,7 @@ Lending keeps growing → price up · Deposits leave → price down. Now: ▲ up
 | Aug 31 2026 | $1.08B | $1.24B |
 | Sep 30 2026 | $1.17B | $1.42B |
 | Oct 31 2026 | $0.93B | $1.23B |
-| Nov 25 2026 | $0.935B | $1.1B |
+| Nov 29 2026 | $0.95B | $1.12B |
 
 *Checked Nov 19 2026*
 

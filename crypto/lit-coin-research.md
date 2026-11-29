@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Lighter (LIT) Inflationary? +11.11% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/lit, updated Nov 25 2026*
+*From https://mrnasdog.com/research/lit, updated Nov 29 2026*
 
 How much new LIT is coming? **+11.11%** in the next 90 days, **+61.11%** in the next year — checked Nov 23 2026.
 
 - **Signal:** negative for Lighter
-- **Score:** 4/10 — supply 0/5, demand 4/5
+- **Score:** 3.5/10 — supply 0/5, demand 3.5/5
 - **Supply growth:** +11.11% in 90 days · +61.11% in a year
-- **How much people want it:** strong (4/5)
+- **How much people want it:** strong (3.5/5)
 - **Price drivers:** 0 ▲ price up · 3 ▼ price down
 
 ## Lighter (LIT) supply: questions people ask
@@ -26,7 +26,7 @@ Lighter (LIT) is inflationary right now: its supply changes +11.11% over the nex
 
 ### What is the LIT inflation rate in 2026?
 
-About +61.11% a year: that is how much Lighter (LIT) supply changes over the next 12 months, with +11.11% in the next 90 days (checked Nov 23 2026). That puts LIT #9 of 100 coins we track for new supply (#1 = the most new supply).
+About +61.11% a year: that is how much Lighter (LIT) supply changes over the next 12 months, with +11.11% in the next 90 days (checked Nov 23 2026). That puts LIT #7 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LIT token unlock?
 
@@ -44,19 +44,19 @@ In our count, about 27.8M new LIT reaches the market over the next 90 days (chec
 
 About 250M LIT is in circulation (checked Nov 23 2026). Over the next 90 days that changes +11.11%, and over a year +61.11%.
 
-### Does LIT have more new supply than INJ, XDC or CAKE?
+### Does LIT have more new supply than NEXO, XDC or CAKE?
 
-Over the next 90 days (checked Nov 23 2026): LIT +11.11%, INJ +0.78%, XDC +4.31%, CAKE −0.57%. LIT has the most new supply of these 4 coins.
+Over the next 90 days (checked Nov 23 2026): LIT +11.11%, NEXO 0.00%, XDC +4.31%, CAKE −0.57%. LIT has the most new supply of these 4 coins.
 
 ## Where new Lighter comes from
 
 Lighter's LIT held its circulating supply flat for 90 days: the fee buyback stays in circulation and the burn used reserve coins. From late December 2026, team and investor unlocks add about 13.89M LIT a month, +11.1% in the next 90 days.
 
-Lighter adds +11.11% new supply in the next 90 days and +61.11% over a year — supply scores 0/5 (extreme), #9 of 100 for new supply.
+Lighter adds +11.11% new supply in the next 90 days and +61.11% over a year — supply scores 0/5 (extreme), #7 of 100 for new supply.
 
 ## How strong is Lighter demand?
 
-Demand reads **strong** (4/5), #10 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
+Demand reads **strong** (3.5/5), #20 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
 
 A deeper LIT demand breakdown is on the page for members.
 
@@ -75,7 +75,7 @@ Down about two-thirds since Dec 2025; dropped after Nov 16 key leak.
 | Aug 31 2026 | $591M |
 | Sep 30 2026 | $656M |
 | Oct 31 2026 | $582M |
-| Nov 25 2026 | $501M |
+| Nov 29 2026 | $499M |
 
 *Checked Nov 23 2026*
 
@@ -90,7 +90,7 @@ Good for the price: Robinhood users add money. Bad for it: Robinhood users pull 
 | Aug 31 2026 | $47.6M |
 | Sep 30 2026 | $107M |
 | Oct 31 2026 | $112M |
-| Nov 25 2026 | $97.5M |
+| Nov 29 2026 | $95.7M |
 
 *Checked Nov 23 2026*
 

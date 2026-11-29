@@ -8,7 +8,7 @@ published:     true
 ---
 # Starknet (STRK) Supply & Demand: +8.79% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/strk · checked Nov 25 2026*
+*Live page: https://mrnasdog.com/research/strk · checked Nov 29 2026*
 
 Starknet (STRK) supply changes **+8.79%** over the next 90 days and **+22.42%** over a year (checked Nov 25 2026).
 
@@ -44,9 +44,9 @@ In our count, about 689M new STRK reaches the market over the next 90 days (chec
 
 Starknet (STRK) has about 7.83B coins in circulation as of Nov 25 2026; the next 90 days change that by +8.79% (+22.42% over a year).
 
-### Does STRK have more new supply than TRUMP, LDO or XTZ?
+### Does STRK have more new supply than VIRTUAL, XPL or GNO?
 
-Over the next 90 days (checked Nov 25 2026): STRK +8.79%, TRUMP +11.00%, LDO +4.36%, XTZ +0.71%. STRK sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 25 2026): STRK +8.79%, VIRTUAL +0.04%, XPL +9.13%, GNO 0.00%. STRK sits in the middle of these 4 coins.
 
 ## Supply: how much new STRK is coming
 

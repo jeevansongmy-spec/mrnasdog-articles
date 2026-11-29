@@ -8,25 +8,25 @@ published:     true
 ---
 # NEAR Protocol (NEAR) Inflation Rate: +0.61% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/near — numbers checked Nov 25 2026*
+*Source: https://mrnasdog.com/research/near — numbers checked Nov 29 2026*
 
 **+0.61%** in 90 days, **+2.37%** in a year: that is how fast NEAR Protocol (NEAR) supply changes as of Nov 19 2026.
 
 - **Long-run signal:** mixed — NEAR, read by supply and demand
-- **Score:** 6/10 — supply 2.5/5, demand 3.5/5
+- **Score:** 6.5/10 — supply 2.5/5, demand 4/5
 - **New supply:** +0.61% in 90 days · +2.37% in a year
-- **Demand:** strong (3.5/5)
+- **Demand:** strong (4/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Supply — new NEAR in the next 90 days
 
 NEAR prints about 89,000 new coins a day for stakers and its treasury, and burns about 900 in gas. Supply grows about 0.61% every 90 days, until a voted cut to 1.6% a year starts.
 
-Expect +0.61% more NEAR in 90 days (+2.37% over the year). On supply alone NEAR Protocol gets 2.5/5 — moderate, #56 of 100 for new supply.
+Expect +0.61% more NEAR in 90 days (+2.37% over the year). On supply alone NEAR Protocol gets 2.5/5 — moderate, #55 of 100 for new supply.
 
 ## Who wants NEAR Protocol right now
 
-How much do people want NEAR? **strong** — 3.5 out of 5, #20 of 109.
+How much do people want NEAR? **strong** — 4 out of 5, #11 of 109.
 
 (Members see more NEAR demand detail on the page; it is not repeated here.)
 
@@ -76,7 +76,7 @@ As of Nov 19 2026, NEAR Protocol (NEAR) supply moves +0.61% in 90 days and +2.37
 
 ### What is the NEAR inflation rate in 2026?
 
-NEAR Protocol (NEAR) supply grows +2.37% over the next 12 months and +0.61% over the next 90 days (checked Nov 19 2026). That puts NEAR #56 of 100 coins we track for new supply (#1 = the most new supply).
+NEAR Protocol (NEAR) supply grows +2.37% over the next 12 months and +0.61% over the next 90 days (checked Nov 19 2026). That puts NEAR #55 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NEAR token unlock?
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Is SKY Inflationary? −0.81% Supply in 90 Days
 
-*From https://mrnasdog.com/research/sky, updated Nov 25 2026*
+*From https://mrnasdog.com/research/sky, updated Nov 29 2026*
 
 How much new SKY is coming? **−0.81%** in the next 90 days, **−2.30%** in the next year — checked Nov 22 2026.
 
 - **Long-run signal:** positive for Sky
-- **Score:** 8/10 — supply 5/5, demand 3/5
+- **Score:** 8.5/10 — supply 5/5, demand 3.5/5
 - **New supply:** −0.81% in 90 days · −2.30% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Big wallets, votes and dates behind SKY
@@ -33,7 +33,7 @@ More USDS in use → price up · USDS shrinks → price down. Right now it point
 | Nov 3 2026 | — | $4.51B |
 | Nov 12 2026 | — | $4.45B |
 | Nov 22 2026 | — | $4.36B |
-| Nov 25 2026 | $3.16B | — |
+| Nov 29 2026 | $3.12B | — |
 
 *Checked Nov 22 2026*
 
@@ -60,7 +60,7 @@ Sky adds −0.81% new supply in the next 90 days and −2.30% over a year — su
 
 ## SKY demand
 
-Demand reads **moderate** (3/5), #37 of 109 coins we track — that is how much people want SKY now and how much buying could still come.
+Demand reads **strong** (3.5/5), #20 of 109 coins we track — that is how much people want SKY now and how much buying could still come.
 
 (Members see more SKY demand detail on the page; it is not repeated here.)
 

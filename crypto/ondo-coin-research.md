@@ -8,7 +8,7 @@ published:     true
 ---
 # Ondo Finance (ONDO) Supply & Demand: +35.12% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ondo · checked Nov 25 2026*
+*Live page: https://mrnasdog.com/research/ondo · checked Nov 29 2026*
 
 Ondo Finance (ONDO) supply changes **+35.12%** over the next 90 days and **+35.12%** over a year (checked Nov 21 2026).
 
@@ -58,7 +58,7 @@ Good for the price: Clear, stable leadership. Bad for it: Long court fight. Now:
 
 Ondo Finance's ONDO had a flat quarter, but 1.71B ONDO unlock on Jan 18 2027, about 35% more in circulation, and nothing buys ONDO back.
 
-Over the next 90 days ONDO supply changes +35.12%; across a full year, +35.12%. That puts supply at 0/5 (extreme), #2 of 100 for new supply.
+Over the next 90 days ONDO supply changes +35.12%; across a full year, +35.12%. That puts supply at 0/5 (extreme), #1 of 100 for new supply.
 
 ## How strong is Ondo Finance demand?
 
@@ -74,7 +74,7 @@ As of Nov 21 2026, Ondo Finance (ONDO) supply moves +35.12% in 90 days and +35.1
 
 ### What is the ONDO inflation rate in 2026?
 
-Ondo Finance (ONDO) supply grows +35.12% over the next 12 months and +35.12% over the next 90 days (checked Nov 21 2026). That puts ONDO #2 of 100 coins we track for new supply (#1 = the most new supply).
+Ondo Finance (ONDO) supply grows +35.12% over the next 12 months and +35.12% over the next 90 days (checked Nov 21 2026). That puts ONDO #1 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ONDO token unlock?
 

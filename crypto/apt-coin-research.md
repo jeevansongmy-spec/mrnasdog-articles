@@ -8,11 +8,11 @@ published:     true
 ---
 # Aptos (APT) Tokenomics: +2.02% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/apt (checked Nov 25 2026)*
+*Originally published at https://mrnasdog.com/research/apt (checked Nov 29 2026)*
 
 As of Nov 24 2026, new Aptos supply runs at **+2.02%** over 90 days and **+8.09%** over 12 months.
 
-- **Signal today:** mixed (Nov 25 2026)
+- **Signal today:** mixed (Nov 29 2026)
 - **MrNasDog score:** 4/10 — supply 1.5/5, demand 2.5/5
 - **New coins:** +2.02% in 90 days · +8.09% in a year
 - **Demand:** modest (2.5/5)
@@ -45,7 +45,7 @@ Good for the price: More dollars on Aptos. Bad for it: Dollars leave Aptos. Righ
 | Aug 31 2026 | $732M | $208M |
 | Sep 30 2026 | $522M | $358M |
 | Oct 31 2026 | $377M | $246M |
-| Nov 25 2026 | $465M | $449M |
+| Nov 29 2026 | $460M | $474M |
 
 *Checked Nov 24 2026*
 
@@ -92,9 +92,9 @@ In our count, about 18.4M new APT reaches the market over the next 90 days (chec
 
 About 889M APT is in circulation (checked Nov 24 2026). Over the next 90 days that changes +2.02%, and over a year +8.09%.
 
-### Does APT have more new supply than TIA, CRV or PENGU?
+### Does APT have more new supply than KITE, TIA or BSV?
 
-Over the next 90 days (checked Nov 24 2026): APT +2.02%, TIA +2.30%, CRV +1.96%, PENGU +2.60%. APT sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): APT +2.02%, KITE +22.04%, TIA +2.30%, BSV +0.20%. APT sits in the middle of these 4 coins.
 
 ## Next steps for APT
 

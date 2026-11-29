@@ -8,7 +8,7 @@ published:     true
 ---
 # BinanceLife (BLIFE) Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/binancelife — numbers checked Nov 25 2026*
+*Source: https://mrnasdog.com/research/binancelife — numbers checked Nov 29 2026*
 
 **0.00%** in 90 days, **0.00%** in a year: that is how fast BinanceLife (BLIFE) supply changes as of Nov 25 2026.
 

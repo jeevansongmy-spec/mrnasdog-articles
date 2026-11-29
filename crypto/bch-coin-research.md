@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Bitcoin Cash (BCH) Inflationary? +0.20% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/bch, updated Nov 25 2026*
+*From https://mrnasdog.com/research/bch, updated Nov 29 2026*
 
 How much new BCH is coming? **+0.20%** in the next 90 days, **+0.82%** in the next year — checked Nov 19 2026.
 

@@ -8,11 +8,11 @@ published:     true
 ---
 # Pudgy Penguins (PENGU) Tokenomics: +2.18% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/pengu (checked Nov 25 2026)*
+*Originally published at https://mrnasdog.com/research/pengu (checked Nov 29 2026)*
 
 As of Nov 25 2026, new Pudgy Penguins supply runs at **+2.18%** over 90 days and **+8.70%** over 12 months.
 
-- **Signal today:** negative (Nov 25 2026)
+- **Signal today:** negative (Nov 29 2026)
 - **MrNasDog score:** 3.5/10 — supply 1.5/5, demand 2/5
 - **New coins:** +2.18% in 90 days · +8.70% in a year
 - **Demand:** weak (2/5)
@@ -97,9 +97,9 @@ In our count, about 1.37B new PENGU reaches the market over the next 90 days (ch
 
 About 62.9B PENGU is in circulation (checked Nov 25 2026). Over the next 90 days that changes +2.18%, and over a year +8.70%.
 
-### Does PENGU have more new supply than CRV, GNO or PENDLE?
+### Does PENGU have more new supply than MON, SPX or LUNC?
 
-Over the next 90 days (checked Nov 25 2026): PENGU +2.18%, CRV +1.95%, GNO 0.00%, PENDLE +2.49%. PENGU sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 25 2026): PENGU +2.18%, MON +11.44%, SPX 0.00%, LUNC −0.17%. PENGU sits in the middle of these 4 coins.
 
 ## Next steps for PENGU
 

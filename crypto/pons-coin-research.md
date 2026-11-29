@@ -8,7 +8,7 @@ published:     true
 ---
 # PONS Inflation Rate: −33.56% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pons — numbers checked Nov 25 2026*
+*Source: https://mrnasdog.com/research/pons — numbers checked Nov 29 2026*
 
 **−33.56%** in 90 days, **−14.53%** in a year: that is how fast PONS supply changes as of Nov 22 2026.
 
@@ -60,7 +60,7 @@ Chain meme trading kept cooling in the last 30 days; PONS follows.
 | Aug 31 2026 | $19.1B |
 | Sep 30 2026 | $56B |
 | Oct 31 2026 | $27.8B |
-| Nov 25 2026 | $18.2B |
+| Nov 29 2026 | $17.9B |
 
 *Checked Nov 22 2026*
 
@@ -109,9 +109,9 @@ Almost no new PONS reaches the market over the next 90 days (checked Nov 22 2026
 
 PONS has about 669M coins in circulation as of Nov 22 2026; the next 90 days change that by −33.56% (−14.53% over a year).
 
-### Does PONS have more new supply than IMX, FORM or HNT?
+### Does PONS have more new supply than FORM, HNT or IMX?
 
-Over the next 90 days (checked Nov 22 2026): PONS −33.56%, IMX +2.12%, FORM +0.01%, HNT +9.11%. PONS has the least new supply of these 4 coins.
+Over the next 90 days (checked Nov 22 2026): PONS −33.56%, FORM +0.01%, HNT +9.11%, IMX +2.12%. PONS has the least new supply of these 4 coins.
 
 ## Where to read the rest of PONS
 

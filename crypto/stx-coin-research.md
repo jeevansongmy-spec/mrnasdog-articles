@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Stacks (STX) Inflationary? +1.26% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/stx, updated Nov 25 2026*
+*From https://mrnasdog.com/research/stx, updated Nov 29 2026*
 
 How much new STX is coming? **+1.26%** in the next 90 days, **+5.51%** in the next year — checked Nov 24 2026.
 
@@ -22,7 +22,7 @@ How much new STX is coming? **+1.26%** in the next 90 days, **+5.51%** in the ne
 
 Stacks makes new STX every Bitcoin block for miners and for its Endowment, about 23.8M in 90 days, and burns none of it. Supply grows about 1.26% a quarter.
 
-Stacks adds +1.26% new supply in the next 90 days and +5.51% over a year — supply scores 2/5 (growing), #42 of 100 for new supply.
+Stacks adds +1.26% new supply in the next 90 days and +5.51% over a year — supply scores 2/5 (growing), #40 of 100 for new supply.
 
 ## Demand: how much people want STX
 
@@ -45,7 +45,7 @@ More BTC flows in → price up · BTC leaves Stacks → price down. Right now it
 | Aug 31 2026 | 2,441 BTC |
 | Sep 30 2026 | 2,481 BTC |
 | Oct 31 2026 | 2,481 BTC |
-| Nov 25 2026 | 2,482 BTC |
+| Nov 29 2026 | 2,482 BTC |
 
 *Checked Nov 24 2026*
 
@@ -92,7 +92,7 @@ Stacks (STX) is inflationary right now: its supply changes +1.26% over the next 
 
 ### What is the STX inflation rate in 2026?
 
-About +5.51% a year: that is how much Stacks (STX) supply changes over the next 12 months, with +1.26% in the next 90 days (checked Nov 24 2026). That puts STX #42 of 100 coins we track for new supply (#1 = the most new supply).
+About +5.51% a year: that is how much Stacks (STX) supply changes over the next 12 months, with +1.26% in the next 90 days (checked Nov 24 2026). That puts STX #40 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next STX token unlock?
 
@@ -110,9 +110,9 @@ In our count, about 23.8M new STX reaches the market over the next 90 days (chec
 
 About 1.89B STX is in circulation (checked Nov 24 2026). Over the next 90 days that changes +1.26%, and over a year +5.51%.
 
-### Does STX have more new supply than CAKE, ZRO or BLIFE?
+### Does STX have more new supply than CAKE, ZRO or FIL?
 
-Over the next 90 days (checked Nov 24 2026): STX +1.26%, CAKE −0.57%, ZRO +17.38%, BLIFE 0.00%. STX sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): STX +1.26%, CAKE −0.57%, ZRO +17.38%, FIL +2.75%. STX sits in the middle of these 4 coins.
 
 ## More on Stacks
 
