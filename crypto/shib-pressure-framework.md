@@ -1,6 +1,6 @@
 ---
 title: "SHIB Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description: "SHIB supply is roughly steady: no new coins can be made, and 1.48B SHIB was burned or stuck for good in 90 days, about 0.0003% of the 589.24T circulating."
+description: "SHIB supply is roughly steady: no new SHIB can be minted, and 1.37B SHIB was burned or lost for good in 90 days, under 0.01% of supply. No unlocks, no mint."
 canonical_url: "https://mrnasdog.com/research/shib/inflation"
 tags: ["crypto", "shib", "shiba-inu", "memecoin"]
 published: true
@@ -10,62 +10,61 @@ published: true
 # SHIB Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
 <!-- main-page -->
-Looking for the buy-or-sell answer? It is on the SHIB coin page, with demand and price drivers: [mrnasdog.com/research/shib](https://mrnasdog.com/research/shib)
 
-SHIB supply is roughly steady and can only go down: the token has **no way to mint** and no locked coins left to release. From Aug 22 to Nov 20 2026 **0 SHIB** was created, while holders burned **710.43M SHIB** and sent another **764.88M** to the token's own address, where it can never move again. That is a net change of about **−0.0003%**, against **+0.08%** on other trackers.
+**SHIB** is a fixed-supply meme coin whose count can only go down: the Shiba Inu token has no mint function, so **0 new SHIB** was created from Sep 1 to Nov 30 2026, while holders burned or lost **1.37B SHIB** for good. Against about **589.24T** SHIB in circulation, that is a change of less than **0.01%**, so the Shiba Inu supply is roughly steady, and other trackers show **+0.08%** over the same 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 20 2026, SHIB's circulating supply fell by about **0.0003%**, or **1.48B SHIB** out of **589.24T**. Other trackers show **+0.08%** for the same stretch, a gap of **0.08 percentage points**, which is small enough that the coin page carries no warning note. The next 90 days should look the same, because nothing new can be minted and the burns come from many holders sending coins away week after week. The label that fits SHIB is a **fixed-supply meme coin with a slow, voluntary burn**.
+From Sep 1 to Nov 30 2026 the SHIB supply fell by **1.37B SHIB**, a net change of about **−0.0002%** of the circulating count, and the next 90 days should look about the same. Other trackers show **+0.08%** for the same window, a gap of about **0.08 points**, small enough that the SHIB coin page carries no warning note. The movement on those trackers comes from how they count circulating coins day to day, not from new SHIB, because no new SHIB can exist. The cite-able label for Shiba Inu today: a **fixed-supply meme coin with slow, voluntary burns**.
 
 ## Sell pressure: where new SHIB comes from
 
-Protocol inflation is **0**, and that is permanent. The SHIB token on Ethereum holds twelve basic functions, such as transfer, approve and burn, and none of them can create coins. There is no owner who could add one, and the code cannot call out to another contract, so no upgrade can sneak a mint in later.
+Protocol inflation is **0**, and it will stay 0. The SHIB token on Ethereum has twelve functions, none of them a mint, and no owner or upgrade switch that could add one, so every SHIB that will ever exist was created at launch in August 2020.
 
-Vesting unlocks are **0**. SHIB launched in August 2020 with one quadrillion coins: half went into a trading pool and half to Ethereum co-founder Vitalik Buterin, who burned most of his share in 2021. No team, investor or adviser slice was ever set aside, so there is no unlock calendar to follow.
+Vesting unlocks are **0**. Shiba Inu launched with half of all SHIB placed in a trading pool and half sent to Vitalik Buterin, with no team, investor or foundation share, so no locked SHIB batch is waiting to open on any date.
 
-Foundation and unscheduled unlocks are **0**. The wallet that launched the token still holds **50.50M SHIB** and did not move between Aug 22 and Nov 20 2026. There is no published team treasury that pays people in SHIB.
+Foundation and unscheduled unlocks are **0**. The Shiba Inu team keeps no published SHIB treasury, and the wallet that created the SHIB token still holds **50.50M SHIB** that did not move in the window.
 
-Long-term locked or bankruptcy coins are **0**. A US government wallet from the FTX case holds **54.90B SHIB** and did not move in the window. The hacker behind the Oct 29 2026 Binance breach sold about **499.9B SHIB** around Oct 30 2026, but those coins were already circulating before the theft, so the sale moved them between owners without adding any.
+Long-term locked or bankruptcy coins are **0**. A US-government wallet tied to the FTX case holds **54.90B SHIB** and stayed still from Sep 1 to Nov 30 2026, and those SHIB already count as circulating. The **499.9B SHIB** the Binance hacker sold on Oct 30 2026 were circulating too, so that sale moved SHIB from one owner to many without adding a single coin.
 
 ## Buy pressure: where new SHIB goes
 
-A programmatic buyback is **0**. No contract or team fund buys SHIB back on the market.
+A programmatic buyback is **0**: no contract or treasury buys SHIB on the network's behalf.
 
-The protocol fee burn is **0** in this window. Shibarium, the project's own network, was designed to turn part of its fees into SHIB and burn them on Ethereum. That route has been stuck since the 2025 attack on the Shibarium bridge, and in late October 2026 the burn portal still held only 371 of the 1,000 BONE it needs before it fires. None of it reached the burn wallet between Aug 22 and Nov 20 2026.
+The protocol fee burn is **0** in this window. Shibarium, the Shiba Inu chain, is built to turn part of its fees into SHIB burns, but that burn has not fired since August 2025: fees on Shibarium are too low to reach the trigger, and the bridge lane SHIB needs to reach the burn wallet has stayed shut since the September 2025 attack. Not one SHIB from Shibarium reached a burn wallet between Sep 1 and Nov 30 2026.
 
-A foundation buy is **0**: no team or foundation buys SHIB. A new long-term lock is also **0**, because staked SHIB and SHIB moved to other chains still count as circulating.
+A foundation buy is **0**, since the Shiba Inu team does not buy SHIB and no company holds SHIB as its treasury. A new long-term lock is **0** too, because SHIB staked in apps or moved to other chains, including the new SHIB on Solana that opened on Oct 4 2026, still counts as circulating.
 
-Burns to dead wallets took out **710.43M SHIB**. Holders, exchanges and a few apps sent 706.07M SHIB to two well-known dead wallets, and the token's own burn button destroyed another 4.36M. The biggest single burn was **297.57M SHIB** from one holder on Oct 5 2026. A Robinhood wallet sent coins to the dead wallet 73 times, including 88.6M on Nov 15 2026, and two small launch and fee apps added about 54M between them.
+Burns to dead wallets removed **667.42M SHIB**. Holders, small apps and community burn projects send SHIB to wallets nobody can open, or burn it inside the token itself. Close to half of the total came from one send of **297.57M SHIB** on Oct 5 2026, so this SHIB burn is lumpy and can swing a lot from one 90-day window to the next.
 
-Coins stuck in the token's own address took out another **764.88M SHIB**. People sent SHIB to the token contract itself in 53 transfers, mostly by mistake, and the contract has no way to send anything back out. One Coinbase wallet accounts for **233.80M** of it. These coins are as gone as a burn, and the circulating count already leaves them out.
+Coins sent to the SHIB token's own address removed another **701.89M SHIB**. People keep withdrawing SHIB from exchanges straight to the token's address by mistake. The token code has no way to send them back, so they are gone for good, and that address now holds **255.82B SHIB**. Together the two burn paths took out **1.37B SHIB** in 90 days.
 
 ## Foundation and overhang
 
-SHIB has no foundation treasury holding a large unreleased pile, which is rare for a coin this size. The closest things to an overhang are three wallets. The launch wallet holds **50.50M SHIB** and has not moved. The US government's FTX-case wallet holds **54.90B SHIB**; it is already part of the circulating supply, so a sale would push the price but would not add coins. A third balance of about **780.75M SHIB** sits outside the circulating count with no known owner, and it has not moved either.
-
-We re-read all three balances on the chain at every rebuild. If the launch wallet or the unknown balance starts to shrink, those coins enter the foundation and unscheduled unlocks row at the next check.
+Shiba Inu has no foundation stockpile in the usual sense. The deployer wallet holds **50.50M SHIB**, a tiny amount next to the supply, and it did not move. The BONE and LEASH token contracts, two sister tokens of the Shiba Inu family, hold **809.55M** and **191.78M SHIB**; those sit outside the circulating count and were flat across the window. The biggest single outside holder that could matter is the US-government wallet with **54.90B SHIB**, which is already circulating, so a sale there would add selling but no new SHIB. If any of these balances falls between checks, the outflow is booked at the next SHIB rebuild.
 
 ## How SHIB compares to other meme coins
 
-Dogecoin is the meme coin SHIB is most often set against, and on supply they work in opposite ways. Dogecoin pays miners a fixed **10,000 DOGE** per block forever, roughly 5B new coins a year, with no cap and no burn, so its supply grows every day. SHIB has no miners and no reward, so its supply can only shrink.
+Dogecoin, the oldest meme coin, works the opposite way to Shiba Inu. DOGE has no cap: miners receive **10,000 new DOGE** with every block, forever, so the DOGE supply grows every day whether anyone buys or not. SHIB has no miners and no rewards, so SHIB never adds supply, and its count can only fall through burns.
 
-Pepe sits closer to SHIB: a fixed supply, no mint and no team unlocks. The difference is that SHIB holders keep sending coins to dead wallets, so SHIB shrinks a little each week while Pepe stays flat. The catch is scale. With 589.24T SHIB in circulation, even 1.48B leaving in 90 days barely moves the total, and at this pace a one percent cut would take about a thousand years.
+Pepe is closer to Shiba Inu: a fixed supply set at launch and no way to mint more. The difference is the burn habit. The Shiba Inu community has burned SHIB for years, and the single largest burn, about 410T SHIB sent by Vitalik Buterin to a dead wallet in May 2021, is why only about 589T of the original 1,000T are still counted. Today the SHIB burn is far smaller, under **0.01%** of supply per quarter.
 
-Compared with chains that burn part of every fee, SHIB's burn is voluntary. Nothing in the token forces a burn when people trade. The one built-in link, the Shibarium fee burn, is the part that is currently switched off.
+Coins with a fee burn, such as Ethereum, burn automatically every time the network is used. SHIB has no such automatic burn running right now, because the Shibarium fee burn is stalled. That leaves the Shiba Inu supply flat-to-falling, driven by what holders choose to burn.
 
 ## What to watch in the next 90 days
 
-First, whether the Shibarium burn portal fires again before Feb 18 2027; no restart date has been given, and the portal stood at 371 of 1,000 BONE in late October 2026.
+**The Shibarium fee burn.** If the Shibarium bridge lane for SHIB reopens and fees reach the trigger, SHIB burns from Shibarium would start again; there is no public date for that yet.
 
-Second, the US government's **54.90B SHIB** wallet, which did not move between Aug 22 and Nov 20 2026; any sale would land on the market but not add new SHIB.
+**The Shibarium rebuild.** In the week of Nov 25 2026 a Shiba Inu developer teased a Shibarium revamp and a privacy upgrade, first promised for mid-2026, with no launch date; any change to how Shibarium fees are burned would move this SHIB reading.
 
-Third, large one-off burns like the **297.57M SHIB** sent on Oct 5 2026, which can swing a 90-day total on their own.
+**Shiba Eternity on Shibarium.** The card game moved 448,907 cards onto Shibarium on Nov 28 2026, and its market trades in BONE, so it adds Shibarium use but no direct SHIB burn.
 
-Fourth, Shibarium use itself, which fell to only a few hundred transactions a day in November 2026. Without traffic there are no fees to burn even when the bridge reopens.
+**Large one-off SHIB burns.** One wallet burned 297.57M SHIB on Oct 5 2026; another send of that size would lift the next quarter's SHIB burn, and its absence would lower it.
+
+**The US-government SHIB wallet.** The 54.90B SHIB tied to the FTX case has not moved; a sale would be selling pressure on SHIB, but no new supply.
 
 ## Summary
 
-SHIB cannot mint new coins and has no unlocks, so its supply can only fall. From Aug 22 to Nov 20 2026 holders burned **710.43M SHIB** and another **764.88M** got stuck in the token's own address, a net change of about **−0.0003%**. The main supply risk is not new coins but large existing holders, such as a **54.90B SHIB** US government wallet, selling coins that already circulate. The burn is real but tiny next to 589.24T SHIB, and the Shibarium fee burn that was meant to speed it up has been paused since the 2025 bridge attack.
+SHIB is a fixed-supply meme coin: the Shiba Inu token cannot mint, nothing vests, and no team treasury waits to sell. From Sep 1 to Nov 30 2026 holders burned or lost **1.37B SHIB**, a change of less than **0.01%**, so the Shiba Inu supply is roughly steady and other trackers agree within a tenth of a point. The main risk to SHIB is not new coins but selling of coins that already exist, such as the 499.9B SHIB the Binance hacker sold on Oct 30 2026. With no cap to reach and no mint, the SHIB count can only move down, and how fast depends on burns.
 
-*Checked Nov 20 2026. Data and explanation only, not financial advice.*
+*Checked Nov 30 2026. Data and explanation only, not financial advice.*
