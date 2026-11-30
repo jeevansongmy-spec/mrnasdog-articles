@@ -1,71 +1,66 @@
 ---
 title:         "JUP Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "JUP cannot be minted. In 90 days no new JUP came out, team payouts stayed paused and a 945,514 JUP fee burn cut supply 0.03%. What opens in early 2027."
+description:   "JUP can't be minted. In 90 days no new JUP reached the market, team payouts stayed paused and a 943,764 JUP fee burn cut supply 0.03%. What opens in 2027."
 canonical_url: "https://mrnasdog.com/research/jup/inflation"
 tags:          ["crypto", "jup", "jupiter", "defi"]
 published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/jup/inflation](https://mrnasdog.com/research/jup/inflation)*
 
-<!-- main-page -->
-This is the long supply read. For the signal, the price drivers and the questions people ask about Jupiter, see [mrnasdog.com/research/jup](https://mrnasdog.com/research/jup).
-
 # JUP Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
-JUP supply is roughly steady and edging down: nobody can mint new JUP, and team payouts have been paused since February 2026. From Aug 21 to Nov 19 2026 no new JUP reached the market, while a fee burn removed **945,514 JUP**, a net change of **−0.03%**; other trackers show **−0.26%** for the same stretch.
+JUP supply is steady and edging down. Between Aug 31 and Nov 29 2026 **no new JUP** reached the market, while a batch of token-check fees burned **943,764 JUP**, so supply fell a net **0.03%** in 90 days, against **+0.01%** on other supply trackers. No JUP can ever be minted, team payouts have been paused since February 2026, and the 6.86B JUP that exist today are the ceiling.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 19 2026, JUP had no sell pressure from new coins at all and a small amount of buy pressure from burning. The circulating supply of about **3.32B JUP** fell by **945,514 JUP**, or **0.03%**. Over the next 90 days we expect another **357,308 JUP** to be burned, a fall of about **0.01%**. Other trackers put the last 90 days at **−0.26%**. Both readings say the same thing: the count barely moved, so the coin page carries no warning note. Our label is mixed flows, supply roughly steady.
+In the 90 days to Nov 29 2026, Jupiter's circulating supply of **3.32B JUP** fell by **943,764 JUP**, a net **−0.03%**, and the next 90 days point to about **−0.01%** as the fees already collected wait for their burn. Other supply trackers show **+0.01%** for the same 90 days, a gap of only **0.03 percentage points**, so the coin page carries no warning note. Jupiter's buyback is real money, but the coins it buys are kept rather than destroyed, so it does not shrink the count. The label that fits JUP today is **a frozen supply with a small burn**: nothing new is coming out, and very little is going away.
 
 ## Sell pressure: where new JUP comes from
 
-Protocol inflation is zero and will stay zero. The power to mint JUP was switched off for good, so the **6.86B JUP** that exist today is the most there will ever be.
+**Protocol inflation is zero.** The power to mint JUP was switched off on-chain, so no program and no person can create a single new coin. Stakers still earn Active Staking Rewards, 50M JUP a quarter, but Jupiter pays them out of coins it already holds: the Jul–Sep 2026 round left Jupiter's community wallet on Oct 13 2026, and that wallet was already counted as circulating, so the payout moved coins from one holder to many without adding to the total.
 
-Vesting unlocks added nothing. In February 2026 JUP holders voted to pause payouts from the team reserve, and the team cold wallet has not sent a single JUP since Jan 31 2026. Team members now get a credit instead, and Jupiter buys it back if they want to sell. Some team coins do sit in lock contracts that team members set up themselves: about **235.5M JUP** of them opens between Jan 31 and Feb 2 2027. Those coins were already counted as circulating when they were first handed out, so their opening adds nothing to the count.
+**Vesting unlocks are zero.** In February 2026 JUP holders voted, about three to one, to pause team payouts and postpone the yearly Jupuary airdrop. The team's locked wallet has not moved since, and it did not move between Aug 31 and Nov 29 2026. About **907K JUP** vested from 6,842 small grant locks over the 90 days, but those coins were already counted. The early backers from Mercurial, the project Jupiter grew out of, had their remaining coins freed earlier in 2026 under the same vote.
 
-Foundation and unscheduled unlocks added nothing. The three Jupiter wallets that sit outside the circulating count did not move once between Aug 21 and Nov 19 2026.
+**Foundation and unscheduled unlocks are zero.** Jupiter's two cold reserves, 1.70B JUP for the community and 1.68B JUP of paused team coins, made no transfer at all in the window. Jupiter's working wallets were busier: one sent **61.29M JUP** to six wallets on Oct 28 and Nov 16 2026, and 33.06M JUP went into a Jupiter staking account in October, right after the Apr–Jun reward claims closed. All of those coins were already counted, so none of them adds to supply.
 
-Long-term locked or bankruptcy coins are zero. No court case or failed firm holds JUP for a later payout.
+**Long-term locked or bankruptcy supply is zero.** No court case, bankrupt lender or frozen hack balance is holding JUP for a later payout.
 
 ## Buy pressure: where new JUP goes
 
-The programmatic buyback books zero, even though it is real. Half of Jupiter's on-chain revenue buys JUP on the open market every day and sends it to a buyback wallet called the Litterbox. That wallet grew from **158.12M** to **192.20M JUP** between Aug 21 and Nov 19 2026, a gain of **34.08M JUP**, and the pace picked up sharply in November. But the coins are held, not burned, and the official circulating figure still counts them. When this wallet burned its coins in November 2025, the circulating figure dropped by the same amount, which shows the wallet sits inside the count.
+**The programmatic buyback books zero, even though it is busy.** Half of Jupiter's on-chain revenue goes to the Litterbox Trust, which buys JUP on the open market. Between Aug 31 and Nov 29 2026 it bought **30.93M JUP**, taking its pile to 195.43M JUP. The Litterbox keeps what it buys, and those coins still count as circulating, so the buying takes demand off the market without taking coins out of the count. The trust burned an earlier pile of about 134M JUP in November 2025 after a holder vote; a new burn would need a new vote.
 
-The protocol fee burn removed **945,514 JUP**. Projects that want a fast check of their token pay **1,000 JUP**, and Jupiter burns those fees in batches. The last batch, on Sep 10 2026, destroyed **943,764 JUP**, and holders burned roughly 1,750 more on their own. Another **355,573 JUP** of fees is already waiting to be burned, and every past gap between batches puts the next one before mid-February 2027.
+**The protocol fee burn is 943,764 JUP.** Projects that want their token checked fast on Jupiter pay 1,000 JUP, and Jupiter burns those fees in batches from a shared wallet. The latest batch, 943,764 JUP, burned on Sep 10 2026. Since then another **369,602 JUP** of fees has piled up, and past batches came 83 to 150 days apart, so that amount is the burn we expect in the next 90 days.
 
-Foundation buying books zero. Jupiter buys JUP from team members cashing in their credits and bought to offset sales by early holders from Mercurial, the project Jupiter grew out of, but those coins were already circulating.
+**Foundation buying is zero.** Under the February 2026 vote Jupiter promised to buy JUP to match any selling by the Mercurial backers, but we found no such purchase between Aug 31 and Nov 29 2026.
 
-New long-term locks book zero. More than a billion JUP is staked, but staked JUP still counts as circulating. The quarterly staking reward, **50M JUP** for July to September 2026, came from a community wallet that is also inside the count.
+**New long-term locks are zero.** Staked JUP still counts as circulating, so more staking removes nothing. Forum ideas to burn the Litterbox coins or raise the buyback share from 50% to 70% have not reached a vote.
 
 ## Foundation and overhang
 
-Jupiter keeps **3.54B JUP**, a bit more than the whole circulating supply, in three wallets that the market does not count yet. The community cold wallet holds **1.70B JUP**: the airdrops that were postponed and the community reserve. The team cold wallet holds **1.68B JUP**: the strategic reserve and the paused team pay. A third reserve wallet holds **159.89M JUP** and has not moved since Feb 9 2026.
+The biggest overhang is Jupiter's community cold reserve with **1.70B JUP**, which includes the 700M JUP set aside for the postponed Jupuary airdrop. Those coins cannot move without a new DAO vote. Next to it sits the team cold reserve with **1.68B JUP**, the team's coins whose payouts have been paused since February 2026. Together these two hold about half of all JUP, and neither is counted as circulating today, so a vote to restart Jupuary or team payouts would be the single biggest change to JUP supply.
 
-None of these coins has a release date. The airdrop coins can only come out after a new holder vote, and no vote is planned. If any of them did leave, it would be new supply and would show up on the coin page at the next check.
+Jupiter also holds coins that are already counted: **195.43M JUP** in the Litterbox, **173.40M JUP** in the community hot wallet that pays staking rewards, **130.28M JUP** in an operations wallet, **126.38M JUP** in the team hot wallet and a dormant wallet holding **159.89M JUP** since February 2026. Spending from these changes who holds JUP, not how much exists. If either cold reserve starts sending coins out, those coins will show up as new sell pressure at the next check.
 
-Inside the circulating count, Jupiter also controls the Litterbox with **192.36M JUP**, a community wallet with **173.40M JUP** that pays staking rewards, a team wallet with **130.28M JUP** that sent out about 61.29M JUP in late October and mid-November 2026, and a team liquidity wallet with **126.38M JUP**. Moves from these wallets change who holds JUP, not how much exists.
+## How JUP compares to other DeFi app tokens
 
-## How JUP compares to other DeFi exchange tokens
+JUP sits in the group of app tokens that are paid for by trading fees, alongside Hyperliquid's HYPE, Raydium's RAY and Uniswap's UNI. The difference is what happens to the coins a buyback collects. Hyperliquid's assistance fund buys HYPE every day and the coins leave the market for good, so HYPE's buyback shows up as a large buy row. Jupiter's Litterbox buys at a slower pace and keeps the coins, so the buying supports demand but leaves the supply count where it was.
 
-Many exchange tokens still pay new coins to liquidity providers or stakers every week, so their supply grows even when trading is quiet. JUP pays nothing new: its staking rewards come out of coins that already exist, and the mint is gone.
-
-Where JUP looks weaker is what happens to the coins it buys back. Exchanges that burn their buybacks shrink the count every day. Jupiter holds its buyback in a wallet that still counts as circulating, so a large part of its revenue shows up as a growing pile in one wallet rather than as a smaller supply.
-
-The other difference is the size of the reserve. Few exchange tokens keep more coins in reserve than they have in circulation. For JUP the reserve is larger than the float, and its future depends on holder votes rather than on a fixed schedule.
+On the sell side JUP is unusual. Most app tokens still pay out team and investor coins every month. Jupiter has switched those payouts off by vote and switched minting off for good, so its supply now moves only when something is burned. The catch is that the switch-off is a decision, not code: the 3.38B JUP in the two cold reserves is still there, and a later vote could turn the tap back on. A coin with a hard-coded schedule, such as a fixed-cap halving coin, does not carry that kind of risk.
 
 ## What to watch in the next 90 days
 
-**Jan 31 – Feb 2 2027:** about 235.5M JUP in team lock contracts opens. It does not change the count, but it is the largest batch of coins that will become free to sell in the window, so watch whether any of it moves to exchanges.
+**Jan 31 – Feb 2 2027:** about 235M JUP that holders locked themselves in February 2025 opens up. Those coins already count as circulating, so supply does not change, but some of them may be sold.
 
-**December 2026 to mid-February 2027:** the next fee-burn batch. 355,573 JUP is already waiting, and the batch will be a little larger if fees keep coming in.
+**Dec 2026 – Feb 2027:** the next batch of token-check fees, about 369,602 JUP so far, should be burned if Jupiter keeps the pace of its last three batches.
 
-**Jan 12 2027:** the deadline to claim the July to September 2026 staking reward. The reward for October to December 2026 should open for claims around the same time; it stays inside the count.
+**Early to mid-January 2027:** the Oct–Dec 2026 staking reward round, 50M JUP, should be paid out of the community hot wallet, which keeps it inside the coins already counted.
 
-**Any holder vote:** a new vote on the postponed airdrop, or on burning the Litterbox, would be the one thing that could change the JUP count quickly. None is scheduled as of Nov 19 2026.
+**Any DAO vote:** a proposal to restart Jupuary, resume team payouts, burn the 195.43M JUP in the Litterbox or raise the buyback to 70% would change this reading more than anything else on the list.
 
 ## Summary
 
-JUP cannot be minted, so its supply can only stay flat or fall. In the 90 days to Nov 19 2026 no new JUP reached the market and a fee burn destroyed 945,514 JUP, a fall of 0.03%. Jupiter's buyback added 34.08M JUP to a wallet that still counts as circulating, so it does not lower the count. The 3.54B JUP held in reserve has no release date, and the next coins to open, about 235.5M JUP in early February 2027, are already counted.
+JUP supply fell **0.03%** between Aug 31 and Nov 29 2026: no new JUP reached the market and a batch of token-check fees burned **943,764 JUP**. JUP cannot be minted, so its 6.86B coins are the ceiling, and the February 2026 vote paused team payouts and the Jupuary airdrop. Jupiter's Litterbox bought **30.93M JUP** with half of its on-chain revenue but keeps those coins, so the buyback props up demand without shrinking supply. The main risk is a future vote that releases the 3.38B JUP still sitting in the two cold reserves.
 
-*Checked Nov 19 2026.*
+---
+
+*MrNasDog Pressure Framework analysis of JUP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 29 2026.*
