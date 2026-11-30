@@ -1,87 +1,66 @@
 ---
 title:         "LTC Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "Litecoin paid miners 324K new LTC in 90 days at 6.25 LTC a block, with no fee burn, no unlocks and an 84M cap. Supply up +0.42%; next halving July 2027."
+description:   "Litecoin paid miners 324K new LTC in 90 days at 6.25 LTC a block, with no burn, no buyback and an 84M cap. Supply up +0.42%; next halving late July 2027."
 canonical_url: "https://mrnasdog.com/research/ltc/inflation"
 tags:          ["crypto", "ltc", "litecoin", "pow"]
 published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/ltc/inflation](https://mrnasdog.com/research/ltc/inflation)*
 
-<!-- main-page -->
-The Litecoin coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/ltc](https://mrnasdog.com/research/ltc). Below: supply, line by line.
-
 # LTC Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
-*Checked Nov 20 2026*
-
-Litecoin is **mildly inflationary**: miners are paid in brand-new LTC, and nothing in the network takes coins back out. Supply can never pass **84M LTC**, and about 77.85M already exist.
-
-From Aug 22 to Nov 20 2026 miners received **324,456 LTC**, while only **4.22 LTC** was destroyed. Net supply grew **+0.42%**, and the next 90 days should look the same. Other trackers show **+0.46%**, close to our figure.
+LTC supply is rising slowly and on a fixed timetable. From Aug 31 to Nov 28 2026 Litecoin miners found 51,852 blocks and were paid **324,075 LTC** in new coins, while nothing was burned or bought back (**0 LTC**), so supply grew a net **+0.42%** in 90 days. Litecoin has a hard cap of **84M LTC**, no vesting and no team reserve; other trackers show **+0.43%**, the same picture.
 
 ## The verdict, in one paragraph
 
-LTC supply grew **+0.42%** in the 90 days to Nov 20 2026 and is set to grow about the same, **+0.42%**, in the 90 days to Feb 18 2027. Other trackers put the last 90 days at **+0.46%**, only **0.05 points** away, so the coin page carries no warning note. The label is **mixed flows, supply roughly steady**: Litecoin adds new coins every few minutes, but at well under 2% a year the pace is slow, and it only gets slower at each halving.
+Litecoin added **324,075 LTC** between Aug 31 and Nov 28 2026 against a circulating supply of **77.88M LTC**, a net **+0.42%** in 90 days, and the next 90 days look the same at **+0.42%**. Other trackers read **+0.43%**, a gap of only **0.01 percentage points**, so the coin page carries no warning note. Every new LTC comes from the block reward, and no burn, buyback or lock takes any back. The cite-able label for LTC right now: a capped proof-of-work coin with steady, predictable mining inflation of about 1.7% a year, set to halve in mid-2027.
 
 ## Sell pressure: where new LTC comes from
 
-**Mining pays 324,456 LTC.** Litecoin miners get **6.25 LTC** for every block they find, and a block arrives about every two and a half minutes, close to 576 a day. Between Aug 22 and Nov 20 2026 the network found **51,913 blocks**, slightly more than the 51,840 the clock alone would give, and paid out 324,456 new LTC. Miners usually sell a good part of that to pay for power and machines, so this is real new supply reaching the market.
+Protocol inflation is the only source of new LTC: **324,075 LTC** in 90 days. Each Litecoin block pays the miner who finds it **6.25 LTC**, and blocks arrive about every two and a half minutes, which works out to roughly **3,600 LTC** a day. In this window miners found 51,852 blocks, almost exactly the 51,840 the schedule aims for. Miners usually sell part of their reward to pay for power and machines, so this is real, steady selling into the market.
 
-**Vesting unlocks: none.** Litecoin started in October 2011 with no presale, no investor round and no team share. Every LTC in existence was mined, so there is no locked batch waiting for a release date.
+Vesting unlocks are **0**. Litecoin launched in October 2011 with no presale and no coins kept for a team or for investors, so there is no locked LTC batch on any unlock schedule.
 
-**Foundation and unscheduled unlocks: none booked.** The Litecoin Foundation lives on donations and was never handed a share of coins. About **85,034 LTC** created by the March 2026 MWEB bug sits frozen by the network's own rules, with no plan announced to release or burn it. Those coins are already counted, so the Litecoin total does not change either way.
+Foundation and unscheduled unlocks are **0**. The Litecoin Foundation is a donation-funded non-profit that never received a share of the supply and publishes no LTC wallet, so there is no reserve that could be released, and no release was seen in the window.
 
-**Long-term locked or bankruptcy: none.** No court or failed company is holding LTC for a later payout. On Nov 1 2026 thieves drained LTC from shops running out-of-date BTCPay Server software. Those coins changed hands; none were created.
+Long-term locked or bankruptcy supply is **0**. No court case or bankrupt firm is holding LTC for a later payout. The **85,034 LTC** recovered after the March 2026 bug in Litecoin's private payments layer sit frozen by node rules and cannot move. About **3,405 LTC** taken from out-of-date shop payment servers from Nov 1 2026 were already circulating, so that theft moved coins between owners without adding any new LTC.
 
 ## Buy pressure: where new LTC goes
 
-**Buyback: none.** Litecoin has no treasury contract and no fee pool that spends money on LTC.
+Programmatic buyback is **0**. Litecoin has no company or treasury earning income on the network's behalf, so nothing buys LTC back on a schedule.
 
-**Fee burn: none.** Every transaction fee goes to the miner who finds the block. Fees are tiny anyway, well under one US cent for a normal payment in November 2026.
+Protocol fee burn is **0**. Litecoin transaction fees go to the miners on top of the block reward; none are destroyed. Now and then a user sends a few coins to an output nobody can ever spend, about 2 LTC on Oct 28 and Nov 17 2026, far too small to change the count.
 
-**Foundation buy: none.** The Litecoin Foundation does not buy LTC. Lite Strategy, a Nasdaq company that keeps LTC as its main asset, held **751,798 LTC** on Sep 30 2026, down from 832,716 LTC on Jun 30 2026. Lite Strategy bought its coins on the open market, so whether it buys or sells, the number of LTC in circulation stays the same.
+Foundation buy is **0**. A listed treasury company held **751,798 LTC** on Sep 30 2026, down from **832,716 LTC** on Jun 30 2026, and US spot Litecoin funds hold more. Both trade LTC that is already circulating, so their buying and selling changes who owns LTC but not how much LTC exists.
 
-**New long-term lock: none.** Litecoin has no staking. Coins moved into MWEB, the private side of the chain, still count and can come back out at any time.
-
-**Coins sent where no one can spend them: 4.22 LTC.** A few users attach LTC to data-only outputs that can never be spent, which destroys those coins for good. Between Aug 22 and Nov 20 2026 that happened 140 times, on Aug 23, Oct 28 and Nov 17 2026, for 4.22 LTC in total. Against 324,456 new LTC, that is a rounding error.
+New long-term lock is **0**. Litecoin has no staking, and LTC moved into the private payments layer still counts as circulating, so no lock takes LTC off the market.
 
 ## Foundation and overhang
 
-Litecoin has almost no overhang in the usual sense, because no group was ever given a pile of coins. The Litecoin Foundation publishes no LTC balance and holds no protocol allocation; any coins it owns came from donations and are already circulating.
+Litecoin has no team-controlled overhang in the usual sense. The Litecoin Foundation holds no protocol allocation and discloses no LTC balance; we check its public reports at every rebuild. The frozen recovery output of **85,034 LTC** from the March 2026 bug is the largest single block of LTC that cannot trade today, and no plan to release or burn it has been announced. The listed treasury company's **751,798 LTC** is tracked from its quarterly reports, and it shrank by about 81K LTC in the quarter to Sep 30 2026. If any of these balances falls between rebuilds, the outflow is checked and enters the Litecoin ledger at the next refresh.
 
-The one large pile tied to the project is the **85,034 LTC** recovery output from the March 2026 MWEB bug. Litecoin's developers froze it with a network rule after the attacker returned the funds, and it has not moved. If a future release ever unfroze it, those coins would reach the market, so it stays on the watch list.
+## How LTC compares to other proof-of-work halving chains
 
-Lite Strategy, with **751,798 LTC** on Sep 30 2026, is the largest known company holder. It is not part of the Litecoin team, and its coins were bought on the open market, so its moves never add new LTC.
+Litecoin copies Bitcoin's money design at four times the speed. Both coins have a hard cap, Litecoin at 84M LTC and Bitcoin at 21M BTC, and both cut the block reward in half every four years or so. Litecoin halves every 840,000 blocks of two and a half minutes; Bitcoin halves every 210,000 blocks of ten minutes. Bitcoin halved in April 2024 and Litecoin in August 2023, so Litecoin is now a little ahead in the cycle and its next halving, around late July 2027, comes first. Neither chain burns fees or buys coins back, so in both the yearly inflation simply steps down at each halving.
 
-## How LTC compares to other proof-of-work chains
-
-Litecoin copies Bitcoin's design closely: a hard cap, a reward that halves every four years, no presale and no burn. Bitcoin is one halving further along, so it adds new coins at roughly half Litecoin's pace today. Litecoin will close that gap in late July 2027, when its reward drops from 6.25 to 3.125 LTC per block.
-
-Dogecoin, which is mined together with Litecoin by the same machines, works the other way: it pays a fixed 10,000 DOGE per block forever, with no cap, so its supply never stops growing. Litecoin has a clear end point at 84M LTC, and about 92.7% of that already exists.
-
-Against Ethereum and other proof-of-stake chains, Litecoin has no staking rewards and no fee burn. Its supply moves in one direction only, up, but at a known and shrinking speed.
+Dogecoin, which miners secure together with Litecoin through merged mining, works the other way: it has no cap and pays a fixed 10,000 DOGE per block forever, so its supply grows by the same number of coins every year. Litecoin's inflation instead shrinks toward zero as the 84M cap nears. Proof-of-stake chains such as Ethereum pay validators out of new supply too, but often add a fee burn; Litecoin has no burn at all, so the block reward is the whole story.
 
 ## What to watch in the next 90 days
 
-**LitVM mainnet, planned for late 2026.** LitVM is a separate smart-contract layer built on top of Litecoin. Its test network moved to new servers on Nov 12 2026, and its team says mainnet is next, but no date is set. It uses LTC and does not create any.
+The Litecoin halving at block 3,360,000, expected around Jul 28 2027, will cut new supply from about 3,600 to about 1,800 LTC a day; it falls outside the next 90 days but sets the trend after them.
 
-**cLTC on Canton, aimed at the end of 2026.** The Litecoin Foundation signed an agreement on Oct 1 2026 for a token backed one-to-one by real LTC on the Canton Network, built for banks and funds. Backed tokens lock existing LTC rather than make new coins.
+LitVM, a smart-contract layer built on Litecoin, moved its test network to a new provider on Nov 11 2026 and the Litecoin Foundation called its main launch close on Nov 12 2026, still with no date; it adds uses for LTC but no new LTC.
 
-**The Grayscale Litecoin fund's exchange listing, still waiting.** Grayscale filed to turn its Litecoin trust into an exchange-traded fund on NYSE Arca, and the listing has not been approved as of Nov 20 2026. Funds buy coins that already exist.
+A token backed one-for-one by locked LTC is planned for the Canton network by the end of 2026; the backing LTC would still count as circulating.
 
-**Lite Strategy's next quarterly report, around early February 2027.** It will show how many LTC the company still holds at Dec 31 2026, after it handed over coins on covered calls and bought back its own shares.
+The listed treasury company's next quarterly report, for the quarter to Dec 31 2026, is due around mid-February 2027 and will show whether its LTC stack kept shrinking.
 
-**The halving, around Jul 27 2027.** Block 3,360,000 cuts the miner reward to 3.125 LTC. It falls after the next 90 days, but from then on new supply halves to about 162,000 LTC per 90 days.
+Litecoin Core releases are worth watching for any decision about the frozen 85,034 LTC recovery output, which would only change the count if those coins were ever burned.
 
 ## Summary
 
-LTC supply grew **+0.42%** from Aug 22 to Nov 20 2026, and the next 90 days should match it.
-
-All of that growth is mining: **324,456 new LTC** to miners, against only 4.22 LTC destroyed and no burn, buyback or unlock of any kind.
-
-Litecoin has no team share or vesting, and its one frozen pile of 85,034 LTC has no release plan.
-
-The next real change in LTC supply is the halving around late July 2027, which cuts new coins in half.
+LTC supply grew **+0.42%** between Aug 31 and Nov 28 2026, all of it from the **324,075 LTC** Litecoin paid its miners at 6.25 LTC per block. Litecoin has no vesting, no team reserve, no burn and no buyback, so the next 90 days should add about the same. The main risk is plain mining supply: miners receive about 3,600 new LTC a day and sell much of it, and that only halves around late July 2027. The hard cap of **84M LTC** means Litecoin's inflation keeps falling over time, with about 77.88M LTC already mined.
 
 ---
 
-*MrNasDog Pressure Framework analysis of LTC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 20 2026.*
+*MrNasDog Pressure Framework analysis of LTC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 29 2026.*
