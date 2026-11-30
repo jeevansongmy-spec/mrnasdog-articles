@@ -1,6 +1,6 @@
 ---
 title: "LINK Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description: "Chainlink mints no new LINK, yet the team let 18.75M held-back LINK out on Oct 9 2026: +2.45% in 90 days, with about 11.25M more expected in December."
+description: "LINK supply is growing with no minting: an 18.75M LINK team release on Oct 9 2026 made +2.45% in 90 days, and about 11.25M more is due around Dec 18 2026."
 canonical_url: "https://mrnasdog.com/research/link/inflation"
 tags: ["crypto", "link", "chainlink", "oracles"]
 published: true
@@ -12,70 +12,64 @@ published: true
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the LINK coin page, with demand and price drivers: [mrnasdog.com/research/link](https://mrnasdog.com/research/link)
 
-*Checked Nov 19 2026*
+*Checked Nov 29 2026*
 
-LINK supply is growing, and it will keep growing for a while. Chainlink never mints new LINK, because all **1B** coins were made in 2017, but the team still holds back **233.15M** LINK and lets them out in steps of about 7% of all LINK a year. On Oct 9 2026 it released **18.75M LINK**, nothing was burned or taken out, so supply grew about **+2.45%** in 90 days. Market trackers show about **+2.42%**, the same story, and the next 90 days should add about **+1.47%**.
+LINK supply is growing, but no new LINK is being made. Chainlink created all **1B LINK** in 2017 and has been handing out the part it held back ever since: on Oct 9 2026 the team released **18.75M LINK**, so the circulating supply grew **+2.45%** in the 90 days to Nov 29 2026, with nothing burned against it. Other supply trackers show **+2.56%**, and the next release, about **11.25M LINK** around Dec 18 2026, points to **+1.47%** for the next 90 days.
 
 ## The verdict, in one paragraph
 
-From Aug 21 to Nov 19 2026 the number of LINK on the market rose from about 748.1M to **766.85M**, a net rise of **+2.45%**. All of that came from one release by the Chainlink team on Oct 9 2026. Market trackers put the same 90 days at **+2.42%**, a gap of only **0.03** points, so the coin page carries no warning note. For Nov 19 2026 to Feb 17 2027 we expect about **11.25M LINK**, or **+1.47%**, from the team's usual December release. The label is simple: supply growing, and projected to keep growing until the held-back LINK runs out.
+In the 90 days from Aug 31 to Nov 29 2026, LINK's circulating supply rose from **748.10M** to **766.85M LINK**, a net **+2.45%**, and all of that growth came from one team release on Oct 9 2026. Other supply trackers show **+2.56%** for the same 90 days, a gap of only **0.12 percentage points**, so the coin page carries no warning note. For the next 90 days, to Feb 27 2027, we expect one smaller release of about **11.25M LINK**, or **+1.47%**. The label that fits LINK today is **a fixed-supply coin with steady team releases**: the total never grows, but the amount anyone can trade does, four times a year.
 
 ## Sell pressure: where new LINK comes from
 
-Protocol inflation is **zero**. LINK has no mining and no staking pay printed from nothing. The token code was written in 2017 with a fixed count of 1B, and it has no function that could ever add a coin.
+**Protocol inflation is zero.** The LINK token contract on Ethereum has no way to create coins: its total is written into the code as **1B LINK**, and it has no mint, no burn and no owner who could change that. Chainlink node operators and stakers are paid from LINK that already exists, mostly from the team's own wallets, so there is no block reward and no staking reward that adds new LINK.
 
-Vesting unlocks are also **zero**. LINK has no vesting contract and no dated unlock calendar for investors or staff. Everything that is still held back sits in wallets the Chainlink team controls, and those releases are counted in the next row instead.
+**Vesting unlocks are zero.** Chainlink has no vesting contract and no dated unlock calendar for investors or staff. Everything that is still held back sits in wallets the team controls and moves only when the team decides, which is why those releases land in the next row rather than here.
 
-Team releases are the whole story. The Chainlink team lists **33** wallets as not circulating, and together they hold **233.15M** LINK, which is exactly the gap between all 1B LINK and the 766.85M that circulate. On Oct 9 2026, over about two hours in the evening, eight of those wallets sent out **18.75M LINK**. Of that, **16.88M** passed through a short-lived wallet to Binance the same evening, and **1.88M** went to a Chainlink team wallet that already holds more LINK.
+**Team releases were 18.75M LINK.** Chainlink publishes a list of **33 wallets** whose LINK it does not count as circulating. On Oct 9 2026, in about two hours, eight of them sent out **18.75M LINK**: **16.88M LINK** went to Binance and **1.88M LINK** to a Chainlink wallet that pays node and staking rewards. The team says it releases about **7% of the total supply a year**, and the last four releases add up to exactly that, **70M LINK**: 11.25M in December 2025, 19M in April 2026, 21M in June 2026 and 18.75M in October 2026. The December release was **11.25M LINK** in 2023, 2024 and 2025 alike, each time on a Friday in mid to late December, so we expect the next one around **Dec 18 2026**. That is the only release we book for the next 90 days; the spring release landed after the end of February in two of the last three years.
 
-The releases follow a clear yearly rhythm: about **21M** in June, **18.75M** in September or October, **11.25M** in December and **19M** in March or April. That adds up to **70M** a year, the 7% the team itself publishes. The December step landed on Dec 20 2024 and Dec 19 2025, so we expect the next **11.25M LINK** around Dec 18 2026. The team does not announce the date in advance.
-
-Long-term locked or bankruptcy coins are **zero**. No court, trustee or failed firm is holding LINK for a later payout.
+**Long-term locked or bankruptcy LINK is zero.** No court case, collapsed lender or exchange estate is holding LINK for a later payout to creditors.
 
 ## Buy pressure: where new LINK goes
 
-Programmatic buyback books **zero**, even though real buying happens. The Chainlink Reserve turns service fees into LINK every week. From Aug 21 to Nov 19 2026 it bought **1.09M LINK** and now holds **6.68M**. The team says it expects no sales from the Reserve for several years, but the Reserve's coins still count as circulating, so the buying does not lower the count.
+**The buyback books zero, even though it is real.** The Chainlink Reserve, started in August 2025, turns money that banks, apps and users pay for Chainlink services into LINK and keeps it. From Sep 3 to Nov 26 2026 it made **13 weekly buys** totalling **1.25M LINK**, the latest **122,450 LINK** on Nov 26 2026, and it now holds **6.93M LINK**. It has never sold, and the team says it expects no withdrawals for years. But the Reserve's LINK is still counted as circulating, so the buys move LINK from one circulating wallet to another and leave the supply figure unchanged.
 
-Protocol fee burn is **zero**. LINK has no burn at all: fees go to node operators or to the Reserve, and no coins are destroyed.
+**The fee burn is zero.** LINK has no burn of any kind. Fees are kept or used to buy LINK for the Reserve, never destroyed, and the token contract has no burn function to call.
 
-Foundation buy is **zero**. Apart from the Reserve, the team does not buy LINK back. Spot funds in the US and large holders trade coins that are already circulating.
+**Foundation buying is zero.** No team wallet buys LINK apart from the Reserve. Spot LINK funds, which Fidelity filed to join on Nov 25 2026, buy coins that are already circulating, so they change who holds LINK, not how much circulates.
 
-New long-term lock is **zero**. About **42.57M** LINK is staked to back the network, and the main staking pool held the same amount for the whole 90 days. Staked LINK still counts as circulating, and staking pay comes from coins that already exist, not from new ones.
+**New long-term locks are zero.** About **42.57M LINK** is staked in Chainlink's community and node operator pools, but staked LINK still counts as circulating, so staking takes nothing out of the supply figure.
 
 ## Foundation and overhang
 
-The biggest overhang is the **233.15M LINK** still in the 33 held-back wallets. Seven of them hold **30M** each or close to it, one holds **22M** and one holds **3M**. At the published pace of 70M a year, that pool lasts a little over three more years.
+The big overhang is the held-back LINK itself. The **33 listed wallets** still hold **233.15M LINK**, almost a quarter of all LINK: five wallets with 30M each, one with 29.4M, one with 28.75M, one with 22M and one with 3M. At the stated pace of about 70M a year, that store would last a little over three years. Every release from it adds to the circulating supply, and most of the recent ones went straight to Binance.
 
-The Chainlink team wallet that received 1.88M LINK on Oct 9 2026 now holds **10.32M** LINK. Over the 90 days it also sent out about **1.61M** LINK, roughly half a million a month. The staking reward pot holds another **3.10M**. These coins already count as circulating, so their moves do not change the supply number, but they are LINK the team can spend.
+Three more Chainlink wallets sit inside the circulating count and so add nothing when they move. The rewards wallet that received 1.88M LINK on Oct 9 2026 holds **9.82M LINK** and sends about 500K LINK at a time onward for rewards, roughly once a month. The Chainlink Reserve holds **6.93M LINK** behind a waiting period of several days for any withdrawal. The staking reward vault holds **3.08M LINK**. If any of the 33 listed wallets shrinks between our checks, that LINK enters the team-release row at the next check; if the Reserve ever sells, the coins were already counted as circulating, so the supply figure would not change, but the selling would still be worth knowing about.
 
-The Chainlink Reserve holds **6.68M LINK**. It is meant to keep growing, not to sell, and any withdrawal must wait through a delay of several days, so a sale from it would be visible first.
+## How LINK compares to other oracle and fixed-supply tokens
 
-## How LINK compares to other oracle networks
+LINK sits between two common designs. Chains such as Ethereum mint new coins every day to pay the people who run the network, and burn part of the fees to win some back. LINK does neither: it has a hard total of 1B, no mint and no burn, so its supply only grows when the team lets held-back coins out, and it can never grow past the 1B already made.
 
-Pyth, the other large oracle network, also has a fixed supply, **10B** PYTH, and also prints nothing new. The difference is the shape of its releases. Pyth lets out its locked coins in one big step a year: about **2.13B** PYTH in May 2026, more than a third of what was circulating, with the last step due in May 2027. LINK does the opposite. Chainlink spreads its releases over four smaller steps a year, none bigger than about 3% of what circulates.
+Among oracle tokens, Pyth Network shows the other way to release a team store: PYTH unlocks in large dated steps once a year in May, written into its schedule, with the last step due in May 2027. LINK has no written calendar, only a stated pace of about 7% a year and a habit of four releases, so its dates must be read from past behaviour rather than a contract. That makes LINK's supply easier to predict in size than in timing.
 
-That makes LINK's supply growth slow and steady rather than sudden, but it lasts longer. Chainlink is also one of the few oracle projects that buys its own coin with fees, through the Reserve, though at today's pace the Reserve buys only a small share of what the team releases.
+LINK is also one of the few tokens with a working buyback that buys every week from real service income. Unlike coins that burn what they buy, the Chainlink Reserve keeps its LINK and it still counts as circulating, so today the buyback takes coins off the market in practice without lowering the supply figure.
 
 ## What to watch in the next 90 days
 
-First, the December release. If the pattern holds, about **11.25M LINK** leaves the held-back wallets around Dec 18 2026, most likely to Binance. A larger or earlier step would push the 90-day figure up; no step before Feb 17 2027 would bring it to zero.
+**Around Dec 18 2026:** the expected December release of about 11.25M LINK, which would take circulating supply to roughly 778.1M. If it comes later than Feb 27 2027, the next 90 days would show no new LINK at all.
 
-Second, the Reserve's weekly buys. In the last 90 days it bought 1.09M LINK, about a tenth of the expected December release. More paying users could make those buys larger; Polymarket, for one, said on Nov 17 2026 that its new short-term crypto markets will settle on Chainlink prices instead of Binance prices.
+**February 2027:** the spring release, 19M LINK in each of the last three years, came on Feb 2 2024, Mar 14 2025 and Apr 3 2026. If it lands before Feb 27 2027, the next 90 days would read closer to **+3.94%**.
 
-Third, the spring release. The March or April step of about **19M LINK** falls just outside this window, after Feb 17 2027, so it shows up in the next 90-day count, not this one.
+**Every week, next on Dec 3 2026:** the Chainlink Reserve has bought LINK every Thursday for months, 13 times since Sep 3 2026 alone. A pause, a much larger buy, or any withdrawal would show how much service income is really turning into LINK.
 
-Fourth, any change to the 7% a year pace. The team has kept it for more than two years; a change would be the first sign that the held-back pool is being managed differently.
+**Fidelity Chainlink Fund:** filed with the SEC on Nov 25 2026 for a Nasdaq listing. A new fund buys circulating LINK, so it changes demand, not the supply figure.
+
+**Any change to the 7% pace:** a new release plan, a change to the list of 33 held-back wallets, or LINK moved into the Reserve straight from those wallets would change the forward reading.
 
 ## Summary
 
-LINK has a fixed supply of 1B coins, and none are ever minted or burned.
-
-LINK supply still grows because the Chainlink team releases about 70M held-back LINK a year in four steps, and the Oct 9 2026 step of 18.75M LINK lifted supply about **+2.45%** in 90 days.
-
-The next 90 days should add about **+1.47%**, from an expected 11.25M LINK release around Dec 18 2026.
-
-The Chainlink Reserve buys LINK with fees and holds 6.68M, but those coins still count as circulating, and 233.15M LINK remains held back for future releases.
+LINK supply grew **+2.45%** in the 90 days to Nov 29 2026, all of it from one **18.75M LINK** team release on Oct 9 2026, and the next 90 days should add about **+1.47%** from an expected December release of 11.25M LINK. No LINK is ever minted or burned: the total is fixed at 1B, and Chainlink still holds **233.15M LINK** back in 33 listed wallets that it releases at about 7% of the total each year. The Chainlink Reserve bought **1.25M LINK** in the same 90 days, but it stays counted as circulating, so it does not offset the releases. The key risk for holders is that steady release, most of which has gone straight to an exchange, for roughly three more years.
 
 ---
 
-*MrNasDog Pressure Framework analysis of LINK, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 19 2026.*
+*MrNasDog Pressure Framework analysis of LINK, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 29 2026.*
