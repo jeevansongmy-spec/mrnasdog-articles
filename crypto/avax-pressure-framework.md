@@ -1,6 +1,6 @@
 ---
 title:         "AVAX Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "AVAX supply in 90 days: 2.75M AVAX of staking pay and a 1.67M Foundation unlock against a 110K fee burn, +0.96% net. Hard cap 720M; next batch Feb 6 2027."
+description:   "AVAX supply grows +1.02% in 90 days: 3.00M AVAX of staking pay and a 1.67M Foundation unlock vs a 117K fee burn. Hard cap 720M; next unlock Feb 6 2027."
 canonical_url: "https://mrnasdog.com/research/avax/inflation"
 tags:          ["crypto", "avax", "avalanche", "proofofstake"]
 published:     true
@@ -12,56 +12,54 @@ published:     true
 
 # AVAX Inflation Analysis · November 2026 · Supply growing · projected to keep growing
 
-AVAX supply is growing by a little under one percent a quarter. From Aug 22 to Nov 20 2026, Avalanche paid stakers about **2.75M AVAX** in new coins and the Avalanche Foundation's quarterly batch released another **1.67M AVAX**, while burned fees removed **110,134 AVAX**, so circulating supply rose a net **+0.96%**. AVAX has a hard cap of **720M**, and the next 90 days look much the same at about **+0.92%**; other trackers show **+3.48%** because their figure caught up in one jump on Sep 12 2026.
+AVAX supply is growing: from Sep 1 to Nov 30 2026 Avalanche added about **4.66M AVAX** — **3.00M** of new staking rewards and a **1.67M** Foundation unlock on Nov 8 2026 — while the fee burn destroyed **117,203 AVAX**. Net, AVAX supply rose **+1.02%** in 90 days and should rise about **+0.95%** in the next 90, under a hard cap of **720M AVAX**. Other trackers show **+3.42%** because of a one-day jump in their supply figure on Sep 12 2026, not because of new coins.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 20 2026, AVAX's circulating supply grew by a net **+0.96%**: **4.42M AVAX** of new and newly unlocked coins against **110,134 AVAX** burned, on a base of **446.7M**. For the next 90 days we expect **+0.92%**. Other supply trackers show **+3.48%** for the same stretch, **2.52 points** higher, because the figure they use stood still near 431.6M AVAX from February until Sep 11 2026 and then jumped **10.74M AVAX** on Sep 12 2026, mostly to catch up with coins that had come out before Aug 22. That jump is old supply, not new AVAX, so the coin page carries a warning note. Label: **inflationary by staking design, with a small burn**.
+Over the 90 days to Nov 30 2026, AVAX supply grew by a net **+1.02%**, about **4.55M AVAX** on a circulating base of **446.78M AVAX**. Other trackers show **+3.42%** for the same 90 days, a gap of **2.40 percentage points**, so the coin page carries a warning note. The gap comes from one day: on Sep 12 2026 the supply figure those trackers use jumped by **10.74M AVAX** to catch up after sitting too low for months, and no lock opened and no coins were made that day. Looking ahead, the next 90 days should add about **+0.95%**, slightly less because the lowest staking reward rate is still stepping down. Avalanche is a chain that is inflationary by design on the circulating float, with a burn too small to offset it.
 
 ## Sell pressure: where new AVAX comes from
 
-**Staking rewards, about 2.75M AVAX.** Avalanche pays validators and the people who delegate to them in freshly created AVAX, taken from the room left under the 720M cap. Roughly 216M AVAX is staked, and from Aug 22 to Nov 20 2026 that stake earned close to 30,600 AVAX a day. The pay per staker depends on how long the stake runs and on how much of the cap is still unissued, so it shrinks slowly as supply grows.
+The first and largest source is staking rewards. Avalanche pays everyone who stakes AVAX in brand-new coins, taken from the part of the **720M AVAX** cap that has never been issued, and the rate falls slowly as supply gets closer to the cap. From Sep 1 to Nov 30 2026 the network set aside **2,997,166 AVAX** of new rewards, about **33,300 AVAX** a day, for roughly **222M AVAX** at stake. The Helicon upgrade of Sep 22 2026 lowered the minimum reward rate from **10%** to **7.5%** in small steps that end around Dec 21 2026. Long stakes of close to a year still earn the top rate, but shorter stakes now earn less, so we expect about **2.72M AVAX** of new staking rewards in the next 90 days.
 
-The Helicon upgrade went live on Sep 22 2026 and changed that pay. It lowers the reward floor for short stakes from 10% to 7.5% over 90 days, ending around Dec 21 2026, and leaves one-year stakes as they were. Stakes that began after the upgrade earn about 4.9% a year for validators and 4.6% for delegators, so with today's stake the next 90 days should bring about **2.60M AVAX**, a little less than the last 90.
+The second source is the Avalanche Foundation's launch share. It opens in **40** equal steps of **1,666,800 AVAX**, one about every 90 days, written into the network from its first day. One step opened on **Nov 8 2026**, inside this window, and the next opens on **Feb 6 2027**, inside the next one. Each step counts in full on the day it opens, because the locked coins were never part of the circulating count before.
 
-**Vesting unlocks, about 1.67M AVAX.** The Avalanche Foundation's launch share unlocks on a 10-year schedule written into Avalanche's first block: **1,666,800 AVAX** every quarter. One batch opened on Nov 8 2026 and the next opens on **Feb 6 2027**, inside the coming 90 days. These are the only AVAX still locked, and once a batch opens it counts as circulating.
-
-**Foundation and unscheduled unlocks, zero.** The Foundation's unlocked coins and the AVAX it bought in September already count as circulating, so selling or moving them adds nothing new. **Long-term locked or bankruptcy, zero.** No court or bankrupt firm holds AVAX for a later payout, and the AVAX taken in the Oct 29 2026 Binance hack was already circulating before it was stolen.
+The third row, Foundation and unscheduled releases, books **0**. The Foundation holds open AVAX and bought more in September, but those coins already count as circulating, so a sale would change who owns them, not how many exist. The fourth row, long-term locked or bankruptcy coins, is also **0**: no court case or failed firm is holding AVAX for a later payout.
 
 ## Buy pressure: where new AVAX goes
 
-**Fee burn, 110,134 AVAX.** Every fee paid on the C-Chain, Avalanche's main smart-contract chain, is destroyed, tips included. From Aug 22 to Nov 20 2026 that came to **107,831 AVAX**. The other Avalanche chains, known as L1s, pay a small running fee to keep their validators active, and that is burned too: **2,303 AVAX** in the same 90 days.
+Avalanche has no buyback, so the first buy row is **0**. No contract or treasury buys AVAX on the network's behalf.
 
-The burn picked up after Sep 22 2026. Helicon let validators raise the lowest gas price on the C-Chain, and the burn went from about 670 AVAX a day before the upgrade to about 1,480 a day after it. At that pace the next 90 days should burn about **135K AVAX**. Even so, the burn removes only about a fortieth of the coins that staking and the Foundation's batches add.
+The fee burn is the only built-in way AVAX disappears. Every fee paid on Avalanche's main smart-contract chain is burned in full, tips included, and the fees that Avalanche L1 validators pay each day to stay on the network are burned too. From Sep 1 to Nov 30 2026 that destroyed **117,203 AVAX**: **114,909** from transaction fees and **2,294** from validator fees. The pace changed with the Sep 22 2026 upgrade, which lets validators set the lowest fee on the chain. Before it, about **700 AVAX** a day was burned; after it, about **1,460 AVAX** a day. At that newer pace the burn should reach about **133,700 AVAX** in the next 90 days, still only about 3% of the new supply expected in that time.
 
-**Programmatic buyback, zero.** No contract or treasury buys AVAX back on a schedule. **Foundation buy, zero.** On Sep 23 2026 the Foundation bought 2.08M AVAX for $15M from a listed treasury company, but those coins were already circulating, so the deal moved AVAX without taking any off the market. **New long-term lock, zero.** Staked AVAX still counts as circulating, and since Helicon the shortest stake is only 48 hours, so staking takes nothing out.
+The third buy row, Foundation buys, books **0**. On Sep 23 2026 the Foundation bought about **2.08M AVAX** from Avalanche Treasury Corp for $15M, but those coins were already counted and only changed owner. The fourth row, new long-term locks, is **0** as well: staked AVAX still counts as circulating, and the new option for validators to renew their stake on their own does not change that.
 
 ## Foundation and overhang
 
-The Avalanche Foundation is the one holder whose coins sit partly outside the count. Its launch wallets still hold **25.0M AVAX** under lock, all of it staked, in 15 quarterly batches of 1,666,800 that end on Jul 20 2030. The same wallets hold about **1.11M** unlocked AVAX, also staked.
+Two Foundation holdings matter for future AVAX supply. The first is the locked launch share: **25.0M AVAX** still sits in the Foundation's launch wallets, all of it staked, waiting to open in **15** more steps of **1,666,800 AVAX**, the next on Feb 6 2027 and the last on Jul 20 2030. These coins are outside the circulating count today and enter it one step at a time, on a schedule that cannot be moved.
 
-The Foundation also holds the **2.08M AVAX** it bought on Sep 23 2026, in wallets it does not publish. These open coins already count as circulating, so selling them would not add to supply, though it would add to what the market has to absorb. We re-check the locked balance at every rebuild: each batch that opens on schedule enters vesting unlocks, and if coins ever leave the locked bucket early, they enter Foundation and unscheduled unlocks at the next rebuild.
+The second is open AVAX the Foundation already controls: **1,105,800 AVAX** on its launch wallets that has unlocked but is still staked, plus the roughly **2.08M AVAX** it bought from Avalanche Treasury Corp on Sep 23 2026. These coins already circulate, so they sit in no supply row today. We check the launch wallets at every rebuild; if the Foundation moves open AVAX out to sell it, that is a change of owner, and only a newly opened locked step adds to the circulating count.
 
 ## How AVAX compares to other proof-of-stake Layer 1 chains
 
-AVAX belongs to the small group of proof-of-stake chains with a hard cap. Like Cardano, it pays stakers out of a pool of coins that were never issued, so the reward rate falls as that pool shrinks and supply can never pass the cap. Chains such as Ethereum and Solana have no fixed cap: Ethereum pays validators new ETH without limit and leans on a fee burn to offset it, and Solana follows a set yearly schedule that slowly lowers its issuance toward a floor.
+AVAX sits between two common designs. Ethereum has no supply cap: validators are paid in new ETH with no ceiling, and only the base part of each fee is burned. Avalanche has a hard cap of **720M AVAX**, so its staking rewards come out of a fixed pool that shrinks as supply grows, and it burns every fee in full rather than only part of it. That makes AVAX's long-run issuance bounded in a way Ethereum's is not.
 
-AVAX also differs in how much its stakers decide. The reward depends on how long a stake runs, so longer stakes earn more and the overall issuance moves with staking choices, not only with a calendar. Helicon widened that gap between short and long stakes. Its fee burn is real but small, so, like most proof-of-stake chains today, AVAX relies on staking pay rather than burns to set its supply growth.
+Against newer proof-of-stake Layer 1 chains that are still releasing large team and investor shares each month, AVAX is further along: its only remaining lock is the Foundation's quarterly step of **1,666,800 AVAX**, about **0.37%** of today's circulating supply each time, with no team or investor cliff left. Most of the new AVAX each quarter now comes from staking, not from unlocks.
 
-Its remaining unlocks are also modest next to younger chains. Many newer Layer 1 coins still release large team and investor batches every month; the only AVAX still locked is the Foundation's 25.0M, about **5.6%** of what circulates, released in even quarterly steps.
+The weak side of the Avalanche design is the burn. Burning every fee only helps when the chain is busy, and even after the September upgrade doubled the burn pace, it destroys only about **2.5%** of the new AVAX that staking and unlocks add. A chain with heavy, steady fee demand can come close to flat supply; Avalanche today is far from that point.
 
 ## What to watch in the next 90 days
 
-**Dec 11 2026:** the Sep 12 2026 jump drops out of other trackers' 90-day count, and their figure should fall back close to ours.
+**Around Dec 11 2026**, the Sep 12 2026 jump leaves other trackers' 90-day window, and their reading should fall back close to ours at about **+1%**.
 
-**Dec 21 2026:** the Helicon reward floor reaches 7.5%, so every new short stake after this date earns the lower rate, and staking pay should settle a little below today's pace.
+**Around Dec 21 2026**, the step-down of the lowest staking reward rate ends at **7.5%**. New short stakes from then on earn the lowest rate the network has paid, which should pull new staking rewards a little lower.
 
-**Feb 6 2027:** the next Foundation batch of **1,666,800 AVAX** unlocks, the one dated event in the coming 90 days.
+**On Feb 6 2027**, the next Foundation step of **1,666,800 AVAX** opens and enters circulation in full on that day.
 
-**The C-Chain gas floor:** validators can raise or lower the lowest gas price at any time without another upgrade, so a change there would move the burn up or down quickly.
+**Through the quarter**, the fee burn pace: validators now set the lowest fee, and whether the burn holds near **1,460 AVAX** a day decides whether our next-90-day burn of about 133,700 AVAX is met. The six research teams the Foundation picked on Nov 12 2026 to study AVAX network economics could also lead to proposals on rewards or fees; none is on the table yet.
 
 ## Summary
 
-AVAX is inflationary by staking design: from Aug 22 to Nov 20 2026 stakers earned about 2.75M new AVAX and the Foundation's quarterly batch added 1.67M, while burned fees removed 110,134 AVAX, for net supply growth of +0.96%. The next 90 days look similar at about +0.92%, with slightly lower staking pay after the Helicon reward change, a higher burn and one more Foundation batch on Feb 6 2027. The main supply risk is steady staking issuance that the small fee burn cannot offset, plus the Foundation's 25.0M locked AVAX still to unlock by July 2030. Total supply can never pass the 720M hard cap.
+AVAX supply is growing at about **+1.02%** per 90 days and should grow about **+0.95%** in the next 90, under a hard cap of **720M AVAX**. Most new AVAX comes from staking rewards, about **3.00M** per quarter, plus a Foundation unlock of **1.67M AVAX** every quarter until Jul 20 2030. The Avalanche fee burn, about **117,203 AVAX** in the last 90 days, takes back only a small slice of that. The key risk for holders is that new AVAX keeps arriving each quarter whether or not the network gets busier.
 
-*MrNasdog Pressure Framework analysis of AVAX, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 20 2026.*
+*MrNasdog Pressure Framework analysis of AVAX, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 30 2026.*
