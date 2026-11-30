@@ -1,6 +1,6 @@
 ---
 title:         "GRAM Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "GRAM supply in 90 days: 51.47M new GRAM to validators, 40M from Telegram, 17.25M Believers Fund claims, a 96.74K burn: +3.79% net, and 1.08B still frozen."
+description:   "Gram (GRAM) supply rose 4.23% in 90 days: 51.46M GRAM to validators, 50.40M from Telegram, 21.03M fund claims. The 1.08B frozen GRAM thaws Feb 21 2027."
 canonical_url: "https://mrnasdog.com/research/gram/inflation"
 tags:          ["crypto", "gram", "toncoin", "layer1"]
 published:     true
@@ -12,58 +12,72 @@ Looking for the buy-or-sell answer? It is on the GRAM coin page, with demand and
 
 # GRAM Inflation Analysis · November 2026 · Supply growing · projected to keep growing
 
-*Checked Nov 20 2026*
+*Checked Nov 30 2026*
 
-GRAM supply is growing: between Aug 22 and Nov 20 2026 the TON chain paid its validators **51.47M GRAM** in new coins, Telegram sent **40.00M GRAM** into the market and Believers Fund holders claimed **17.25M GRAM**, while the fee burn removed only **96.74K GRAM**. Net, the circulating supply rose **+3.79%** in 90 days, and the next 90 days look the same. GRAM has no supply cap; other trackers show **+4.16%** for the same window.
+GRAM supply is growing fast: about **+4.23%** in the 90 days from Sep 1 to Nov 30 2026, and about the same is lined up for the next 90 days. Three streams add coins: block rewards paid to validators (**51.46M** GRAM), a wallet labelled Telegram (**50.40M**) and holders claiming from the Believers Fund (**21.03M**). Only a fee burn of **95.43K** GRAM works the other way, and Gram has no supply cap. Other trackers show about **+4.45%** for the same 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 20 2026, about **108.67M GRAM** joined the coins people can trade, a net rise of **+3.79%**, and the next 90 days project about the same **+3.78%**. Other trackers print **+4.16%**, a gap of **0.37 points**, and the coin page carries no warning note. GRAM is a clearly inflationary coin. Half of the new supply is validator pay that never stops, and the other half is coins that already exist being let out of a locker and a Telegram wallet. The burn is too small to matter.
+Gram, the coin that was called Toncoin until Jun 15 2026, added **122.90M** GRAM to its circulating supply between Sep 1 and Nov 30 2026 and took back only **95.43K**, a net rise of **+4.23%** on the **2.90B** GRAM in circulation. Other trackers show **+4.45%** for the same window; the two figures sit close together, so the coin page carries no warning note. Nothing in the next 90 days is set to slow the flow, which is why we label GRAM **supply growing, projected to keep growing**. The one big date to watch, Feb 21 2027, could make it much larger, and we explain it below.
 
 ## Sell pressure: where new GRAM comes from
 
-The first source is validator pay. Every block on TON creates new GRAM for the validators: 1.7 GRAM for each block on the main chain and 1 GRAM for each block on the work chain where most activity happens. Since a speed upgrade in April 2026, blocks arrive about every 0.4 seconds, and the pay per block was not cut. From Aug 22 to Nov 20 2026 that came to **51.47M GRAM**, close to **572K GRAM** a day, or about 7.3% a year on the coins in circulation. Because the pay is per block, a faster chain means more new GRAM.
+**Protocol inflation, 51.46M GRAM.** Every block on Gram's chain pays its validators in brand-new coins: 1.7 GRAM for each block on the masterchain and 1 GRAM for each block on the main working chain. Those amounts have not changed, but the speed upgrade of April 2026 made blocks come much faster, about one every 0.4 seconds. More blocks means more pay, so between Sep 1 and Nov 30 2026 validators received **51.46M** GRAM, about **572K** a day. Over a full year that is close to 4% of all GRAM in existence, far above the old figure of well under 1% that many guides still quote. No proposal to lower the reward is waiting for a vote, so we expect the same **51.46M** in the next 90 days.
 
-The second source is the TON Believers Fund. In 2023 holders locked about **1.03B GRAM** in this fund, and with its reward pool the locker held 1.32B. Vesting began on Oct 12 2025: one slice of **36.59M GRAM** opens every 30 days, 36 slices in all. Holders do not have to take their share right away, and most have not. Three slices opened in the window, yet only **17.25M GRAM** actually left the locker, so the Believers Fund row books what was claimed, not what opened.
+**Vesting unlocks, 21.03M GRAM.** In 2023 holders locked **1.32B** GRAM in the Believers Fund for five years. Since Oct 12 2025 the fund opens a new slice of **36.59M** GRAM every 30 days, and three slices opened in our window, on Sep 7, Oct 7 and Nov 6 2026. Holders are slow to collect, though: only **21.03M** GRAM actually left the fund in those 90 days. We count what leaves, not what opens on paper, and we expect a similar pace over the next three slices.
 
-The third source is Telegram. A wallet labelled Telegram sent **40.00M GRAM** to Fragment, the wallet that pays Telegram's ad and channel rewards, in four lots of 10M on Aug 29, Sep 21, Nov 2 and Nov 18 2026. Telegram's wallet sat outside the circulating count, so each lot added new coins to the market. The same wallet sent coins out in 9 of the 11 months of 2026, so the next 90 days assume the same pace.
+**Foundation and unscheduled unlocks, 50.40M GRAM.** A wallet labelled Telegram released **50.40M** GRAM in five batches: 10M each on Sep 21, Nov 2 and Nov 18, then 15M on Nov 26 and 5.4M on Nov 28 2026. Most of it went to Fragment, Telegram's own marketplace, which pays coins out to users. The Telegram wallet has sent coins out every few weeks all year, so we expect about the same in the next 90 days; it still holds **62.02M** GRAM.
 
-Two rows are small or zero. The lock behind wrapped GRAM on Ethereum released **50.42K GRAM**, almost all of it in late August, and has been quiet since Oct 4 2026. The 180 frozen early mining wallets, holding **1.08B GRAM**, released nothing, because the freeze holds until Feb 21 2027.
+**Long-term locked, 0 for now.** About **1.08B** GRAM sits in 180 early-miner wallets that a 2023 vote froze until Feb 21 2027. Nothing has moved, so this row books zero today.
+
+**ETH bridge release, 2.03K GRAM.** The bridge that backs wrapped GRAM on Ethereum let out **2,026** GRAM as people moved coins back, the last time on Oct 4 2026. With no pattern to it, we expect nothing from it in the next 90 days.
 
 ## Buy pressure: where new GRAM goes
 
-The only real buy-side flow is the fee burn. Half of every network fee is destroyed. Fees were cut about sixfold at the end of April 2026 and are now a tiny fraction of a cent per transfer, so the burn removed only **96.74K GRAM** from Aug 22 to Nov 20 2026, under 0.2% of what validators were paid. Cheap fees help people use the chain, but they leave the burn with almost no weight.
+**Programmatic buyback, 0.** Gram has no buyback, and no treasury buys GRAM on the network's behalf.
 
-A second, tiny flow is coins sent to the all-zero address, which sits on the frozen list: about **144 GRAM** in the window. There is no buyback. No contract or treasury buys GRAM back, and no wallet tied to Telegram has taken GRAM back in since May 31 2026. Staking does not count either: staked GRAM still counts as circulating, so a bigger stake removes nothing. Listed treasury companies that hold GRAM buy coins that are already circulating, so their buying shows up in the price, not in the supply count.
+**Protocol fee burn, 95.43K GRAM.** Half of every transaction fee on Gram's chain is destroyed. Fees were cut about sixfold in April 2026, so the burn is now tiny: **95.43K** GRAM between Sep 1 and Nov 30 2026, less than 0.2% of what the block rewards added.
+
+**Foundation buy, 0.** Telegram is selling, not buying. Listed companies such as TON Strategy, which held **235.1M** GRAM on Sep 30 2026, buy coins that are already circulating, so their buying does not shrink the count.
+
+**New long-term lock, 0.** About **1.31B** GRAM is staked with validators, but staked coins still count as circulating, and no new lock-up program opened in the window.
+
+**Coins sent to the zero address, 0.11K GRAM.** A trickle of tiny payments, **115** GRAM in 90 days, went to the all-zero address, which is on the frozen list, so those coins leave use.
 
 ## Foundation and overhang
 
-Three large balances sit outside the circulating count. The biggest is the Believers Fund locker, with **1.24B GRAM**. About **402M** of that has already opened and could be claimed at any time, and the other 842M opens slice by slice until 2028. The second is the frozen list: **1.08B GRAM** in 180 early mining wallets that had never been used when validators froze them in 2023. Most of these wallets have never sent a coin, so nobody knows how much of it will ever move once the freeze ends. The third is the Telegram wallet, which still holds **82.42M GRAM**, about two more quarters at its current pace.
+Almost half of all GRAM does not circulate yet: **2.39B** of the **5.29B** in existence. The largest piece is the Believers Fund, with **1.24B** GRAM. About **398M** of that has already opened and simply waits for holders to claim it, and **842M** opens in 30-day slices until 2028. Any month in which holders claim faster would show up straight away as more sell pressure.
 
-A smaller piece is the Ethereum bridge lock with **9.30M GRAM**, which backs wrapped GRAM and only moves when people bridge back. Together these balances are about 46% of all GRAM, which is why the unlocked share is only about 54%.
+Next come the frozen early-miner wallets with **1.08B** GRAM. The freeze ends on **Feb 21 2027**, inside the next 90 days. From that day their owners can move the coins, but 171 of the 180 wallets have never sent a single transaction, and many keys may be lost. If even a tenth of these coins moved, it would add more GRAM than a full quarter of block rewards.
+
+The Telegram wallet still holds **62.02M** GRAM, roughly one more quarter at this year's pace. The ETH bridge holds **9.30M** GRAM that only leaves when people bridge back.
 
 ## How GRAM compares to other proof-of-stake Layer 1 chains
 
-Most proof-of-stake chains pay validators by time or by the amount staked. Ethereum pays more as more ETH is staked and burns the base fee of every transaction, which takes back a real share of the new coins on busy days. Solana started near 8% a year and cuts its rate by 15% each year toward a floor of 1.5%, and it also burns half of the base fees. TON is different in two ways. Its pay is fixed per block, so the April 2026 speed upgrade that made blocks several times faster also made new supply several times bigger, and nothing in the rules steps it down over time. And its fees are so low that the burn barely registers.
+Most proof-of-stake chains set new supply as a yearly percentage, of the coins in existence or of the coins staked, so block speed does not change it. Gram pays a fixed amount per block instead, which ties new supply to block speed. That is why the April 2026 speed upgrade multiplied Gram's issuance without any vote on rewards.
 
-GRAM also carries more coins waiting outside the market than most large chains. Ethereum has no locked batch left at all. GRAM has the Believers Fund slices, the Telegram wallet and the frozen list, and together they hold about 2.41B GRAM, not far below the 2.87B in circulation today.
+Ethereum also pays validators in new coins but burns a large part of its fees, and its supply rose only about 0.21% in its latest 90 days. Gram burns half its fees too, but its fees are so low that the burn barely registers. Gram also stands out for how much of its supply still sits outside circulation, in the Believers Fund and the frozen miner wallets, which makes the dates of those releases matter more than they would on most chains.
 
 ## What to watch in the next 90 days
 
-**Dec 6 2026**: the next Believers Fund slice of 36.59M GRAM opens. Watch how much of it is claimed in the following weeks; a rush of claims would push the Believers Fund row above its recent pace.
+**Dec 6 2026, Jan 5 2027 and Feb 4 2027:** the next three Believers Fund slices of **36.59M** GRAM each open. Watch how much holders actually claim; faster claiming means more sell pressure than we booked.
 
-**Jan 5 2027** and **Feb 4 2027**: two more slices of the same size open. With about 402M already open and unclaimed, the real question is not the slices but whether holders who have waited start to take their coins.
+**Feb 21 2027:** the freeze on **1.08B** GRAM in early-miner wallets ends. We book zero until coins really move; any move after that date would be the biggest supply event in Gram's history.
 
-**Feb 21 2027**: the freeze on the 180 early mining wallets ends, three days after this 90-day view closes. Those wallets hold 1.08B GRAM. If even a small part of it moves to exchanges, it would dwarf every other row on this page. Watch for any validator vote to extend the freeze or burn the coins before then.
+**The Telegram wallet:** it sent coins out on Nov 26 and Nov 28 2026 and holds **62.02M** GRAM. A new batch every few weeks is our base case; a long pause would lower next quarter's supply.
 
-Any time: Telegram's next 10M GRAM send to its payout wallet, and any validator vote to cut the block reward. A cut would be the single biggest change to GRAM's new supply, and none is open today.
+**Block rewards:** a validator vote that lowered the 1.7 and 1 GRAM block rewards would cut new supply directly. None is pending today.
 
 ## Summary
 
-GRAM's circulating supply grew **+3.79%** between Aug 22 and Nov 20 2026, and the next 90 days project about the same.
+Gram's circulating supply grew about **+4.23%** from Sep 1 to Nov 30 2026, and about the same is lined up for the next 90 days.
 
-Validator pay of **51.47M GRAM** is about half of that growth, and Telegram's 40.00M and the Believers Fund's 17.25M make up the rest.
+Validators received **51.46M** new GRAM, Telegram's wallet released **50.40M** and Believers Fund holders claimed **21.03M**, while the fee burn removed only **95.43K**.
 
-The fee burn removed only **96.74K GRAM**, and there is no buyback, so nothing on the buy side offsets the new coins.
+About **2.39B** GRAM still waits outside circulation, mostly in the Believers Fund and in early-miner wallets whose freeze ends on Feb 21 2027.
 
-The 1.08B GRAM frozen until Feb 21 2027 and the 402M Believers Fund GRAM that is open but unclaimed are the two biggest risks to watch.
+Gram has no buyback and no supply cap, so buyers have to absorb all of this new supply.
+
+---
+
+*MrNasDog Pressure Framework analysis of GRAM, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 30 2026.*
