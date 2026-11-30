@@ -1,73 +1,68 @@
 ---
 title:         "LEO Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "LEO supply is roughly steady: no new LEO, 79,814 LEO burned in 90 days (-0.01%), and 500.5K LEO bought but unburned since Sep 1 2026. Next 90 days: -0.06%."
+description:   "LEO supply is roughly steady: no new LEO, one 6,559 LEO burn in 90 days, and about 577.79K LEO bought back and waiting. If burned, supply falls 0.06%."
 canonical_url: "https://mrnasdog.com/research/leo/inflation"
 tags:          ["crypto", "leo", "bitfinex", "exchange-token"]
 published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/leo/inflation](https://mrnasdog.com/research/leo/inflation)*
 
-<!-- main-page -->
-**Main page:** the full LEO coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/leo](https://mrnasdog.com/research/leo)
-
 # LEO Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
-UNUS SED LEO is a supply that only goes one way: no new LEO is ever created, and the Bitfinex buyback slowly removes coins for good. From Aug 21 to Nov 19 2026 the buyback burned **79,814 LEO** against **0 LEO** of new supply, so LEO shrank by **0.01%**. The next 90 days point to a **0.06%** drop, with **569,051 LEO** of buying, but every burn has been on hold since Sep 1 2026 while **500.5K LEO** waits.
+**UNUS SED LEO** creates no new coins, so its supply can only fall, and right now it is barely falling: only **6,559 LEO** was burned between Aug 31 and Nov 29 2026, a net change of **−0.0007%** against **+0.08%** on other trackers. Bitfinex kept buying LEO back every day, and about **577.79K LEO** now waits to be burned; if that catch-up burn lands, LEO supply falls about **0.06%** in the next 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 19 2026, LEO supply fell by **0.01%**: zero LEO was added and **79,814 LEO** was burned, out of **919.86M LEO** in circulation. Market trackers read the same window at **+0.02%**, a gap of only **0.03 points**, so the coin page carries no warning note. For the next 90 days the reading is **−0.06%**, because the parent company of Bitfinex keeps buying LEO every day even though it has not burned any since Sep 1 2026. The label that fits LEO best is a fixed supply with a slow, revenue-paid burn that is currently paused.
+Over the 90 days from Aug 31 to Nov 29 2026, LEO supply fell **−0.0007%**: no LEO was created and **6,559 LEO** was burned. Other trackers show **+0.08%** for the same window, a gap of **0.08 points**, small enough that the coin page carries no warning note. For the next 90 days the reading is **−0.06%**, because the LEO bought back since September is expected to be burned in one batch. The label for LEO this month: **a fixed-supply exchange token with a paused burn and a growing backlog**.
 
 ## Sell pressure: where new LEO comes from
 
-Protocol inflation is **0 LEO**. LEO has no mining, no staking rewards and no block rewards, and no new LEO was created on either of its two chains, Ethereum and Vaulta, between Aug 21 and Nov 19 2026.
+**Protocol inflation is 0.** LEO has no mining, no validator pay and no emission schedule. Every LEO was made when iFinex, the company behind Bitfinex, sold the token in May 2019, and no new LEO appeared on either of its two chains between Aug 31 and Nov 29 2026.
 
-Vesting unlocks are **0 LEO**. All LEO was sold in a single private sale in May 2019 with no lock-up, so no team or investor batch is waiting to be released.
+**Vesting unlocks are 0.** The 2019 sale had no lock-up, so there is no team or investor batch waiting to open and no unlock calendar to track.
 
-Foundation and unscheduled unlocks are **0 LEO**. Bitfinex wallets hold most of the LEO in existence, but every one of those coins already counts as circulating, so moving them to buyers adds no new LEO to the market count.
+**Foundation and unscheduled unlocks are 0.** Bitfinex holds very large LEO wallets, but every coin in them is already counted as circulating, so a sale from them adds no new LEO. The next section names each one.
 
-Long-term locked or bankruptcy supply is **0 LEO**. No bankrupt firm or court holds LEO for a later payout; the long court case over the 2016 Bitfinex hack is about bitcoin, not LEO.
+**Long-term locked or bankruptcy supply is 0.** No court case or bankrupt firm is holding LEO for a later payout. The bitcoin stolen from Bitfinex in 2016 can only ever fund extra LEO burns, never new LEO.
 
 ## Buy pressure: where new LEO goes
 
-The programmatic buyback removed **79,814 LEO** in the last 90 days. Under the rules LEO launched with in 2019, the Bitfinex parent buys LEO every month with at least **27%** of its revenue from the month before, and sends the coins to a burn account that can never spend them. Twelve batches, one a day, of about 6,300 to 7,400 LEO went there from Aug 21 to Sep 1 2026, the last one **6,559 LEO** on Sep 1 2026.
+**Programmatic buyback: 6,559 LEO burned in 90 days.** iFinex promised in 2019 to spend at least **27%** of each month's revenue buying LEO from the market and burning it. For most of 2026 that meant a burn every morning. The last one landed on **Sep 1 2026**, when 6,559 LEO went into the burn account, and none has landed since: an 89-day pause, the longest since the burns began in 2019.
 
-Since Sep 1 2026 the buying has gone on, about **7K LEO** a day, but nothing has reached the burn account. The pile of bought, unburned LEO stood at **500.5K LEO** on Nov 19 2026. Those coins are still in Bitfinex hands and still count as circulating, so they only leave the supply once they are burned. LEO has paused like this before: a pause in the summer of 2025 ended with one burn of **384,919 LEO** on Sep 15 2025, and a January 2026 pause ended with **228,754 LEO** on Feb 4 2026. This pause is the longest yet, at 79 days.
+The buying did not stop. Bitfinex's own LEO counter shows a purchase almost every day since Sep 1, with only Sep 18 to Sep 23 2026 skipped, and those coins pile up as LEO waiting to be burned: about **577.79K LEO** on Nov 29 2026. Until they reach the burn account they still count as circulating, so they do not lower supply yet. Every earlier long pause ended in one catch-up burn; the last one, on Feb 4 2026, burned 228,754 LEO after four weeks without a burn. At today's price, 90 days of buying works out to about **580.93K LEO**, and that is what the ledger expects to be burned by Feb 27 2027. If the pause runs past that day, the realised figure is zero and the next check will say so.
 
-For the next 90 days the buyback row counts **569,051 LEO**, the same dollar amount of buying as the last 90 days at today's price of about **$9.35**. If the pile is burned in one go, the real number could be larger; if the pause simply carries on, it could be zero.
+**Protocol fee burn is 0.** Paying fees in LEO on Bitfinex earns a discount, but the LEO used is not destroyed; all burning runs through the buyback.
 
-The protocol fee burn is **0 LEO**, because LEO has no network fee of its own that destroys coins. The foundation buy is **0 LEO**: beyond the monthly buyback, the company made no extra purchase. New long-term locks are **0 LEO**, since LEO has no staking or lock program.
+**Foundation buy is 0.** There is no second buyer on top of the monthly buyback. The extra burn tied to the 2016 hack has not started, because Bitfinex has not shown that it has the stolen bitcoin back.
 
-The hack-recovery buyback is also **0 LEO** for now. Bitfinex promised in 2019 to spend at least **80%** of any net money it gets back from the 2016 hack on buying and burning LEO within **18 months** of getting it. A US court ordered the seized bitcoin returned to Bitfinex, but only small amounts have moved, such as about **264.86 BTC** on Oct 6 2026, and no recovery buyback has started.
+**New long-term lock is 0.** LEO has no staking and no lock-up programme, so no LEO leaves the market that way.
 
 ## Foundation and overhang
 
-LEO has no foundation, but Bitfinex holds most of the coins. A Bitfinex safe on Ethereum holds **648M LEO**, nearly all of the Ethereum side, and did not change between Aug 21 and Nov 19 2026. A Bitfinex wallet on Vaulta holds about **257.79M LEO** and made no LEO transfer in the same window. The pile of bought, unburned LEO adds **500.5K LEO**, known only from Bitfinex's own public counter. All three already count as circulating, so a sale from them adds no new LEO.
+LEO has no foundation, but Bitfinex itself is by far the largest holder on chain. Its Ethereum safe holds **648M LEO**, about 70% of all LEO, and has not moved a coin since Jun 2023. Its main wallet on the second chain holds **257.79M LEO** and moved nothing between Aug 31 and Nov 29 2026. Its Ethereum hot wallet holds about **9.71M LEO** and moves every day as customers trade. These wallets hold coins for Bitfinex and its customers, and all of it is already circulating, so a transfer out of them would change who holds LEO, not how much LEO exists.
 
-The burn account itself holds **47.80M LEO**, every coin burned so far, and nothing has ever left it. We read these balances again at every rebuild. If any of them falls between checks, the outflow is added to the sell side at the next check.
+Two more balances matter. The burn account holds the **47.80M LEO** burned since 2019; it has never sent a coin out, and it is the only LEO wallet that sits outside the circulating count. The pile waiting to be burned, about **577.79K LEO**, is only visible through Bitfinex's own counter. If the burn account ever sends LEO out, that outflow is added to the sell side at the next check, and if the waiting pile shrinks without a burn, the expected burn is cut.
 
 ## How LEO compares to other exchange tokens
 
-Most big exchange tokens shrink through a burn paid by the exchange, and LEO is no different in kind. What sets LEO apart is that it has no network of its own: no validators to pay, so no new LEO ever appears to offset the burn. A chain token like BNB has to fund block production as well as its burns, while LEO only ever moves in one direction.
+LEO sits in the group of exchange tokens that shrink through buybacks, but its mechanism is unusually plain. BNB, the best-known example, destroys coins every quarter on a published schedule and also burns part of every gas fee on its own chain, so BNB's burn is tied to how much its network is used. LEO has no chain of its own and no gas: its only burn is the buyback, and the buyback is tied to one company's revenue. That makes the LEO burn a direct read on how much money Bitfinex makes, and also means it stops whenever iFinex stops moving the coins, as it has since Sep 1 2026.
 
-The size and timing of the burn is the other difference. BNB runs a set burn every quarter plus a gas fee burn, and KCS burns from a share of KuCoin's profits each month. LEO is tied to at least 27% of Bitfinex revenue, bought every day but burned when the company chooses, which is why a pause can open between the buying and the burn. At about **0.06%** of supply per quarter, LEO's current pace is slow next to the larger exchange-token burns.
+Against uncapped proof-of-stake coins, which add new supply every day to pay validators, LEO has no sell side at all. Even Bitcoin, with its hard cap, still adds new coins until about 2140; LEO stopped adding coins on its first day in 2019. The trade-off is that LEO's supply only falls when one company chooses to burn, while a fee burn like BNB's runs on its own.
 
-LEO also carries a one-off promise no other exchange token has: the hack-recovery buyback. If Bitfinex ever receives the bulk of the seized bitcoin, that single event could dwarf years of monthly burns.
+The one feature no other exchange token has is the hack promise: iFinex pledged at least **80%** of the net bitcoin it recovers from the 2016 hack to buy back and burn LEO within 18 months of getting it. Nothing in that pledge has fired yet, but its size dwarfs the regular buyback.
 
 ## What to watch in the next 90 days
 
-First, the catch-up burn: if the **500.5K LEO** pile reaches the burn account before Feb 17 2027, the next 90 days will beat the **569,051 LEO** counted here.
+**Dec 1 2026:** three full months without a LEO burn. A catch-up burn of the waiting pile, then about 578K LEO and growing by roughly 6,500 LEO a day, is the single event that moves the reading most.
 
-Second, Feb 17 2027 itself: if there is still no burn by then, the realised buyback for this window is zero and the next rebuild will say so.
+**Every morning:** the LEO purchase Bitfinex makes each day. If the purchases stop as well as the burns, the expected burn for the next 90 days falls toward zero.
 
-Third, the buying of about **7K LEO**: a lasting drop would mean lower Bitfinex revenue, since the buyback follows revenue.
+**The 2016 hack bitcoin:** a US court ordered about 94,643 BTC returned to Bitfinex, and government wallets moved 264.863 BTC on Oct 6 2026 and about 12,267 BTC on Oct 8 2026. Once Bitfinex confirms it holds the coins, it must first redeem its recovery tokens; the LEO burn from the rest follows over 18 months.
 
-Fourth, the seized hack bitcoin: any large release to Bitfinex after the Oct 6 2026 transfer would start the 18-month clock on the recovery buyback.
+**Feb 27 2027:** the end of the next 90-day window. By then the ledger expects about 580.93K LEO burned; a pause that is still running will reset that figure to zero.
 
 ## Summary
 
-UNUS SED LEO has a fixed supply that only shrinks: no LEO was created in the 90 days to Nov 19 2026 and the Bitfinex buyback burned **79,814 LEO**, a **0.01%** drop. The buyback is paid from at least 27% of Bitfinex revenue, and the next 90 days point to about **569,051 LEO**, or **0.06%**. The main risk to that reading is the burn pause that began on Sep 1 2026, with **500.5K LEO** bought but not yet burned. The largest possible change is the hack-recovery buyback, which has no date.
+UNUS SED LEO is a fixed-supply exchange token: no LEO is ever minted, and its supply only falls when Bitfinex burns the LEO it buys back with at least 27% of its monthly revenue. Between Aug 31 and Nov 29 2026 just 6,559 LEO was burned, a net change of −0.0007%, because the burns that used to land each day stopped after Sep 1 2026 while the buying carried on. About 577.79K LEO now waits to be burned, and if the burns resume the next 90 days should take out about 580.93K LEO, or 0.06% of supply. The key risk is that the burn depends on one company acting; the upside nobody can date is the hack-recovery burn, which could be far larger than the regular buyback.
 
----
-
-*MrNasdog Pressure Framework analysis of LEO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 19 2026.*
+*MrNasdog Pressure Framework analysis of LEO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 29 2026.*
