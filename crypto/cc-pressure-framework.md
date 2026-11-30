@@ -1,6 +1,6 @@
 ---
 title:         "CC Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "Canton Coin paid about 1.92B new CC as rewards in 90 days plus 114M in grants and voted payouts, while fees burned 1.34B. Supply +1.73%, about +1.43% next."
+description:   "Canton Coin created about 2.03B CC in 90 days as pay for running and using the network, while fees burned 1.35B CC. Supply up +1.68%, about +1.60% next."
 canonical_url: "https://mrnasdog.com/research/cc/inflation"
 tags:          ["crypto", "cc", "canton", "layer1"]
 published:     true
@@ -12,58 +12,60 @@ This is the long supply read. For the signal, the price drivers and the question
 
 # CC Inflation Analysis · November 2026 · Supply growing · projected to keep growing
 
-Canton Coin (CC) supply is growing. Between Aug 22 and Nov 20 2026 the Canton Network created about **2.03B CC** through rewards, development-fund grants and voted payouts, while traffic fees burned **1.34B CC**, so net supply rose **+1.73%**. CC has no fixed cap: the network may pay out up to 10B CC a year, and a vote that took effect on Nov 5 2026 lowers the pace to about **+1.43%** for the next 90 days.
+*Checked Nov 30 2026*
+
+Canton Coin supply is growing. From Sep 1 to Nov 30 2026 the Canton Network created **2.03B CC** in rewards, grants and voted payouts, while fees burned **1.35B CC**, so supply rose a net **+1.68%** in 90 days, with about **+1.60%** expected next. Canton Coin has no hard cap: a fixed yearly ceiling of 10B CC limits new coins until mid-2029, and other supply trackers read **+1.71%** for the same 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 20 2026, Canton Coin supply grew **+1.73%** net, and other trackers show **+1.73%** as well, a gap of **0.01 points**. The two readings agree, so the coin page carries no warning note. Looking ahead, the same reward and burn pattern points to about **+1.43%** over the next 90 days, lower than before because app rewards were cut on Nov 5 2026. The label that fits Canton Coin today: inflationary by design, with a fee burn that covers about 70% of the reward pay.
+In the 90 days to Nov 30 2026 Canton Coin's supply rose by **674.42M CC**, a net **+1.68%** on a circulating supply of **40.14B CC**. The next 90 days should come in a little lower, at about **+1.60%**, because a smaller reward cap for featured apps took effect on Nov 5 2026. Other supply trackers show **+1.71%**, only **0.03 percentage points** away, so the coin page carries no warning note. The label that fits CC today is **steadily inflationary, with a burn that is catching up**: the network burned about two coins for every three it created, and the burned share has been rising as the CC price fell.
 
 ## Sell pressure: where new CC comes from
 
-Protocol inflation is the main source. Every round, roughly every ten minutes, the Canton Network pays new CC to the validators that confirm transactions, the featured apps that bring traffic and the Super Validators that run the core network. From Aug 22 to Nov 20 2026 those rewards came to about **1.92B CC**, near **21.6M CC a day** until Nov 5 2026. On that day a governance vote cut the most a featured app can earn from $1.50 to $0.79 for each $1 of fees its users pay, and Canton Coin rewards have run about 7% lower since, near **20M CC a day**. The yearly ceiling is 10B CC; rewards that nobody claims are not paid out at once.
+**Protocol inflation is about 1.91B CC.** Canton Coin is paid out every round, roughly every ten minutes, to the Super Validators that run the network's core, to the validators whose users pay fees, and to featured apps that bring real use. Between Sep 1 and Nov 30 2026 that pay added up to about **1.91B CC**, close to 21.3M CC a day. The rules allow up to 10B CC a year in this phase, so the network used about four fifths of its ceiling; rewards nobody claims are simply not created. On Nov 5 2026 a Super Validator vote cut the reward cap for featured apps, and the pay dropped to about 20.9M CC a day, which is the pace we carry forward.
 
-Vesting unlocks add **0**. Canton Coin never had a token sale or a team and investor allocation: every CC was born as a reward on the live network, so nothing waits on a vesting calendar.
+**Vesting unlocks are zero.** Canton Coin launched with no pre-mine and no token sale. No team, investor or foundation tranche was ever set aside, so there is no unlock calendar to wait for.
 
-Foundation and unscheduled unlocks add **63.76M CC**. Five percent of every round goes into a development fund that the Canton Foundation pays out as grants to builders. Ninety grants were paid between Aug 22 and Nov 20 2026, and grants have been paid every month since May 2026, so the same pace is expected next.
+**Foundation and unscheduled unlocks are 62.10M CC.** Five percent of every round's issuance goes to a Development Fund run under Foundation rules, and those coins only come into being when a grant is paid. In the window, 84 grants created **62.10M CC**, from large build milestones down to small test payments, and grants have gone out every month.
 
-Long-term locked or bankruptcy supply adds **0**: no bankrupt firm or court holds Canton Coin for a later payout.
+**Long-term locked or bankruptcy supply is zero.** No court case, bankrupt lender or seized stash is waiting to release Canton Coin.
 
-A fifth source is the voted payout of unclaimed rewards, which added **49.78M CC**. Rewards nobody claimed sit in a pool until the Super Validators vote to pay part of it out, mostly to new Super Validators that met their joining goals. Seven payouts landed in the window, the largest **25.42M CC** to Zenith on Aug 28 2026 and **15.09M CC** to Wormhole on Sep 10 2026. Votes like this have passed in 13 of the last 14 months.
+**Voted payouts from unclaimed rewards added 49.78M CC.** Some Super Validator seats earn rewards that are held back until the operator reaches an agreed goal. Those rewards stay uncreated in a pool until the Super Validators vote to pay them. Seven such payouts went out in the window, led by **25.42M CC** to one validator on Sep 5 2026 and **15.09M CC** to another on Sep 18 2026. Payouts came in 12 of the last 14 months, so we expect a similar amount in the next 90 days.
 
 ## Buy pressure: where new CC goes
 
-Programmatic buyback is **0**. No contract or treasury buys Canton Coin back from the market.
+**There is no programmatic buyback.** No contract, treasury or foundation buys Canton Coin back for the network. The only way CC leaves the supply is by being burned.
 
-The protocol fee burn is the one real sink. Apps and validators pay for network traffic by burning CC at a set dollar price per megabyte, so the busier the Canton Network, the more CC disappears. From Aug 22 to Nov 20 2026 the burn destroyed **1.34B CC**, about **14.9M CC a day**, rising to about 15.7M a day in November 2026. All-time burns passed **6.13B CC** in mid-November 2026. Because rewards are paid for the same fees, the burn alone cannot shrink supply while the Super Validator share, the grants and the voted payouts keep adding coins.
+**The fee burn destroyed 1.35B CC.** To send transactions on the Canton Network, users buy network traffic, and the CC they pay with is destroyed. Across all 12,602 rounds from Sep 1 to Nov 30 2026 that came to **1.35B CC**, about 15M CC a day. Traffic is priced in dollars, so when the CC price falls, the same amount of use burns more coins: September burned 443M CC and November 461M CC. Across the window the burn took back about two thirds of all new CC.
 
-Foundation buying is **0**. A listed company keeps Canton Coin as its treasury, but it buys coins that already circulate, so its buying does not change the count.
+**Foundation buying is zero.** The Foundation does not buy CC. A listed treasury company held about **3.83B CC** on Sep 30 2026, but it buys coins that already exist, so its trades move CC between owners without changing the supply.
 
-New long-term locks are **0** as well. Under the network's locking rules, Super Validators now hold about **19.69B CC** in 136 locking wallets and featured apps about **1.14B CC**. That is real commitment, yet the locked Canton Coin still counts as circulating, so the locks remove nothing from the supply count.
+**New long-term locks book zero.** Super Validators must lock part of their earnings to keep their voting weight, and 153 locking wallets now hold about **18.41B CC**. Featured apps lock about **1.08B CC** more. Those coins stay counted as circulating, so the locks take nothing out of the supply, even though they keep a large share of CC off the market.
 
 ## Foundation and overhang
 
-Three pools could add Canton Coin later. The development fund has built up about **171.49M CC** that is not yet granted, plus about **7M CC** granted but not yet paid; the Canton Foundation decides when it goes out, and recent months have seen 20M to 25M CC a month. Super Validator pay held back for firms that have not yet met their joining terms totals about **897M CC** issued so far, spread over 26 reserved seats; it is not paid out today and could return through voted payouts. The Foundation's own Super Validator reward wallet holds about **127K CC**.
+The Development Fund is the one team-controlled pool that can still add coins. Since it began it has set aside **321.23M CC**, promised **140.13M CC** in grants and paid out **133.13M CC**. That leaves about **188M CC** earned but not yet created: about 181M CC not yet given to anyone and about 7M CC promised but unpaid. Each new grant enters the supply as it is paid. The Foundation's Super Validator reward wallet holds **1.46M CC**, coins that already count as circulating. Rewards held back for reserved Super Validator seats add up to about **917.94M CC** so far. None of it exists yet, and only a Super Validator vote can release any of it, seat by seat, as operators meet their goals.
 
-We check these balances at every rebuild. If any of them falls between checks and the coins reach the market, that outflow is added to the Foundation and unscheduled unlocks row at the next refresh.
+## How CC compares to other institutional Layer 1 chains
 
-## How CC compares to other payment-network coins
-
-Canton Coin runs a burn-and-mint design: users burn the coin to pay fees, and the network mints new coins to reward the operators. That is close in spirit to Helium's burn-and-mint model and to fee-burn chains like Ethereum, but with one big difference: Canton Coin rewards are tied to fees, so a busier network raises both sides at once. Ethereum burns the base fee and pays validators a stake-based reward, which keeps its supply near flat; Canton Coin still adds about **1.73%** in 90 days.
-
-Unlike a fixed-cap coin such as Bitcoin, Canton Coin has no hard supply limit; its ceiling is a falling issuance curve that drops from 10B CC a year to 5B CC a year around mid-2029 and to 2.5B CC a year later on. Unlike most venture-backed layer-1 tokens, it has no investor unlock calendar at all: every new coin is paid for work on the network, which makes the reward pay, not vesting cliffs, the number to watch.
+Most chains built for banks and big firms either fixed their supply at launch and release it from a treasury, or pay stakers from a set inflation rate. Canton Coin does neither. It has no treasury hoard and no staking yield; every coin is printed as pay for work done on the network, inside a yearly ceiling that halves on a set calendar, and every fee destroys coins. That design ties supply to use: when activity rises, the burn grows and can in time match the mint. Ethereum shares the burn idea but pays validators by the size of the stake; Canton pays by work and caps the yearly total instead. The cost of Canton's design is that, until fees catch up, new coins keep reaching operators who may sell them.
 
 ## What to watch in the next 90 days
 
-**December 2026:** the Canton Network plans a dry run of rewards based on the traffic each app really uses. It changes nothing yet, but it previews how app rewards could shrink further.
+**Dec 1 2026: one more voted payout.** Super Validators approved **1.96M CC** for the treasury company's Super Validator seat, effective Dec 1 2026. It is small, and it is already inside the payout figure we carry forward.
 
-**Early 2027:** the universal burn approved on Oct 23 2026 makes every private Canton network pay for traffic by burning CC; phase one is estimated for the first quarter of 2027, and the team calls that date a goal, not a deadline.
+**A plan to end most free traffic.** A draft Canton Improvement Proposal posted on Nov 25 2026 would cut the free traffic each validator gets from up to about $864 a day to about $10 a month. If it passes, more network use has to be paid for in burned CC, and apps can no longer earn rewards on free traffic.
 
-**New Super Validators:** Nomura (approved Nov 10 2026) and other firms hold reserved seats. Each time one meets its joining goals, the Super Validators may vote a payout from the unclaimed pool, which adds supply.
+**Universal burn, estimated for early 2027.** Super Validators approved CIP-0129 on Oct 23 2026: private Canton networks, which burn nothing today, will burn CC for their traffic at the same list price. The team's own estimate for the first phase is the first quarter of 2027, and they say these dates are not deadlines, so we do not count it yet.
 
-**Development-fund grants:** about 171.49M CC is waiting to be granted, and a faster grant pace would push the Foundation row up.
+**The CC price and the burn.** Fees are set in dollars. If the CC price keeps falling, each dollar of use burns more coins and the net growth shrinks; a price rebound does the opposite.
 
 ## Summary
 
-Canton Coin supply grew **+1.73%** between Aug 22 and Nov 20 2026, with about 1.92B CC paid as rewards, 63.76M CC in development-fund grants and 49.78M CC in voted payouts against a 1.34B CC fee burn. CC has no vesting and no fixed cap; new coins come only from rewards, grants and voted payouts, and the traffic fee burn is the only sink. The Nov 5 2026 cut to app rewards lowers the expected growth to about **+1.43%** over the next 90 days. The key risk is the 897M CC of held-back Super Validator pay and the 171.49M CC development-fund balance, both of which can reach the market by vote.
+Canton Coin supply grew **+1.68%** from Sep 1 to Nov 30 2026: about 2.03B CC was created and 1.35B CC was burned.
 
-*MrNasdog Pressure Framework analysis of CC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 20 2026.*
+Rewards for running and using the Canton Network make up almost all new CC, and a featured-app reward cut on Nov 5 2026 trims the pace to about **+1.60%** for the next 90 days.
+
+Canton Coin has no vesting and no buyback; the fee burn already takes back about two coins in every three, and the universal burn planned for 2027 would widen it.
+
+The Development Fund still holds about 188M CC that is earned but not yet created, released grant by grant.
