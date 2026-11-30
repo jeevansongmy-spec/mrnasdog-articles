@@ -7,6 +7,9 @@ published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/jup/inflation](https://mrnasdog.com/research/jup/inflation)*
 
+<!-- main-page -->
+This is the long supply read. For the signal, the price drivers and the questions people ask about Jupiter, see [mrnasdog.com/research/jup](https://mrnasdog.com/research/jup).
+
 # JUP Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
 JUP supply is steady and edging down. Between Aug 31 and Nov 29 2026 **no new JUP** reached the market, while a batch of token-check fees burned **943,764 JUP**, so supply fell a net **0.03%** in 90 days, against **+0.01%** on other supply trackers. No JUP can ever be minted, team payouts have been paused since February 2026, and the 6.86B JUP that exist today are the ceiling.

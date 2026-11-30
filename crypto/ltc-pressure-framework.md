@@ -7,6 +7,9 @@ published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/ltc/inflation](https://mrnasdog.com/research/ltc/inflation)*
 
+<!-- main-page -->
+The Litecoin coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/ltc](https://mrnasdog.com/research/ltc). Below: supply, line by line.
+
 # LTC Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
 LTC supply is rising slowly and on a fixed timetable. From Aug 31 to Nov 28 2026 Litecoin miners found 51,852 blocks and were paid **324,075 LTC** in new coins, while nothing was burned or bought back (**0 LTC**), so supply grew a net **+0.42%** in 90 days. Litecoin has a hard cap of **84M LTC**, no vesting and no team reserve; other trackers show **+0.43%**, the same picture.

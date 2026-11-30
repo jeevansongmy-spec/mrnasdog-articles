@@ -1,20 +1,20 @@
 ---
-title:         "Is GRAM Inflationary? +3.78% New Supply in 90 Days"
-description:   "How much new GRAM is coming? +3.78% in the next 90 days, +12.56% in the next year — checked Nov 20 2026."
+title:         "Is GRAM Inflationary? +4.23% New Supply in 90 Days"
+description:   "How much new GRAM is coming? +4.23% in the next 90 days, +12.26% in the next year — checked Nov 30 2026."
 canonical_url: "https://mrnasdog.com/research/gram"
 content_type:  "coin_hub"
 tags:          ["crypto", "gram", "gram", "should-i-buy"]
 published:     true
 ---
-# Is GRAM Inflationary? +3.78% New Supply in 90 Days
+# Is GRAM Inflationary? +4.23% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/gram, updated Nov 29 2026*
+*From https://mrnasdog.com/research/gram, updated Nov 30 2026*
 
-How much new GRAM is coming? **+3.78%** in the next 90 days, **+12.56%** in the next year — checked Nov 20 2026.
+How much new GRAM is coming? **+4.23%** in the next 90 days, **+12.26%** in the next year — checked Nov 30 2026.
 
 - **Signal:** mixed for Gram
 - **Score:** 4/10 — supply 1/5, demand 3/5
-- **Supply growth:** +3.78% in 90 days · +12.56% in a year
+- **Supply growth:** +4.23% in 90 days · +12.26% in a year
 - **How much people want it:** moderate (3/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
@@ -24,7 +24,7 @@ What the score misses: 2 drivers. Today 2 push GRAM's price up and 0 push it dow
 
 ### ▲ Durov's 7 steps
 
-1M+ Telegram wallets opened in 2 days; steps 5 to 7 undated.
+Telegram gift trades now pay sellers in Gram, fees cut to 2%.
 
 Good for the price: Telegram pushes Gram. Bad for it: Telegram steps back. Today: the price-up case.
 
@@ -34,12 +34,12 @@ Good for the price: Telegram pushes Gram. Bad for it: Telegram steps back. Today
 | May 4 2026 | Step 2: fees cut 6x |
 | May 12 2026 | Telegram top validator |
 | Jun 1 2026 | Step 4: TON to Gram |
-| Aug 31 2026 | Gram Wallet rollout |
 | Oct 9 2026 | Wallet opens to all |
 | Nov 11 2026 | 1M+ wallets in 2 days |
+| Nov 26 2026 | Gifts trade in Gram |
 | No date yet | Steps 5 to 7 (coming) |
 
-*Checked Nov 20 2026*
+*Checked Nov 30 2026*
 
 ### ▲ TON Strategy
 
@@ -54,13 +54,13 @@ Treasury keeps adding → price up · Treasury sells → price down. Now: ▲ up
 | Jun 30 2026 | 231 M GRAM |
 | Sep 30 2026 | 235 M GRAM |
 
-*Checked Nov 20 2026*
+*Checked Nov 30 2026*
 
 ## Where new Gram comes from
 
-Gram, formerly Toncoin, the coin of Telegram's TON chain. Fast blocks pay validators 51.47M new GRAM every 90 days, Telegram and the Believers Fund add 57.3M more, and the fee burn takes back almost nothing: supply up 3.79%.
+Gram, formerly Toncoin, is the coin of Telegram's TON chain. Fast blocks paid validators 51.46M new GRAM in 90 days, Telegram and the Believers Fund let out 71.43M more, and the fee burn took back only 95.43K. 1.08B frozen GRAM can move from Feb 21 2027.
 
-Gram adds +3.78% new supply in the next 90 days and +12.56% over a year — supply scores 1/5 (very heavy).
+Gram adds +4.23% new supply in the next 90 days and +12.26% over a year — supply scores 1/5 (very heavy).
 
 ## Demand: how much people want GRAM
 
@@ -72,31 +72,31 @@ Demand reads **moderate** (3/5), #36 of 109 coins we track — that is how much 
 
 ### Is GRAM inflationary or deflationary?
 
-GRAM is inflationary right now: its supply changes +3.78% over the next 90 days and +12.56% over the next year (checked Nov 20 2026). More GRAM is added than removed.
+GRAM is inflationary right now: its supply changes +4.23% over the next 90 days and +12.26% over the next year (checked Nov 30 2026). More GRAM is added than removed.
 
 ### What is the GRAM inflation rate in 2026?
 
-About +12.56% a year: that is how much GRAM supply changes over the next 12 months, with +3.78% in the next 90 days (checked Nov 20 2026). That puts GRAM #21 of 100 coins we track for new supply (#1 = the most new supply).
+About +12.26% a year: that is how much GRAM supply changes over the next 12 months, with +4.23% in the next 90 days (checked Nov 30 2026). That puts GRAM #20 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next GRAM token unlock?
 
-The next GRAM unlock we track is on Dec 6 2026: about 36.6M GRAM, 1.27% of the GRAM in circulation (Believers Fund slice opens — opens to holders, claimed slowly). Checked Nov 20 2026.
+No dated GRAM unlock is scheduled in the next 90 days (checked Nov 30 2026). New GRAM still arrives: about 123M GRAM in 90 days.
 
 ### Is any GRAM burned or bought back?
 
-Yes. In our count, about 96.9K GRAM is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 20 2026). How it works: Fee burn of 96.74K GRAM; no buyback.
+Yes. In our count, about 95.5K GRAM is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 30 2026). How it works: Fee burn of 95.43K GRAM; no buyback.
 
 ### Where does new GRAM supply come from?
 
-In our count, about 109M new GRAM reaches the market over the next 90 days (checked Nov 20 2026). How it works: 51.47M GRAM to validators, 40.00M from Telegram's wallet and 17.25M Believers Fund claims in 90 days.
+In our count, about 123M new GRAM reaches the market over the next 90 days (checked Nov 30 2026). How it works: 51.46M GRAM to validators, 50.40M from Telegram's wallet and 21.03M Believers Fund claims in 90 days.
 
 ### How much GRAM is in circulation?
 
-About 2.87B GRAM is in circulation (checked Nov 20 2026). Over the next 90 days that changes +3.78%, and over a year +12.56%.
+About 2.9B GRAM is in circulation (checked Nov 30 2026). Over the next 90 days that changes +4.23%, and over a year +12.26%.
 
-### Does GRAM have more new supply than AVAX, SUI or UNI?
+### Does GRAM have more new supply than UNI, SUI or HBAR?
 
-Over the next 90 days (checked Nov 20 2026): GRAM +3.78%, AVAX +0.92%, SUI +1.46%, UNI −0.48%. GRAM has the most new supply of these 4 coins.
+Over the next 90 days (checked Nov 30 2026): GRAM +4.23%, UNI −0.36%, SUI +1.45%, HBAR +1.16%. GRAM has the most new supply of these 4 coins.
 
 ## More on Gram
 

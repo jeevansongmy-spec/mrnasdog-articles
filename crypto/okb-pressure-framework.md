@@ -9,6 +9,9 @@ published:     true
 
 *Originally published at [mrnasdog.com/research/okb/inflation](https://mrnasdog.com/research/okb/inflation).*
 
+<!-- main-page -->
+➜ Start with the OKB coin page for the short answer (should you buy OKB?) and its price drivers: [mrnasdog.com/research/okb](https://mrnasdog.com/research/okb)
+
 OKB supply did not move between Aug 31 and Nov 29 2026: **0 new OKB** came in and **0 OKB** went out, a net change of **0.00%**, and the next 90 days look the same. OKB is the gas coin of OKX's X Layer network, and since Aug 2025 its total has been fixed at **21M** coins, with the mint taken out of the token. Other trackers show **+0.03%** for the same window, which is the same flat reading.
 
 ## The verdict, in one paragraph

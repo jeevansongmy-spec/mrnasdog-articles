@@ -7,6 +7,9 @@ published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/leo/inflation](https://mrnasdog.com/research/leo/inflation)*
 
+<!-- main-page -->
+**Main page:** the full LEO coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/leo](https://mrnasdog.com/research/leo)
+
 # LEO Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
 **UNUS SED LEO** creates no new coins, so its supply can only fall, and right now it is barely falling: only **6,559 LEO** was burned between Aug 31 and Nov 29 2026, a net change of **−0.0007%** against **+0.08%** on other trackers. Bitfinex kept buying LEO back every day, and about **577.79K LEO** now waits to be burned; if that catch-up burn lands, LEO supply falls about **0.06%** in the next 90 days.

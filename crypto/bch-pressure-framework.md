@@ -9,6 +9,9 @@ published:     true
 
 *Originally published at [mrnasdog.com/research/bch/inflation](https://mrnasdog.com/research/bch/inflation).*
 
+<!-- main-page -->
+**Main page:** the full BCH coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/bch](https://mrnasdog.com/research/bch)
+
 Bitcoin Cash supply is roughly steady and grows only through mining. Between Aug 31 and Nov 28 2026 miners earned **40,684 BCH** in new coins, nothing was bought back or burned, and supply rose a net **+0.20%**; other trackers read **+0.22%** for the same stretch. The hard cap of **21M BCH** stays in place, and about **20.12M** are already mined.
 
 ## The verdict, in one paragraph

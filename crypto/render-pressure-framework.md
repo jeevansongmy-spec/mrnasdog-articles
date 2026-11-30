@@ -8,7 +8,7 @@ published:     true
 *Originally published at [https://mrnasdog.com/research/render/inflation](https://mrnasdog.com/research/render/inflation)*
 
 <!-- main-page -->
-➜ Start with the Render Network coin page for the short answer and its price drivers: [mrnasdog.com/research/render](https://mrnasdog.com/research/render)
+This is the long supply read. For the signal, the price drivers and the questions people ask about Render Network, see [mrnasdog.com/research/render](https://mrnasdog.com/research/render).
 
 # RENDER Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 

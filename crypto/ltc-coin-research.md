@@ -1,6 +1,6 @@
 ---
 title:         "Is Litecoin (LTC) Inflationary? +0.42% New Supply in 90 Days"
-description:   "How much new LTC is coming? +0.42% in the next 90 days, +1.42% in the next year — checked Nov 20 2026."
+description:   "How much new LTC is coming? +0.42% in the next 90 days, +1.40% in the next year — checked Nov 29 2026."
 canonical_url: "https://mrnasdog.com/research/ltc"
 content_type:  "coin_hub"
 tags:          ["crypto", "ltc", "litecoin", "should-i-buy"]
@@ -8,13 +8,13 @@ published:     true
 ---
 # Is Litecoin (LTC) Inflationary? +0.42% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/ltc, updated Nov 29 2026*
+*From https://mrnasdog.com/research/ltc, updated Nov 30 2026*
 
-How much new LTC is coming? **+0.42%** in the next 90 days, **+1.42%** in the next year — checked Nov 20 2026.
+How much new LTC is coming? **+0.42%** in the next 90 days, **+1.40%** in the next year — checked Nov 29 2026.
 
 - **Long-run signal:** positive for Litecoin
 - **Score:** 7/10 — supply 3/5, demand 4/5
-- **New supply:** +0.42% in 90 days · +1.42% in a year
+- **New supply:** +0.42% in 90 days · +1.40% in a year
 - **Demand:** strong (4/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
@@ -35,7 +35,7 @@ US funds hold about 2.17M LTC; Canary steady since Sep 30.
 | Oct 30 2026 | — | 0.225 M LTC |
 | Nov 20 2026 | — | 0.216 M LTC |
 
-*Checked Nov 20 2026*
+*Checked Nov 29 2026*
 
 ### ▼ Lite Strategy
 
@@ -50,13 +50,13 @@ Good for the price: Keeps or buys LTC. Bad for it: Sells LTC. Today: the price-d
 | Jul 2 2026 | 830 K LTC |
 | Sep 30 2026 | 752 K LTC |
 
-*Checked Nov 20 2026*
+*Checked Nov 29 2026*
 
 ## New LTC hitting the market
 
-Litecoin pays miners about 3,600 new LTC a day and burns nothing, so supply grows about 0.42% every 90 days until the halving around late July 2027.
+Litecoin pays miners about 3,600 new LTC a day and burns none, so supply grows about 0.42% every 90 days toward an 84M cap. The next halving, around late July 2027, cuts that in half.
 
-Litecoin adds +0.42% new supply in the next 90 days and +1.42% over a year — supply scores 3/5 (light), #60 of 100 for new supply.
+Litecoin adds +0.42% new supply in the next 90 days and +1.40% over a year — supply scores 3/5 (light), #60 of 100 for new supply.
 
 ## Demand: how much people want LTC
 
@@ -68,31 +68,31 @@ Demand reads **strong** (4/5), #11 of 109 coins we track — that is how much pe
 
 ### Is Litecoin (LTC) inflationary or deflationary?
 
-Litecoin (LTC) is inflationary right now: its supply changes +0.42% over the next 90 days and +1.42% over the next year (checked Nov 20 2026). More LTC is added than removed.
+Litecoin (LTC) is inflationary right now: its supply changes +0.42% over the next 90 days and +1.40% over the next year (checked Nov 29 2026). More LTC is added than removed.
 
 ### What is the LTC inflation rate in 2026?
 
-About +1.42% a year: that is how much Litecoin (LTC) supply changes over the next 12 months, with +0.42% in the next 90 days (checked Nov 20 2026). That puts LTC #60 of 100 coins we track for new supply (#1 = the most new supply).
+About +1.40% a year: that is how much Litecoin (LTC) supply changes over the next 12 months, with +0.42% in the next 90 days (checked Nov 29 2026). That puts LTC #60 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LTC token unlock?
 
-No dated Litecoin (LTC) unlock is scheduled in the next 90 days (checked Nov 20 2026). New LTC still arrives: about 324K LTC in 90 days.
+No dated Litecoin (LTC) unlock is scheduled in the next 90 days (checked Nov 29 2026). New LTC still arrives: about 324K LTC in 90 days.
 
 ### Does Litecoin burn or buy back LTC?
 
-Yes. In our count, about 4 LTC is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 20 2026). How it works: No buyback and no fee burn; only 4.22 LTC was sent to outputs no one can spend.
+Not in a way that removes LTC today: nothing takes LTC off the market over the next 90 days (checked Nov 29 2026). No burn and no buyback: fees go to miners. Funds and a treasury company trade coins already circulating.
 
 ### Where does new LTC supply come from?
 
-In our count, about 324K new LTC reaches the market over the next 90 days (checked Nov 20 2026). How it works: Miners get 6.25 new LTC per block: 324,456 LTC in 90 days. No vesting, no unlocks.
+In our count, about 324K new LTC reaches the market over the next 90 days (checked Nov 29 2026). How it works: Miners earn 6.25 new LTC per block, about 3,600 a day (324K in 90 days). No vesting, no team reserve.
 
 ### How much LTC is in circulation?
 
-About 77.8M LTC is in circulation (checked Nov 20 2026). Over the next 90 days that changes +0.42%, and over a year +1.42%.
+About 77.9M LTC is in circulation (checked Nov 29 2026). Over the next 90 days that changes +0.42%, and over a year +1.40%.
 
-### Does LTC have more new supply than BCH, CC or AVAX?
+### Does LTC have more new supply than NEAR, CC or AVAX?
 
-Over the next 90 days (checked Nov 20 2026): LTC +0.42%, BCH +0.20%, CC +1.43%, AVAX +0.92%. LTC sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 29 2026): LTC +0.42%, NEAR +0.61%, CC +1.60%, AVAX +0.95%. LTC has the least new supply of these 4 coins.
 
 ## Read more on LTC
 

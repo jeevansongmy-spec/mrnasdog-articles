@@ -10,7 +10,7 @@ published: true
 # SHIB Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
 <!-- main-page -->
-
+Looking for the buy-or-sell answer? It is on the SHIB coin page, with demand and price drivers: [mrnasdog.com/research/shib](https://mrnasdog.com/research/shib)
 **SHIB** is a fixed-supply meme coin whose count can only go down: the Shiba Inu token has no mint function, so **0 new SHIB** was created from Sep 1 to Nov 30 2026, while holders burned or lost **1.37B SHIB** for good. Against about **589.24T** SHIB in circulation, that is a change of less than **0.01%**, so the Shiba Inu supply is roughly steady, and other trackers show **+0.08%** over the same 90 days.
 
 ## The verdict, in one paragraph

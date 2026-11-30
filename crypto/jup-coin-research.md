@@ -1,6 +1,6 @@
 ---
 title:         "Jupiter (JUP) Tokenomics: −0.01% Supply in 90 Days"
-description:   "As of Nov 19 2026, new Jupiter supply runs at −0.01% over 90 days and −0.05% over 12 months."
+description:   "As of Nov 29 2026, new Jupiter supply runs at −0.01% over 90 days and −0.05% over 12 months."
 canonical_url: "https://mrnasdog.com/research/jup"
 content_type:  "coin_hub"
 tags:          ["crypto", "jup", "jupiter", "should-i-buy"]
@@ -8,11 +8,11 @@ published:     true
 ---
 # Jupiter (JUP) Tokenomics: −0.01% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/jup (checked Nov 29 2026)*
+*Originally published at https://mrnasdog.com/research/jup (checked Nov 30 2026)*
 
-As of Nov 19 2026, new Jupiter supply runs at **−0.01%** over 90 days and **−0.05%** over 12 months.
+As of Nov 29 2026, new Jupiter supply runs at **−0.01%** over 90 days and **−0.05%** over 12 months.
 
-- **Long-run signal:** positive (Nov 29 2026)
+- **Long-run signal:** positive (Nov 30 2026)
 - **Score:** 8/10 — supply 4.5/5, demand 3.5/5
 - **New supply:** −0.01% in 90 days · −0.05% in a year
 - **Demand:** strong (3.5/5)
@@ -20,13 +20,13 @@ As of Nov 19 2026, new Jupiter supply runs at **−0.01%** over 90 days and **�
 
 ## Where new Jupiter comes from
 
-JUP can never be minted again and team payouts are paused. A fee burn took out 945,514 JUP in 90 days, so supply fell about 0.03%; the 34.08M JUP buyback is held, not burned.
+JUP can no longer be minted and team payouts are paused, so supply only moves when fees are burned: down 0.03% in 90 days.
 
 New JUP: −0.01% in 90 days, −0.05% in a year. Supply score 4.5/5, "shrinking".
 
 ## Who wants Jupiter right now
 
-Jupiter demand: 3.5/5 (**strong**), place #20 among 109 coins — interest today plus the buying that could come later.
+Jupiter demand: 3.5/5 (**strong**), place #19 among 109 coins — interest today plus the buying that could come later.
 
 A deeper JUP demand breakdown is on the page for members.
 
@@ -36,7 +36,7 @@ A deeper JUP demand breakdown is on the page for members.
 
 ### ▲ Swap market share
 
-Jupiter near 62% of Solana swaps in November; DFlow down to 23%.
+Jupiter back above 60% of Solana swaps; DFlow slipped to about 23%.
 
 Good for the price: Wins share back. Bad for it: Rivals take share. Today: the price-up case.
 
@@ -45,9 +45,9 @@ Good for the price: Wins share back. Bad for it: Rivals take share. Today: the p
 | Aug 31 2026 | 55% | 25.6% |
 | Sep 30 2026 | 49.8% | 30.8% |
 | Oct 31 2026 | 51% | 29.7% |
-| Nov 19 2026 | 61.9% | 23.3% |
+| Nov 29 2026 | 62.1% | 22.7% |
 
-*Checked Nov 19 2026*
+*Checked Nov 29 2026*
 
 ### ▲ Jupiter Lend
 
@@ -57,42 +57,42 @@ Lending keeps growing → price up · Deposits leave → price down. Now: ▲ up
 
 | Date | Jupiter Lend | Kamino |
 |---|---|---|
-| Aug 31 2026 | $1.08B | $1.24B |
 | Sep 30 2026 | $1.17B | $1.42B |
 | Oct 31 2026 | $0.93B | $1.23B |
-| Nov 29 2026 | $0.95B | $1.12B |
+| Nov 30 2026 | $0.964B | $1.13B |
+| Dec 1 2026 | $0.95B | $1.11B |
 
-*Checked Nov 19 2026*
+*Checked Nov 29 2026*
 
 ## Jupiter supply questions, answered
 
 ### Is Jupiter (JUP) inflationary or deflationary?
 
-Jupiter (JUP) is deflationary right now: its supply changes −0.01% over the next 90 days and −0.05% over the next year (checked Nov 19 2026). More JUP is removed than added.
+Jupiter (JUP) is deflationary right now: its supply changes −0.01% over the next 90 days and −0.05% over the next year (checked Nov 29 2026). More JUP is removed than added.
 
 ### What is the JUP inflation rate in 2026?
 
-About −0.05% a year: that is how much Jupiter (JUP) supply changes over the next 12 months, with −0.01% in the next 90 days (checked Nov 19 2026). That puts JUP #93 of 100 coins we track for new supply (#1 = the most new supply).
+About −0.05% a year: that is how much Jupiter (JUP) supply changes over the next 12 months, with −0.01% in the next 90 days (checked Nov 29 2026). That puts JUP #93 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next JUP token unlock?
 
-No dated Jupiter (JUP) unlock is scheduled in the next 90 days (checked Nov 19 2026).
+No dated Jupiter (JUP) unlock is scheduled in the next 90 days (checked Nov 29 2026).
 
 ### Does Jupiter burn or buy back JUP?
 
-Yes. In our count, about 357K JUP is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 19 2026). How it works: A fee burn destroyed 945,514 JUP in 90 days. Half of Jupiter's revenue also bought 34.08M JUP, but the buyback wallet keeps the coins and still counts as circulating.
+Yes. In our count, about 370K JUP is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 29 2026). How it works: Token-check fees burned 943,764 JUP on Sep 10 2026, with 369,602 more waiting for the next batch. The Litterbox bought 30.93M JUP in 90 days but keeps it, so it does not shrink supply.
 
 ### Where does new JUP supply come from?
 
-Almost no new JUP reaches the market over the next 90 days (checked Nov 19 2026). No one can mint new JUP. Team payouts have been paused since February 2026, and the 3.54B JUP in Jupiter's reserve wallets did not move in 90 days.
+Almost no new JUP reaches the market over the next 90 days (checked Nov 29 2026). No new JUP: minting is switched off for good, team payouts and the Jupuary airdrop are paused by vote, and staking rewards come from coins already counted. 3.38B JUP waits in two cold reserves that need a vote to move.
 
 ### How much JUP is in circulation?
 
-About 3.32B JUP is in circulation (checked Nov 19 2026). Over the next 90 days that changes −0.01%, and over a year −0.05%.
+About 3.32B JUP is in circulation (checked Nov 29 2026). Over the next 90 days that changes −0.01%, and over a year −0.05%.
 
-### Does JUP have more new supply than PUMP, KCS or POL?
+### Does JUP have more new supply than KCS, POL or NIGHT?
 
-Over the next 90 days (checked Nov 19 2026): JUP −0.01%, PUMP −8.26%, KCS 0.00%, POL −0.31%. JUP sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 29 2026): JUP −0.01%, KCS 0.00%, POL −0.31%, NIGHT 0.00%. JUP sits in the middle of these 4 coins.
 
 ## Read more on JUP
 

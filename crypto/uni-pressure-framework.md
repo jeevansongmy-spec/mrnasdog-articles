@@ -10,7 +10,7 @@ Originally published at [https://mrnasdog.com/research/uni/inflation](https://mr
 # UNI Inflation Analysis · November 2026 · Supply was growing · trend cooling
 
 <!-- main-page -->
-
+This is the long supply read. For the signal, the price drivers and the questions people ask about Uniswap, see [mrnasdog.com/research/uni](https://mrnasdog.com/research/uni).
 UNI supply on the market grew by **+2.59%** between Sep 1 and Nov 30 2026, even though Uniswap minted no new UNI. The growth came from Uniswap's own growth budget: Uniswap Labs paid **19.00M UNI** into the market and the Uniswap Foundation let out a net **1.52M UNI**, while the UNI fee burn destroyed **4.81M UNI**. For the next 90 days the UNI burn should outweigh the single **5M UNI** growth slice due on Jan 1 2027, for about **−0.36%**; other trackers show **−2.57%** for the past 90 days because of a change in how they count the Foundation's wallets.
 
       

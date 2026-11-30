@@ -9,6 +9,9 @@ Originally published at [https://mrnasdog.com/research/xlm/inflation](https://mr
 
 # XLM Inflation Analysis · November 2026 · Supply growing · projected to keep growing
 
+<!-- main-page -->
+**Main page:** the full XLM coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/xlm](https://mrnasdog.com/research/xlm)
+
 **XLM** supply is growing: the circulating count rose about **+2.26%** in the 90 days to Nov 29 2026, and the same pace is expected for the next 90 days. The Stellar network itself has created no new XLM since inflation was switched off in 2019, so every new coin in the market comes from the Stellar Development Foundation, which paid out **803.69M XLM** in the window. Fees held in Stellar's locked fee pool took back only **636,287 XLM**, and the total supply stays capped at about **50.0B XLM**.
 
 ## The verdict, in one paragraph
