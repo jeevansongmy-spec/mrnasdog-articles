@@ -1,6 +1,6 @@
 ---
 title:         "BCH Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "Bitcoin Cash supply is roughly steady: 40,600 new BCH paid to miners in 90 days, nothing burned or bought back, +0.20% net. No unlocks and a 21M hard cap."
+description:   "Bitcoin Cash supply is roughly steady: 40,684 new BCH paid to miners in 90 days, nothing burned or bought back, +0.20% net. No unlocks, a 21M hard cap."
 canonical_url: "https://mrnasdog.com/research/bch/inflation"
 tags:          ["crypto", "bch", "bitcoincash", "proofofwork"]
 published:     true
@@ -9,65 +9,56 @@ published:     true
 
 *Originally published at [mrnasdog.com/research/bch/inflation](https://mrnasdog.com/research/bch/inflation).*
 
-<!-- main-page -->
-**Main page:** the full BCH coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/bch](https://mrnasdog.com/research/bch)
-
-Bitcoin Cash supply is roughly steady: miners earned **40,600 BCH** of new coins between Aug 21 and Nov 19 2026, nothing was burned or bought back, and the count grew a net **+0.20%**, against **+0.12%** on other trackers. The only source of new BCH is the block reward, a fixed **3.125 BCH** for every block, and the total can never pass **21M**.
+Bitcoin Cash supply is roughly steady and grows only through mining. Between Aug 31 and Nov 28 2026 miners earned **40,684 BCH** in new coins, nothing was bought back or burned, and supply rose a net **+0.20%**; other trackers read **+0.22%** for the same stretch. The hard cap of **21M BCH** stays in place, and about **20.12M** are already mined.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 19 2026 the Bitcoin Cash supply grew a net **+0.20%**, and the next 90 days should add about the same **+0.20%**. Other supply trackers show **+0.12%** for the same stretch, a difference of **0.08** of a percentage point. That is small enough that the coin page carries no warning note. All of the change is the block reward paid to miners; there is no unlock, no burn and no buyback on either side. In one line: Bitcoin Cash is a **quiet, fixed-schedule mined coin**, adding new coins at a slow and known pace.
+Over the 90 days to Nov 28 2026, Bitcoin Cash supply grew a net **+0.20%**, and the next 90 days should look the same at about **+0.20%**. Other trackers show **+0.22%** for the same window, a gap of only **0.02 points**, so the coin page carries no warning note. With just one flow, the mining reward, and nothing pulling coins back out, Bitcoin Cash is best described as a slow, fixed-schedule miner coin: inflationary by a small and shrinking amount, capped by design.
 
 ## Sell pressure: where new BCH comes from
 
-Protocol inflation is the whole story. Each block pays the miner who found it **3.125 BCH**, a reward that has held since the April 2024 halving. From Aug 21 to Nov 19 2026 miners found **12,992 blocks**, slightly more than the 12,960 a perfect ten-minute pace would give, which added **40,600 BCH**, or about **451 BCH** a day. Miners usually sell a large share of these coins to pay for power and machines, so this is real selling that the market has to absorb. The Bitcoin Cash difficulty rule steers blocks back toward one every ten minutes, so the next 90 days should add close to the same **40,600 BCH**.
+Mining is the only source of new BCH. Every block pays its miner **3.125 BCH** in fresh coins, a reward that has stood since the April 2024 halving. From Aug 31 to Nov 28 2026 miners found **13,019 blocks**, slightly more than the 12,960 a perfect ten-minute pace would give, so **40,684 BCH** entered circulation, roughly 452 a day. Miners usually sell a large part of that reward to pay for power and machines, which is why it counts as sell pressure.
 
-Vesting unlocks are zero. Bitcoin Cash split from Bitcoin in August 2017 and copied every holder's balance at the moment of the split. There was no token sale, no team share and no investor share, so no locked batch of BCH is waiting to be released.
+Vesting unlocks are zero. Bitcoin Cash split from Bitcoin on Aug 1 2017 with no team allocation, no investor round and no locked batch, so there is nothing scheduled to open.
 
-Foundation and unscheduled unlocks are zero. No foundation, company or development fund holds a BCH reserve, and the block reward goes to miners only, with no slice set aside for developers. There is no public evidence of any new release in the window, and the row stays monitored.
+Foundation and unscheduled unlocks are zero. No foundation or company holds a BCH reserve that could be released. Developers are paid through public donation drives instead; on Nov 12 2026 one such drive raised **420 BCH** for a year of smart-contract tooling work, and those coins were already circulating before they were given.
 
-Long-term locked and bankruptcy holdings are zero as well. The Mt. Gox estate is still paying back creditors of the exchange that collapsed in 2014, and its deadline was moved to **Oct 31 2027**. The estate has not said how much BCH it still holds. Those coins were mined long ago and already count as circulating, so paying them out does not add a single new BCH, even if creditors later sell them.
+Long-term locked and bankruptcy coins are zero as well. The Mt. Gox estate still owes BCH to creditors it has not yet paid, and on Oct 16 2026 its repayment deadline moved from Oct 31 2026 to Oct 31 2027. Those coins were mined years ago and are already part of the circulating count, so a payout would move them to new owners without adding any new BCH.
 
 ## Buy pressure: where new BCH goes
 
-Programmatic buyback is zero. No contract, treasury or company buys BCH back for the network, and transaction fees, about **26 BCH** over the whole window, go to miners rather than to a buyback.
+Bitcoin Cash has no buyback. No treasury, contract or company buys BCH on the network's behalf, so the programmatic buyback row is zero.
 
-The protocol fee burn is zero. Bitcoin Cash has no burn built into the network. Between Aug 21 and Nov 19 2026 the on-chain supply rose by exactly the miners' new coins, and the best-known burn address received nothing, so no BCH was destroyed in the window.
+There is no fee burn either. Every fee goes to the miner who finds the block, and fees are tiny, often well under one cent per payment, so even a busy day would destroy nothing. The protocol fee burn row is zero.
 
-Foundation buying is zero, because there is no foundation. The largest steady buyer is a listed company, mF International, which held **678,922 BCH** on Oct 15 2026 and is closing its old trading business to focus on its Bitcoin Cash treasury and its own mining. Its purchases come out of coins that were already circulating, so they take nothing off the count, even though they can matter a lot for price.
+Outside buyers are real but sit inside the circulating count. mF International, a Nasdaq-listed company, said it held **678,922 BCH** on Oct 15 2026, built partly by buying and partly by mining. The Grayscale Bitcoin Cash trust still holds its coins while it waits to convert into an exchange-traded fund, and CME futures on BCH opened on Oct 19 2026. All of them trade coins that already exist, so the foundation buy row stays at zero even though the buying is real.
 
-New long-term locks are zero. Bitcoin Cash is secured by mining, not staking, so no coins have to be locked to run the network, and no lock-up plan has been announced.
+New long-term locks are zero. Bitcoin Cash is mined rather than staked, so there is no lock-up that takes coins out of circulation for months at a time.
 
 ## Foundation and overhang
 
-Bitcoin Cash has no team-controlled overhang. With no premine, no sale and no foundation, there is no project wallet holding a reserve that could be sold on a schedule. Nearly every mined BCH already counts as circulating: the gap between the circulating count and the total is about **3 BCH**, a single block.
+Bitcoin Cash has no team-controlled overhang. There is no foundation treasury, no development fund taken from block rewards and no unvested team share. The largest known holders are outside parties: the Mt. Gox estate, which has not published how much BCH it still holds; mF International with **678,922 BCH** as of Oct 15 2026; the Grayscale trust; exchange wallets; and coins that have not moved since before the 2017 split. Each of these is already counted as circulating. If any of them sells, the price can feel it, but the amount of BCH in existence does not change, so none of it enters the supply ledger.
 
-The one large holder worth naming is the Mt. Gox estate. Its BCH balance is not published, and its payout deadline is **Oct 31 2027**, outside the next 90 days. The estate is checked at every rebuild of this page. If the estate's balance falls between refreshes, the outflow is reviewed for the sell side at the next refresh; because those coins already circulate, a payout is expected to stay a move between holders rather than new supply.
+## How BCH compares to other proof-of-work payment chains
 
-## How BCH compares to other proof-of-work chains
+Bitcoin Cash shares Bitcoin's schedule: a **21M** cap and a reward that halves about every four years. Because Bitcoin Cash briefly found blocks much faster than Bitcoin after the 2017 split, it reached each halving a little earlier, but today both chains pay 3.125 coins per block and add close to the same 0.2% of supply each quarter. Neither has a burn, a buyback or a team treasury, so their supply paths are almost twins.
 
-Bitcoin Cash shares Bitcoin's money rules exactly: the same **21M** cap, the same halving every 210,000 blocks and the same **3.125** coin reward since April 2024. That means BCH and BTC add new coins at nearly the same yearly rate, a little under **1%**. The difference is who pays for security: BCH fees are small, so its miners rely almost fully on the block reward, and each halving cuts their income harder than it does on Bitcoin.
-
-Litecoin follows the same halving model with a larger **84M** cap and faster blocks, so it also has a known end point and a shrinking reward. Dogecoin is the opposite case: it pays a flat reward with no cap at all, so new coins never stop. Next to those, Bitcoin Cash sits in the hard-cap group, where supply growth only ever falls.
-
-Compared with most proof-of-stake chains, BCH has no staking yield, no fee burn and no foundation treasury. There are no unlock cliffs to watch and no burn that could flip the count to shrinking. The whole supply picture fits in one number, the block reward.
+Litecoin uses the same model with a larger 84M cap and four times as many blocks, and its supply grows about twice as fast per quarter until its own halving. Dogecoin is the contrast: it has no cap and pays a flat reward forever, so its supply keeps rising by a fixed number of coins each year. Monero also has a permanent small tail reward. Against those, Bitcoin Cash is one of the tighter proof-of-work coins, with new supply set to halve again and finally stop.
 
 ## What to watch in the next 90 days
 
-First, the node software release for the **May 15 2027** network upgrade. The Faster Blocks plan would cut the time between blocks from ten minutes to one and the reward per block to a tenth, so the coins added per hour stay the same; the release will show whether it is in.
+First, the full node release that carries the Faster Blocks change. The node maintainers said on Nov 14 2026 that a proper release would follow the test build within a few weeks, so it should land in December 2026 or January 2027.
 
-Second, the planned conversion of Grayscale's Bitcoin Cash trust into a listed fund, still pending in November 2026. A listed fund buys real BCH, but from coins that already circulate.
+Second, the date that release is built for. Faster Blocks was locked in on Nov 15 2026 and turns on at mainnet on May 15 2027: blocks every minute instead of every ten, each paying a tenth of today's reward, so the number of new BCH per day stays the same.
 
-Third, the next holdings update from mF International after its **678,922 BCH** count of Oct 15 2026, and any Mt. Gox movements ahead of its **Oct 31 2027** deadline.
+Third, the Grayscale trust's request to become an exchange-traded fund, last amended on Sep 11 2026. A listing would open BCH to more brokerage accounts, though it would not change how many coins exist.
 
-Fourth, the next halving at block **1,050,000**, expected around April 2028. It is outside this window, but every month brings it closer, and it will cut new supply in half.
+Fourth, mF International's next holdings update, the clearest sign of whether the biggest listed buyer is still adding BCH. Further out, the Mt. Gox deadline of Oct 31 2027 and the next halving, expected around April 2028, are the two dates that move supply or selling the most.
 
 ## Summary
 
-Bitcoin Cash added **40,600 BCH** in the 90 days to Nov 19 2026, all of it paid to miners as block rewards, for a net supply change of **+0.20%**.
+Bitcoin Cash supply grew a net **+0.20%** in the 90 days to Nov 28 2026, all of it from the **40,684 BCH** mining reward, and the next 90 days should match. Nothing vests, nothing is burned and no buyback exists, so the mining reward is the only supply flow to watch. The main selling risk sits in large outside holders such as the Mt. Gox estate, whose payouts move existing coins rather than create new ones. The **21M BCH** cap and the halving around April 2028 keep new supply small and shrinking.
 
-Bitcoin Cash has no unlocks, no foundation reserve, no burn and no buyback, so nothing else moves the count in either direction.
+---
 
-The next 90 days should add about the same **+0.20%**, and supply growth only falls from here, halving again around April 2028 on the way to a **21M** cap.
-
-*MrNasDog Pressure Framework analysis of BCH, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 19 2026.*
+*MrNasDog Pressure Framework analysis of BCH, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 29 2026.*
