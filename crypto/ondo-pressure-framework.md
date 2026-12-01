@@ -1,6 +1,6 @@
 ---
-title:         "ONDO Inflation Analysis · November 2026 · Mixed last 90D · projected to grow"
-description:   "ONDO supply was flat from Aug 23 to Nov 21 2026. Then the Jan 18 2027 unlock frees 1.71B ONDO, about +35% in 90 days, with no buyback or burn to absorb it."
+title:         "ONDO Inflation Analysis · December 2026 · Mixed last 90D · projected to grow"
+description:   "ONDO had no new supply from Sep 2 to Dec 1 2026, but the Jan 18 2027 unlock frees 1.71B ONDO, about +35% in 90 days, with no buyback or burn to offset it."
 canonical_url: "https://mrnasdog.com/research/ondo/inflation"
 tags:          ["crypto", "ondo", "rwa", "tokenunlocks"]
 published:     true
@@ -10,64 +10,58 @@ published:     true
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Ondo Finance, see [mrnasdog.com/research/ondo](https://mrnasdog.com/research/ondo).
 
-# ONDO Inflation Analysis · November 2026 · Mixed last 90D · projected to grow
+# ONDO Inflation Analysis · December 2026 · Mixed last 90D · projected to grow
 
-ONDO had a still quarter: from Aug 23 to Nov 21 2026 not one new coin entered circulation, so the count of circulating ONDO moved by **0.00%**. That changes on **Jan 18 2027**, when the yearly unlock releases **1,710,223,118 ONDO**, about **35%** more than the **4.87B ONDO** circulating today. Nothing on the other side takes ONDO back: there is no buyback, no burn and no staking lock, and the supply is capped at **10B ONDO**.
+ONDO supply did not grow at all from Sep 2 to Dec 1 2026, but the next 90 days bring one large step: the yearly unlock on **Jan 18 2027** frees **1.71B ONDO**, about **+35.12%** on today's **4.87B** circulating. Ondo Finance has no emission, no buyback and no burn, so the last 90 days read **0.00%** (outside trackers show **+0.06%**) and nothing on the buy side softens the January unlock. The planned total is **10B ONDO**, and the last locked tranche opens on Jan 18 2029.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days ONDO's sell side was **0 ONDO** and its buy side was **0 ONDO**, a net change of **0.00%**. Other supply trackers show **−0.04%** for the same stretch, essentially flat as well, so the coin page carries no warning note. The next 90 days look very different: the Jan 18 2027 unlock alone lifts circulating ONDO by about **35.12%**, and no buyer inside the system offsets it. The label for ONDO this month is a calm quarter followed by one of the largest scheduled supply jumps of any coin we follow.
+Over the 90 days from Sep 2 to Dec 1 2026, ONDO's net new supply was **0.00%**: nothing was minted, nothing was unlocked and nothing was burned. Outside supply trackers read **+0.06%** for the same 90 days, a difference of **0.06 points**, so the coin page carries no warning note. Looking forward, the picture flips. The Jan 18 2027 unlock adds **1,710.22M ONDO** in a single day, so the next 90 days read **+35.12%**. The fair label for ONDO today is a quiet token between yearly cliffs, with an empty buy side.
 
 ## Sell pressure: where new ONDO comes from
 
-Protocol inflation is zero. ONDO pays no staking rewards and has no emission schedule; the total supply read **10B ONDO** on Aug 23 2026 and the same 10B ONDO on Nov 21 2026. The Ondo Foundation's main wallet still holds the right to create new ONDO, but that right has not been used since the first 10B ONDO were made in 2022, so we call this row checked, not closed for good.
+Protocol inflation is **0**. ONDO is the governance token of Ondo Finance, the company behind tokenized Treasury funds such as USDY and OUSG and the Ondo Global Markets stock tokens. ONDO pays no staking reward and has no emission schedule; the on-chain total stayed at exactly **10,000,000,000 ONDO** at both ends of the window. The ONDO contract does keep a mint function, and only a holder of its minter role can call it, so this row is checked again at every rebuild rather than treated as closed for good.
 
-Vesting unlocks are the whole story. Locked ONDO opens once a year on Jan 18, the date ONDO first became transferable in 2024. Nothing opened inside the last 90 days. The Jan 18 2027 batch is **1,710,223,118 ONDO**, and it falls inside the next 90 days, so it is counted in full. Roughly **792M** of it belongs to ecosystem growth, **660M** to protocol development and **258M** to early private-sale buyers. Last January the circulating count rose by the same 1.71B ONDO in a single day, which is how this unlock is expected to land again.
+Vesting unlocks are the whole story. When ONDO became tradable on Jan 18 2024, about 1.43B ONDO was free and the rest was locked in pools that open once a year, every Jan 18, for five years. No unlock fell inside Sep 2 to Dec 1 2026, so the last-90-day figure is **0**. The next ONDO unlock lands on **Jan 18 2027** and is worth **1,710.22M ONDO**: about 792M from the ecosystem growth pool, 660M from the protocol development pool (the team and company side) and 258M for the early private investors. Last January the circulating count jumped by the same 1.71B ONDO in one day, and two more tranches of the same size follow on Jan 18 2028 and Jan 18 2029.
 
-Foundation and unscheduled unlocks are zero. The Foundation's main wallet sent **150M ONDO** to a second Foundation wallet on Sep 23 2026, and that second wallet paid out **244M ONDO** to 11 wallets between Aug 27 and Oct 13 2026. Those coins had already opened in earlier years and were already part of the circulating count, so moving them added no new ONDO.
+Foundation and unscheduled unlocks book **0**. The Ondo Foundation moved **150M ONDO** from its main multisig to a payout wallet on Sep 23 2026, and that payout wallet sent **195M ONDO** to nine wallets between Sep 8 and Oct 13 2026. Those coins came out of the Foundation's already-unlocked share, which is counted as circulating, so the payouts moved ONDO without adding to the supply.
 
-Long-term locked or bankruptcy supply is zero. No court or failed firm holds ONDO for a later payout. The court fight over control of Ondo Finance after the founder's death in May 2026 is about the company, and no ONDO coins are part of it.
+Long-term locked or bankruptcy supply is **0**. No court, trustee or failed firm holds ONDO for a later payout. The legal fight over control of Ondo Finance after the founder's death in May 2026 is about the company, not about any locked ONDO balance.
 
 ## Buy pressure: where new ONDO goes
 
-Programmatic buyback is zero. Ondo's tokenized funds and tokenized stocks earn fees, but none of that money is used to buy ONDO. Holders have talked for months about a vote to send part of those fees to the coin; no such proposal has been put to a vote.
+Programmatic buyback is **0**. Ondo Finance earns fees on its funds and stock tokens, but none of that money buys ONDO. A fee switch for ONDO holders has been discussed in the market for months, yet no proposal has gone to an on-chain vote since the lock-up vote of Jan 2024.
 
-Protocol fee burn is zero. ONDO has no burn function at all, and the supply sat at exactly **10B ONDO** through the whole window.
+Protocol fee burn is **0**. The ONDO contract has no burn function, the total supply held at 10B ONDO, and the dead address kept the same 7.59 ONDO from Sep 2 to Dec 1 2026.
 
-Foundation buy is zero. The Ondo Foundation pays ONDO out to fund the ecosystem and has never announced a plan to buy it back, and no company or fund has announced a plan to take ONDO off the market.
+Foundation buy is **0**. The Ondo Foundation pays ONDO out to partners and contributors and has never announced a plan to buy ONDO back.
 
-New long-term lock is zero. There is no staking and no new lock, and nobody has proposed moving the Jan 18 2027 unlock to a later date.
+New long-term lock is **0**. ONDO has no staking or vote-lock product, so no ONDO is pulled out of circulation for a set time. The buy side of the ledger is empty in both the last 90 days and the next 90 days.
 
 ## Foundation and overhang
 
-The Ondo Foundation's main wallet holds **5.18B ONDO**. The Foundation says **4.42B ONDO** of that is locked, which leaves about **757M ONDO** that is already open and can be paid out at any time. Through 2026 it has moved that open share out in steps of 125M to 150M ONDO: on Apr 22, May 11, Jun 22, Aug 21 and Sep 23 2026.
+The Ondo Foundation's main multisig holds **5,179.21M ONDO**, more than half of all ONDO that exists. By the Foundation's own disclosure, last updated Aug 26 2026, **4,422.52M ONDO** of that balance is still locked, which leaves about **756.69M ONDO** of already-unlocked coins inside the same wallet. The Foundation has been drawing on that unlocked share in steps of 125M to 150M ONDO (Apr 22, May 11, Jun 22, Aug 21 and Sep 23 2026). Its payout wallet holds **36.01M ONDO** after the autumn payouts. The rest of the still-locked supply, about 708M ONDO, sits outside the Foundation group and opens on the same Jan 18 dates.
 
-The Foundation's payout wallet holds **36M ONDO** after sending out **244M ONDO** since late August 2026, in pieces of about 15M to 26M ONDO each. These payouts do not add new ONDO, but they do put coins into new hands that may sell.
+Both Foundation wallets are read on-chain at every rebuild. If the main multisig or the payout wallet falls between rebuilds, that outflow is looked at again at the next rebuild and enters the Foundation row if it adds new ONDO to circulation. Today, the unlocked ONDO already in those wallets is part of the 4.87B circulating count, so it cannot raise the count a second time when it moves.
 
-After the Jan 18 2027 unlock, two more batches of the same size remain: **1.71B ONDO** on Jan 18 2028 and **1.71B ONDO** on Jan 18 2029. That is **5.13B ONDO** still locked today, more than all the ONDO circulating now.
+## How ONDO compares to other real-world asset governance tokens
 
-## How ONDO compares to other real-world asset coins
+ONDO sits in the group of governance tokens whose supply moves only through unlocks. Like many tokens launched with a large locked share, ONDO has a planned total of 10B and no ongoing emission, but its unlocks come as one large cliff a year instead of a smooth monthly drip. A monthly vesting token adds a small slice every few weeks; ONDO adds nothing for eleven months and then about a third more supply in one day. That makes ONDO's 90-day reading swing between flat and very heavy depending on whether a Jan 18 falls inside the window.
 
-Most coins tied to tokenized funds and stocks were built the same way as ONDO: a fixed supply set at launch, a large share held back for the team, investors and the ecosystem, and that share released on a timetable. What sets ONDO apart is the shape of the timetable. Many coins release locked supply a little each month, which spreads the selling out. ONDO releases it in one lump a year, so the supply sits still for eleven months and then jumps by more than a third in a day.
-
-The second difference is the buy side. Some coins in decentralized finance use part of their fees to buy back their own coin or burn it. ONDO has none of that today. The business behind it is large, with over **$4B** in tokenized assets by Ondo's own count in early November 2026, but that business does not route any money into ONDO, so the coin has no built-in buyer to meet the unlock.
+The bigger contrast is on the buy side. Exchange tokens and some DeFi tokens send part of their revenue into buybacks or burns, which offsets part of every unlock. ONDO captures none of Ondo Finance's fund and stock-token revenue today: there is no buyback, no burn and no staking lock. Until a fee switch is voted in, every ONDO unlock has to be absorbed by buyers in the open market alone.
 
 ## What to watch in the next 90 days
 
-**Jan 18 2027 — the yearly unlock.** 1,710,223,118 ONDO opens, about 35% of today's circulating supply. Watch the Foundation's main wallet in the days after: the move into circulation is a count change, but selling only happens once coins leave the wallets that hold them.
+**Jan 18 2027**: the yearly ONDO unlock of 1,710.22M ONDO, the single event behind the +35.12% next-90-day reading.
 
-**Foundation payouts.** The main wallet last sent 150M ONDO on Sep 23 2026, and the payout wallet is down to 36M ONDO. A new transfer from the main wallet would put more already-open coins into new hands.
+**The Foundation multisig and its payout wallet**: the size and timing of the next payouts after the Jan 18 2027 unlock, since the last firing was Sep 23 2026.
 
-**A fee vote.** If Ondo's holders put forward a vote to send fees to buybacks, ONDO would get its first buyer. As of Nov 21 2026 no such vote has been proposed.
+**A fee switch proposal**: any on-chain vote that would send Ondo Finance revenue to ONDO buybacks or holders would create the first buy-side row for ONDO.
 
-**The court case over control of Ondo Finance.** We found no ruling yet, as of Nov 21 2026, in the Delaware case brought by the late founder's mother. It does not touch the ONDO schedule, but a ruling could change who runs the company that builds Ondo's products.
+**The court fight over control of Ondo Finance**: a ruling could change who controls the company, though no locked ONDO is tied to the case today.
 
 ## Summary
 
-ONDO added no new coins to circulation between Aug 23 and Nov 21 2026, so its supply was flat at **4.87B ONDO**.
+ONDO, the governance token of Ondo Finance, added no new supply between Sep 2 and Dec 1 2026, a **0.00%** reading against **+0.06%** on outside trackers. The ONDO supply model is a planned total of 10B with yearly unlocks every Jan 18 until 2029 and no emission. The key risk is the Jan 18 2027 unlock of **1.71B ONDO**, about **+35.12%** of circulating supply in one day, with no buyback, burn or staking lock to absorb it. After January, two more unlocks of the same size remain, on Jan 18 2028 and Jan 18 2029.
 
-On Jan 18 2027 the yearly unlock adds **1.71B ONDO**, lifting circulating supply by about **35%** in the next 90 days.
-
-ONDO has no buyback, no burn and no staking lock, so nothing inside the system absorbs that unlock.
-
-Two more unlocks of the same size follow in January 2028 and January 2029, when all 10B ONDO will be open.
+*MrNasdog Pressure Framework analysis of ONDO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 1 2026.*
