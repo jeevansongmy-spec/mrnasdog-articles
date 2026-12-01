@@ -1,6 +1,6 @@
 ---
-title: "PEPE Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description: "PEPE supply is fixed at 420.69T and can never grow. In 90 days 2.54B PEPE was lost for good to mistakes and burns, a net change of −0.0006%. No unlocks."
+title: "PEPE Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
+description: "PEPE can never grow past 420.69T coins. From Sep 2 to Dec 1 2026 no new PEPE was made and 1.15B was lost for good, a net change of −0.0003%. No unlocks."
 canonical_url: "https://mrnasdog.com/research/pepe/inflation"
 tags: ["crypto", "pepe", "memecoin", "ethereum"]
 published: true
@@ -10,58 +10,66 @@ published: true
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Pepe, see [mrnasdog.com/research/pepe](https://mrnasdog.com/research/pepe).
 
-# PEPE Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
+# PEPE Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-PEPE supply is roughly steady, and it can only ever go down. Every one of the **420.69T** PEPE was created on launch day in April 2023, the Pepe contract has no way to create more, and nobody holds the keys to change it. From Aug 23 to Nov 21 2026 **0** new PEPE appeared, while about **2.54B** PEPE left for good through mistakes and burns, a net change of **−0.0006%**; other trackers show **−0.078%**.
+**Mixed flows · supply roughly steady.** PEPE can never grow: every one of the **420.69T** coins was made at launch on Apr 14 2023, the token's code has no way to mint more, and nothing is locked or vesting. From Sep 2 to Dec 1 2026 new supply was **0**, while holders lost **1.15B PEPE** for good, so the net change was **−0.0003%**; other trackers read **+0.22%**, a small difference that needs no warning note.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Aug 23 to Nov 21 2026, PEPE supply changed by **−0.0006%**, and for the next 90 days we count **0.00%**, because nothing is scheduled to add or remove PEPE. Other trackers show **−0.078%** for the same 90 days, a difference of only **0.08 points**, so the coin page carries no warning note. That small gap does not come from any PEPE being created or destroyed. The label that fits PEPE best is simple: a fixed-supply meme coin that slowly leaks coins it can never get back.
+PEPE is one of the simplest supply stories in crypto. No new PEPE was created between Sep 2 and Dec 1 2026, and none can be created in the next 90 days either, because the only mint in the code ran once, when the token was deployed, and the owner key was given up. On the other side, **1.15B PEPE** left the usable supply for good, almost all of it sent by mistake to the token's own address. Against **420.69T** coins that is a fall of **0.0003%**, which rounds to zero. Other trackers show **+0.22%** over the same days, because their supply figure is an estimate that drifts above the fixed 420.69T total; the gap is small, so the coin page carries no warning note. We label PEPE **mixed flows, supply roughly steady**: a hard cap with a thin, unplanned leak.
 
 ## Sell pressure: where new PEPE comes from
 
-Protocol inflation is **0**, and it stays 0 for good. The Pepe token contract on Ethereum made all 420.69T PEPE once, when it was deployed on Apr 14 2023, and it holds no other way to create coins. The owner role was given up, so even the settings the team once had, a blocklist and a limit on early buyers, can no longer be used.
+**Protocol inflation is 0.** PEPE has no block rewards, no staking pay and no mint function. The token's code created all 420.69T coins in one step at launch and cannot create one more.
 
-Vesting unlocks are **0**. PEPE never sold coins to investors and never set up a vesting plan. At launch 93.1% of the supply went into a trading pool whose ownership tokens were burned, and the other 6.9% went to a team wallet that could move from the first day.
+**Vesting unlocks are 0.** At launch 93.1% of PEPE went straight into a trading pool and the other 6.9% went to a team wallet with no lock and no schedule. There were no investors and no locked batches, so nothing can open later.
 
-Foundation and unscheduled unlocks are **0**. PEPE has no foundation. The one team wallet still holding coins kept about **2.12T** PEPE from Aug 23 to Nov 21 2026 without sending any out. Those coins already count as circulating, so even a sale from that wallet would put no new PEPE into the count.
+**Team and unscheduled releases are 0.** The team's reserve wallet holds about **2.12T PEPE**. It did not send a single coin between Sep 2 and Dec 1 2026; its last send was **42B PEPE** on Dec 22 2025. Every one of those coins already counts as circulating, so even a sale would move coins between hands without adding to the supply.
 
-Long-term locked or bankruptcy supply is **0**. No court case, failed company or lock contract is holding PEPE for a later payout.
+**Long-term locked or bankruptcy coins are 0.** No court case, failed company or long lock is holding PEPE back for a later payout.
 
 ## Buy pressure: where new PEPE goes
 
-Programmatic buyback is **0**. PEPE has no income, no treasury plan and no contract that buys coins back. The protocol fee burn is also **0**: PEPE charges no transfer tax, and because the contract can no longer be changed, one can never be added. Foundation buying is **0**, since no team or company has said it will buy PEPE, and new long-term locks are **0**, since PEPE has no staking.
+**Programmatic buyback is 0.** PEPE earns no fees and has no treasury income, so nothing buys coins back on a timetable.
 
-The real buy side of PEPE comes from two kinds of accident and choice. The bigger one is coins stuck in the token contract: people keep sending PEPE to the Pepe token's own address, usually by pasting the wrong address, and the contract has no way to send it back. Between Aug 23 and Nov 21 2026, 47 such transfers trapped **2.54B** PEPE, including **1.41B** PEPE in a single transfer on Aug 24 2026. About **41.63B** PEPE now sits in that address forever.
+**Protocol fee burn is 0.** There is no transfer tax and no fee in the token, and the code cannot be changed to add one.
 
-The smaller one is holder burns. In the same 90 days holders destroyed **5.33M** PEPE, mostly by sending it to dead addresses that nobody controls; one wallet alone burned about **4.95M** PEPE between Oct 18 and Oct 20 2026. Neither the trapped coins nor the burns follow a plan, so the next 90 days count **0** for both, and any new accident will show up at the next check.
+**Foundation buy and new long-term locks are 0.** PEPE has no foundation, no staking and no lock contract, and the team has never bought coins back.
+
+**Burns to dead wallets: about 11.91M PEPE.** Holders sent coins to wallets nobody can open, half of it in one **6.02M PEPE** send on Nov 25 2026. At today's price the whole amount is worth roughly forty dollars, and the sends follow no plan, so we count none for the next 90 days.
+
+**Coins sent to the token's own address: about 1.14B PEPE.** This is the biggest leak. People paste the token's own address as the destination by mistake, often when they withdraw from an exchange, and the code has no way to send those coins back. The address now holds **41.66B PEPE**. The flow slowed through the window, from **781.51M** in September to **82.02M** in November, and since nobody plans these mistakes we count none for the next 90 days.
+
+**Coins destroyed with the burn button: about 1,525 PEPE.** Any holder can destroy their own coins with the token's burn button. Almost nobody does; the last use in the window was on Oct 30 2026.
 
 ## Foundation and overhang
 
-PEPE's only team-controlled overhang is one multi-signature wallet that needs three signatures to move coins. It traces back to the original 6.9% team share. In August 2023 about 16T PEPE left the first team wallet and went to exchanges, which the remaining founder later called theft by former team members. In October 2023 that founder burned **6.9T** PEPE, and in December 2023 most of what was left moved into the current wallet. That wallet holds about **2.12T** PEPE, about 0.5% of the supply. It sent nothing out between Aug 23 and Nov 21 2026; its last payment out was **42B** PEPE on Dec 22 2025. A filing for a planned PEPE fund says the remaining team coins pay for running costs and promotion.
+PEPE has no foundation and no company behind it. The one team-held pile is the reserve wallet that grew out of the original 6.9% listing wallet. After three former team members moved about **16T PEPE** to exchanges in August 2023 and the remaining team burned **6.9T PEPE** in October 2023, the rest was split up, and the current reserve wallet, which needs three of four keys to sign, has held about **2.12T PEPE** since its last send on Dec 22 2025. That is about half a percent of all PEPE.
 
-We read this wallet's balance at every check. If it falls between checks, the outflow will be named on the page under foundation unlocks at the next check. Because the wallet's coins already count as circulating, an outflow would be a warning about selling, not new supply.
+This reserve is the only overhang we track. It has no public schedule, a fund filing says it pays for running costs and promotion, and every coin in it is already circulating, so a sale would not change the supply count. It would still be selling pressure on the market, which is why we watch the wallet at every rebuild.
 
 ## How PEPE compares to other meme coins
 
-PEPE sits at the strictest end of the meme coin group. Like Shiba Inu and Bonk, PEPE was created in one go with a huge round supply, but PEPE never had a team unlock, an ecosystem fund or a staking reward that could feed new coins into the market. Dogecoin is the opposite design: Dogecoin miners receive about 5 billion new DOGE every year with no end date, so Dogecoin supply grows by design while PEPE supply cannot grow at all.
+PEPE shares its design with **Shiba Inu**: both are tokens on Ethereum with every coin made at launch, no way to mint more, and a slow trickle of voluntary burns and mistaken sends that removes a sliver each quarter. In both cases the leak is far too small to matter for the price.
 
-On the burn side, PEPE has no built-in burn. Shiba Inu holders run community burns, and some newer meme coins charge a tax on every trade and burn part of it. PEPE has neither, so its supply only falls when holders burn coins by choice or lose them by mistake. Those leaks are tiny: **2.54B** PEPE in 90 days is less than one-thousandth of one percent of the supply.
-
-That makes PEPE a clean case for supply: what you see is all there is. The flip side is that nothing in the coin itself pulls coins off the market, so the price depends almost entirely on how many people want to hold PEPE.
+**Dogecoin** works the opposite way. It is its own chain, and miners receive brand-new DOGE in every block forever, so its supply grows by a fixed amount each year with no cap. A PEPE holder never faces that steady new supply; a Dogecoin holder always does. Among the big meme coins, PEPE sits with the fixed-supply group, where only a large burn could ever change the count in a way people would notice.
 
 ## What to watch in the next 90 days
 
-The team wallet balance is the main watch line. It held about **2.12T** PEPE on Nov 21 2026; any outflow would be the first since Dec 22 2025, and we would show it on the page at the next check.
+**The planned spot PEPE fund.** A US fund manager updated its filing for a spot PEPE fund on Oct 2 2026 and named the exchange where it wants to list, but it has no approval and no launch date. If it opens it must buy PEPE that already circulates, which would be demand, not a change in supply.
 
-The planned spot PEPE fund is the second. Its filing was updated on Oct 2 2026 and names a US exchange for listing, with no approval date yet. A fund would buy PEPE that already circulates, so it would change demand, not supply.
+**The team reserve wallet.** The **2.12T PEPE** pile has been still since Dec 22 2025. A send to an exchange would be the clearest selling signal from the team side.
 
-Large burns are the third. The biggest burn this quarter was about **4.95M** PEPE in October 2026; a burn in the billions would show up as a clear drop in supply at the next check.
+**Old wallets waking up.** On Dec 1 2026 an early buyer from December 2023 moved all of its **1.06T PEPE** to a new wallet after nearly three years of silence. Moves like this shift coins between holders and add no supply, but a sale of that size can weigh on the price.
 
-Mistaken transfers into the token address are the fourth. They added **2.54B** PEPE in the 90 days to Nov 21 2026, and a single large slip, like the **1.41B** PEPE one on Aug 24 2026, can double the quarter's total in one day.
+**The mistake leak.** Sends to the token's own address fell from about 781.51M PEPE in September 2026 to about 82.02M in November 2026. A single large mistake, or a team burn like the one in October 2023, would show up at the next rebuild.
 
 ## Summary
 
-PEPE supply is roughly steady, with a net change of **−0.0006%** from Aug 23 to Nov 21 2026 and **0.00%** counted for the next 90 days. All **420.69T** PEPE were created at launch, the Pepe contract cannot create more, and the owner role was given up, so PEPE has no inflation and never will. The only supply that leaves is lost to mistakes and burns, about **2.54B** PEPE in 90 days, and the only team overhang is one wallet holding about **2.12T** PEPE that did not move in the window. For PEPE the supply story is settled; the risk sits on the demand side.
+PEPE has a hard cap of **420.69T** coins, all made at launch, all unlocked, and the code cannot mint more.
 
-*MrNasdog Pressure Framework analysis of PEPE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 21 2026.*
+From Sep 2 to Dec 1 2026 new supply was **0** and about **1.15B PEPE** was lost for good, mostly sent to the token's own address by mistake, for a net change of **−0.0003%**.
+
+The only team-held pile is a reserve wallet of about **2.12T PEPE** that has not moved since Dec 22 2025.
+
+With no new coins to absorb, PEPE's price depends almost entirely on demand, from traders, big wallets and perhaps one day a spot fund.
