@@ -1,79 +1,71 @@
 ---
-title:         "WLD Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "WLD supply is growing: nothing is minted until 2038, but 117M WLD of investor and team unlocks and 120.1M of Foundation releases added +6.31% in 90 days."
+title:         "WLD Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "WLD supply is growing: nothing is minted before 2038, but 117M WLD of team unlocks and 120.1M of Foundation releases added +6.27% in 90 days. No burn."
 canonical_url: "https://mrnasdog.com/research/wld/inflation"
-tags:                    ["crypto", "wld", "worldcoin", "tokenomics"]
+tags:          ["crypto", "wld", "worldcoin", "tokenomics"]
 published:     true
 ---
-Originally published at [WLD Inflation Analysis · November 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/wld/inflation).
+Originally published at [WLD Inflation Analysis · December 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/wld/inflation).
 
-# WLD Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# WLD Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
 <!-- main-page -->
 The World coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/wld](https://mrnasdog.com/research/wld). Below: supply, line by line.
 
-World cannot mint a single new WLD before **Jul 24 2038**, yet the number of WLD in circulation still rose fast. From Aug 23 to Nov 21 2026 about **239.5M WLD** entered circulation and nothing left it, a rise of **+6.31%**. About **119.4M WLD** is set for the next 90 days, or **+3.15%**, and other trackers show **+5.10%** for the last 90 days.
+WLD supply is growing, and it will keep growing for years. No new WLD can be minted before **Jul 24 2038**, yet the circulating count rose by **239.16M WLD** between Sep 2 and Dec 1 2026, a net **+6.27%**, because team and investor coins unlock every day and the World Foundation keeps letting coins out. Nothing on the other side takes WLD back: no buyback and no burn. About **+3.12%** is booked for the next 90 days, against **+5.08%** on other trackers for the last 90.
 
 ## The verdict, in one paragraph
 
-WLD supply is growing and is set to keep growing. Over the 90 days to Nov 21 2026 the coins in circulation rose by **+6.31%**, and the next 90 days should add about **+3.15%**, about half as much, because no Foundation release is scheduled. Other trackers show **+5.10%** for the same 90 days, a gap of about **1.21 points**. Most of that gap comes from one day, Sep 14 2026, when the market figure dropped 62.3M WLD without any WLD moving on-chain, so the coin page carries no warning note. The label is simple: growing, with unlocks that are scheduled to run until July 2028 and a Foundation that still holds billions of WLD.
+WLD added **239.16M** coins to a circulating supply of **3.81B** in the last 90 days, a net change of **+6.27%**. Other trackers show **+5.08%**, a gap of **1.19 points**. That gap comes from one day: on Sep 14 2026 the market's count of circulating WLD dropped by **64.2M** with no matching move on-chain. Set that drop aside and the two readings land within a quarter of a point of each other, so the coin page carries no warning note. The next 90 days are booked at **+3.12%**, lower only because the Foundation has announced no new release. WLD is a fixed-supply token that is still inflationary on its active float, by unlock.
 
 ## Sell pressure: where new WLD comes from
 
-**1. Protocol inflation — 0.** All 10B WLD were created at launch in July 2023. The token contract has no minter, and it blocks any new WLD until Jul 24 2038. After that date holders could vote to add at most 1.5% a year.
+**Protocol inflation is zero.** All 10B WLD were created at launch on Ethereum, and the WLD token contract locks any further minting until Jul 24 2038. Even then, World can add at most about 1.5% a year, and no one holds the right to mint today.
 
-**2. Vesting unlocks — about 117M WLD.** Coins held by investors and the team at Tools for Humanity, the company that built World, unlock a little every day. Since Jul 24 2026 that pace has been about **1.3M WLD a day**, down from about 1.9M before. Over 90 days that is **117M WLD**, and the same pace runs into 2027, with the last of these coins unlocking around July 2028.
+**Vesting unlocks added 117M WLD.** Coins set aside for the Tools for Humanity team and its investors unlock a little every day, with no cliffs. Since Jul 24 2026 that pace is about **1.3M WLD a day**, down from about 1.9M before, and it runs until the end of July 2028. The community share of WLD also vests every day, about 1.6M WLD, but it vests into a World Foundation contract rather than onto the market. By Dec 1 2026, **208.9M WLD** had vested there and none had been taken out.
 
-**3. Foundation and unscheduled releases — about 120.1M WLD.** The World Foundation sold WLD in March 2026, and part of that sale was locked for six months. Those buyers moved **80.1M WLD** once the lock ended, on Sep 16 and Sep 22 2026, and part of it went straight to an exchange. The Foundation also sent **40M WLD** to a custody wallet on Sep 11 and Nov 13 2026. The Foundation's sales have no schedule, so none is counted for the next 90 days.
+**Foundation releases added 120.1M WLD.** The biggest part, **80.1M WLD**, came from the Foundation's March 2026 sale: buyers had agreed to a six-month lock on part of their coins, that lock ended on Sep 16 and Sep 22 2026, and the coins moved toward an exchange within hours. The rest, **40M WLD**, went to Tools for Humanity as payment for its work, 10M on Sep 11 and 30M on Nov 13 2026. These payments have come every two to four months over the past year, but always without a date announced in advance, so none is booked for the next 90 days.
 
-**4. Long-term locked or bankruptcy — 0.** No bankrupt firm or court holds WLD. The buyers of the Foundation's later sales are still locked, and none of their coins can trade before Feb 19 2027.
+**Nothing is locked in a court case.** No bankrupt firm or legal estate holds WLD waiting for a payout.
 
-**5. User grants — about 2.41M WLD.** People who verified with the Orb before Jun 1 2026 still claim small monthly grants in World App. The main grant wallet paid out **2.41M WLD** in the 90 days. New sign-ups no longer get grants, so this flow keeps shrinking.
+**User grants added 2.07M WLD.** People who verify with World ID still collect small grants on World Chain. The two grant wallets paid out 2.07M WLD in the window, and the pace keeps slowing, to about 9,800 WLD a day by the end of November.
 
 ## Buy pressure: where new WLD goes
 
-**1. Programmatic buyback — 0.** Nothing buys WLD back. No contract, fee or treasury plan takes WLD out of the market.
+**There is no buyback.** The World Foundation funds itself by selling WLD; it has no programme to buy any back.
 
-**2. Protocol fee burn — 0.** No WLD is burned. Fees on World Chain are paid in ETH, and the total stayed at exactly **10B WLD** from Aug 23 to Nov 21 2026.
+**There is no fee burn.** Transactions on World Chain pay their fees in ETH, not WLD, and the WLD total supply stayed at exactly 10B from the first day of the window to the last.
 
-**3. Foundation buy — 0.** The World Foundation sold WLD in March, July and September 2026 and bought none. Eightco, a listed company that keeps WLD as its treasury, held about **302M WLD** on Sep 30 2026, but it buys coins that were already circulating, so its buying does not change the count.
+**There was no Foundation buy.** Eightco Holdings, the listed company that holds about 302M WLD, is the largest known buyer, but it buys coins that already circulate, so its trades leave the count where it is.
 
-**4. New long-term lock — 0.** The new buyer locks of September and October 2026 hold coins that came straight from the Foundation and were never circulating, so they remove nothing.
+**No new long-term lock took coins off the market.** The coins the Foundation sold in 2026 went from its own wallets straight into one-year locks. They were never part of the circulating supply, so locking them removes nothing; they matter later, when the locks end.
 
 ## Foundation and overhang
 
-The World Foundation is the largest holder by far. Its main wallet holds about **1.18B WLD**, and four community unlock contracts hold another **3.5B WLD** for it. One of those contracts, with 1.75B WLD, has been releasing coins to the Foundation day by day since Jul 24 2026, about 1.6M WLD a day, but the Foundation has not drawn on it yet: about **193M WLD** is ready to draw. Two smaller Foundation wallets hold about **31.8M WLD** and **5.5M WLD**.
+The World Foundation controls most of the WLD that is not yet circulating. Its main wallet on Ethereum holds **1.18B WLD**; its only move in the window was one transfer of 214.7M WLD on Sep 28 2026, which sent 124.7M WLD to buyers under lock and 90M to a working wallet. Two working wallets hold another **37.2M WLD**. Three community vesting contracts hold **3.5B WLD**: one pays 1.75B out to the Foundation over three years from Jul 24 2026, and the other two do not start until Jul 24 2029 and Jul 24 2032.
 
-None of these coins count as circulating until the Foundation hands them out, through sales, grants, payments to Orb operators or custody moves. That is why the Foundation row can jump in a single week, as it did in September 2026.
+Tools for Humanity's team and investors still have about **781M WLD** to unlock at 1.3M a day until July 2028. Buyers in the 2026 sales hold about **422M WLD** under one-year locks: about 217M from the Jul 24 2026 sale, 164M delivered on Sep 7 and Sep 28 2026, and 40.7M in a contract that opens on Oct 22 2027. The grant wallets on World Chain hold about **50.7M WLD**. We read these balances on-chain at every rebuild, and if any of these wallets sends coins to the market between rebuilds, those coins are added to the Foundation release count at the next one.
 
-Buyers of the Foundation's own sales are the second overhang. The July 24 2026 sale, which raised **$52.5M**, is locked until about Jul 24 2027. A **40.7M WLD** lot is locked until Oct 22 2027. Another **164.1M WLD** went to buyers on Sep 7 and Sep 28 2026 with no public end date; none of it has moved. The investor and team coins still locked, close to **778M WLD**, unlock on the schedule above.
+## How WLD compares to other fixed-supply Layer 2 chains
 
-## How WLD compares to other Layer 2 chains
+WLD looks most like the tokens of other Layer 2 networks built on Ethereum, such as Arbitrum's ARB and Optimism's OP. All three started with a fixed number of coins, none of them burns its token for fees because gas is paid in ETH, and all three have team and investor coins that unlock over several years. For all of them, new supply on the market comes from unlocks and treasury decisions, not from mining or staking rewards.
 
-World Chain is a Layer 2 network built on Ethereum, and WLD works much like the tokens of other Layer 2 chains: a fixed 10B supply created at launch, with most of it held back and released over years. The difference is in the timing and in who decides.
+The differences are in the timing and in who holds the keys. Arbitrum releases its team and investor coins in one batch each month, so its supply moves in steps; WLD releases a little every single day, so its supply climbs in a smooth line with no cliff to point at. WLD also leans on its foundation more than most: the World Foundation sells coins to buyers, pays Tools for Humanity in WLD and runs the user grants, so a large share of the new supply depends on decisions rather than a fixed calendar.
 
-Many Layer 2 tokens release team and investor coins in large monthly batches, so their supply jumps on known dates. WLD releases them in a small drip every day, so there is no single unlock day to watch. Some Layer 2 tokens also let holders vote to add new coins each year. WLD cannot add any before 2038.
-
-The bigger difference is the community share. Three quarters of all WLD, **7.5B**, belongs to the World community, and the World Foundation decides when those coins reach the market. That makes WLD's supply more discretionary than most: the schedule caps how fast the Foundation can draw coins, but the Foundation chooses when to sell or hand them out. Fees also differ. Like most Layer 2 chains, World Chain charges fees in ETH, so heavy use does not burn or lock any WLD.
+Compared with a proof-of-stake chain such as Ethereum, WLD has the opposite shape. Ethereum pays validators new coins forever and has no unlocks; WLD will create no coins for another twelve years but still has more than half of its supply waiting outside the market.
 
 ## What to watch in the next 90 days
 
-**Daily unlocks, every day to Feb 19 2027.** About 1.3M WLD a day from investors and the team, close to 117M WLD over the 90 days. This is the one flow that is certain.
+**The next Foundation payment.** Tools for Humanity was paid on Sep 11 and Nov 13 2026; another payment before Mar 1 2027 would follow the pattern of the past year and add straight to the Foundation release count.
 
-**A new Foundation sale.** The Foundation sold WLD on Mar 20, Jul 24 and Sep 28 2026, about two to four months apart, with no schedule. Another sale before Feb 19 2027 would add to supply only if its coins can trade at once; locked sales add nothing until the lock ends.
+**The community vesting contract.** About 208.9M WLD had vested and sat unclaimed on Dec 1 2026, and the pile grows by about 1.6M a day. A claim moves the coins to the Foundation, which is still outside the market; what counts is what the Foundation then sells.
 
-**The 1.75B WLD community contract.** It has been releasing coins to the Foundation since Jul 24 2026. A large draw would not change circulating supply by itself, but it would show the Foundation preparing to spend.
+**Any new sale.** The Foundation sold WLD in March, July and September 2026. A new sale with no lock would land on the market at once; one with a lock would only show up when the lock ends.
 
-**The custody wallet.** The Foundation topped it up on Sep 11 and Nov 13 2026. Further top-ups would count as new supply.
-
-**Grayscale's WLD fund.** Grayscale filed on Jul 20 2026 to list a WLD fund on Nasdaq. It has no approval date. A launch would add buyers, not supply.
+**Eightco's listing.** Eightco, the largest public holder of WLD, said on Nov 27 2026 that its share price had been under $1.00 for 30 trading days and that it has until May 19 2027 to fix it. Its coins already circulate, so nothing changes in the count unless it adds or sells, but it is the clearest single buyer to watch.
 
 ## Summary
 
-WLD supply grew **+6.31%** from Aug 23 to Nov 21 2026, with about **239.5M WLD** entering circulation and none leaving it.
+WLD supply grew **+6.27%** in the 90 days to Dec 1 2026 and is booked at **+3.12%** for the next 90, even though no WLD can be minted before Jul 24 2038. The growth comes from about 1.3M WLD a day of team and investor unlocks, plus World Foundation releases of 120.1M WLD and 2.07M WLD of user grants. Nothing removes WLD from circulation: there is no buyback and no burn. The main risk is the overhang: the Foundation, its vesting contracts and locked buyers together hold more than 5B WLD outside the market, and releases from it come without fixed dates.
 
-The World token contract cannot mint new WLD before Jul 24 2038, so all of that growth came from investor and team unlocks, World Foundation releases and user grants.
-
-About **119.4M WLD**, or **+3.15%**, is set to enter circulation over the next 90 days, almost all from the investor and team unlocks, and more if the World Foundation sells again.
-
-Nothing buys back or burns WLD, so new WLD has no built-in buyer.
+*MrNasdog Pressure Framework analysis of WLD, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 1 2026.*
