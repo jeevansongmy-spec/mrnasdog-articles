@@ -1,6 +1,6 @@
 ---
 title:         "Is AAVE Inflationary? +0.12% New Supply in 90 Days"
-description:   "How much new AAVE is coming? +0.12% in the next 90 days, +0.49% in the next year — checked Nov 21 2026."
+description:   "How much new AAVE is coming? +0.12% in the next 90 days, +0.47% in the next year — checked Dec 1 2026."
 canonical_url: "https://mrnasdog.com/research/aave"
 content_type:  "coin_hub"
 tags:          ["crypto", "aave", "aave", "should-i-buy"]
@@ -8,34 +8,34 @@ published:     true
 ---
 # Is AAVE Inflationary? +0.12% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/aave, updated Nov 29 2026*
+*From https://mrnasdog.com/research/aave, updated Dec 1 2026*
 
-How much new AAVE is coming? **+0.12%** in the next 90 days, **+0.49%** in the next year — checked Nov 21 2026.
+How much new AAVE is coming? **+0.12%** in the next 90 days, **+0.47%** in the next year — checked Dec 1 2026.
 
-- **Signal:** mixed for Aave
+- **Signal:** positive for Aave
 - **Score:** 7/10 — supply 3.5/5, demand 3.5/5
-- **Supply growth:** +0.12% in 90 days · +0.49% in a year
+- **Supply growth:** +0.12% in 90 days · +0.47% in a year
 - **How much people want it:** strong (3.5/5)
-- **Price drivers:** 1 ▲ price up · 2 ▼ price down
+- **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Big wallets, votes and dates behind AAVE
 
-What the score misses: 3 drivers. Today 1 push AAVE's price up and 2 push it down.
+What the score misses: 3 drivers. Today 1 push AAVE's price up and 1 push it down.
 
-### ▼ Money in Aave
+### • Money in Aave
 
-Deposits shrank in the last 30 days; far below the 2025 peak.
+Deposits roughly flat in the last 30 days; far below 2025 peak.
 
-▲ Price up if: Deposits grow. ▼ Price down if: Deposits leave. Today: the price-down case.
+▲ Price up if: Deposits grow. ▼ Price down if: Deposits leave.
 
 | Date | Money in Aave |
 |---|---|
-| Aug 31 2026 | $17.7B |
 | Sep 30 2026 | $19.1B |
 | Oct 31 2026 | $16B |
-| Nov 29 2026 | $16.5B |
+| Nov 30 2026 | $16.7B |
+| Dec 2 2026 | $16.1B |
 
-*Checked Nov 21 2026*
+*Checked Dec 1 2026*
 
 ### ▲ DAO vs Labs
 
@@ -52,7 +52,7 @@ Good for the price: Holders get revenue. Bad for it: Labs keeps control. Now: �
 | Oct 10 2026 | Foundation vote 100% yes |
 | No date yet | Brand to Foundation (coming) |
 
-*Checked Nov 21 2026*
+*Checked Dec 1 2026*
 
 ### ▼ US AAVE ETF
 
@@ -70,17 +70,17 @@ ETF opens → price up · More delays → price down. Now: ▼ down side.
 | Nov 20 2026 | Delayed to Dec 20 |
 | Dec 20 2026? | Bitwise new date (coming) |
 
-*Checked Nov 21 2026*
+*Checked Dec 1 2026*
 
 ## Where new Aave comes from
 
-Aave's AAVE: all 16M coins already exist. The DAO reserve paid 18,005 AAVE to stakers and paid streams in 90 days, with buybacks paused, so supply rose about 0.12%.
+All 16M AAVE already exist. New coins only leave the DAO reserve as staking pay and grants, +0.12% in 90 days, with the buyback paused.
 
-Aave adds +0.12% new supply in the next 90 days and +0.49% over a year — supply scores 3.5/5 (steady).
+Aave adds +0.12% new supply in the next 90 days and +0.47% over a year — supply scores 3.5/5 (steady).
 
 ## Demand today
 
-Demand reads **strong** (3.5/5), #20 of 109 coins we track — that is how much people want AAVE now and how much buying could still come.
+Demand reads **strong** (3.5/5), #19 of 109 coins we track — that is how much people want AAVE now and how much buying could still come.
 
 Members get the rest of the Aave demand read on mrnasdog.com.
 
@@ -88,31 +88,31 @@ Members get the rest of the Aave demand read on mrnasdog.com.
 
 ### Is AAVE inflationary or deflationary?
 
-AAVE is inflationary right now: its supply changes +0.12% over the next 90 days and +0.49% over the next year (checked Nov 21 2026). More AAVE is added than removed.
+AAVE is inflationary right now: its supply changes +0.12% over the next 90 days and +0.47% over the next year (checked Dec 1 2026). More AAVE is added than removed.
 
 ### What is the AAVE inflation rate in 2026?
 
-About +0.49% a year: that is how much AAVE supply changes over the next 12 months, with +0.12% in the next 90 days (checked Nov 21 2026). That puts AAVE #72 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.47% a year: that is how much AAVE supply changes over the next 12 months, with +0.12% in the next 90 days (checked Dec 1 2026). That puts AAVE #72 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next AAVE token unlock?
 
-No dated AAVE unlock is scheduled in the next 90 days (checked Nov 21 2026). New AAVE still arrives: about 19.2K AAVE in 90 days.
+No dated AAVE unlock is scheduled in the next 90 days (checked Dec 1 2026). New AAVE still arrives: about 18.5K AAVE in 90 days.
 
 ### Is any AAVE burned or bought back?
 
-Not in a way that removes AAVE today: nothing takes AAVE off the market over the next 90 days (checked Nov 21 2026). Nothing takes coins back: AAVE buybacks stopped on Apr 19 2026 and AAVE has no burn.
+Not in a way that removes AAVE today: nothing takes AAVE off the market over the next 90 days (checked Dec 1 2026). No buyer right now: the AAVE buyback has been paused since Apr 19 2026 and there is no burn. A burn plan has no vote yet.
 
 ### Where does new AAVE supply come from?
 
-In our count, about 19.2K new AAVE reaches the market over the next 90 days (checked Nov 21 2026). How it works: No new AAVE is minted. From Aug 23 to Nov 21 2026 the DAO reserve paid 12,123 AAVE to stakers and 5,882 AAVE through paid streams to Aave Labs and LlamaRisk.
+In our count, about 18.5K new AAVE reaches the market over the next 90 days (checked Dec 1 2026). How it works: The DAO reserve pays out about 18K AAVE a quarter: 150 AAVE a day to stakers plus grant streams, mostly 75K AAVE to Aave Labs over four years.
 
 ### How much AAVE is in circulation?
 
-About 15.4M AAVE is in circulation (checked Nov 21 2026). Over the next 90 days that changes +0.12%, and over a year +0.49%.
+About 15.4M AAVE is in circulation (checked Dec 1 2026). Over the next 90 days that changes +0.12%, and over a year +0.47%.
 
-### Does AAVE have more new supply than OKB, PEPE or WLFI?
+### Does AAVE have more new supply than M, PEPE or ENA?
 
-Over the next 90 days (checked Nov 21 2026): AAVE +0.12%, OKB 0.00%, PEPE 0.00%, WLFI −0.30%. AAVE has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 1 2026): AAVE +0.12%, M +1.45%, PEPE 0.00%, ENA +2.08%. AAVE sits in the middle of these 4 coins.
 
 ## Read more on AAVE
 

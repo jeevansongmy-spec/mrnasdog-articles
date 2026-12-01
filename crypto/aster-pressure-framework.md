@@ -10,7 +10,7 @@ Originally published at [ASTER Inflation Analysis · December 2026 · Supply was
 # ASTER Inflation Analysis · December 2026 · Supply was growing · trend cooling
 
 <!-- main-page -->
-
+➜ Start with the Aster coin page for the short answer (should you buy ASTER?) and its price drivers: [mrnasdog.com/research/aster](https://mrnasdog.com/research/aster)
 ASTER supply was growing and the trend is cooling. Between Sep 2 and Dec 1 2026 the circulating supply of ASTER rose by **67.88M** coins, or **+2.64%**, almost all of it from one airdrop payout on Nov 4 2026. Nothing came off the market: the Aster fee buyback hands every coin it buys to stakers, and the Aster burn destroys coins from the locked team share, which were never traded. With no airdrop or unlock dated for the next 90 days, only staking pay of about **6.75M** ASTER is due, or **+0.26%**. Other trackers show **−4.79%**, and the coin page carries a warning note about it.
 
 ## The verdict, in one paragraph
