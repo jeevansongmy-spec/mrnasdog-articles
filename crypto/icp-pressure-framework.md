@@ -1,67 +1,65 @@
 ---
-title: "ICP Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description: "ICP supply is growing: 3.17M new ICP for stakers and node operators vs a 150.8K ICP app burn, +0.54% in 90 days and +0.57% next. No supply cap, no unlocks."
+title: "ICP Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description: "ICP supply is growing: 3.16M new ICP for node providers and stakers vs a 162.9K ICP cycles burn, +0.54% in 90 days and +0.56% next. No cap, no unlocks."
 canonical_url: "https://mrnasdog.com/research/icp/inflation"
 tags: ["crypto", "icp", "internet-computer", "staking"]
 published: true
 ---
-# ICP Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# ICP Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
 *Originally published at [mrnasdog.com/research/icp/inflation](https://mrnasdog.com/research/icp/inflation).*
 
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the ICP coin page, with demand and price drivers: [mrnasdog.com/research/icp](https://mrnasdog.com/research/icp)
 
-**ICP** supply is growing: the Internet Computer created **3,173,860 ICP** between Aug 24 and Nov 22 2026 and burned **150,835 ICP**, a net rise of **+0.54%** in 90 days, with about **+0.57%** expected over the next 90. New ICP comes from two mints run by the network's own governance system, staking rewards cashed out and monthly pay for node operators, while the burn comes from apps turning ICP into computing fuel. There is no supply cap; the market tracker reads **+0.51%** for the same 90 days.
+ICP supply is growing, slowly and on purpose. From Sep 3 to Dec 2 2026 the Internet Computer created **3,156,012 ICP** to pay node providers and stakers, while apps burned **162,873 ICP** to buy computing power, so ICP supply grew a net **+0.54%** in 90 days. ICP has no supply cap and no vesting left outside the count, and other supply trackers show a close **+0.46%** for the same 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 22 2026, ICP supply grew a net **+0.54%**: **3.17M ICP** created against **150.83K ICP** burned, on a circulating supply of **559.08M ICP**. The supply figure most trackers use rose **+0.51%** over the same days, a gap of only **0.03** points, so the coin page carries no warning note. For the next 90 days the Internet Computer is set to grow a little faster, about **+0.57%**, because the latest monthly payment to node operators was larger than the two before it. The short label is: an uncapped network that pays for staking and hardware in new ICP, where usage burns back about one coin in twenty.
+In the 90 days to Dec 2 2026, the ICP supply rose by **2,993,138 ICP**, a net **+0.54%** on a circulating supply of **559.2M ICP**, and the next 90 days should look much the same at **+0.56%**. Other supply trackers show **+0.46%** for the same 90 days, a gap of only **0.08 percentage points**, so the two readings agree and the coin page carries no warning note. The label that fits ICP today is **mildly inflationary by design**: the Network Nervous System mints new ICP every month to pay the people who run and govern the network, and the cycles burn wins back about one coin in twenty.
 
 ## Sell pressure: where new ICP comes from
 
-The first source is **protocol inflation** from staking. People lock ICP in voting accounts called neurons and earn rewards for voting on proposals. Those rewards build up as maturity inside each neuron, and new ICP is only created when the owner cashes it out. From Aug 24 to Nov 22 2026 cash-outs created **1,593,185 ICP**, a little under half of the **3.31M ICP** in rewards credited over the same days. The reward pot paid out each day sat near 53,000 ICP for the whole window; it was cut by roughly a third in April 2026 under the Mission 70 plan and has not moved since, so the next 90 days use the same pace.
+New ICP comes from two minting streams of about the same size, **3,156,012 ICP** in 90 days together. Protocol inflation, the staking stream, added **1,575,337 ICP**. ICP holders who lock coins in neurons and vote earn rewards as maturity, and maturity becomes new ICP only when the owner cashes it out, so this stream follows the owners' choices rather than a fixed date.
 
-There are no **vesting unlocks**. Every ICP from the 2021 launch has already been created. Seed backers still keep about **71.4M ICP** staked and early contributors about **12.6M ICP**, but those coins already count as circulating, so a release of them adds nothing to the ICP count.
+Node provider rewards, the second stream, added **1,580,675 ICP**. The Network Nervous System pays the people who run the Internet Computer's machines once a month, and the Sep 13, Oct 14 and Nov 13 2026 payouts made up that total. The pay is set in a basket of world currencies and turned into ICP at a price of no less than 2 of those units per ICP, a floor the network voted in on Jul 3 2026; with ICP trading below that floor, the floor sets how many coins are minted. A reward cut that went live in October first showed up in the Nov 13 payout of **579,569 ICP**, so the three payouts due by early March 2027 are expected to add about **1.74M ICP**.
 
-**Foundation and unscheduled unlocks** book zero. The DFINITY Foundation moved coins in the window, taking **2.50M ICP** out of its own stake and sending **1.15M ICP** onward, but all of it was already circulating ICP. There is also no **long-term locked or bankruptcy** pool: no court or failed firm holds ICP for a later payout.
-
-The second mint is **node provider rewards**. The companies that run the Internet Computer's machines are paid once a month in new ICP. The payments on Sep 13, Oct 14 and Nov 13 2026 came to **1,580,675 ICP**. Their size is set in a basket of major currencies and turned into ICP at the market rate, but never at less than a floor price. ICP has traded below that floor, so the Nov 13 2026 payment of **579,569 ICP** is the best guide to the next three. Those land around Dec 14 2026, Jan 13 2027 and Feb 13 2027 and add about **1.74M ICP**, which lifts the next-90-day sell side to about **3.33M ICP**.
+Vesting unlocks add **0**. The ICP given to early backers at launch sits in staked neurons, and staked ICP already counts as circulating, so when those neurons dissolve the coins change state without adding to the ICP supply. Foundation and unscheduled unlocks add **0** for the same reason: the DFINITY Foundation's ICP is already circulating, so a Foundation sale moves coins between owners. Long-term locked or bankruptcy supply adds **0**; no court or failed firm is holding ICP for a later payout.
 
 ## Buy pressure: where new ICP goes
 
-The only working buy-side mechanism is the **protocol fee burn**. Apps on the Internet Computer pay for compute and storage with cycles, and cycles are made by destroying ICP. Small ledger transfer fees are destroyed too. Between Aug 24 and Nov 22 2026 the burn removed **150,835 ICP**, all but about 262 ICP of it as app fuel. That is roughly **4.8%** of the ICP created in the same days, and the next 90 days assume the same pace.
+The protocol burn is the one working sink: **162,873 ICP** destroyed between Sep 3 and Dec 2 2026. On the Internet Computer, apps pay for computing and storage with cycles, and the only way to make cycles is to burn ICP. A tiny fee on every ICP transfer is burned as well. November 2026 was the busiest month of the three, and the burn came from more than 3,000 different accounts topping up their apps, so it is spread wide rather than resting on one big user.
 
-There is no **programmatic buyback** today. The new Cloud Engines service, released in mid-November 2026, plans to spend 20% of its revenue buying ICP and burning it, but no burn from it is on record yet; when it starts it will show up in the burn figure. The DFINITY Foundation runs no **foundation buy**. Staking is not a **new long-term lock** either: about **287M ICP** sits in neurons, and staked ICP still counts as circulating, so more staking removes nothing from the ICP count.
+A programmatic buyback adds **0** for now. Under the Mission 70 plan the network voted for on Mar 24 2026, Cloud Engines, which DFINITY unveiled on Nov 13 2026, are meant to send 20% of their revenue to buying ICP and burning it. No separate buy-and-burn amount has appeared yet, so nothing is booked until one does. A Foundation buy adds **0**; the DFINITY Foundation has no plan to buy ICP on the market. A new long-term lock adds **0**: about **287.46M ICP** is staked in neurons, but staked ICP still counts as circulating, so more staking takes nothing out of the ICP supply count.
 
 ## Foundation and overhang
 
-The largest overhang is not held by any team. It is the staking reward that has been earned but not yet cashed out: about **96.9M ICP** of unspent maturity plus **17.2M ICP** of maturity that owners have staked again, read from the network's governance data on Nov 22 2026. Around **46.3M ICP** of that maturity sits on neurons that no longer vote. None of it is ICP yet; it becomes new supply only when owners cash it out, which is what the protocol inflation row measures each rebuild.
+The largest overhang on ICP is not a wallet but a backlog of earned staking rewards. On Dec 2 2026 neurons held about **97.0M ICP** of maturity plus **17.3M ICP** of staked maturity, about **114.3M ICP** in all, that is not yet part of the ICP supply. None of it is new ICP until owners cash it out, and they choose when; in the last 90 days about 1.58M ICP of rewards became coins. If cash-outs speed up, Sell #1 rises at the next check.
 
-The DFINITY Foundation's main account held about **3.16M ICP** on Nov 20 2026, after taking in 2.50M ICP from its own neurons and sending out 1.15M ICP during the window. This is one account, not a full list of Foundation holdings, and it is already part of circulating supply. Seed backers keep about **71.4M ICP** staked with another 7.9M ICP in staked maturity, early contributors about **12.6M ICP**, and the neurons' fund about **15.4M ICP** staked plus 5.8M ICP of maturity. We read these balances at every rebuild. If any of them falls between refreshes, the outflow enters the foundation row at the next refresh, and cashed-out maturity enters the protocol inflation row.
+The DFINITY Foundation's main account holds about **3.14M ICP**. Between Sep 3 and Dec 2 2026 it took in 2.50M ICP from five other accounts and sent out 1.13M ICP, 550K of it on Sep 22 2026. The Foundation also holds ICP in neurons and does not publish a total, so that part is tracked through its own posts and governance votes. Early-backer neurons hold about **71.40M ICP** and early contributor neurons about **12.62M ICP**, all staked and all already counted as circulating. If any of these holdings is found to move from outside the counted supply into it between checks, the amount enters Sell #3 at the next refresh.
 
 ## How ICP compares to other proof-of-stake Layer 1 chains
 
-Most proof-of-stake Layer 1 chains pay their validators from a fixed or slowly falling issuance rate and burn part of each transaction fee. The Internet Computer splits the job in two. Stakers who vote earn maturity, and node operators, who are paid companies rather than token holders, receive a monthly salary in new ICP. That makes ICP issuance a mix of a steady staking stream and a lumpy monthly payment, and the monthly part grows when the ICP price falls, because the salary is fixed in currency terms down to the floor.
+Most proof-of-stake Layer 1 chains pay stakers straight away in new coins. Ethereum mints new ETH to validators every block and burns part of every fee; Solana mints new SOL each epoch on a falling schedule. ICP works differently in two ways. First, Internet Computer staking rewards arrive as maturity, so new ICP appears only when holders cash out, and a large share of earned rewards can sit unminted for years. Second, ICP pays node providers separately, in a fixed monthly amount per machine, which makes node pay a cost of running the network rather than a reward for holding coins.
 
-The burn side also works differently. On Ethereum, users burn a base fee on every transaction. On the Internet Computer, users usually pay nothing; the app developer converts ICP into cycles in advance, and that ICP is destroyed. So the ICP burn tracks how much computing apps buy, not how many people send coins. Over these 90 days that burn covered about one coin in twenty that the Internet Computer created.
-
-Like Ethereum and Solana, ICP has no hard supply cap, which sets it apart from halving-model coins with a fixed maximum. Unlike those two, ICP's reward rates are set by on-chain votes of the network's governance system, so cuts such as the April 2026 staking change and the node-pay reductions take effect without a client upgrade.
+On the burn side, ICP is closer to Ethereum's fee burn than to a buyback coin: every unit of computing an app uses is paid for by destroying ICP. The difference is size. ICP's cycles burn took back about one coin in twenty of new supply in this window, while the Mission 70 plan aims for burn to grow fast enough, through Caffeine and Cloud Engines, that it outruns minting. Like Ethereum and Solana, ICP has no supply cap, so the ICP supply trend depends on that balance between minting and burning rather than on a fixed limit.
 
 ## What to watch in the next 90 days
 
-The next monthly node provider payment, due around **Dec 14 2026**, shows whether payments stay near 579,569 ICP; the next two follow around Jan 13 2027 and Feb 13 2027.
+**Around Dec 14 2026**: the next node provider payout, the first one after a fourth temporary reward cut went live on Nov 23 2026; a payout below 579,569 ICP would lower the node provider row.
 
-The governance vote on renewing the first-generation node providers, opened on **Nov 20 2026**, sets their machine counts and a 24-month term, which can move future node pay up or down.
+**Dec 2026 to Feb 2027**: most first-generation node pay schedules end. Nine providers were renewed on Nov 20 2026 at today's rates, and machines that are not renewed leave the network, which cuts node pay.
 
-The first **Cloud Engines** buy-and-burn, promised as 20% of the service's revenue after its mid-November 2026 release, would be the first new buy-side mechanism since the cycles burn.
+**Around Jan 13 2027 and Feb 13 2027**: the two following monthly payouts, which show whether node pay settles lower once old schedules end.
 
-The ICP price against the node-pay floor matters too: if ICP rises above the floor price, each monthly payment shrinks in ICP terms; while it stays below, the payment stays near its November size.
+**Cloud Engines**: the first buy-and-burn amounts from Cloud Engine revenue; once they show up, they enter Buy #1.
+
+**Voting reward changes**: any new vote to shorten lock-ups and lower staking rewards under Mission 70, and the pace at which the 114.3M ICP of earned maturity is cashed out.
 
 ## Summary
 
-ICP supply grew **+0.54%** in the 90 days to Nov 22 2026 and is set to grow about **+0.57%** over the next 90, so the Internet Computer is inflationary on its whole float. New ICP comes from staking rewards cashed out (**1.59M ICP**) and monthly node operator pay (**1.58M ICP**), while apps burned **150,835 ICP** as computing fuel. The key risk is the **96.9M ICP** of earned but uncashed staking rewards, which can turn into new ICP whenever owners choose. ICP has no supply cap, and only higher app usage or the planned Cloud Engines burn can close the gap between what is created and what is destroyed.
+ICP supply grew **+0.54%** between Sep 3 and Dec 2 2026: the Internet Computer minted **3,156,012 ICP** for node providers and stakers, and the cycles burn destroyed **162,873 ICP**, about one coin in twenty of that. ICP has no supply cap and no vesting left outside the count, so the ICP supply trend is set by monthly node pay and by how fast stakers cash out their rewards. The main risk to the reading is the 114.3M ICP of earned but uncashed maturity, which can become new ICP whenever its owners choose. The main hope for a lower number is a smaller node payout as old machines leave and a buy-and-burn from Cloud Engines that has not shown up yet.
 
 ---
 
-*MrNasDog Pressure Framework analysis of ICP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 22 2026.*
+*MrNasDog Pressure Framework analysis of ICP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 2 2026.*
