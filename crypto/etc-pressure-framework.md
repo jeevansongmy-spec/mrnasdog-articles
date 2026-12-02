@@ -1,6 +1,6 @@
 ---
-title:     "ETC Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:  "Ethereum Classic supply over 90 days: 944K new ETC paid to miners, no burn, no buyback, no unlocks. Net +0.59%, the same next, under a 210.7M ETC cap."
+title:     "ETC Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:  "ETC supply is growing: miners earned 944.51K new ETC in 90 days, none burned or bought back, +0.59% net, the same next. Rewards fall 20% each 5M blocks."
 canonical_url: "https://mrnasdog.com/research/etc/inflation"
 tags:     ["crypto", "etc", "ethereumclassic", "mining"]
 published:   true
@@ -10,60 +10,60 @@ published:   true
 <!-- main-page -->
 **Main page:** the full ETC coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/etc](https://mrnasdog.com/research/etc)
 
-# ETC Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# ETC Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-Ethereum Classic is a mildly inflationary coin: supply grew **+0.59%** between Aug 24 and Nov 22 2026 and should grow about the same over the next 90 days. Miners were paid **944,086 ETC** in new coins while nothing was burned or bought back, against **159.1M** ETC in circulation. The reward per block shrinks by a fifth every 5,000,000 blocks, which keeps total supply under about **210.7M ETC**, and other trackers show **+0.71%** for the same 90 days.
+ETC supply is growing at a steady, built-in pace. From Sep 3 to Dec 2 2026 Ethereum Classic paid its miners **944,514 ETC** in new coins, and nothing was burned or bought back, so supply rose a net **+0.59%** in 90 days, with the same expected next. Other supply trackers show **+0.64%**, close to our reading, and the mining reward shrinks by 20% every 5,000,000 blocks toward a ceiling of roughly **210.7M ETC**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Aug 24 to Nov 22 2026, Ethereum Classic's supply grew by a net **+0.59%**, and the next 90 days, to Feb 20 2027, should land at the same **+0.59%** because the reward per block will not change in that time. Other trackers show **+0.71%**, a difference of **0.12 points**. That is small, so the coin page carries no warning note. The new ETC all comes from mining, and none of it leaves again. In one line: Ethereum Classic is a capped proof-of-work chain that pays its miners a slowly shrinking stream of new coins, with no burn and no team reserve on top.
+In the 90 days to Dec 2 2026, Ethereum Classic's supply grew by **944,514 ETC**, a net **+0.59%** on a circulating supply of **159.2M ETC**, and the next 90 days should read the same **+0.59%** because the ETC mining reward does not change until a block far in the future. Other supply trackers show **+0.64%** for the same 90 days, a gap of only **0.05 percentage points**, so the two readings agree and the coin page carries no warning note. ETC is a plain proof-of-work coin: inflationary by design, at a rate that steps down every two years or so, with no burn and no buyback to offset it.
 
 ## Sell pressure: where new ETC comes from
 
-Protocol inflation is the whole story. Each block pays its miner **1.6384 ETC**, and that number has held since block 25,000,001 was mined on Jul 22 2026, when the reward fell from 2.048 ETC. The chain also pays a small extra when a miner points to a stale block that lost the race: the stale block's miner and the miner who points to it each get one thirty-second of the normal reward. Between Aug 24 and Nov 22 2026 the chain made **574,737** blocks, about one every 13.5 seconds, and **23,794** of those stale-block extras. Together they created **944,086 new ETC**, roughly **10,490 ETC a day**. Miners usually sell a good part of this to pay for power and machines, which is why this is real selling pressure and not just a number on paper.
+Protocol inflation is the only source of new ETC. Every Ethereum Classic block pays the miner who found it **1.6384 ETC**, and the network made **574,982 blocks** between Sep 3 and Dec 2 2026, about one every 13.5 seconds. Miners also earn a small extra when a near-miss block, called an uncle, is included in the chain: the uncle's miner and the miner who includes it each get one thirty-second of the block reward. Together the ETC block rewards and uncle rewards came to **944,514 ETC**, about **10,500 ETC a day**. Transaction fees also go to miners, but fees are paid with ETC that already exists, so they create nothing new.
 
-Vesting unlocks are zero. The coins sold in 2014 and set aside at launch in 2015 could move from the first day, and when Ethereum Classic split away from Ethereum in 2016 it kept those same balances, so there is no locked team or investor batch waiting to open.
+The ETC reward follows a fixed plan the community adopted in 2017, often called 5M20: every 5,000,000 blocks the block reward falls by 20%. The reward started at 5 ETC, and the current step, the sixth, began on Jul 22 2026 at block 25,000,001, when the reward fell from 2.048 ETC to 1.6384 ETC. Because the whole 90-day window sits inside that one step, the ETC issuance rate was flat from the first block to the last.
 
-Foundation and unscheduled unlocks are zero. Ethereum Classic has no foundation treasury and no company holding a reserve of coins. The ETC Cooperative, a non-profit that paid some developers, said on Nov 11 2026 that it is winding down, but whatever it spends is ETC that already circulates, so it adds no new supply.
-
-Long-term locked and bankruptcy supply is also zero. No court case or failed firm holds ETC for a later payout. Two famous piles from the 2016 DAO hack still sit untouched: **1.28M ETC** in the DAO refund contract and **3.36M ETC** at the address of the original attacker. Both already count as circulating, so even if they moved they would not add a single new coin to the count.
+Vesting unlocks are **0**. Ethereum Classic split from Ethereum in 2016 and kept the same 2015 starting balances, which were free to move from the very first block, so there is no locked team or investor batch waiting to open. Foundation and unscheduled unlocks are **0** too: no foundation or company holds a reserve of ETC set aside for later release, and every ETC already counts as circulating. Long-term locked or bankruptcy supply is **0**, because no court case or bankrupt lender is holding ETC for a later payout.
 
 ## Buy pressure: where new ETC goes
 
-There is no programmatic buyback. No contract, company or treasury buys Ethereum Classic back on a schedule.
+Programmatic buyback is **0**. Ethereum Classic has no treasury income and no contract that buys ETC back. The protocol fee burn is also **0**: Ethereum Classic blocks carry no base fee, so the EIP-1559 burn that removes ETH on Ethereum does not exist on Ethereum Classic, and every fee goes to the miner.
 
-There is no protocol fee burn either. Every transaction fee on Ethereum Classic goes to the miner who made the block, and nothing is destroyed. This is the biggest design difference from Ethereum, which burns part of every fee. A few ETC do get sent to dead addresses by mistake or on purpose, such as a 10 ETC transfer to the zero address on Oct 10 2026, but those coins still sit in a balance that is counted, so they are not a burn in this ledger.
+Foundation buying is **0**. A US trust holds ETC for stock-market investors, and exchanges hold ETC for their users, but both trade coins that already circulate, so their buying and selling moves ETC between owners without removing any. New long-term locks are **0**: Ethereum Classic runs on mining, not staking, so there is no staking contract to pull coins out of circulation, and no lock-up plan is on the table.
 
-There is no foundation buying. Funds and traders buy and sell ETC that is already circulating, so their trades move the price but not the count.
-
-There is no new long-term lock. Ethereum Classic is secured by mining, not staking, so no coins are tied up to run the network, and no new lock of ETC was set up in the window. Buy pressure in this ledger is therefore **0 ETC**.
+The one change people talk about is the Olympia upgrade. Its fee proposal, ECIP-1111, would add an EIP-1559 style base fee to Ethereum Classic, but instead of burning that fee it would send it to a fixed vault meant to fund development. Even if Olympia ships, that ETC would be moved, not destroyed, so it would not shrink supply. As of Dec 2 2026 the proposal is still a draft with no activation block on mainnet or on the Mordor test network.
 
 ## Foundation and overhang
 
-Ethereum Classic has no team-controlled overhang. All **159.1M** ETC already count as circulating, and there is no team, foundation or company treasury holding a reserve on chain. The ETC Cooperative is closing most of its work by the end of 2026, and independent groups now fund the main client software, but none of them holds a reserve outside the circulating supply. The largest dormant wallets are the DAO refund contract, at **1,277,262 ETC** and unchanged since May 24 2026, and the 2016 attacker's address, at **3,360,332 ETC** and unchanged for years. If either balance falls, we will show the outflow here, though it would still be coins that already count as circulating.
+Ethereum Classic has no team-controlled overhang. There is no foundation treasury holding unreleased ETC, no unscheduled unlock pool, no buyback wallet and no DAO treasury with coins outside circulation; the circulating ETC supply and the total ETC supply are the same **159.2M ETC**. The groups that pay for client work and community calls spend ETC that is already circulating, and the trust and exchange wallets belong to their customers, not to the project.
+
+If a vault or treasury ever starts holding ETC outside circulation, for example if Olympia goes live and later releases funds from its fee vault, we will track that balance at every rebuild. If such a balance falls between refreshes, the outflow enters the Foundation and unscheduled unlocks line at the next refresh.
 
 ## How ETC compares to other proof-of-work chains
 
-Against Bitcoin, Ethereum Classic uses the same idea of a capped supply with a falling reward, but a different rhythm. Bitcoin halves its reward about every four years, while Ethereum Classic cuts its reward by a fifth every 5,000,000 blocks, about every two years. The steps are smaller and come more often, so ETC's supply curve is smoother, and its cap of about 210.7M is reached more slowly than a simple halving would suggest.
+Bitcoin and Ethereum Classic both pay miners new coins for every block and both cut that pay on a fixed schedule, but the shape is different. Bitcoin halves its block reward every 210,000 blocks, about every four years, and stops at 21M BTC. Ethereum Classic cuts its reward by a smaller 20% every 5,000,000 blocks, about every two years, so ETC steps down more often and more gently, and its ceiling is softer: the total depends on how many uncle blocks are paid, which puts the ETC ceiling somewhere between about 198.5M and 210.7M ETC.
 
-Against Ethereum, the gap is about fees and security. Ethereum moved to staking and burns part of every fee, so its supply can grow or shrink depending on how busy the network is. Ethereum Classic stayed with mining and keeps every fee with the miner, so its supply only ever grows, at a pace set in advance and not by network traffic.
+Dogecoin is the opposite case among mining coins: it pays a flat 10,000 DOGE per block forever, with no cut and no cap, so its percentage inflation only falls because the supply base keeps growing. Litecoin follows Bitcoin's halving model with a larger 84M cap. Ethereum Classic sits between those two families, with a cap like Bitcoin and Litecoin but a reward that comes down in smaller, more frequent steps.
 
-Against other mined coins with no cap, such as those with a fixed tail of new coins forever, Ethereum Classic is tighter: each reward cut lowers the yearly growth rate, which is now a little over two percent a year and will drop again in about two years.
+The contrast with Ethereum, its sister chain, is the sharpest. Ethereum moved to staking in 2022 and burns part of every fee, so ETH issuance and the ETH burn pull against each other. Ethereum Classic kept mining, kept the full fee for miners and has no burn, so every new ETC that miners earn stays in circulation, and the only brake on ETC supply growth is the 20% cut every five million blocks.
 
 ## What to watch in the next 90 days
 
-First, the Olympia upgrade. It would add a base fee to Ethereum Classic and send it to a treasury contract instead of to miners. That changes who gets paid but creates and destroys no ETC, and as of Nov 22 2026 it still has no mainnet date and faces open pushback from client developers.
+First, the Olympia upgrade. ECIP-1111 and ECIP-1112 were last revised on Sep 8 2026 and still have no activation block, and on the Nov 20 2026 community call one developer said he did not think Olympia could be ready within two years. If developers do set a block, the fee rules change, but fees would go to a vault rather than being burned, so ETC supply growth would stay the same.
 
-Second, the Bastion proposal. On the Nov 20 2026 community call it was put forward as a possible hard fork in early 2027, adding tools for zero-knowledge proofs. It does not touch the block reward, but a fork date would be the first scheduled upgrade in a long time.
+Second, the speed of the chain. The ETC mining reward is paid per block, so if blocks come faster or slower than the 13.5-second average of Sep 3 to Dec 2 2026, the 90-day issuance moves with them; a 5% faster chain would add about 5% more new ETC.
 
-Third, the ETC Cooperative's closing. Its final requests are due by Dec 6 2026 and most of the dissolution should be done by the end of 2026. Watch whether any coins it holds are sold, which would be selling of circulating ETC.
+Third, the Bastion upgrade (ECIP-1130), a draft from Jul 5 2026 that brings newer Ethereum contract features to Ethereum Classic. On the Nov 20 2026 community call one developer suggested it as the next hard fork in early 2027. It changes how contracts run, not how many ETC are made, so it should not move the supply reading. A related idea, ECIP-1120, would hand fees back to miners over the next few blocks instead of burning them, which also leaves the ETC supply path unchanged.
 
-Fourth, the mining reward itself. Nothing is due before Feb 20 2027: the next cut, from 1.6384 ETC to 1.31072 ETC, comes at block 30,000,001, around Sep 2028. A large drop in mining power would slow blocks and slightly lower the 90-day total, while a rise would not change it much.
+Fourth, the ETC Cooperative, a group that has funded Ethereum Classic work, said on Nov 11 2026 that it is winding down, with most of the job done by the end of 2026 and open questions due by Dec 6 2026. It never held a locked ETC reserve, so the wind-down does not change the supply count, but it shifts who pays for the network's upkeep.
+
+Fifth, the next ETC reward cut at block 30,000,001, which at the current pace lands around September 2028, well outside the next 90 days. Until then every block pays 1.6384 ETC.
 
 ## Summary
 
-Ethereum Classic's supply grew **+0.59%** in the 90 days to Nov 22 2026 and should grow about the same in the next 90 days. All of it is new ETC paid to miners, **944,086 ETC**, with no burn, no buyback and no staking lock to take any back. The main risk on the supply side is that miners sell most of what they earn, while there is no team or foundation reserve waiting to unlock. A reward cut every 5,000,000 blocks keeps the total under about 210.7M ETC, with the next cut due around Sep 2028.
+ETC supply grew **+0.59%** between Sep 3 and Dec 2 2026, because Ethereum Classic paid its miners **944,514 ETC** in new coins and nothing was burned, bought back or locked away. The ETC mining reward is **1.6384 ETC** per block and falls by 20% every 5,000,000 blocks, with the next cut around September 2028, so the next 90 days should add about the same amount. Ethereum Classic has no vesting, no foundation reserve and no team overhang, which makes ETC supply simple to follow: new coins come only from mining. The main thing that could change the picture is the Olympia fee plan, and even that would send fees to a vault rather than burn them.
 
 ---
 
-*MrNasDog Pressure Framework analysis of ETC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 22 2026.*
+*MrNasDog Pressure Framework analysis of ETC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 2 2026.*
