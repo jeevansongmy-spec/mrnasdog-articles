@@ -1,6 +1,6 @@
 ---
-title:         "BGB Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "BGB inflation, Nov 2026: no new coins in 90 days, a 3.04M BGB burn paid from a locked 207.88M treasury, and a flat 0.00% net change in circulating supply."
+title:         "BGB Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
+description:   "BGB inflation, Dec 2026: no new BGB in 90 days, a 3.04M BGB burn paid from the Morph Foundation's locked wallet, and a 0.00% change in circulating supply."
 canonical_url: "https://mrnasdog.com/research/bgb/inflation"
 tags:          ["crypto", "bgb", "bitget", "exchange"]
 published:     true
@@ -10,64 +10,57 @@ published:     true
 <!-- main-page -->
 The Bitget Token coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/bgb](https://mrnasdog.com/research/bgb). Below: supply, line by line.
 
-# BGB Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
 
-BGB's circulating supply did not move between Aug 24 and Nov 22 2026: **0 BGB** of new sell pressure, **0 BGB** taken out of circulation, a net change of **0.00%**, and the same expected for the next 90 days. The token was created once with 2B coins and cannot be minted, and its quarterly burns, **3,044,901 BGB** on Oct 19 2026, are paid from a locked Morph Foundation treasury of **207.88M BGB** that was never part of the circulating count. Other trackers show **−0.42%** for the same window.
+# BGB Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
+
+BGB supply did not change in the 90 days from Sep 3 to Dec 2 2026: **0 BGB** was added to the market and **0 BGB** was taken out of it, for a net change of **0.00%**, against **-0.04%** on other trackers. The token was made once, **2B BGB**, and can never be minted again. The Morph Foundation burned **3.04M BGB** on Oct 19 2026, but those coins came out of its own locked wallet, so the coins people can trade stayed at **699.99M**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 22 2026, the BGB that people can trade changed by **0.00%**, and the next 90 days to Feb 20 2027 should read the same **0.00%**. Other trackers put the 90-day change at **−0.42%**, a difference of **0.42 percentage points**, small enough that the coin page carries no warning note. No coin entered the market from a locked wallet, and no coin left the market for good, because the one burn in the window came out of the treasury rather than out of circulation. The label that fits BGB today: a capped exchange coin whose burns shrink a locked reserve, not the float.
+Over the last 90 days the circulating supply of Bitget Token moved by **0.00%**, and the next 90 days look the same at **0.00%**. Other trackers show **-0.04%** for the same stretch, a gap of only **0.04** percentage points, so the coin page carries no warning note. The total supply did shrink, from **910.92M** to **907.88M** BGB, but every burned coin came from a wallet that was never part of the circulating count. In one line: BGB is a fixed token whose burns are paid from a locked reserve, so the float people trade is standing still.
 
 ## Sell pressure: where new BGB comes from
 
-Protocol inflation is **0**. BGB is not a reward coin: nobody is paid in freshly made BGB, and the token contract on Ethereum holds exactly 2B coins with no function that could add more. Coins on the Morph chain are a mirror of coins locked on Ethereum, about **22.72M BGB** on each side, so the bridge adds nothing either.
+Protocol inflation is **0**. BGB lives on Ethereum as a plain token whose full 2B supply was created the day it was deployed; the token has no function that can create more, and no owner who could add one. BGB on the Morph chain is a bridged copy, and the **22.73M** BGB there are matched one for one by coins locked on Ethereum, so they are never counted twice.
 
-Vesting unlocks are **0**. The only scheduled release left is the Morph Foundation treasury's allowance of up to 2% of 220M BGB a month, about **4.4M BGB**. In more than fourteen months since the treasury received its coins on Sep 4 2025, every coin that left it went to the burn address, and nothing went out to be spent or sold between Aug 24 and Nov 22 2026.
+Vesting unlocks are **0**. The only locked batch is the Morph Foundation wallet, which received 220M BGB on Sep 4 2025. Bitget said at the time that this wallet would release 2% a month, but since then it has sent coins to one place only, the burn address, and nothing to the market.
 
-Foundation and unscheduled unlocks are **0**. The treasury still holds **207.88M BGB** outside the circulating count, but it released none of it to the market in the window.
+Foundation and unscheduled unlocks are **0**. The Foundation wallet now holds **207.88M** BGB and released none of it between Sep 3 and Dec 2 2026. Large team transfers did happen in the window: on Oct 21 and Nov 18 2026 about **328.99M** BGB was gathered from the team's own safes into one wallet. Those coins were already counted as circulating before and after the move, so the move adds nothing new to the market count.
 
-Long-term locked or bankruptcy supply is **0**. No court or failed firm holds BGB for a later payout. The Sep 24 2026 Bitget hack took other coins from the exchange's wallets; it did not create or release any BGB.
+Long-term locked or bankruptcy supply is **0**. No court or bankrupt firm holds BGB for a later payout. The hack of Bitget's hot wallets on Sep 24 2026 took other coins; it did not create or free any BGB.
 
 ## Buy pressure: where new BGB goes
 
-Programmatic buyback is **0**. No contract buys BGB on the open market. Before September 2025 Bitget paid for its burns itself; since it handed BGB's roadmap to the Morph Foundation, the quarterly burn is drawn from the treasury instead.
+Programmatic buyback is **0**. Bitget once spent part of its profit to buy BGB and burn it; the last of those burns was on Jul 15 2025, and the plan was paused when Bitget handed 440M BGB to the Morph Foundation in September 2025.
 
-The fee burn books **0** for circulating supply, even though coins were destroyed. On Oct 19 2026 the Morph Foundation sent **3,044,901 BGB** to the burn address for July to September, a size set from about $7,930 of fees on the Morph chain multiplied by a large booster. The burned coins came straight out of the locked treasury, so total supply fell to about **907.88M BGB** while the coins in circulation stayed at about **699.99M BGB**.
+The protocol fee burn books **0** for the circulating count, even though a real burn happened. On Oct 19 2026 the Morph Foundation burned **3.04M BGB** for the July to September quarter. The amount follows Morph's own burn rule: fees earned on the Morph chain, about $7,930 for the quarter, turned into BGB at the quarter's average price and scaled up by a large booster the community sets. The coins were taken from the locked Foundation wallet, which sits outside the circulating count, so total supply fell while the traded float did not.
 
-Foundation buying is **0**. Neither Bitget nor the Morph Foundation has announced a plan to buy BGB. Wallets linked to Bitget gathered about **329M BGB** into one address between Oct 21 and Nov 18 2026, but those coins were already circulating, so the move changes nothing.
-
-New long-term locks are **0**. BGB staking on Morph, open since Apr 14 2026, pays 5% a year for a 90-day lock and takes at most 2M BGB, and staked coins still count as circulating.
+Foundation buying is **0**. Neither Bitget nor the Morph Foundation has said it will buy BGB on the market. New long-term locks are **0** too: Morph's staking pool holds BGB for 90 days at a time with a cap of 2M BGB, and staked coins still count as circulating.
 
 ## Foundation and overhang
 
-BGB has one team-controlled overhang: the Morph Foundation treasury, a multi-signature wallet that held **207,883,944 BGB** on Nov 22 2026, equal to about 30% of the circulating supply. It began with 220M BGB on Sep 4 2025 and has given up 12,116,056 BGB since, all of it burned in four quarterly rounds on Jan 23, Apr 9, Jul 14 and Oct 19 2026. If the treasury's balance falls between checks and the coins go anywhere other than the burn address, that outflow enters the sell side at the next check, as an unlock if it follows the 2% monthly allowance and as an unscheduled release if it does not.
+The one large holder outside the circulating count is the Morph Foundation's locked wallet, with **207.88M BGB** on Dec 2 2026. That equals about 30% of everything in circulation. It has shrunk only through four quarterly burns in 2026, on Jan 23, Apr 9, Jul 14 and Oct 19. We read its balance from the chain each time we rebuild this page.
 
-## How BGB compares to other exchange-token chains
+Inside the circulating count, a single wallet filled from the team's own safes holds **328.99M BGB** on Ethereum and about 17M more on the Morph chain. These coins are already counted as circulating, so selling them would not change the supply number, but they are the largest single block that could reach the market. If the Foundation wallet's balance falls between our checks for any reason other than a burn, that outflow goes into the Foundation and unscheduled unlock row at the next check.
 
-Exchange tokens usually shrink by buying coins back and burning them, which takes coins out of circulation. BNB is the best-known case: its quarterly burn removes coins that were trading, with a long-term goal of 100M BNB. BGB chose a different path. After a one-time burn of 800M BGB in December 2024 and a further 220M in September 2025, its remaining burns are paid from a reserve that the market never counted, so they lower total supply without touching the float.
+## How BGB compares to other exchange tokens
 
-OKB sits at the other end: its supply was cut to a fixed amount and it no longer burns at all, so its float moves only when a holder sells. BGB is closer to OKB in practice today, a flat float with no new coins, but with one difference that matters: a 207.88M BGB reserve that could be released at up to 4.4M BGB a month if the Morph Foundation ever chose to use its allowance.
+Exchange tokens tend to shrink in one of two ways: the exchange buys coins on the market with part of its profit and burns them, or a reserve the exchange already owns is burned on a set rhythm. BGB used the first way until July 2025 and now uses the second. That difference matters for supply: a burn bought on the market takes coins away from traders, while a burn paid from a locked reserve only shrinks the total on paper.
 
-Against uncapped proof-of-stake coins, which add new coins every day to pay validators, BGB has no issuance at all. Its supply risk is not inflation but a single reserve that, so far, has only ever been burned.
+BNB also burns every quarter by a published rule and also aims at a far smaller final supply, and like BGB it cannot be mined. Where BGB stands apart is the size of the locked reserve next to the float: 207.88M locked against 699.99M circulating, with a promise of monthly releases that has not been used in fifteen months. Tokens that cut their supply to a hard cap once and stopped have nothing left to unlock; BGB still has a reserve that could start flowing.
 
 ## What to watch in the next 90 days
 
-**Dec 5 2026:** Thailand's regulator plans to block access to Bitget's website and app after a Nov 5 2026 complaint. It does not change BGB's supply, but it can affect how many people use the exchange.
+On Dec 5 2026 Thailand is due to block access to Bitget after its market regulator filed a criminal complaint on Nov 5 2026; that is a test of demand for the exchange, not a supply event.
 
-**January 2027:** the burn for October to December 2026 is due, following rounds on Jan 23, Apr 9, Jul 14 and Oct 19 2026. If it is again paid from the treasury, the circulating count stays flat; if it were paid with coins bought on the market, it would become real buy pressure.
+The Morph Foundation's burn for October to December 2026 should arrive around late January 2027, if it keeps the rhythm of 2026; as long as it is paid from the locked wallet, it will again leave circulating supply unchanged.
 
-**Any treasury outflow:** since Sep 4 2025 the Morph Foundation treasury has sent coins only to the burn address. A first transfer anywhere else would be the first new BGB to reach the market in more than a year.
+The first coin to leave the locked wallet for anywhere other than the burn address would be the first new BGB on the market in this ledger; the promised pace is up to 4.4M BGB a month.
 
-**Morph Tachyon:** the Morph team says its fast trading chain is launching soon, with no date yet. More activity on Morph raises the fees that size each burn, but the booster decides most of the amount.
+The team wallet holding 328.99M BGB has been still since Nov 18 2026; transfers from it to exchanges would not change the supply count, but they would be worth knowing about.
 
 ## Summary
 
-BGB's circulating supply stayed flat at about **699.99M BGB** from Aug 24 to Nov 22 2026, a net change of **0.00%**, and the next 90 days should look the same.
+Bitget Token added no new coins to the market between Sep 3 and Dec 2 2026, a net change of 0.00%, and the next 90 days look the same. BGB can never be minted beyond the 2B made at launch, and burns since late 2025 come from the Morph Foundation's locked wallet, so they cut the total supply to 907.88M without touching the 699.99M in circulation. The main supply risk is that locked wallet: 207.88M BGB that was promised a release of 2% a month and has not yet used it. Until it does, BGB's circulating supply is one of the steadiest among exchange tokens.
 
-The token cannot be minted, and the Oct 19 2026 burn of **3,044,901 BGB** came from the locked Morph Foundation treasury, so it cut total supply but not the coins people trade.
-
-The one real supply risk is that treasury, **207.88M BGB**, which may release up to 4.4M BGB a month but has never done so.
-
-Other trackers show **−0.42%** for the same 90 days, close enough that the coin page carries no warning note.
-
-*MrNasDog Pressure Framework analysis of BGB, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 22 2026.*
+*MrNasDog Pressure Framework analysis of BGB, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 2 2026.*
