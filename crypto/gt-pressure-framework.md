@@ -1,6 +1,6 @@
 ---
-title: "GT Inflation Analysis · November 2026 · Supply shrinking · projected to keep shrinking"
-description: "GT supply is shrinking: Gate burned 1.99M GT on Oct 4 2026 against 103K GT of new mining pay, −1.80% in 90 days, and about −3.06% next with the Q4 burn."
+title: "GT Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking"
+description: "GT supply is shrinking: Gate burned 1.99M GT on Oct 4 2026 against 103K new GT paid to Gate Chain nodes, −1.80% in 90 days. Next burn due January 2027."
 canonical_url: "https://mrnasdog.com/research/gt/inflation"
 tags: ["crypto", "gt", "gate", "exchange-token"]
 published: true
@@ -10,54 +10,60 @@ published: true
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the GT coin page, with demand and price drivers: [mrnasdog.com/research/gt](https://mrnasdog.com/research/gt)
 
-# GT Inflation Analysis · November 2026 · Supply shrinking · projected to keep shrinking
+# GT Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking
 
-GT, the token of the Gate exchange, is shrinking. From Aug 24 to Nov 22 2026 Gate Chain paid out **102,985 GT** of new mining rewards, while Gate burned **1,987,321 GT** in its Q3 2026 buyback round, so the circulating supply fell about **1.80%**. With the Q4 2026 burn expected in early January 2027, GT is set to shrink about **3.06%** over the next 90 days; other trackers show **−1.78%** for the past 90 days, the same picture.
+GT, the coin of the Gate exchange and its Gate Chain, is shrinking. Between Sep 3 and Dec 2 2026 Gate burned **1,987,321 GT** in its quarterly buyback-and-burn, while Gate Chain paid only **102,917 GT** of new coins to the nodes that run it, so the GT supply fell by a net **1.80%**, close to the **1.74%** drop other trackers show. The next 90 days point the same way, at about **−1.97%**, because the next quarterly burn of about **2.16M GT** is due in early January 2027 and the node pay is fixed at 0.4 GT a block out of a budget with about 21.08M GT left.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 22 2026, GT supply moved by **−1.80%**. Other market trackers put the same 90 days at **−1.78%**, a difference of only **0.02 points**, so the GT coin page carries no warning note. The next 90 days look deeper still, at about **−3.06%**, because one more quarterly burn is due and GT now trades lower, so the same dollars buy and burn more coins. In one line: GT is an exchange token that is deflationary by a quarterly buyback-and-burn, with a thin stream of new coins from its own chain.
+Over the 90 days to Dec 2 2026, GT supply changed by a net **−1.80%**: 102,917 GT of new node pay against 1,987,321 GT burned, on a circulating supply of **104.73M GT**. Other trackers show **−1.74%** for the same 90 days, a gap of only **0.06 points**, so the coin page carries no warning note. For the next 90 days the GT ledger reads **−1.97%**, with one Gate burn expected and the same node pay. GT is a deflationary exchange token: the Gate buyback-and-burn removes about nineteen times what Gate Chain mints.
 
 ## Sell pressure: where new GT comes from
 
-The only new GT comes from Gate Chain itself. Every block, roughly once every 30 seconds, the chain creates **0.4 GT** and pays it to its consensus nodes and the people who stake with them. From Aug 24 to Nov 22 2026 that added up to **102,985 GT**, about 0.1% of the circulating supply. Gate set aside a 30M GT mining pot for this when Gate Chain launched; about **8.9M GT** has been paid out so far and about **21.1M GT** is still to come, so this slow drip runs for many more years at today's pace.
+**Protocol inflation: 102,917 GT.** Gate Chain pays the nodes that produce and check its blocks 0.4 newly minted GT per block. The chain made 257,293 blocks between Sep 3 and Dec 2 2026, about one every 30 seconds, and on Dec 2 2026 the GT supply on Gate Chain rose by exactly 0.4 GT with each new block. This pay comes from a 30M GT budget set aside for Gate Chain nodes; about 8.92M GT has been paid since launch and about 21.08M GT is still to come, so at today's pace the GT node budget lasts for decades.
 
-Vesting unlocks add **0 GT**. An old 2019 plan still lists 1.5M GT a month for the community and the foundation, with the next dates on Nov 26 2026 and Dec 26 2026. But on-chain, the only GT held outside the market is the GT insurance fund, and it did not move at all between Aug 24 and Nov 22 2026, so those calendar dates bring no new GT to market.
+**Vesting unlocks: 0.** Some unlock trackers still show a 2019 GT plan that releases 1.5M GT a month, with dates on Dec 26 2026, Jan 26 2027 and Feb 26 2027. No locked GT wallet released anything on those dates in the last 90 days. Apart from the GT insurance fund, every GT already counts as circulating, so the old plan does not add new GT to the market.
 
-Foundation and unscheduled unlocks also add **0 GT** this window. The insurance fund has released coins before, but only twice in the past year and with no published schedule, so nothing is booked for the next 90 days. Long-term locks and bankruptcy payouts add **0 GT**: no court or bankrupt firm holds GT, and the **52.4M GT** locked in the bridge to Gate Chain simply backs the GT on that chain one for one.
+**Foundation and unscheduled unlocks: 0.** The GT insurance fund, the only Gate-held pile outside the circulating count, held **12.25M GT** at both ends of the window and has not moved since Jul 4 2026. It released GT twice in 2026, both times into the Gate burn wallet, with no schedule for a third time.
+
+**Long-term locked or bankruptcy: 0.** No court case, bankrupt firm or long-term lock holds GT for a later payout.
 
 ## Buy pressure: where new GT goes
 
-The big force on GT is the buyback-and-burn. About once a quarter Gate buys GT back and sends it to a burn address that has never sent a single coin out. On Oct 4 2026, Gate's burn wallet sent **1,987,321 GT** there for Q3 2026, a round Gate valued at over **$22.35M**. That one round outweighed 90 days of mining pay about nineteen times over. Since GT launched, the burn address has collected **191.93M GT**, close to 64% of the original 300M.
+**Programmatic buyback: 1,987,321 GT.** Every quarter Gate sets aside part of its profit for GT and sends the coins to a burn address that has never sent a single GT out. The round for the third quarter of 2026 landed on Oct 4 2026, when the Gate burn wallet sent 1,987,321 GT to the burn address. That address now holds **191.93M GT**, about 64% of the 300M GT made at launch. The earlier 2026 rounds were 2,163,900 GT on Jan 8, 2,557,729 GT in late April and 2,570,063 GT on Jul 4. The GT burn size follows Gate's profit in dollars, so the round due in early January 2027 should be about **2.16M GT** if Gate spends what it spent last quarter at today's GT price of about $7.15.
 
-The next round, for Q4 2026, is expected in early January 2027; last year's Q4 round landed on Jan 8 2026, and rounds since early 2024 have come between 54 and 128 days apart. GT has fallen to about $6.76, so if Gate spends the same dollars as in Q3, that round would burn about **3.31M GT**, more than any single round in the last two years. Recent rounds ranged from 1.99M to 2.57M GT, so a smaller budget would shrink this number.
+**Protocol fee burn: 0.** Gate Chain destroys a small part of each transaction fee, but the chain carries few transactions and the GT burned this way is a few coins at most. Gate Layer, the newer Gate network that also uses GT for fees, collects those fees rather than burning them.
 
-The protocol fee burn books **0 GT**. Gate Layer, the newer network that uses GT for gas, collects its fees in fee wallets instead of destroying them; its base-fee wallet gained only about 60 GT in the window. Gate Chain's own fees are too small to show up in its supply. Foundation buying books **0 GT**, because every GT Gate buys back ends up in the quarterly burn. New long-term locks book **0 GT**: staked GT still counts as circulating, and no new long lock was set up.
+**Foundation buy: 0.** Apart from the quarterly buyback-and-burn, Gate has no separate plan to buy GT and hold it.
+
+**New long-term lock: 0.** About 39.94M GT is staked with Gate Chain nodes, but staked GT still counts as circulating and can be withdrawn at any time, so GT staking takes nothing off the market.
 
 ## Foundation and overhang
 
-The GT insurance fund is the one team-controlled pile outside the market. It holds **12.25M GT** and held exactly that amount from Aug 24 to Nov 22 2026. It is not idle forever: in January 2026 it sent **15.18M GT** to Gate's burn wallet, and on Jul 4 2026 it sent **2.57M GT** there about an hour after that quarter's burn, refilling the wallet by the exact amount it had just burned. If the fund refills the wallet again after the Q4 2026 burn, the coins it releases would cancel most of that burn, and supply would stay roughly flat for the quarter instead of falling.
+Two Gate wallets matter for GT supply, and both are read on-chain. The first is the GT insurance fund, which held 30M GT at the start of 2026. It sent 15.18M GT to the Gate burn wallet on Jan 20 2026 and 2.57M GT on Jul 4 2026, less than an hour after that wallet paid the second-quarter burn, and now holds **12.25M GT**. It is the only GT pile held outside the circulating count, so any move out of it adds GT to the market.
 
-Gate's burn wallet holds **10.63M GT**. Those coins already count as circulating, so they add nothing when they move; they only matter when they are burned. The bridge lock of 52.4M GT on Ethereum mirrors the GT on Gate Chain. We watch the insurance fund and the burn wallet on-chain: if the insurance fund's balance falls, the outflow enters Foundation and unscheduled unlocks on the GT coin page.
+The second is the Gate burn wallet, which pays each quarterly burn. It held 12.62M GT before the Oct 4 2026 burn and holds **10.63M GT** now. Those coins already count as circulating, so the wallet moves nothing onto the market by itself; what matters is that it sends GT to the burn address four times a year. The third GT pool is the unpaid Gate Chain node budget of about 21.08M GT, which can only come out at 0.4 GT a block and is already counted in the sell side above. If the insurance fund or the burn wallet sends GT anywhere other than the burn address, that outflow is counted as new sell pressure on the next check.
 
-## How GT compares to other exchange tokens
+## How GT compares to other exchange-token chains
 
-Most big exchange tokens shrink through a burn paid for by the exchange, and GT belongs to that group. BNB burns an amount set each quarter plus part of its gas fees, so its supply falls on a set path. OKB burned most of its supply in one large step and now has a fixed total. LEO is bought back with a share of its parent company's income. GT sits closest to BNB: a quarterly burn funded by the exchange, about 2M to 2.6M GT a round lately, roughly 2% of the circulating supply each time.
+GT belongs to the family of exchange tokens whose supply falls because the exchange burns coins with its own money. BNB is the closest match in shape: it burns a large batch every quarter and also destroys part of every gas fee on its chain. GT has the quarterly batch but almost no fee burn, because Gate Chain carries far less traffic, so nearly all of the GT supply drop comes from one Gate decision four times a year.
 
-Two things set GT apart. First, GT still has a small built-in mint: Gate Chain pays out 0.4 GT a block, so GT is not a pure fixed-supply coin, though the mint is tiny next to the burn. Second, GT has an insurance fund of 12.25M GT that can refill the burn wallet. When it does, part of a burn is paid from coins that were outside the market, and the net drop in circulating GT is smaller than the burn headline. Exchange tokens whose burn coins come only from open-market buying do not carry this catch.
+Other exchange tokens tie their buybacks to profit on a monthly rhythm, so their supply falls in small, steady steps. GT moves in quarterly jumps of about 2M GT, each close to 2% of the circulating supply. Unlike a coin with a hard supply cap and no new issuance, GT still mints a little: about 0.1% of the supply every 90 days goes to Gate Chain nodes. The GT burn is about nineteen times larger than that, so the net result is clearly deflationary.
+
+The trade-off is the same for every token of this kind. The GT burn is only as large as Gate's profit and Gate's willingness to keep it going, and a lower GT price lets the same dollars burn more coins. A slower trading year at Gate would mean smaller GT burns, while the node pay keeps running at 0.4 GT a block no matter what.
 
 ## What to watch in the next 90 days
 
-The Q4 2026 GT burn, expected in early January 2027, decides most of the next 90 days; its size will show whether Gate's burn budget held up while GT fell from about $9.80 on Nov 12 2026 to $6.76 on Nov 22 2026.
+**Early January 2027:** the GT buyback-and-burn for the fourth quarter of 2026. Last year the same round landed on Jan 8 2026; this ledger expects about 2.16M GT.
 
-The insurance fund's 12.25M GT balance after that burn: a refill of the burn wallet within hours of the burn, as on Jul 4 2026, would cancel most of the quarter's drop in circulating supply.
+**The insurance fund:** 12.25M GT, still since Jul 4 2026. After the second-quarter burn it refilled the Gate burn wallet with the same amount within the hour; if it does that again after the January burn, the January burn would leave the circulating count almost unchanged.
 
-The old monthly unlock dates on Nov 26 2026, Dec 26 2026 and Jan 26 2027: they only matter if GT actually leaves the insurance fund on those days, which it has not done on any of the recent dates.
+**Dec 26 2026, Jan 26 2027 and Feb 26 2027:** the dates of the old 2019 GT plan on unlock trackers. We expect no GT to move on these dates; a move from a locked wallet would be new sell pressure.
 
-Gate Chain's mining pay of 0.4 GT a block, and any Gate Layer upgrade that starts destroying fees instead of collecting them, which would add a second, steady burn.
+**Gate's profit:** the GT burn follows it. From Nov 28 to Nov 30 2026 Gate's USD1 yield product ran short of cash to pay out after the USD1 stablecoin briefly lost its dollar price; a weaker quarter for Gate would shrink the next GT burn.
 
 ## Summary
 
-GT, the Gate exchange token, shrank about **1.80%** in the 90 days to Nov 22 2026 and is projected to shrink about **3.06%** in the next 90 days. The driver is Gate's quarterly buyback-and-burn, which removed **1,987,321 GT** on Oct 4 2026, against only **102,985 GT** of new mining pay from Gate Chain. The main risk to that reading is the 12.25M GT insurance fund, which has refilled Gate's burn wallet after a burn before and could again. Of the original 300M GT, about **191.93M** has already been burned.
+GT supply fell **1.80%** in the 90 days to Dec 2 2026, close to the **1.74%** drop other trackers show. The Gate quarterly buyback-and-burn removed 1,987,321 GT on Oct 4 2026, while Gate Chain minted 102,917 GT for its nodes at 0.4 GT a block. The next 90 days point to about **−1.97%**, carried by a GT burn of about 2.16M GT expected in early January 2027. The main risk to that reading is Gate itself: a smaller profit, a paused burn or GT moving out of the 12.25M GT insurance fund would weaken the GT burn, while the node budget keeps minting about 21.08M GT more over the coming decades.
 
-*MrNasDog Pressure Framework analysis of GT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 22 2026.*
+*MrNasDog Pressure Framework analysis of GT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 2 2026.*
