@@ -1,67 +1,63 @@
 ---
-title:         "SKY Inflation Analysis · November 2026 · Mixed last 90D · projected to shrink"
-description:   "SKY supply is shrinking: buybacks took 160.4M SKY while the treasury paid stakers 113.7M, −0.20% in 90 days, about −0.81% next. No new SKY is printed."
+title:         "SKY Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking"
+description:   "SKY supply is shrinking: Sky's buyback took 267.51M SKY off the market in 90 days while stakers were paid 114.81M, a net drop of 0.66%. No SKY was minted."
 canonical_url: "https://mrnasdog.com/research/sky/inflation"
 tags:                    ["crypto", "sky", "makerdao", "defi"]
 published:     true
 ---
-Originally published at [SKY Inflation Analysis · November 2026 · Mixed last 90D · projected to shrink](https://mrnasdog.com/research/sky/inflation).
+Originally published at [SKY Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking](https://mrnasdog.com/research/sky/inflation).
 
-# SKY Inflation Analysis · November 2026 · Mixed last 90D · projected to shrink
+# SKY Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking
 
 <!-- main-page -->
 **Main page:** the full SKY coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/sky](https://mrnasdog.com/research/sky)
 
-SKY supply shrank a little over the last 90 days and is set to shrink faster in the next 90: between Aug 24 and Nov 22 2026 the Sky treasury paid stakers **113.72M SKY**, while protocol buybacks took **160.36M SKY** off the market, so the SKY counted as circulating fell **0.20%**. No new SKY is printed; stakers are paid with coins the protocol bought back, and an extra buyback that began on Nov 19 2026, after SKY's sharp drop, lifts the next 90 days to about **−0.81%**. Other trackers show **−0.21%** for the same window.
+SKY supply is shrinking, and it is set to keep shrinking. Sky, the protocol behind the USDS stablecoin, spends part of its income buying SKY back into the Sky treasury, then pays some of those coins out to SKY stakers and burns part of the rest. From Sep 3 to Dec 2 2026 the buyback took **267.51M SKY** off the market, the treasury paid stakers **114.81M SKY**, and the SKY in circulation fell by about **0.66%**, close to the **0.65%** drop other trackers show. No new SKY was minted in the window, and the total supply of SKY fell from 23.46B to 23.44B through burns.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 22 2026, SKY's counted supply went down by **0.20%**. Other trackers show **−0.21%**, a gap of only **0.01** of a point, so the two readings agree and the coin page carries no warning note. The next 90 days point lower, to about **−0.81%**, because the buyback is set in dollars and SKY now costs far less, so each dollar buys more coins. Label: a stablecoin protocol's coin that shrinks through profit-funded buybacks.
+Over the 90 days from Sep 3 to Dec 2 2026, SKY in circulation changed by **−0.66%**, a net of **152.69M SKY** leaving the market. Other trackers show **−0.65%** for the same stretch, a gap of only **0.01 points**, so the SKY coin page carries no warning note. At the payout plan and buyback setting in force since late November 2026, and at today's SKY price, the next 90 days point to about **−0.57%**. SKY is a deflationary coin by buyback: Sky's stablecoin income keeps pulling SKY off the market faster than SKY staking rewards put it back.
 
 ## Sell pressure: where new SKY comes from
 
-Protocol inflation is the only open tap, and it is not new printing. The Sky treasury paid **113.72M SKY** to its staking reward pool between Aug 24 and Nov 22 2026, about **1.26M SKY** a day. Every one of those coins was first bought back on the market, then held in the treasury, so for the circulating count they simply come back out. The payout is reset once a month from what the buyback bought the month before. The plan now open for a vote pays **104.90M SKY** over the next 90 days.
+Staker pay is the only SKY entering the market, and it is not newly minted. The Sky treasury pays SKY stakers with coins the Smart Burn Engine bought back earlier, streaming them out under a 90-day plan that Sky governance resets about once a month. From Sep 3 to Dec 2 2026 the treasury paid out **114.81M SKY**. The plan was raised to 143.21M SKY per 90 days on Sep 13 2026, cut to 99.53M on Oct 12 2026, and set at 104.90M on Nov 23 2026, which works out to about **1.17M SKY a day** today and about **104.90M SKY** over the next 90 days.
 
-Vesting unlocks are zero. SKY has no team or investor vesting left. The one open door from the past is the MKR upgrade: an MKR holder can still swap one MKR for 24,000 SKY, less a 5% fee. In the window about **5,170 MKR** were upgraded, and the SKY for them, about **118.5M**, came from a ready-made reserve of **2.02B SKY** that already counts as circulating, so the upgrade adds nothing. About 82,660 MKR are still to come.
+SKY has no vesting unlocks. No team or investor SKY is waiting on a schedule. MKR holders who have not upgraded yet can still swap MKR into SKY from a reserve of about 2.02B SKY, now with a 5% charge for waiting so long, but that reserve already counts as circulating, so every swap moves coins without adding any.
 
-Foundation and unscheduled unlocks are zero. No foundation or team wallet holds SKY outside the circulating count; the only such wallet is the protocol treasury, and what it pays out is already in the first row.
-
-Long-term locked or bankruptcy supply is zero. No court or failed firm holds SKY for a later payout. Staked SKY used to back loans can be sold if a loan fails, but those coins are already counted.
+Foundation and unscheduled unlocks book zero. The Sky treasury pays SKY out only through the staking plan above, and the Sky Frontier Foundation keeps its SKY locked. The Long-term locked or bankruptcy row is also zero: no court or bankrupt firm holds SKY. The stUSDS loans that froze withdrawals in November 2026 were paid back with SKY that was already circulating, so that repayment created no new SKY.
 
 ## Buy pressure: where new SKY goes
 
-The programmatic buyback is the big one. Every 45 minutes or so, Sky spends part of its USDS income buying SKY on the market. Between Aug 24 and Nov 22 2026 it spent **10.11M USDS** on **160.36M SKY**, an average of about 6.3 cents a coin, and sent all of it to the treasury, where it no longer counts as circulating. On Nov 19 2026 Sky's Core Council added a one-off buyback of **750,000 USDS** a day for seven days, **5.25M USDS** in all, on top of the usual pace, and said every coin from it will be burned. At today's price of about 4.2 cents, the rest of that extra run plus the usual pace adds up to about **294.09M SKY** over the next 90 days.
+The Smart Burn Engine is the one buyer that removes SKY from the market. Every few minutes it takes a slice of Sky's USDS income, buys SKY on the market and sends it to the Sky treasury, where anyone can follow the balance on-chain. From Sep 3 to Dec 2 2026 the SKY buyback took **267.51M SKY** off the market. More than half of that, **141.56M SKY**, was bought from Nov 19 to Nov 27 2026, when the Core Council added an extra 750,000 USDS a day for seven days to calm a falling SKY price, with those coins set to be burned.
 
-The fee burn books zero here, even though coins really were destroyed. The treasury burned **2.86M SKY** on Sep 13 and **7.37M SKY** on Oct 12 2026, and total supply fell by exactly **10.23M**. Those coins had already left the market when they were bought back, so burning them takes nothing more out of circulation.
+Since Nov 27 2026 the Smart Burn Engine sends about **134.6K USDS a day** into SKY buybacks. At today's SKY price of about $0.051, that buys about **237.34M SKY** over the next 90 days. The buyback is set in dollars, so a lower SKY price means more SKY bought, and a higher price means fewer.
 
-Foundation buys are zero. No foundation buys SKY to hold it; every buyback is run by the protocol itself.
-
-New long-term locks are zero. About **8.44B SKY** is staked for rewards, but staked SKY still counts as circulating, so staking more takes nothing out.
+Sky also burns SKY. The burn destroyed **18.00M SKY** in three steps, 2.86M on Sep 13 2026, 7.37M on Oct 12 2026 and 7.77M on Nov 23 2026, which is why the total supply of SKY fell. Every burned coin came out of the Sky treasury and had already been counted when the buyback bought it, so the burn row books zero to avoid counting the same SKY twice. The Foundation buy row is zero as well: the Sky Frontier Foundation bought no SKY from April to September 2026, and the Galaxy-led group's 3.23B SKY came from another holder. New long-term locks book zero too, because staked SKY and the SKY locked under that sale still count as circulating.
 
 ## Foundation and overhang
 
-The one holder that matters is the Sky treasury. It held **76.79M SKY** on Nov 22 2026, up from **40.38M** on Aug 24, because buybacks came in faster than stakers were paid. These coins wait to be paid to stakers or burned; a **7.77M SKY** burn is in the vote now open, and the coins from the extra buyback are meant to be burned as well. We read the treasury balance at every rebuild. If the treasury pays out more than it takes in between rebuilds, the extra enters the sell side at the next one. The MKR upgrade reserve of **2.02B SKY** is not team money; it belongs to MKR holders who have not upgraded yet.
+The Sky treasury held **170.42M SKY** on Dec 2 2026, up from 35.73M on Sep 3 2026, because the buyback filled it faster than staker pay and burns drained it. About 125M SKY of that balance came from the extra week of buying and is due to be burned at a coming Sky executive spell. The Sky treasury balance is read from the chain at every rebuild.
 
-## How SKY compares to other DeFi buyback tokens
+The Sky Frontier Foundation held **2.78B SKY** on Sep 30 2026, nearly all of it staked, and its rules keep that SKY locked and not for sale. It reported no SKY sales or transfers out from April to September 2026. The founder's company, Calteram, keeps about 351M SKY after selling 3.23B SKY to a Galaxy-led group on Nov 30 2026; that sold SKY stays locked until Aug 31 2027 and then unlocks in six monthly parts to Feb 1 2028. All of these holdings already count as circulating. If the Sky treasury pays out more SKY than it takes in between rebuilds, or a Foundation wallet starts to sell, that outflow enters the sell side at the next refresh.
 
-Many DeFi tokens now buy themselves back with protocol income, but they handle the bought coins in different ways. UNI's fee switch, live since December 2025, buys UNI and burns every coin, so each buy shrinks supply for good. SKY does something in between: most bought coins go back out to stakers as rewards, and a smaller slice is burned. That makes SKY's net result depend on two dials, how much is bought and how much is paid out, rather than on a burn alone.
+## How SKY compares to other DeFi tokens with buybacks
 
-SKY also differs from coins that pay stakers by printing new tokens, as most proof-of-stake chains do. Those chains grow their supply every day by design. SKY's staker pay is capped by what the protocol earned and bought the month before, so the payout can never run ahead of the buyback for long.
+Many DeFi tokens now buy themselves back with protocol income. Some burn every coin they buy at once; others keep the coins in a treasury and decide later. SKY sits in between: the Sky treasury holds what the Smart Burn Engine buys, pays most of it to SKY stakers over the following months, and burns a set slice each month. That makes the SKY buyback a reward pipe as much as a burn, and the net effect on supply depends on how fast the staker payout plan drains the treasury compared with how fast the buyback fills it.
 
-The flip side is that SKY's buyback is set in dollars, not in coins. When the price falls, the same dollars buy more SKY, so the supply shrinks faster in a slump. When income falls, as it can if USDS shrinks, the buyback shrinks with it.
+Compared with proof-of-stake chain coins, where validators are paid in freshly minted coins, SKY stakers are paid from coins bought back with real income, so staking adds no new SKY at all. The catch is that the SKY buyback is set in dollars, not in coins. When USDS income falls, or Sky governance moves more income into savings rates and reserves, the SKY buyback shrinks, while a staker payout plan already set in SKY keeps running until the next monthly reset.
 
 ## What to watch in the next 90 days
 
-The extra buyback is due to end on **Nov 26 2026**, after which the regular pace returns; Sky has said it will set the new pace through the same process, and a faster one was already planned before the extra run.
+The burn of the extra week's purchases, about 125M SKY, at a coming Sky executive spell in December 2026 will cut the total supply of SKY, but because those coins already sit in the Sky treasury it will not change the circulating count.
 
-The executive vote first set for Nov 19 2026 and moved to Nov 20 2026 carries the October settlement, a **7.77M SKY** burn from the treasury and a new staker payout of **104.90M SKY** over 90 days; it can take effect once it is cast, from about Nov 23 2026.
+The next monthly reset of the SKY staker payout plan, also expected in December 2026, will set how much SKY the treasury pays out through early 2027, and the reset after it in January 2027 will do the same.
 
-USDS shrank sharply after more than $2 billion was swapped out on Nov 19 2026. Sky's income, and so the buyback, follows how much USDS is out there, so the December and January monthly settlements will show whether the buyback holds up.
+The stUSDS repair matters for SKY buyers and sellers: settlement of the Galaxy-led SKY sale began on Nov 30 2026 and was set to finish within the week, and holders are still waiting to see how the rest of the stUSDS debt is paid.
 
-A community proposal from Nov 19 2026 asks to move more rewards into buybacks until SKY trades above 5 cents. It is not adopted; if it passes, the buy side grows again.
+USDS supply and Sky's monthly income decide the size of the SKY buyback, so the November 2026 income report and any change to the Smart Burn Engine setting will move the next-90-day reading.
 
 ## Summary
 
-SKY is the coin of Sky, the protocol behind the USDS stablecoin, and no new SKY is printed. Over the 90 days to Nov 22 2026, buybacks took **160.36M SKY** off the market while the treasury paid stakers **113.72M SKY**, so the circulating count fell **0.20%**. With an extra buyback running and SKY near 4 cents, the next 90 days point to about **−0.81%**. The main risk to that reading is lower protocol income after USDS shrank in November, since the buyback is paid from that income.
+SKY is shrinking: from Sep 3 to Dec 2 2026 the Smart Burn Engine bought 267.51M SKY into the Sky treasury while the treasury paid SKY stakers 114.81M, a net drop of about 0.66% in circulating SKY. No SKY was minted and nothing vests, and the 18.00M SKY burned came from coins already bought back. The main risk to the deflationary reading is income: the SKY buyback is set in dollars, so less USDS income means fewer SKY bought, while the staker payout plan is fixed in SKY until its next monthly reset. At today's setting and price, SKY supply should shrink about another 0.57% over the next 90 days.
 
-*MrNasdog Pressure Framework analysis of SKY, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 22 2026.*
+*MrNasDog Pressure Framework analysis of SKY, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 2 2026.*
