@@ -1,20 +1,20 @@
 ---
-title:         "Venice Token (VVV) Supply & Demand: +2.82% New Supply in 90 Days"
-description:   "Venice Token (VVV) supply changes +2.82% over the next 90 days and +5.92% over a year (checked Nov 22 2026)."
+title:         "Venice Token (VVV) Supply & Demand: +2.80% New Supply in 90 Days"
+description:   "Venice Token (VVV) supply changes +2.80% over the next 90 days and +6.25% over a year (checked Dec 2 2026)."
 canonical_url: "https://mrnasdog.com/research/vvv"
 content_type:  "coin_hub"
 tags:          ["crypto", "vvv", "venicetoken", "should-i-buy"]
 published:     true
 ---
-# Venice Token (VVV) Supply & Demand: +2.82% New Supply in 90 Days
+# Venice Token (VVV) Supply & Demand: +2.80% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/vvv · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/vvv · checked Dec 2 2026*
 
-Venice Token (VVV) supply changes **+2.82%** over the next 90 days and **+5.92%** over a year (checked Nov 22 2026).
+Venice Token (VVV) supply changes **+2.80%** over the next 90 days and **+6.25%** over a year (checked Dec 2 2026).
 
 - **Signal today:** mixed (by the law of supply and demand)
 - **MrNasDog score:** 5.5/10 — supply 1/5, demand 4.5/5
-- **New coins:** +2.82% in 90 days · +5.92% in a year
+- **New coins:** +2.80% in 90 days · +6.25% in a year
 - **Demand:** very strong (4.5/5)
 - **Drivers:** 0 ▲ price up · 0 ▼ price down
 
@@ -30,16 +30,16 @@ More gets staked → price up · Stakers pull out → price down.
 
 | Date | Staked VVV |
 |---|---|
-| Aug 31 2026 | 35.4 M VVV |
 | Sep 30 2026 | 34.5 M VVV |
 | Oct 31 2026 | 34.6 M VVV |
 | Nov 22 2026 | 34.2 M VVV |
+| Dec 2 2026 | 33.4 M VVV |
 
-*Checked Nov 22 2026*
+*Checked Dec 2 2026*
 
 ### • Company vs token
 
-Venice passed $100M yearly revenue; token's share still debated.
+Venice keeps setting sales records; token's share still debated.
 
 Good for the price: Growth reaches token. Bad for it: Equity keeps growth.
 
@@ -50,14 +50,15 @@ Good for the price: Growth reaches token. Bad for it: Equity keeps growth.
 | Jul 1 2026 | $65M raise at $1B value |
 | Jul 2 2026 | Token terms criticized |
 | Aug 17 2026 | Revenue run-rate $100M |
+| Dec 1 2026 | Record sales day |
 
-*Checked Nov 22 2026*
+*Checked Dec 2 2026*
 
 ## Supply — new VVV in the next 90 days
 
-Venice pays stakers in new VVV and its team vesting runs to Jan 27 2027, while every paid plan funds a burn. Circulating VVV grew 3.32% in 90 days.
+Venice's AI app pays for growing VVV burns, but staking pay and team unlocks still add far more: supply +3.27% in 90 days.
 
-Over the next 90 days VVV supply changes +2.82%; across a full year, +5.92%. That puts supply at 1/5 (very heavy), #24 of 100 for new supply.
+Over the next 90 days VVV supply changes +2.80%; across a full year, +6.25%. That puts supply at 1/5 (very heavy), #24 of 100 for new supply.
 
 ## Who wants Venice Token right now
 
@@ -69,31 +70,31 @@ The members-only part of VVV's demand section is not included.
 
 ### Is Venice Token (VVV) inflationary or deflationary?
 
-As of Nov 22 2026, Venice Token (VVV) supply moves +2.82% in 90 days and +5.92% in a year, so VVV is inflationary. New VVV outweighs what is burned or bought back.
+As of Dec 2 2026, Venice Token (VVV) supply moves +2.80% in 90 days and +6.25% in a year, so VVV is inflationary. New VVV outweighs what is burned or bought back.
 
 ### What is the VVV inflation rate in 2026?
 
-Venice Token (VVV) supply grows +5.92% over the next 12 months and +2.82% over the next 90 days (checked Nov 22 2026). That puts VVV #24 of 100 coins we track for new supply (#1 = the most new supply).
+Venice Token (VVV) supply grows +6.25% over the next 12 months and +2.80% over the next 90 days (checked Dec 2 2026). That puts VVV #24 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VVV token unlock?
 
-The next Venice Token (VVV) unlock we track is on Jan 27 2027: about 878K VVV, 1.79% of the VVV in circulation (Team vesting stream ends — the last of the team's coins stream out, then this flow stops). Checked Nov 22 2026.
+The next Venice Token (VVV) unlock we track is on Jan 27 2027: about 808K VVV, 1.64% of the VVV in circulation (Team vesting ends (last of the team streams) — unlocked by this date). Checked Dec 2 2026.
 
 ### Does Venice Token burn or buy back VVV?
 
-Yes. In our count, about 114K VVV is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 22 2026). How it works: Venice burned 130,628 VVV in 90 days: 76,284 from the burn built into every subscription and developer credit sale, and 54,344 in monthly company burns, a record 21,657 on Nov 9 2026.
+Yes. In our count, about 130K VVV is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 2 2026). How it works: Every plan sale, credit purchase and a monthly buy-and-burn use Venice's revenue to buy VVV and burn it: 132K VVV in 90 days.
 
 ### Where does new VVV supply come from?
 
-In our count, about 1.5M new VVV reaches the market over the next 90 days (checked Nov 22 2026). How it works: Stakers were paid 557,931 new VVV and team and staff vesting released 1.25M VVV in 90 days. The team stream ends Jan 27 2027 with 878K VVV still to come; the staking payout is 2M VVV a year since Oct 1 2026.
+In our count, about 1.51M new VVV reaches the market over the next 90 days (checked Dec 2 2026). How it works: New VVV pays stakers (2M a year since Oct 1 2026), the team's last unlocks run to Jan 27 2027, and Venice's treasury sends VVV to payroll each month.
 
 ### How much VVV is in circulation?
 
-Venice Token (VVV) has about 49.1M coins in circulation as of Nov 22 2026; the next 90 days change that by +2.82% (+5.92% over a year).
+Venice Token (VVV) has about 49.4M coins in circulation as of Dec 2 2026; the next 90 days change that by +2.80% (+6.25% over a year).
 
-### Does VVV have more new supply than ENA, ASTER or MNT?
+### Does VVV have more new supply than SKY, DOT or ICP?
 
-Over the next 90 days (checked Nov 22 2026): VVV +2.82%, ENA +2.08%, ASTER +0.26%, MNT 0.00%. VVV has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): VVV +2.80%, SKY −0.57%, DOT +0.80%, ICP +0.56%. VVV has the most new supply of these 4 coins.
 
 ## More on Venice Token
 

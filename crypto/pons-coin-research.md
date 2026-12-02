@@ -1,28 +1,28 @@
 ---
-title:         "PONS Inflation Rate: −33.56% Supply in 90 Days"
-description:   "Pons is a token launchpad on Robinhood Chain. No new PONS can be made, and most of the protocol's fee share buys PONS and burns it: 46.03M PONS gone in 90 days, supply down 6.88%, with the pace tied to launchpad fees."
+title:         "PONS Inflation Rate: −4.58% Supply in 90 Days"
+description:   "The Pons launchpad coin on Robinhood Chain: a fixed 1B supply, and a fee buyback that burns every PONS it buys. 39.26M burned in 90 days, slowing as fees fall."
 canonical_url: "https://mrnasdog.com/research/pons"
 content_type:  "coin_hub"
 tags:          ["crypto", "pons", "pons", "should-i-buy"]
 published:     true
 ---
-# PONS Inflation Rate: −33.56% Supply in 90 Days
+# PONS Inflation Rate: −4.58% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pons — numbers checked Nov 29 2026*
+*Source: https://mrnasdog.com/research/pons — numbers checked Dec 2 2026*
 
-**−33.56%** in 90 days, **−14.53%** in a year: that is how fast PONS supply changes as of Nov 22 2026.
+**−4.58%** in 90 days, **−18.34%** in a year: that is how fast PONS supply changes as of Dec 2 2026.
 
 - **Signal:** positive — PONS, read by supply and demand
 - **Score:** 9.5/10 — supply 5/5, demand 4.5/5
-- **Supply growth:** −33.56% in 90 days · −14.53% in a year
+- **Supply growth:** −4.58% in 90 days · −18.34% in a year
 - **How much people want it:** very strong (4.5/5)
 - **Price drivers:** 2 ▲ price up · 1 ▼ price down
 
 ## PONS supply
 
-Pons is a token launchpad on Robinhood Chain. No new PONS can be made, and most of the protocol's fee share buys PONS and burns it: 46.03M PONS gone in 90 days, supply down 6.88%, with the pace tied to launchpad fees.
+The Pons launchpad coin on Robinhood Chain: a fixed 1B supply, and a fee buyback that burns every PONS it buys. 39.26M burned in 90 days, slowing as fees fall.
 
-Expect −33.56% more PONS in 90 days (−14.53% over the year). On supply alone Pons gets 5/5 — shrinking.
+Expect −4.58% more PONS in 90 days (−18.34% over the year). On supply alone Pons gets 5/5 — shrinking.
 
 ## Demand today
 
@@ -36,18 +36,18 @@ Pons has 3 price drivers. Right now: 2 up, 1 down.
 
 ### ▲ Launchpad share
 
-Pons still earns most Robinhood Chain launchpad fees, about 87%.
+Pons still earns about nine in ten Robinhood Chain launchpad fees.
 
 Good for the price: Rivals stay small. Bad for it: Rivals win share. Right now it points up.
 
 | Date | Pons share of launchpad fees |
 |---|---|
-| Oct 24 2026 | 95.2% |
 | Nov 3 2026 | 92.8% |
 | Nov 12 2026 | 90.1% |
 | Nov 22 2026 | 86.9% |
+| Dec 2 2026 | 89.7% |
 
-*Checked Nov 22 2026*
+*Checked Dec 2 2026*
 
 ### ▼ Robinhood Chain trading
 
@@ -57,12 +57,12 @@ Chain meme trading kept cooling in the last 30 days; PONS follows.
 
 | Date | 30-day DEX volume |
 |---|---|
-| Aug 31 2026 | $19.1B |
 | Sep 30 2026 | $56B |
 | Oct 31 2026 | $27.8B |
-| Nov 29 2026 | $17.9B |
+| Nov 30 2026 | $17.3B |
+| Dec 3 2026 | $17.3B |
 
-*Checked Nov 22 2026*
+*Checked Dec 2 2026*
 
 ### ▲ Big exchange listings
 
@@ -81,37 +81,37 @@ More big exchanges → price up · Exchanges delist PONS → price down. Today: 
 | Oct 8 2026 | Upbit + Bithumb (KRW) |
 | Oct 13 2026 | Deribit perps |
 
-*Checked Nov 22 2026*
+*Checked Dec 2 2026*
 
 ## Is PONS inflationary? Questions about Pons supply
 
 ### Is PONS inflationary or deflationary?
 
-As of Nov 22 2026, PONS supply moves −33.56% in 90 days and −14.53% in a year, so PONS is deflationary. Burns or buybacks take out more PONS than is created.
+As of Dec 2 2026, PONS supply moves −4.58% in 90 days and −18.34% in a year, so PONS is deflationary. Burns or buybacks take out more PONS than is created.
 
 ### What is the PONS inflation rate in 2026?
 
-PONS supply shrinks −14.53% over the next 12 months and −33.56% over the next 90 days (checked Nov 22 2026).
+PONS supply shrinks −18.34% over the next 12 months and −4.58% over the next 90 days (checked Dec 2 2026).
 
 ### When is the next PONS token unlock?
 
-No dated PONS unlock is scheduled in the next 90 days (checked Nov 22 2026).
+No dated PONS unlock is scheduled in the next 90 days (checked Dec 2 2026).
 
 ### Is any PONS burned or bought back?
 
-Yes. In our count, about 224M PONS is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 22 2026). How it works: The fee buyback burned 41.93M PONS in 90 days and holders burned 4.10M more, but the daily burn is far below its September pace.
+Yes. In our count, about 30.6M PONS is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 2 2026). How it works: The fee buyback burned 39.26M PONS in 90 days, but it slowed from about 220 ETH a day in September to about 9 ETH a day in November.
 
 ### Where does new PONS supply come from?
 
-Almost no new PONS reaches the market over the next 90 days (checked Nov 22 2026). No new PONS: a fixed 1 billion supply made on launch day, with no team, investor or vesting unlocks.
+Almost no new PONS reaches the market over the next 90 days (checked Dec 2 2026). No new PONS: all 1 billion were made on launch day, with no team, investor or vesting unlocks.
 
 ### How much PONS is in circulation?
 
-PONS has about 669M coins in circulation as of Nov 22 2026; the next 90 days change that by −33.56% (−14.53% over a year).
+PONS has about 667M coins in circulation as of Dec 2 2026; the next 90 days change that by −4.58% (−18.34% over a year).
 
-### Does PONS have more new supply than FORM, HNT or IMX?
+### Does PONS have more new supply than SYRUP, FORM or HNT?
 
-Over the next 90 days (checked Nov 22 2026): PONS −33.56%, FORM +0.01%, HNT +9.11%, IMX +2.12%. PONS has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): PONS −4.58%, SYRUP +0.81%, FORM +0.01%, HNT +9.11%. PONS has the least new supply of these 4 coins.
 
 ## Where to read the rest of PONS
 

@@ -9,6 +9,9 @@ Originally published at [ZRO Inflation Analysis · December 2026 · Supply growi
 
 # ZRO Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
+<!-- main-page -->
+Looking for the buy-or-sell answer? It is on the ZRO coin page, with demand and price drivers: [mrnasdog.com/research/zro](https://mrnasdog.com/research/zro)
+
 **ZRO supply is growing fast**: the LayerZero ledger shows **+18.68%** new circulating ZRO from Sep 3 to Dec 2 2026 and **+17.30%** expected over the next 90 days. The driver is the monthly vesting unlock for strategic partners and core contributors, **69.84M ZRO** in the window, plus **5.42M ZRO** paid out for Stargate swaps, against a Stargate-funded buyback of only **530.21K ZRO**. ZRO has a hard cap of **1B**, and only **399.98M** ZRO circulate today, so the unlock calendar has a long way left to run.
 
 ## The verdict, in one paragraph
