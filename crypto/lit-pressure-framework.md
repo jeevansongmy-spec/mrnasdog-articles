@@ -1,63 +1,67 @@
 ---
-title:         "LIT Inflation Analysis · November 2026 · Mixed last 90D · projected to grow"
-description:   "Lighter (LIT) supply was flat over 90 days, but team and investor unlocks of 13.89M LIT a month start in late December: about +11.1% in the next 90 days."
+title:         "LIT Inflation Analysis · December 2026 · Mixed last 90D · projected to grow"
+description:   "LIT supply was flat for 90 days, but from late December 2026 about 13.89M team and investor LIT unlock monthly: 41.67M, or +16.67%, in the next 90 days."
 canonical_url: "https://mrnasdog.com/research/lit/inflation"
 tags:          ["crypto", "lit", "lighter", "perpdex"]
 published:     true
 ---
-> Originally published at **[mrnasdog.com/research/lit/inflation](https://mrnasdog.com/research/lit/inflation)** by MrNasDog.
+> Originally published at **[mrnasdog.com/research/lit/inflation](https://mrnasdog.com/research/lit/inflation)**. Checked Dec 3 2026.
 
 <!-- main-page -->
 **Main page:** the full LIT coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/lit](https://mrnasdog.com/research/lit)
 
-# LIT Inflation Analysis · November 2026 · Mixed last 90D · projected to grow
+# LIT Inflation Analysis · December 2026 · Mixed last 90D · projected to grow
 
-**LIT**, the coin of the Lighter trading exchange, added **no new coins** to the market between Aug 25 and Nov 23 2026, so its supply change was **0.00%**, against **−0.11%** on other trackers. That calm ends soon: from late December 2026 the team and investor allocations start paying out about **13.89M LIT** a month, about **27.78M LIT** or **+11.1%** in the next 90 days. Supply is capped at **1B** LIT, now about **981.91M** after burns.
+**TL;DR** — **LIT**, the token of the **Lighter** trading exchange, did not add a single coin to its circulating supply between Sep 4 and Dec 3 2026: net change **0.00%**, against a monitor reading of **−0.28%**. That calm is about to end. The supply is fixed at **1B LIT**, but only **250M** circulate, and from late December 2026 about **13.89M** team and investor LIT unlock every month, which puts **41.67M** LIT, or **+16.67%**, on the market in the next 90 days.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days LIT's circulating supply moved by **0.00%**: nothing unlocked, nothing new was created, and the coins Lighter bought back and burned did not change the count on the market. Other trackers read **−0.11%** for the same 90 days, a gap of **0.11 points**, small enough that the coin page carries no warning note. The next 90 days look very different. The first two monthly payouts to Lighter's team and investors fall inside that window, and they add about **27.78M LIT** to **250M** circulating today, roughly **+11.1%**, with nothing on the buy side that removes coins from the count. LIT is a **quiet coin about to start a three-year unlock**.
+Over the last 90 days LIT's circulating supply was flat: **0 LIT** of new supply and **0 LIT** removed, a net of **0.00%**. The inflation monitor reads **−0.28%** for the same stretch, a gap of **0.28 points**, so the coin page carries no warning note. The picture changes sharply in the next 90 days, when the team and investor lock ends and **41.67M LIT** are due to unlock against a circulating base of **250M**, a projected **+16.67%**. The label that fits Lighter today: a quiet float with a large, dated unlock wave right ahead.
 
 ## Sell pressure: where new LIT comes from
 
-**Protocol inflation is zero.** LIT has a fixed supply of 1B coins, and the LIT token contract on Ethereum has no function that can create more. No new LIT appeared between Aug 25 and Nov 23 2026, and after 18.09M LIT were burned the total stands near **981.91M**.
+**Protocol inflation: 0.** The LIT token contract on Ethereum has no way to create new coins, so the 1B supply set at the Dec 30 2025 launch is the ceiling. Lighter does pay its stakers about 6% a year, which came to roughly **1.59M LIT** between Sep 4 and Dec 3 2026, but those coins come from LIT the project bought back on the market. They were already circulating before they reached the stakers, so the staking pay adds nothing to the count.
 
-**Vesting unlocks are zero for the last 90 days and about 27.78M LIT for the next 90.** Lighter's team holds 260M LIT (26%) and its investors 240M LIT (24%). Both were locked for one year after the Dec 30 2025 launch and then pay out evenly over three years, which works out to about **13.89M LIT** a month: some 7.22M for the team and 6.67M for investors. The first payout is due around Dec 27–30 2026 and the second in late January 2027, both before Feb 21 2027, so the full **27.78M LIT** counts in the next 90 days. The third payout, in late February 2027, falls just after the window. The wallets that hold these allocations did not move at all between Aug 25 and Nov 23 2026.
+**Vesting unlocks: 0 in the last 90 days, 41.67M in the next 90.** Lighter's team holds **260M LIT** and its early investors **240M LIT**. Both blocks sit behind a one-year lock from launch, followed by three years of monthly release. None of the large wallets holding these coins moved between Sep 4 and Dec 3 2026. The lock ends around **Dec 27 2026**, and the first monthly batch of about **13.89M LIT** follows, with the next two in late January and late February 2027. Three batches inside the next 90 days make **41.67M LIT**, the single biggest number on the Lighter ledger.
 
-**Foundation and unscheduled unlocks are zero.** Lighter's ecosystem reserve, about **231.81M LIT**, has no release schedule, and the only LIT it gave up this window were the coins it burned on Oct 9 2026. The LIT that Lighter spends on stakers, partners and campaigns comes from coins it bought back on the market, which were already counted as circulating, so handing them out adds nothing new.
+**Foundation and unscheduled unlocks: 0.** The ecosystem reserve, which still holds **231.81M LIT**, moved only once in the window, to fund the Oct 9 2026 burn. The project's operations wallet was busy, sending out **14.40M LIT**, but every coin in it had been bought back from the market, so its payouts stayed inside the circulating 250M.
 
-**Long-term locked or bankruptcy supply is zero.** No bankrupt firm or court holds LIT waiting to be paid out. The Nov 16 2026 theft from one trader's account on Lighter took dollars, not LIT, and released no new coins.
+**Long-term locked or bankruptcy: 0.** No court case or failed company is holding LIT for a later payout. The Nov 16 2026 incident, in which leaked trading keys let a thief drain two market-maker accounts, took dollars rather than freshly made LIT.
 
 ## Buy pressure: where new LIT goes
 
-**The programmatic buyback books zero, even though it is real and large.** Lighter spends part of its trading fees on LIT every day through slow, all-day buy orders. From Aug 25 to Nov 23 2026 it bought **3.12M LIT** for about **$10.65M**, and on Nov 20 2026 it said its total since launch had passed **20M LIT**. The bought coins sit in Lighter's treasury account on its own exchange, about 2.30M LIT today, and are later moved to the wallet that pays stakers and partners. Because those coins never stop counting as circulating, the buyback does not shrink the LIT count.
+**Programmatic buyback: 0 on the ledger, though the buying is real.** Lighter spends part of its trading fees on LIT every day. From Sep 4 to Dec 3 2026 its treasury account bought **3.14M LIT** for about **$10.31M** and sold none; October alone took about $4.11M. The bought coins do not leave circulation, though. They sit in project wallets that already count as circulating, and from there they are paid out to stakers, partners and custody accounts. Buying and paying out again cancel each other in the supply count.
 
-**The protocol fee burn books zero for the same reason in reverse.** On Oct 9 2026 Lighter burned **2,452,017 LIT**, matching what it bought back from July to September. The burned coins came out of the ecosystem reserve, which was never part of the circulating count, while the bought-back coins went on to Lighter's payout wallet. The LIT burn therefore lowers the 1B ceiling, now about 981.91M, but leaves the coins on the market unchanged.
+**Protocol fee burn: 0 on the ledger.** Once a quarter Lighter burns an amount of LIT equal to what it bought back. On **Oct 9 2026** it burned **2,452,017 LIT**, matching the July to September buying, which brings the total burned since launch to **18.09M LIT**. The burned coins came out of the ecosystem reserve, which was never counted as circulating. So total supply shrank to about **981.91M**, while the circulating 250M stayed exactly where it was.
 
-**Foundation buys are zero.** Lighter makes no purchases beyond the fee buyback, and its 6% staking reward, about 150K LIT a week, is paid from bought-back coins rather than fresh buying. **New long-term locks are zero.** Staked LIT can be withdrawn after three days and still counts as circulating, so staking removes nothing.
+**Foundation buy: 0.** Apart from the fee-funded buyback, no company, fund or foundation buys LIT for a treasury of its own. **New long-term lock: 0.** About **96.71M LIT** is staked, down from **113.41M** on Sep 4 2026, but staked LIT can be withdrawn after three days, so it still counts as circulating.
 
 ## Foundation and overhang
 
-Lighter controls four piles of LIT. The largest is the **ecosystem reserve, about 231.81M LIT**, set aside for incentives and partnerships with no published schedule; it has only shrunk through burns. The second is the **team and investor allocation, 500M LIT**, which starts paying out in late December 2026. The third is the **payout wallet that holds bought-back LIT, 4.90M on Nov 23 2026**, which sent out about 12.3M LIT between Aug 25 and Nov 23 2026 to stakers, partners and exchange accounts. The fourth is the **treasury account on the exchange, about 2.30M LIT**, filled by the everyday buyback since Oct 1 2026 and waiting for the next quarterly burn. We keep watching the reserve and the vesting wallets; if the reserve's balance falls between checks, that outflow is added to the sell side at the next check.
+Four pools of LIT could reach the market outside the monthly schedule, and we watch each of them. The largest is the team and investor allocation of **500M LIT**, which starts its monthly release in late December 2026 and would only move faster if the holders broke their own schedule. Next is the ecosystem reserve with **231.81M LIT** and no published release plan; so far it has only paid for burns. Then the operations wallet, now down to **2.34M LIT** after paying out 14.40M in the window, including **8.10M** sent to exchange custody accounts and **2.37M** to a team wallet. Last, the treasury account holds **2.72M LIT** bought since Oct 1, which should be matched by the next quarterly burn.
 
-## How LIT compares to other perp exchange chains
+We re-read these balances at every rebuild. If the reserve's balance falls between refreshes for anything other than a burn, or the team and investor wallets release faster than about 13.89M LIT a month, the outflow enters Sell #3 at the next refresh.
 
-Among trading-exchange coins, LIT sits in the group that turns fees into buybacks rather than paying holders directly. What sets Lighter apart is the swap at burn time: the exchange burns reserve coins equal to what it bought, then reuses the bought coins for staking rewards and incentives. The result is a smaller ceiling and a reserve that empties faster, but no fall in the LIT already trading. A design that burned the bought coins themselves would shrink the market count instead.
+## How LIT compares to other perpetual exchange tokens
 
-LIT also carries a heavier insider share than many rivals. Half of all LIT belongs to the team and investors, and all of it unlocks over the same three years, so from late December 2026 roughly 13.89M LIT a month joins a market of 250M. At the current pace of about 3.12M LIT bought every 90 days, the buyback covers a little over a tenth of that new supply. Exchange coins with a fixed cap and a long-finished vesting schedule face none of this; LIT is at the start of its unlock, not the end.
+Lighter belongs to the new group of on-chain perpetual exchanges that pay for their own token out of trading fees. The closest mechanism match is Hyperliquid's HYPE: both route fee income into steady, everyday purchases of the token. The difference is what happens next. Lighter burns an equal amount every quarter but recycles the purchased coins into staking pay and partner payouts, so the buyback mostly funds rewards rather than shrinking the float. A buyback that keeps or destroys every purchased coin takes supply off the market; Lighter's version keeps the circulating count level instead.
+
+The bigger difference is the float. With only **25%** of LIT circulating and **50%** held by the team and investors, Lighter sits at the locked-heavy end of the group. Exchange tokens that launched with most of their supply already out face small monthly unlocks against a large float. LIT faces monthly unlocks of about **13.89M** against a float of 250M, so each batch is over 5% of today's circulating coins, and the fee-funded buying of about 3.14M LIT a quarter covers only a small part of that.
+
+What LIT does share with the stronger names in the group is a fixed ceiling. No staking emission or inflation schedule can add coins beyond 1B, and every burn lowers that ceiling for good, unlike chains that pay validators in newly made tokens.
 
 ## What to watch in the next 90 days
 
-**Dec 27–30 2026:** the first monthly team and investor payout, about 13.89M LIT. Watch whether those coins head to exchanges or stay put.
+**Dec 27 2026:** the one-year team and investor lock ends, and the first monthly batch of about 13.89M LIT unlocks; some trackers place it on Dec 30 2026.
 
-**Early January 2027:** the burn for October to December buybacks, at least the 2.30M LIT already bought since Oct 1 2026. Whether it again comes from the reserve decides if it touches the coins on the market.
+**Early January 2027:** the next quarterly burn, which should match the October to December buying; the treasury account already holds 2.72M LIT bought since Oct 1 2026.
 
-**Late January 2027:** the second monthly payout, another 13.89M LIT, taking the total unlocked to about 27.78M.
+**Late January and late February 2027:** the second and third monthly unlock batches, about 13.89M LIT each, and the first real test of whether the newly unlocked wallets move coins to exchanges.
 
-**Every week:** the 150K LIT staking payout and the payout wallet's other transfers, plus the ecosystem reserve's balance, the one pile with no schedule at all.
+**Any time:** a change to the 6% staking pay, which the team can adjust, and any release from the 231.81M LIT ecosystem reserve that is not a burn.
 
 ## Summary
 
-LIT's circulating supply was flat over the 90 days to Nov 23 2026, at 250M coins out of a 1B cap now trimmed to about 981.91M by burns. Lighter's everyday fee buyback is real, 3.12M LIT in 90 days, but the bought coins stay in circulation and its burns come from the reserve, so neither shrinks the count on the market. The big change is the team and investor unlock: about 13.89M LIT a month from late December 2026, about 27.78M LIT or +11.1% in the next 90 days, and the same pace for three years after. For LIT, the unlock calendar now matters far more than the buyback.
+LIT's circulating supply did not change between Sep 4 and Dec 3 2026: Lighter's fee-funded buyback of 3.14M LIT was paid back out to stakers and partners, and the Oct 9 2026 burn of 2,452,017 LIT came from a reserve that was never circulating. The next 90 days look very different, because the team and investor lock ends around Dec 27 2026 and about 41.67M LIT, +16.67% of the circulating 250M, is scheduled to unlock by late February 2027. The total supply can never grow past 1B, and every quarterly burn lowers it further. The key risk for LIT holders is simple: three years of monthly unlocks of about 13.89M LIT, against buying that so far covers only a small share of them.
 
-*MrNasDog Pressure Framework analysis of LIT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 23 2026.*
+*MrNasdog Pressure Framework analysis of LIT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 3 2026.*

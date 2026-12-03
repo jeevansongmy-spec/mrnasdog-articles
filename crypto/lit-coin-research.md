@@ -56,7 +56,7 @@ Lighter adds +11.11% new supply in the next 90 days and +61.11% over a year — 
 
 ## How strong is Lighter demand?
 
-Demand reads **strong** (3.5/5), #19 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
+Demand reads **strong** (3.5/5), #18 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
 
 A deeper LIT demand breakdown is on the page for members.
 

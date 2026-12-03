@@ -1,6 +1,6 @@
 ---
-title:         "NIGHT Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "Is NIGHT inflationary? All 24B NIGHT were minted at launch: 0 new coins and 0 burned in 90 days, 0.00% net. The 6B block-reward reserve has not paid out."
+title:         "NIGHT Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
+description:   "Is NIGHT inflationary? All 24B NIGHT were made at launch: 0 new coins and 0 burned from Sep 4 to Dec 3 2026, 0.00% net. The 6B reserve has not paid out."
 canonical_url: "https://mrnasdog.com/research/night/inflation"
 tags:          ["crypto", "night", "midnight", "cardano"]
 published:     true
@@ -10,70 +10,68 @@ published:     true
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the NIGHT coin page, with demand and price drivers: [mrnasdog.com/research/night](https://mrnasdog.com/research/night)
 
-# NIGHT Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
+# NIGHT Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-NIGHT supply did not grow at all in the last 90 days, because every one of the **24B** NIGHT was created at launch in late 2025 and no more can ever be made. From Aug 25 to Nov 23 2026 the count of circulating coins stayed at **16.6B**: **0** new NIGHT came in and **0** NIGHT was burned or bought back, so the net change is **0.00%**. Other trackers show **+0.02%**, close enough that the coin page carries no warning note.
+NIGHT supply was flat over the last 90 days: from Sep 4 to Dec 3 2026 no new NIGHT entered circulation, nothing was burned and nothing was bought back, so the net change is **0.00%**, and other trackers show about **+0.05%**. All **24B** NIGHT, the stated maximum, were made at launch in November 2025, and **16.61B** of them count as circulating. The other **7.39B** sit in three pools that have not sent out a single coin since Mar 13 2026.
 
 ## The verdict, in one paragraph
 
-Midnight is a privacy chain that works next to Cardano, and NIGHT is its coin. The full supply of **24B** NIGHT was minted in one go on Cardano, and that record shows one mint and no burns. About **16.6B** of those coins count as circulating, which includes the airdrop coins still thawing and the Midnight Foundation's share. The rest, about **7.4B**, sits in three pools that have not paid out: a **6B** reserve for future block rewards, and about **1.39B** more for the treasury and for people who missed the airdrop. Over the last 90 days the net change was **0.00%**, and with no dated payout in sight the next 90 days read the same. Other trackers show **+0.02%** for the same stretch, a difference of **0.02** points, so there is no warning note. The label is simple: a fully minted coin with steady supply for now, where the real change will come the day block rewards start.
+Midnight's NIGHT added **0** coins to circulation in the 90 days to Dec 3 2026 and removed **0**, for a net change of **0.00%**; the next 90 days, to Mar 3 2027, also project **0.00%**. Other supply trackers read **+0.05%** for the same stretch, a difference of only **0.05 points**, so the coin page carries no warning note. The airdrop coins that kept thawing all autumn were already part of the circulating count from launch day, so claiming them changed nothing in that count. The label that fits: a fully minted coin with its reserve still parked.
 
 ## Sell pressure: where new NIGHT comes from
 
-**Protocol inflation: 0.** No new NIGHT can be created, and the block rewards that will one day come out of the **6B** reserve have not started. Today a small set of approved companies runs Midnight's nodes, and Midnight says plainly that these operators earn no block rewards.
+Protocol inflation was **0**. Midnight never creates new NIGHT for block producers; it is designed to pay them from a **6B** NIGHT Reserve set aside at launch. Today a small group of trusted operators runs the network, and they earn no block rewards, so the Reserve has paid nothing out. A rewards plan is being written in public, and Midnight's roadmap lists block production rewards for the last quarter of 2026, but the plan is still a draft with no start date.
 
-**Vesting unlocks: 0.** The airdrop coins from the Glacier Drop and the Scavenger Mine thaw in four equal parts, 90 days apart, and the last part thaws between Sep 6 and Dec 4 2026. Roughly **1.1B** NIGHT thawed in this window. Those coins have been counted as circulating since launch, so the thaw does not raise the count, even though it hands more coins to people who can now sell them.
+Vesting unlocks were **0** for the count, even though coins were moving. The Glacier Drop and Scavenger Mine airdrops, about **4.55B** NIGHT together, thaw in four quarters 90 days apart, and the last quarter has been thawing since Sep 6 2026 and finishes on Dec 4 2026. Those coins were counted as circulating from launch day, so a holder claiming them moves NIGHT from the claim contract to a wallet without adding to the circulating number. On Dec 3 2026 about **3.62B** had been claimed and **931M** NIGHT was still waiting in the claim contract. Those unclaimed coins are real selling power for anyone watching the market, but they do not change the supply count.
 
-**Foundation and unscheduled unlocks: 0.** The Midnight Foundation's **8.4B** NIGHT and the **3.66B** launch allocation handed out when NIGHT started trading are both inside the circulating count already, so any sale from them moves coins without adding new ones. The treasury and the Lost-and-Found pool, which sit outside the count, did not release anything.
+Foundation and unscheduled unlocks were **0**. The Treasury, with **1.2B** NIGHT, and the Lost-and-Found pool, with **192.6M**, sent nothing out in the window or at any time since Mar 13 2026. The Midnight Foundation's **8.4B** NIGHT is already inside the circulating count, so even a sale by the Foundation would add nothing to it.
 
-**Long-term locked or bankruptcy: 0.** No court or bankrupt firm is holding NIGHT for a later payout. The roughly **515M** NIGHT stolen from the Wanchain bridge on Jul 21 2026 were already circulating before the theft, and the theft happened before this window.
+Long-term locked or bankruptcy supply was **0**. No court or failed firm holds NIGHT for a later payout. The roughly **515M** NIGHT stolen from the Wanchain bridge on Jul 21 2026 were already circulating, so the theft moved coins rather than adding any, and it happened before this window.
 
-**Unbacked bridge copies: 0.** About **526.5M** NIGHT copies trade on BNB Chain, but since the theft only **11.8M** NIGHT are left behind them in the bridge. No new copies were made in the window, and their count slipped by **4,708**.
+One extra line tracks the copies of NIGHT on BNB Chain. Their number fell by **4,708** between Sep 4 and Dec 3 2026, so no new copies were made. Since the bridge theft, about **514.6M** of those copies have had nothing locked behind them on Cardano. They sit outside the 24B count, so this line books **0**, but it is a risk for anyone holding the BNB Chain version.
 
 ## Buy pressure: where new NIGHT goes
 
-**Programmatic buyback: 0.** No contract or treasury buys NIGHT back, and none of the network's fees are set aside to do it.
+Programmatic buybacks were **0**: Midnight has no buyback, and no contract or treasury buys NIGHT on the market.
 
-**Protocol fee burn: 0.** People pay for Midnight transactions in DUST, a resource that holding NIGHT slowly produces and that cannot be traded. Because fees never touch NIGHT itself, more use of the network does not burn any coins, and not one NIGHT has been burned since launch.
+The protocol fee burn was **0**. Fees on Midnight are paid in DUST, a resource that holding NIGHT produces over time, so using the network never spends or destroys NIGHT. Not one NIGHT has been burned since launch.
 
-**Foundation buy: 0.** The Midnight Foundation has announced no plan to buy NIGHT, and exchange or fund buying only shifts coins that are already circulating.
+Foundation buying was **0**. The Midnight Foundation has not announced any plan to buy NIGHT back.
 
-**New long-term lock: 0.** No new lock removed NIGHT from the count. Holding NIGHT to make DUST, or moving it over to the Midnight network itself, leaves the coins counted as circulating.
+New long-term locks were **0**. NIGHT staking, which would let holders put coins behind a block producer, is on the roadmap for the first quarter of 2027 and is still a draft, so nothing is locked away yet.
 
 ## Foundation and overhang
 
-The Midnight Foundation holds the largest single share, **8.4B** NIGHT by its launch plan, and has said it has no near-term plan to sell. Because those coins already count as circulating, a Foundation sale would not change the supply figure, but it would add coins to the market.
+Three pools on Cardano hold everything outside the circulating count. The Reserve holds **6.0B** NIGHT and exists to pay block producers once rewards switch on. The Treasury holds **1.2B** NIGHT and stays locked until holders can vote on chain. The Lost-and-Found pool holds **192.6M** NIGHT for people who qualified for the Glacier Drop but missed the claim window, and it has no open date yet.
 
-The three pools outside the count are the true overhang. The **6B** reserve is meant to pay block producers over many years on a slowly falling curve, starting once outside stake pool operators can produce blocks. The treasury is meant to fund the ecosystem once on-chain voting exists, and the Lost-and-Found pool is for people who were eligible for the airdrop but never claimed. On-chain those two sit in wallets holding **1.2B** and **192.6M** NIGHT. None of the three has moved since Mar 13 2026.
+The Midnight Foundation's **8.4B** NIGHT and the **3.66B** launch allocation for exchanges and partners already count as circulating, as do the **931M** unclaimed airdrop coins. Their sales can weigh on the price, but they cannot raise the supply figure. If the Reserve, the Treasury or the Lost-and-Found pool sends coins out, those coins will show up as new supply at our next check.
 
-One more pool matters for traders rather than for the count: airdrop coins that are not yet redeemed. About **1.01B** NIGHT still sat in the airdrop claim contract on Nov 23 2026. Those coins stay claimable until about early March 2027, and Midnight has not said where any coins left unclaimed after that go.
+## How NIGHT compares to other privacy chains
 
-## How NIGHT compares to other privacy Layer 1 chains
+Zcash and Monero, the two best-known privacy coins, both create new coins with every block. Zcash has a 21M cap and cuts its block reward in half about every four years, so it still adds a little supply each day. Monero has no cap and, since its main emission ended, pays a steady 0.6 XMR per block forever. NIGHT works differently: every coin was made on day one, and the network will pay its block producers by drawing down a fixed Reserve instead of printing.
 
-Most privacy coins grow their supply every day. Zcash pays miners new coins in every block under a halving schedule, and Monero adds a small fixed amount of new coins forever, so both keep a steady flow of fresh supply. NIGHT is different: nothing is mined and nothing is printed, and the only future source of new circulating coins is the reserve that already exists.
+The closest model is Cardano itself. Cardano also started with a fixed maximum and pays stake pools from a reserve that shrinks a little each epoch, so its circulating supply grows slowly while the total never changes. Midnight's drafted rewards plan follows the same idea. The difference today is timing: Cardano's reserve has paid out since 2020, while Midnight's has not paid out at all yet.
 
-The closest model is Cardano itself, which also pays its stake pools from a reserve that shrinks a little over time. The big difference today is that NIGHT's reserve has not opened, so NIGHT shows a flat line where most proof of stake chains show steady growth. NIGHT also sits apart in how fees work: chains that burn fees can shrink when busy, while NIGHT gets no burn from use because fees are paid in DUST.
+NIGHT also stands apart on fees. Zcash and Monero charge fees in their own coin, and Ethereum burns part of every fee, but Midnight charges fees in DUST, so heavy use neither burns NIGHT nor makes users sell it to pay. That keeps the supply flat in both directions: no burn to shrink it, and no fee selling to add pressure.
 
 ## What to watch in the next 90 days
 
-**Dec 4 2026:** the last airdrop thaw ends. After that, no scheduled release of claimed airdrop coins remains, which takes away one steady source of selling.
+The thaw ends on Dec 4 2026, when the last airdrop quarter becomes fully claimable; it changes nothing in the supply count, but the **931M** NIGHT still in the claim contract can reach the market quickly once claimed.
 
-**Q4 2026 to Q1 2027:** Midnight's roadmap lists block production rewards for Q4 2026 and opening block production to Cardano stake pool operators, plus NIGHT staking, for Q1 2027. A draft proposal, still open on Nov 22 2026 and not yet approved, would pay out about **504M** NIGHT in the first year, a little over **3%** of today's circulating coins. The first day the reserve pays out is the day NIGHT supply starts to grow, and no day has been named yet.
+The claim window closes around Mar 4 2027, after a 90-day grace period; Midnight has not said what happens to coins still unclaimed then.
 
-**Around early March 2027:** the claim window for thawed airdrop coins closes, 90 days after Dec 4 2026. What happens to coins nobody claimed has not been announced.
+Block production rewards are listed for the last quarter of 2026; if they go live at the rate in the current draft, the Reserve would pay out roughly **504M** NIGHT in the first year, about **0.75%** of the circulating supply every 90 days.
 
-**Any date:** the opening of Lost-and-Found claims, and any treasury spending, would each move coins from outside the count into it.
+NIGHT staking and community block production are planned for the first quarter of 2027; staking would lock some NIGHT, while open block production is the step that starts the Reserve paying.
+
+The Wanchain bridge between Cardano and BNB Chain still has about **514.6M** NIGHT copies without backing; any plan to fix or close it would change what the BNB Chain version is worth.
 
 ## Summary
 
-NIGHT supply was flat from Aug 25 to Nov 23 2026, with **0** new coins and **0** coins burned, for a net change of **0.00%**.
+NIGHT's supply did not change in the 90 days to Dec 3 2026: **0** new coins, nothing burned, net **0.00%**, with the next 90 days also projected at **0.00%**.
 
-All **24B** NIGHT were minted at launch, about **16.6B** count as circulating, and the last airdrop thaw ending Dec 4 2026 was already part of that count.
+All **24B** NIGHT already exist, **16.61B** of them count as circulating, and the other **7.39B** sit in the Reserve, the Treasury and the Lost-and-Found pool, none of which has moved since Mar 13 2026.
 
-The real supply change ahead is the **6B** NIGHT reserve, which starts paying block producers once Midnight opens block production, an event set for Q4 2026 to Q1 2027 with no day named.
+The airdrop thaw ending on Dec 4 2026 adds nothing to the supply count, though **931M** unclaimed NIGHT can still be sold once claimed.
 
-Midnight's fees are paid in DUST, so busier use of the network will not burn NIGHT or offset that future payout.
-
----
-
-*MrNasdog Pressure Framework analysis of NIGHT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 23 2026.*
+The one change that would make NIGHT inflationary is block rewards from the Reserve, which are planned but have no start date as of Dec 3 2026.
