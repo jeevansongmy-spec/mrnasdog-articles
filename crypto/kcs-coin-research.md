@@ -1,6 +1,6 @@
 ---
 title:         "KuCoin Token (KCS) Tokenomics: 0.00% Supply in 90 Days"
-description:   "As of Nov 23 2026, new KuCoin Token supply runs at 0.00% over 90 days and 0.00% over 12 months."
+description:   "As of Dec 3 2026, new KuCoin Token supply runs at 0.00% over 90 days and 0.00% over 12 months."
 canonical_url: "https://mrnasdog.com/research/kcs"
 content_type:  "coin_hub"
 tags:          ["crypto", "kcs", "kucointoken", "should-i-buy"]
@@ -10,17 +10,17 @@ published:     true
 
 *Originally published at https://mrnasdog.com/research/kcs (checked Dec 3 2026)*
 
-As of Nov 23 2026, new KuCoin Token supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
+As of Dec 3 2026, new KuCoin Token supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Long-run signal:** negative (Dec 3 2026)
+- **Long-run signal:** mixed (Dec 3 2026)
 - **Score:** 4.5/10 — supply 4.5/5, demand 0/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
 - **Demand:** minimal (0/5)
-- **Price drivers:** 0 ▲ price up · 2 ▼ price down
+- **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Big wallets, votes and dates behind KCS
 
-2 things outside the score can move KCS's price — today 0 ▲ up, 2 ▼ down.
+2 things outside the score can move KCS's price — today 1 ▲ up, 1 ▼ down.
 
 ### ▼ Regulator pressure
 
@@ -39,26 +39,26 @@ Good for the price: Licenses won, bans lifted. Bad for it: More fines and bans. 
 | Oct 29 2026 | Exits Russia and Belarus |
 | Jan 2027 at the earliest | US ban may end (coming) |
 
-*Checked Nov 23 2026*
+*Checked Dec 3 2026*
 
-### ▼ KuCoin users' BTC
+### ▲ KuCoin users' BTC
 
-Users' BTC on KuCoin is down about 36% since Jun 2024.
+Up 6% in 30 days, still a third below Jun 2024.
 
-Users bring BTC in → price up · Users pull BTC out → price down. Now: ▼ down side.
+Users bring BTC in → price up · Users pull BTC out → price down. Now: ▲ up side.
 
 | Date | Users' BTC on KuCoin |
 |---|---|
-| Jul 31 2026 | 7,883 BTC |
 | Aug 31 2026 | 7,441 BTC |
 | Sep 30 2026 | 7,359 BTC |
 | Oct 31 2026 | 7,521 BTC |
+| Nov 30 2026 | 7,981 BTC |
 
-*Checked Nov 23 2026*
+*Checked Dec 3 2026*
 
 ## New KCS hitting the market
 
-KuCoin Token is the KuCoin exchange coin. No new KCS is made and KuCoin has burned none since Dec 31 2025, so supply is flat at 0.00% over 90 days, while a 2022 lock wallet still holds 47.5M KCS that has never moved.
+KuCoin's exchange token. No new KCS is made, KuCoin has burned none since Dec 31 2025, and a 47.5M KCS lock wallet has not moved since 2022, so supply is flat.
 
 New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 80 of 100).
 
@@ -72,31 +72,31 @@ Members get the rest of the KuCoin Token demand read on mrnasdog.com.
 
 ### Is KuCoin Token (KCS) inflationary or deflationary?
 
-KuCoin Token (KCS) is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and 0.00% over the next year (checked Nov 23 2026). New KCS and removed KCS about cancel out.
+KuCoin Token (KCS) is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and 0.00% over the next year (checked Dec 3 2026). New KCS and removed KCS about cancel out.
 
 ### What is the KCS inflation rate in 2026?
 
-About 0.00% a year: that is how much KuCoin Token (KCS) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Nov 23 2026). That puts KCS #80 of 100 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much KuCoin Token (KCS) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 3 2026). That puts KCS #80 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KCS token unlock?
 
-No dated KuCoin Token (KCS) unlock is scheduled in the next 90 days (checked Nov 23 2026).
+No dated KuCoin Token (KCS) unlock is scheduled in the next 90 days (checked Dec 3 2026).
 
 ### Does KuCoin Token burn or buy back KCS?
 
-Not in a way that removes KCS today: nothing takes KCS off the market over the next 90 days (checked Nov 23 2026). Nothing burned since the 20,240 KCS burn of Dec 31 2025, and the chain has no fee burn: KuCoin's monthly buy-and-burn has gone quiet.
+Not in a way that removes KCS today: nothing takes KCS off the market over the next 90 days (checked Dec 3 2026). Nothing burned since the 20,240 KCS burn of Dec 31 2025, and the chain has no fee burn: KuCoin's buy-and-burn has been quiet all of 2026.
 
 ### Where does new KCS supply come from?
 
-Almost no new KCS reaches the market over the next 90 days (checked Nov 23 2026). No new KCS is made, and the 2022 lock wallet (47.5M KCS) has sent nothing since Mar 31 2022, so the Oct 1 2026 paper unlock added no coins.
+Almost no new KCS reaches the market over the next 90 days (checked Dec 3 2026). No new KCS is made, and the 2022 lock wallet (47.5M KCS) has sent nothing since Mar 31 2022, so the Oct 1 2026 paper unlock added no coins.
 
 ### How much KCS is in circulation?
 
-About 140M KCS is in circulation (checked Nov 23 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
+About 140M KCS is in circulation (checked Dec 3 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does KCS have more new supply than ARB, JUP or POL?
+### Does KCS have more new supply than JUP, GT or RENDER?
 
-Over the next 90 days (checked Nov 23 2026): KCS 0.00%, ARB +4.59%, JUP −0.01%, POL −0.31%. KCS sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): KCS 0.00%, JUP −0.01%, GT −1.97%, RENDER +0.08%. KCS sits in the middle of these 4 coins.
 
 ## Go deeper on KuCoin Token
 

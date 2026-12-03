@@ -1,6 +1,6 @@
 ---
 title:         "Midnight (NIGHT) Supply & Demand: 0.00% Supply in 90 Days"
-description:   "Midnight (NIGHT) supply changes 0.00% over the next 90 days and +2.20% over a year (checked Nov 23 2026)."
+description:   "Midnight (NIGHT) supply changes 0.00% over the next 90 days and +2.28% over a year (checked Dec 3 2026)."
 canonical_url: "https://mrnasdog.com/research/night"
 content_type:  "coin_hub"
 tags:          ["crypto", "night", "midnight", "should-i-buy"]
@@ -10,19 +10,19 @@ published:     true
 
 *Live page: https://mrnasdog.com/research/night · checked Dec 3 2026*
 
-Midnight (NIGHT) supply changes **0.00%** over the next 90 days and **+2.20%** over a year (checked Nov 23 2026).
+Midnight (NIGHT) supply changes **0.00%** over the next 90 days and **+2.28%** over a year (checked Dec 3 2026).
 
 - **Signal:** positive (by the law of supply and demand)
 - **Score:** 7/10 — supply 4.5/5, demand 2.5/5
-- **Supply growth:** 0.00% in 90 days · +2.20% in a year
+- **Supply growth:** 0.00% in 90 days · +2.28% in a year
 - **How much people want it:** modest (2.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Supply — new NIGHT in the next 90 days
 
-All 24B NIGHT were minted at launch and supply was flat for 90 days. The real change comes when the 6B reserve starts paying block producers.
+All 24B NIGHT already exist and supply was flat for 90 days. The last airdrop coins finish thawing Dec 4 2026, and a 6B reserve waits to pay block producers.
 
-Over the next 90 days NIGHT supply changes 0.00%; across a full year, +2.20%. That puts supply at 4.5/5 (flat) (place 83 of 100).
+Over the next 90 days NIGHT supply changes 0.00%; across a full year, +2.28%. That puts supply at 4.5/5 (flat) (place 83 of 100).
 
 ## NIGHT price drivers the score does not count
 
@@ -45,7 +45,7 @@ First UK bank live Nov 17; staking aims Mar 31 2027.
 | Q4 2026 (roadmap) | Block rewards start (coming) |
 | Q1 2027 (roadmap) | Pool blocks + staking (coming) |
 
-*Checked Nov 23 2026*
+*Checked Dec 3 2026*
 
 ### ▲ Charles Hoskinson
 
@@ -64,7 +64,7 @@ Big promises come true → price up · Hype fades, goals slip → price down. To
 | Dec 15 2026 | Midnight talk, surprises (coming) |
 | Within 2 years (his goal) | Goal: bigger than Zcash (coming) |
 
-*Checked Nov 23 2026*
+*Checked Dec 3 2026*
 
 ## Who wants Midnight right now
 
@@ -76,31 +76,31 @@ Members get the rest of the Midnight demand read on mrnasdog.com.
 
 ### Is Midnight (NIGHT) inflationary or deflationary?
 
-As of Nov 23 2026, Midnight (NIGHT) supply moves 0.00% in 90 days and +2.20% in a year, so NIGHT is about flat. What is created and what is removed roughly match.
+As of Dec 3 2026, Midnight (NIGHT) supply moves 0.00% in 90 days and +2.28% in a year, so NIGHT is about flat. What is created and what is removed roughly match.
 
 ### What is the NIGHT inflation rate in 2026?
 
-Midnight (NIGHT) supply grows +2.20% over the next 12 months and 0.00% over the next 90 days (checked Nov 23 2026). That puts NIGHT #83 of 100 coins we track for new supply (#1 = the most new supply).
+Midnight (NIGHT) supply grows +2.28% over the next 12 months and 0.00% over the next 90 days (checked Dec 3 2026). That puts NIGHT #83 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NIGHT token unlock?
 
-No dated Midnight (NIGHT) unlock is scheduled in the next 90 days (checked Nov 23 2026).
+No dated Midnight (NIGHT) unlock is scheduled in the next 90 days (checked Dec 3 2026).
 
 ### Does Midnight burn or buy back NIGHT?
 
-Not in a way that removes NIGHT today: nothing takes NIGHT off the market over the next 90 days (checked Nov 23 2026). Nothing is burned or bought back: Midnight fees are paid in DUST, which holding NIGHT produces, so NIGHT itself is never spent.
+Not in a way that removes NIGHT today: nothing takes NIGHT off the market over the next 90 days (checked Dec 3 2026). Nothing is burned or bought back: Midnight fees are paid in DUST, which holding NIGHT produces, so NIGHT itself is never spent.
 
 ### Where does new NIGHT supply come from?
 
-Almost no new NIGHT reaches the market over the next 90 days (checked Nov 23 2026). No new NIGHT entered the count in 90 days. The 6B reserve for block rewards, the 1.2B treasury and a 192.6M late-claim pool have not moved since Mar 13 2026; block rewards are planned but have no start day.
+Almost no new NIGHT reaches the market over the next 90 days (checked Dec 3 2026). No new NIGHT entered the count in 90 days. The 6B reserve for block rewards, the 1.2B treasury and a 192.6M late-claim pool have not moved since Mar 13 2026; block rewards are planned but have no start date.
 
 ### How much NIGHT is in circulation?
 
-Midnight (NIGHT) has about 16.6B coins in circulation as of Nov 23 2026; the next 90 days change that by 0.00% (+2.20% over a year).
+Midnight (NIGHT) has about 16.6B coins in circulation as of Dec 3 2026; the next 90 days change that by 0.00% (+2.28% over a year).
 
-### Does NIGHT have more new supply than POL, PIEVERSE or KAS?
+### Does NIGHT have more new supply than ETC, ARB or JUP?
 
-Over the next 90 days (checked Nov 23 2026): NIGHT 0.00%, POL −0.31%, PIEVERSE +23.66%, KAS +0.50%. NIGHT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): NIGHT 0.00%, ETC +0.59%, ARB +4.59%, JUP −0.01%. NIGHT sits in the middle of these 4 coins.
 
 ## Where to read the rest of NIGHT
 
