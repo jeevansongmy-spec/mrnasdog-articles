@@ -8,14 +8,14 @@ published:     true
 ---
 # Stellar (XLM) Tokenomics: +2.26% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/xlm (checked Nov 30 2026)*
+*Originally published at https://mrnasdog.com/research/xlm (checked Dec 3 2026)*
 
 As of Nov 29 2026, new Stellar supply runs at **+2.26%** over 90 days and **+9.18%** over 12 months.
 
-- **Signal today:** negative (Nov 30 2026)
-- **MrNasDog score:** 3.5/10 — supply 1.5/5, demand 2/5
+- **Signal today:** negative (Dec 3 2026)
+- **MrNasDog score:** 3/10 — supply 1.5/5, demand 1.5/5
 - **New coins:** +2.26% in 90 days · +9.18% in a year
-- **Demand:** weak (2/5)
+- **Demand:** very weak (1.5/5)
 - **Drivers:** 1 ▲ price up · 0 ▼ price down
 
 ## Where new Stellar comes from
@@ -26,7 +26,7 @@ New XLM: +2.26% in 90 days, +9.18% in a year. Supply score 1.5/5, "heavy".
 
 ## Demand today
 
-Stellar demand: 2/5 (**weak**), place #64 among 109 coins — interest today plus the buying that could come later.
+Stellar demand: 1.5/5 (**very weak**), place #74 among 109 coins — interest today plus the buying that could come later.
 
 The members-only part of XLM's demand section is not included.
 

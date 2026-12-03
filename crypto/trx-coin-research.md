@@ -8,7 +8,7 @@ published:     true
 ---
 # TRON (TRX) Supply & Demand: +0.14% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/trx · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/trx · checked Dec 3 2026*
 
 TRON (TRX) supply changes **+0.14%** over the next 90 days and **+0.57%** over a year (checked Nov 28 2026).
 
@@ -36,18 +36,18 @@ Besides supply and demand, we track 2 price drivers for TRON: 2 ▲ and 0 ▼ ri
 
 ### ▲ USDT on Tron
 
-USDT on Tron grew 18% in 365 days, to 91.2B.
+USDT on Tron grew 17% in 365 days, to 91.3B.
 
 Good for the price: More USDT on Tron. Bad for it: USDT leaves Tron. Right now it points up.
 
 | Date | Tron | Ethereum |
 |---|---|---|
-| Aug 31 2026 | 91.9 B USDT | 73.5 B USDT |
 | Sep 30 2026 | 92.5 B USDT | 73.5 B USDT |
 | Oct 31 2026 | 92.7 B USDT | 71.1 B USDT |
-| Nov 29 2026 | 91.2 B USDT | 65.7 B USDT |
+| Nov 30 2026 | 91.2 B USDT | 65.5 B USDT |
+| Dec 3 2026 | 91.3 B USDT | 65.2 B USDT |
 
-*Checked Nov 28 2026*
+*Checked Dec 2 2026*
 
 ### ▲ Justin Sun
 

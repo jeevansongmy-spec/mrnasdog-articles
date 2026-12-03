@@ -8,14 +8,14 @@ published:     true
 ---
 # DASH Supply & Demand: +0.70% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/dash · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/dash · checked Dec 3 2026*
 
 DASH supply changes **+0.70%** over the next 90 days and **+2.81%** over a year (checked Nov 24 2026).
 
 - **Signal:** mixed (by the law of supply and demand)
-- **Score:** 5/10 — supply 2.5/5, demand 2.5/5
+- **Score:** 4.5/10 — supply 2.5/5, demand 2/5
 - **Supply growth:** +0.70% in 90 days · +2.81% in a year
-- **How much people want it:** modest (2.5/5)
+- **How much people want it:** weak (2/5)
 - **Price drivers:** 0 ▲ price up · 0 ▼ price down
 
 ## Supply: how much new DASH is coming
@@ -26,7 +26,7 @@ Over the next 90 days DASH supply changes +0.70%; across a full year, +2.81%. Th
 
 ## DASH demand
 
-People's appetite for Dash is **modest**: 2.5/5, ranked #47 of 109.
+People's appetite for Dash is **weak**: 2/5, ranked #64 of 109.
 
 The members-only part of DASH's demand section is not included.
 
@@ -98,9 +98,9 @@ In our count, about 132K new DASH reaches the market over the next 90 days (chec
 
 DASH has about 12.9M coins in circulation as of Nov 24 2026; the next 90 days change that by +0.70% (+2.81% over a year).
 
-### Does DASH have more new supply than BLIFE, FLR or STABLE?
+### Does DASH have more new supply than BLIFE, FLR or ZRO?
 
-Over the next 90 days (checked Nov 24 2026): DASH +0.70%, BLIFE 0.00%, FLR +1.00%, STABLE 0.00%. DASH sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): DASH +0.70%, BLIFE 0.00%, FLR +1.00%, ZRO +17.30%. DASH sits in the middle of these 4 coins.
 
 ## Read more on DASH
 

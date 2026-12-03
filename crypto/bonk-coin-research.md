@@ -8,7 +8,7 @@ published:     true
 ---
 # BONK Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/bonk · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/bonk · checked Dec 3 2026*
 
 BONK supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Nov 27 2026).
 
@@ -59,7 +59,7 @@ Over the next 90 days BONK supply changes 0.00%; across a full year, 0.00%. That
 
 ## Who wants Bonk right now
 
-People's appetite for Bonk is **modest**: 2.5/5, ranked #47 of 109.
+People's appetite for Bonk is **modest**: 2.5/5, ranked #50 of 109.
 
 The members-only part of BONK's demand section is not included.
 

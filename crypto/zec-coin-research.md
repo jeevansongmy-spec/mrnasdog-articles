@@ -8,7 +8,7 @@ published:     true
 ---
 # Zcash (ZEC) Supply & Demand: +0.95% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/zec · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/zec · checked Dec 3 2026*
 
 Zcash (ZEC) supply changes **+0.95%** over the next 90 days and **+3.84%** over a year (checked Nov 28 2026).
 
@@ -39,18 +39,18 @@ They hold more → price up · They sell → price down. Now: ▼ down side.
 
 ### ▲ Private pool bug
 
-319K ZEC still in the old pool; 4.2M moved safely.
+313K ZEC still in the old pool; 4.3M moved safely.
 
 Good for the price: Old pool empties. Bad for it: Old pool grows. Today: the price-up case.
 
 | Date | Old pool (Orchard) | New pool (Ironwood) |
 |---|---|---|
-| Aug 31 2026 | 0.471 M ZEC | 3.84 M ZEC |
 | Sep 30 2026 | 0.379 M ZEC | 4.06 M ZEC |
 | Oct 31 2026 | 0.344 M ZEC | 4.18 M ZEC |
 | Nov 29 2026 | 0.319 M ZEC | 4.25 M ZEC |
+| Dec 3 2026 | 0.313 M ZEC | 4.29 M ZEC |
 
-*Checked Nov 28 2026*
+*Checked Dec 2 2026*
 
 ### ▲ Privacy-coin rules
 
@@ -75,7 +75,7 @@ Good for the price: New ETFs, open doors. Bad for it: New bans. Today: the price
 
 Zcash mints about 1,800 ZEC a day toward a 21M cap; the NU7 fee removal takes out almost nothing, so supply grows about 0.95% per 90 days until the next halving around Nov 2028.
 
-Over the next 90 days ZEC supply changes +0.95%; across a full year, +3.84%. That puts supply at 2/5 (growing), #46 of 100 for new supply.
+Over the next 90 days ZEC supply changes +0.95%; across a full year, +3.84%. That puts supply at 2/5 (growing), #47 of 100 for new supply.
 
 ## Demand: how much people want ZEC
 
@@ -91,7 +91,7 @@ As of Nov 28 2026, Zcash (ZEC) supply moves +0.95% in 90 days and +3.84% in a ye
 
 ### What is the ZEC inflation rate in 2026?
 
-Zcash (ZEC) supply grows +3.84% over the next 12 months and +0.95% over the next 90 days (checked Nov 28 2026). That puts ZEC #46 of 100 coins we track for new supply (#1 = the most new supply).
+Zcash (ZEC) supply grows +3.84% over the next 12 months and +0.95% over the next 90 days (checked Nov 28 2026). That puts ZEC #47 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ZEC token unlock?
 

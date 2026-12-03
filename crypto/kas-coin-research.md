@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Kaspa (KAS) Inflationary? +0.50% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kas, updated Nov 29 2026*
+*From https://mrnasdog.com/research/kas, updated Dec 3 2026*
 
 How much new KAS is coming? **+0.50%** in the next 90 days, **+1.58%** in the next year — checked Nov 23 2026.
 
@@ -47,10 +47,10 @@ Good for the price: Miners return. Bad for it: Miners leave.
 
 | Date | Hashrate |
 |---|---|
-| Aug 31 2026 | 326 PH/s |
 | Sep 30 2026 | 346 PH/s |
 | Oct 31 2026 | 365 PH/s |
-| Nov 29 2026 | 321 PH/s |
+| Nov 30 2026 | 312 PH/s |
+| Dec 3 2026 | 299 PH/s |
 
 *Checked Nov 23 2026*
 
@@ -92,9 +92,9 @@ In our count, about 138M new KAS reaches the market over the next 90 days (check
 
 About 27.8B KAS is in circulation (checked Nov 23 2026). Over the next 90 days that changes +0.50%, and over a year +1.58%.
 
-### Does KAS have more new supply than RENDER, ALGO or GT?
+### Does KAS have more new supply than PIEVERSE, ALGO or GT?
 
-Over the next 90 days (checked Nov 23 2026): KAS +0.50%, RENDER +0.08%, ALGO +0.35%, GT −3.06%. KAS has the most new supply of these 4 coins.
+Over the next 90 days (checked Nov 23 2026): KAS +0.50%, PIEVERSE +23.66%, ALGO +0.35%, GT −1.97%. KAS sits in the middle of these 4 coins.
 
 ## Where to read the rest of KAS
 

@@ -8,11 +8,11 @@ published:     true
 ---
 # Filecoin (FIL) Tokenomics: +2.75% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/fil (checked Nov 29 2026)*
+*Originally published at https://mrnasdog.com/research/fil (checked Dec 3 2026)*
 
 As of Nov 24 2026, new Filecoin supply runs at **+2.75%** over 90 days and **+8.84%** over 12 months.
 
-- **Signal:** negative (Nov 29 2026)
+- **Signal:** negative (Dec 3 2026)
 - **Score:** 2.5/10 — supply 1/5, demand 1.5/5
 - **Supply growth:** +2.75% in 90 days · +8.84% in a year
 - **How much people want it:** very weak (1.5/5)
@@ -26,7 +26,7 @@ New FIL: +2.75% in 90 days, +8.84% in a year. Supply score 1/5, "very heavy", #2
 
 ## Demand: how much people want FIL
 
-Filecoin demand: 1.5/5 (**very weak**), place #76 among 109 coins — interest today plus the buying that could come later.
+Filecoin demand: 1.5/5 (**very weak**), place #74 among 109 coins — interest today plus the buying that could come later.
 
 Extra Filecoin demand detail for members stays on the live page.
 
@@ -42,10 +42,10 @@ More data stored → price up · Storage keeps shrinking → price down. Now: �
 
 | Date | Storage capacity |
 |---|---|
-| Aug 31 2026 | 1.38 EiB |
 | Sep 27 2026 | 1.34 EiB |
 | Oct 31 2026 | 1.21 EiB |
-| Nov 29 2026 | 1.1 EiB |
+| Nov 30 2026 | 1.1 EiB |
+| Dec 3 2026 | 1.1 EiB |
 
 *Checked Nov 24 2026*
 
@@ -91,9 +91,9 @@ In our count, about 23.8M new FIL reaches the market over the next 90 days (chec
 
 About 854M FIL is in circulation (checked Nov 24 2026). Over the next 90 days that changes +2.75%, and over a year +8.84%.
 
-### Does FIL have more new supply than ZRO, ETHFI or BLIFE?
+### Does FIL have more new supply than STX, ETHFI or BLIFE?
 
-Over the next 90 days (checked Nov 24 2026): FIL +2.75%, ZRO +17.38%, ETHFI 0.00%, BLIFE 0.00%. FIL sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): FIL +2.75%, STX +1.26%, ETHFI 0.00%, BLIFE 0.00%. FIL has the most new supply of these 4 coins.
 
 ## Go deeper on Filecoin
 

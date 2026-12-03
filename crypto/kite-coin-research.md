@@ -8,7 +8,7 @@ published:     true
 ---
 # Is KITE Inflationary? +22.04% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kite, updated Nov 29 2026*
+*From https://mrnasdog.com/research/kite, updated Dec 3 2026*
 
 How much new KITE is coming? **+22.04%** in the next 90 days, **+88.14%** in the next year — checked Nov 26 2026.
 
@@ -26,7 +26,7 @@ Kite adds +22.04% new supply in the next 90 days and +88.14% over a year — sup
 
 ## Demand today
 
-Demand reads **weak** (2/5), #63 of 109 coins we track — that is how much people want KITE now and how much buying could still come.
+Demand reads **weak** (2/5), #64 of 109 coins we track — that is how much people want KITE now and how much buying could still come.
 
 A deeper KITE demand breakdown is on the page for members.
 
@@ -42,10 +42,10 @@ Use fell hard after Passport dropped Kite Chain on Nov 17 2026.
 
 | Date | Daily transactions |
 |---|---|
-| Nov 22 2026 | 610 txs |
 | Nov 23 2026 | 47,356 txs |
 | Nov 24 2026 | 34,785 txs |
-| Nov 29 2026 | 30,627 txs |
+| Nov 30 2026 | 30,411 txs |
+| Dec 3 2026 | 90,048 txs |
 
 *Checked Nov 26 2026*
 
@@ -94,9 +94,9 @@ In our count, about 527M new KITE reaches the market over the next 90 days (chec
 
 About 2.39B KITE is in circulation (checked Nov 26 2026). Over the next 90 days that changes +22.04%, and over a year +88.14%.
 
-### Does KITE have more new supply than FF, APT or TIA?
+### Does KITE have more new supply than RAY, APT or TIA?
 
-Over the next 90 days (checked Nov 26 2026): KITE +22.04%, FF +17.18%, APT +2.02%, TIA +2.30%. KITE has the most new supply of these 4 coins.
+Over the next 90 days (checked Nov 26 2026): KITE +22.04%, RAY +0.16%, APT +2.02%, TIA +2.30%. KITE has the most new supply of these 4 coins.
 
 ## More on Kite
 

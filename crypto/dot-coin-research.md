@@ -8,11 +8,11 @@ published:     true
 ---
 # Polkadot (DOT) Tokenomics: +0.80% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/dot (checked Dec 1 2026)*
+*Originally published at https://mrnasdog.com/research/dot (checked Dec 3 2026)*
 
 As of Dec 1 2026, new Polkadot supply runs at **+0.80%** over 90 days and **+3.26%** over 12 months.
 
-- **Signal today:** mixed (Dec 1 2026)
+- **Signal today:** mixed (Dec 3 2026)
 - **MrNasDog score:** 5.5/10 — supply 2.5/5, demand 3/5
 - **New coins:** +0.80% in 90 days · +3.26% in a year
 - **Demand:** moderate (3/5)
@@ -45,7 +45,7 @@ Good for the price: ETF holds more DOT. Bad for it: ETF holders sell. Today: the
 | Oct 12 2026 | 10.2 M DOT |
 | Oct 31 2026 | 10.1 M DOT |
 | Nov 30 2026 | 10 M DOT |
-| Dec 2 2026 | 10 M DOT |
+| Dec 3 2026 | 10 M DOT |
 
 *Checked Dec 1 2026*
 
@@ -90,9 +90,9 @@ In our count, about 13.8M new DOT reaches the market over the next 90 days (chec
 
 About 1.71B DOT is in circulation (checked Dec 1 2026). Over the next 90 days that changes +0.80%, and over a year +3.26%.
 
-### Does DOT have more new supply than ASTER, MORPHO or ICP?
+### Does DOT have more new supply than VVV, ICP or MORPHO?
 
-Over the next 90 days (checked Dec 1 2026): DOT +0.80%, ASTER +0.26%, MORPHO +6.03%, ICP +0.57%. DOT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 1 2026): DOT +0.80%, VVV +2.80%, ICP +0.56%, MORPHO +5.97%. DOT sits in the middle of these 4 coins.
 
 ## More on Polkadot
 

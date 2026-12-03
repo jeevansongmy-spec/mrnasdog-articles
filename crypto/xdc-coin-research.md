@@ -8,7 +8,7 @@ published:     true
 ---
 # Is XDC Network (XDC) Inflationary? +4.31% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/xdc, updated Nov 29 2026*
+*From https://mrnasdog.com/research/xdc, updated Dec 3 2026*
 
 How much new XDC is coming? **+4.31%** in the next 90 days, **+4.58%** in the next year — checked Nov 23 2026.
 
@@ -26,7 +26,7 @@ XDC Network adds +4.31% new supply in the next 90 days and +4.58% over a year �
 
 ## Who wants XDC Network right now
 
-Demand reads **low** (1/5), #94 of 109 coins we track — that is how much people want XDC now and how much buying could still come.
+Demand reads **low** (1/5), #92 of 109 coins we track — that is how much people want XDC now and how much buying could still come.
 
 A deeper XDC demand breakdown is on the page for members.
 
@@ -61,10 +61,10 @@ Good for the price: More dollars settle on XDC. Bad for it: Dollars leave XDC. T
 
 | Date | USDC |
 |---|---|
-| Aug 31 2026 | $72.7M |
 | Sep 30 2026 | $57.7M |
 | Oct 31 2026 | $60.4M |
-| Nov 29 2026 | $57.5M |
+| Nov 30 2026 | $57.5M |
+| Dec 3 2026 | $57M |
 
 *Checked Nov 23 2026*
 

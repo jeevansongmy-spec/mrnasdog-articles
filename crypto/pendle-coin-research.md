@@ -8,7 +8,7 @@ published:     true
 ---
 # PENDLE Inflation Rate: +2.62% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pendle — numbers checked Nov 29 2026*
+*Source: https://mrnasdog.com/research/pendle — numbers checked Dec 3 2026*
 
 **+2.62%** in 90 days, **+10.22%** in a year: that is how fast PENDLE supply changes as of Nov 26 2026.
 
@@ -36,10 +36,10 @@ Good for the price: More money parked. Bad for it: Money keeps leaving. Right no
 
 | Date | Money in Pendle |
 |---|---|
-| Aug 31 2026 | $1.18B |
 | Sep 30 2026 | $1.26B |
 | Oct 31 2026 | $1.02B |
-| Nov 29 2026 | $0.781B |
+| Nov 30 2026 | $0.78B |
+| Dec 3 2026 | $0.772B |
 
 *Checked Nov 26 2026*
 
@@ -60,7 +60,7 @@ Ethena fell from 70% of Pendle's money to about 5%
 
 ## Who wants Pendle right now
 
-How much do people want PENDLE? **modest** — 2.5 out of 5, #47 of 109.
+How much do people want PENDLE? **modest** — 2.5 out of 5, #50 of 109.
 
 Extra Pendle demand detail for members stays on the live page.
 

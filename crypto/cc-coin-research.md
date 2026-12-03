@@ -8,7 +8,7 @@ published:     true
 ---
 # Canton Coin (CC) Inflation Rate: +1.60% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/cc — numbers checked Nov 30 2026*
+*Source: https://mrnasdog.com/research/cc — numbers checked Dec 3 2026*
 
 **+1.60%** in 90 days, **+6.50%** in a year: that is how fast Canton Coin (CC) supply changes as of Nov 30 2026.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Render Network (RENDER) Supply & Demand: +0.08% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/render · checked Nov 30 2026*
+*Live page: https://mrnasdog.com/research/render · checked Dec 3 2026*
 
 Render Network (RENDER) supply changes **+0.08%** over the next 90 days and **+0.32%** over a year (checked Nov 29 2026).
 
@@ -45,7 +45,7 @@ Good for the price: OTOY holds, no selling. Bad for it: OTOY moves more out.
 | Sep 30 2026 | 81.9 M RENDER |
 | Oct 31 2026 | 81.9 M RENDER |
 | Nov 30 2026 | 81.9 M RENDER |
-| Dec 1 2026 | 81.9 M RENDER |
+| Dec 3 2026 | 81.9 M RENDER |
 
 *Checked Nov 29 2026*
 
@@ -94,9 +94,9 @@ In our count, about 1.64M new RENDER reaches the market over the next 90 days (c
 
 Render Network (RENDER) has about 557M coins in circulation as of Nov 29 2026; the next 90 days change that by +0.08% (+0.32% over a year).
 
-### Does RENDER have more new supply than ALGO, GT or ATOM?
+### Does RENDER have more new supply than GT, ATOM or PI?
 
-Over the next 90 days (checked Nov 29 2026): RENDER +0.08%, ALGO +0.35%, GT −3.06%, ATOM +3.17%. RENDER sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 29 2026): RENDER +0.08%, GT −1.97%, ATOM +3.17%, PI +3.87%. RENDER sits in the middle of these 4 coins.
 
 ## Where to read the rest of RENDER
 

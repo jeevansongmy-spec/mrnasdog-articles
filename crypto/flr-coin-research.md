@@ -8,7 +8,7 @@ published:     true
 ---
 # Flare (FLR) Inflation Rate: +1.00% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/flr — numbers checked Nov 29 2026*
+*Source: https://mrnasdog.com/research/flr — numbers checked Dec 3 2026*
 
 **+1.00%** in 90 days, **+4.07%** in a year: that is how fast Flare (FLR) supply changes as of Nov 25 2026.
 
@@ -44,9 +44,9 @@ In our count, about 909M new FLR reaches the market over the next 90 days (check
 
 Flare (FLR) has about 87.9B coins in circulation as of Nov 25 2026; the next 90 days change that by +1.00% (+4.07% over a year).
 
-### Does FLR have more new supply than DASH, STABLE or VET?
+### Does FLR have more new supply than DASH, ZRO or STABLE?
 
-Over the next 90 days (checked Nov 25 2026): FLR +1.00%, DASH +0.70%, STABLE 0.00%, VET 0.00%. FLR has the most new supply of these 4 coins.
+Over the next 90 days (checked Nov 25 2026): FLR +1.00%, DASH +0.70%, ZRO +17.30%, STABLE 0.00%. FLR sits in the middle of these 4 coins.
 
 ## Supply: how much new FLR is coming
 
@@ -56,7 +56,7 @@ Expect +1.00% more FLR in 90 days (+4.07% over the year). On supply alone Flare 
 
 ## Demand today
 
-How much do people want FLR? **very weak** — 1.5 out of 5, #76 of 109.
+How much do people want FLR? **very weak** — 1.5 out of 5, #74 of 109.
 
 (Members see more FLR demand detail on the page; it is not repeated here.)
 
@@ -72,10 +72,10 @@ More XRP comes in → price up · XRP leaves Flare → price down. Now: ▼ down
 
 | Date | FXRP supply |
 |---|---|
-| Aug 31 2026 | 147 M FXRP |
 | Sep 30 2026 | 144 M FXRP |
 | Oct 31 2026 | 144 M FXRP |
-| Nov 29 2026 | 145 M FXRP |
+| Nov 30 2026 | 145 M FXRP |
+| Dec 3 2026 | 146 M FXRP |
 
 *Checked Nov 25 2026*
 

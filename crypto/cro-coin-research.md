@@ -8,7 +8,7 @@ published:     true
 ---
 # Cronos (CRO) Supply & Demand: +7.00% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/cro · checked Nov 30 2026*
+*Live page: https://mrnasdog.com/research/cro · checked Dec 3 2026*
 
 Cronos (CRO) supply changes **+7.00%** over the next 90 days and **+27.76%** over a year (checked Nov 30 2026).
 

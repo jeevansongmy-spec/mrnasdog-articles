@@ -8,11 +8,11 @@ published:     true
 ---
 # Cosmos Hub (ATOM) Tokenomics: +3.17% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/atom (checked Nov 29 2026)*
+*Originally published at https://mrnasdog.com/research/atom (checked Dec 3 2026)*
 
 As of Nov 23 2026, new Cosmos Hub supply runs at **+3.17%** over 90 days and **+13.51%** over 12 months.
 
-- **Long-run signal:** negative (Nov 29 2026)
+- **Long-run signal:** negative (Dec 3 2026)
 - **Score:** 3.5/10 — supply 1/5, demand 2.5/5
 - **New supply:** +3.17% in 90 days · +13.51% in a year
 - **Demand:** modest (2.5/5)
@@ -68,7 +68,7 @@ New ATOM: +3.17% in 90 days, +13.51% in a year. Supply score 1/5, "very heavy" (
 
 ## Demand today
 
-Cosmos Hub demand: 2.5/5 (**modest**), place #47 among 109 coins — interest today plus the buying that could come later.
+Cosmos Hub demand: 2.5/5 (**modest**), place #50 among 109 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Cosmos Hub demand read on mrnasdog.com.
 
@@ -98,9 +98,9 @@ In our count, about 17.3M new ATOM reaches the market over the next 90 days (che
 
 About 544M ATOM is in circulation (checked Nov 23 2026). Over the next 90 days that changes +3.17%, and over a year +13.51%.
 
-### Does ATOM have more new supply than GT, PI or INJ?
+### Does ATOM have more new supply than RENDER, PI or INJ?
 
-Over the next 90 days (checked Nov 23 2026): ATOM +3.17%, GT −3.06%, PI +3.87%, INJ +0.78%. ATOM sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 23 2026): ATOM +3.17%, RENDER +0.08%, PI +3.87%, INJ +0.78%. ATOM sits in the middle of these 4 coins.
 
 ## Where to read the rest of ATOM
 

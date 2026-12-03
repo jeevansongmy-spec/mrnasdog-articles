@@ -8,7 +8,7 @@ published:     true
 ---
 # Bittensor (TAO) Inflation Rate: +2.65% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/tao — numbers checked Nov 30 2026*
+*Source: https://mrnasdog.com/research/tao — numbers checked Dec 3 2026*
 
 **+2.65%** in 90 days, **+10.77%** in a year: that is how fast Bittensor (TAO) supply changes as of Nov 30 2026.
 

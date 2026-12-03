@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Mantle (MNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/mnt, updated Dec 1 2026*
+*From https://mrnasdog.com/research/mnt, updated Dec 3 2026*
 
 How much new MNT is coming? **0.00%** in the next 90 days, **+1.33%** in the next year — checked Dec 1 2026.
 
 - **Long-run signal:** mixed for Mantle
-- **Score:** 5/10 — supply 4.5/5, demand 0.5/5
+- **Score:** 5.5/10 — supply 4.5/5, demand 1/5
 - **New supply:** 0.00% in 90 days · +1.33% in a year
-- **Demand:** very low (0.5/5)
+- **Demand:** low (1/5)
 - **Price drivers:** 0 ▲ price up · 0 ▼ price down
 
 ## What could move Mantle's price
@@ -45,7 +45,7 @@ Good for the price: More dollars on Mantle. Bad for it: Dollars leave Mantle.
 | Sep 30 2026 | $549M |
 | Oct 31 2026 | $546M |
 | Nov 30 2026 | $499M |
-| Dec 2 2026 | $504M |
+| Dec 3 2026 | $503M |
 
 *Checked Dec 1 2026*
 
@@ -57,7 +57,7 @@ Mantle adds 0.00% new supply in the next 90 days and +1.33% over a year — supp
 
 ## How strong is Mantle demand?
 
-Demand reads **very low** (0.5/5), #99 of 109 coins we track — that is how much people want MNT now and how much buying could still come.
+Demand reads **low** (1/5), #92 of 109 coins we track — that is how much people want MNT now and how much buying could still come.
 
 Extra Mantle demand detail for members stays on the live page.
 
@@ -87,9 +87,9 @@ Almost no new MNT reaches the market over the next 90 days (checked Dec 1 2026).
 
 About 3.31B MNT is in circulation (checked Dec 1 2026). Over the next 90 days that changes 0.00%, and over a year +1.33%.
 
-### Does MNT have more new supply than ONDO, VVV or JST?
+### Does MNT have more new supply than ONDO, JST or ASTER?
 
-Over the next 90 days (checked Dec 1 2026): MNT 0.00%, ONDO +35.12%, VVV +2.82%, JST −1.13%. MNT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 1 2026): MNT 0.00%, ONDO +35.12%, JST −1.13%, ASTER +0.26%. MNT sits in the middle of these 4 coins.
 
 ## Next steps for MNT
 

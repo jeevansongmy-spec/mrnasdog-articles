@@ -8,7 +8,7 @@ published:     true
 ---
 # Immutable (IMX) Supply & Demand: +2.12% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/imx · checked Dec 2 2026*
+*Live page: https://mrnasdog.com/research/imx · checked Dec 3 2026*
 
 Immutable (IMX) supply changes **+2.12%** over the next 90 days and **+8.61%** over a year (checked Dec 2 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days IMX supply changes +2.12%; across a full year, +8.61%. Tha
 
 ## Demand today
 
-People's appetite for Immutable is **weak**: 2/5, ranked #65 of 109.
+People's appetite for Immutable is **weak**: 2/5, ranked #64 of 109.
 
 A deeper IMX demand breakdown is on the page for members.
 

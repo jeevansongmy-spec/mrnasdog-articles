@@ -8,7 +8,7 @@ published:     true
 ---
 # PONS Inflation Rate: −4.58% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pons — numbers checked Dec 2 2026*
+*Source: https://mrnasdog.com/research/pons — numbers checked Dec 3 2026*
 
 **−4.58%** in 90 days, **−18.34%** in a year: that is how fast PONS supply changes as of Dec 2 2026.
 

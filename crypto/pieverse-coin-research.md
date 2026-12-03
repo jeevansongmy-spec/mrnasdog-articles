@@ -8,14 +8,14 @@ published:     true
 ---
 # Is PIEVERSE Inflationary? +23.66% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pieverse, updated Nov 29 2026*
+*From https://mrnasdog.com/research/pieverse, updated Dec 3 2026*
 
 How much new PIEVERSE is coming? **+23.66%** in the next 90 days, **+94.63%** in the next year — checked Nov 24 2026.
 
 - **Signal:** negative for Pieverse
-- **Score:** 1.5/10 — supply 0/5, demand 1.5/5
+- **Score:** 1/10 — supply 0/5, demand 1/5
 - **Supply growth:** +23.66% in 90 days · +94.63% in a year
-- **How much people want it:** very weak (1.5/5)
+- **How much people want it:** low (1/5)
 - **Price drivers:** 0 ▲ price up · 0 ▼ price down
 
 ## New PIEVERSE hitting the market
@@ -64,7 +64,7 @@ Real users and payments → price up · Products stay unused → price down.
 
 ## Demand: how much people want PIEVERSE
 
-Demand reads **very weak** (1.5/5), #76 of 109 coins we track — that is how much people want PIEVERSE now and how much buying could still come.
+Demand reads **low** (1/5), #92 of 109 coins we track — that is how much people want PIEVERSE now and how much buying could still come.
 
 The members-only part of PIEVERSE's demand section is not included.
 
@@ -94,9 +94,9 @@ In our count, about 65M new PIEVERSE reaches the market over the next 90 days (c
 
 About 275M PIEVERSE is in circulation (checked Nov 24 2026). Over the next 90 days that changes +23.66%, and over a year +94.63%.
 
-### Does PIEVERSE have more new supply than ARB, RENDER or KAS?
+### Does PIEVERSE have more new supply than NIGHT, KAS or ALGO?
 
-Over the next 90 days (checked Nov 24 2026): PIEVERSE +23.66%, ARB +4.59%, RENDER +0.08%, KAS +0.50%. PIEVERSE has the most new supply of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): PIEVERSE +23.66%, NIGHT 0.00%, KAS +0.50%, ALGO +0.35%. PIEVERSE has the most new supply of these 4 coins.
 
 ## Next steps for PIEVERSE
 

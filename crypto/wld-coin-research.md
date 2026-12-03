@@ -8,7 +8,7 @@ published:     true
 ---
 # Is World (WLD) Inflationary? +3.12% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/wld, updated Dec 1 2026*
+*From https://mrnasdog.com/research/wld, updated Dec 3 2026*
 
 How much new WLD is coming? **+3.12%** in the next 90 days, **+23.73%** in the next year — checked Dec 1 2026.
 
@@ -39,7 +39,7 @@ More humans verify → price up · Sign-ups stall → price down. Right now it p
 | Sep 29 2026 | 18.2 M people |
 | Oct 31 2026 | 18.2 M people |
 | Nov 30 2026 | 18.2 M people |
-| Dec 2 2026 | 18.2 M people |
+| Dec 3 2026 | 18.2 M people |
 
 *Checked Dec 1 2026*
 
@@ -60,7 +60,7 @@ Eightco holds about 302M WLD, flat since Jul 27 2026.
 
 ## Who wants World right now
 
-Demand reads **very weak** (1.5/5), #76 of 109 coins we track — that is how much people want WLD now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #74 of 109 coins we track — that is how much people want WLD now and how much buying could still come.
 
 A deeper WLD demand breakdown is on the page for members.
 
@@ -90,9 +90,9 @@ In our count, about 119M new WLD reaches the market over the next 90 days (check
 
 About 3.81B WLD is in circulation (checked Dec 1 2026). Over the next 90 days that changes +3.12%, and over a year +23.73%.
 
-### Does WLD have more new supply than SKY, ETC or KCS?
+### Does WLD have more new supply than PUMP, ETC or ARB?
 
-Over the next 90 days (checked Dec 1 2026): WLD +3.12%, SKY −0.81%, ETC +0.59%, KCS 0.00%. WLD has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 1 2026): WLD +3.12%, PUMP −0.65%, ETC +0.59%, ARB +4.59%. WLD sits in the middle of these 4 coins.
 
 ## Read more on WLD
 

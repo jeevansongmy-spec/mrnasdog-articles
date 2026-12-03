@@ -8,7 +8,7 @@ published:     true
 ---
 # Is AAVE Inflationary? +0.12% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/aave, updated Dec 1 2026*
+*From https://mrnasdog.com/research/aave, updated Dec 3 2026*
 
 How much new AAVE is coming? **+0.12%** in the next 90 days, **+0.47%** in the next year — checked Dec 1 2026.
 
@@ -33,7 +33,7 @@ Deposits roughly flat in the last 30 days; far below 2025 peak.
 | Sep 30 2026 | $19.1B |
 | Oct 31 2026 | $16B |
 | Nov 30 2026 | $16.7B |
-| Dec 2 2026 | $16.1B |
+| Dec 3 2026 | $15.9B |
 
 *Checked Dec 1 2026*
 

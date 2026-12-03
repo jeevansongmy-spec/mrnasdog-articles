@@ -8,7 +8,7 @@ published:     true
 ---
 # XRP Supply & Demand: +1.42% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/xrp · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/xrp · checked Dec 3 2026*
 
 XRP supply changes **+1.42%** over the next 90 days and **+5.67%** over a year (checked Nov 28 2026).
 
@@ -24,18 +24,18 @@ Besides supply and demand, we track 3 price drivers for XRP: 0 ▲ and 2 ▼ rig
 
 ### • Ripple's escrow
 
-9.4B XRP left escrow since Jan 2024; about 0.3B more every 30 days.
+9.7B XRP left escrow since Jan 2024; about 0.3B more every 30 days.
 
 ▲ Price up if: Ripple locks more. ▼ Price down if: More leaves escrow.
 
 | Date | Ripple escrow |
 |---|---|
-| Aug 31 2026 | 32 B XRP |
 | Sep 30 2026 | 31.7 B XRP |
 | Oct 31 2026 | 31.4 B XRP |
-| Nov 29 2026 | 31.1 B XRP |
+| Nov 30 2026 | 31.1 B XRP |
+| Dec 3 2026 | 30.8 B XRP |
 
-*Checked Nov 29 2026*
+*Checked Dec 3 2026*
 
 ### ▼ US crypto law
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Solana (SOL) Supply & Demand: +1.25% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/sol · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/sol · checked Dec 3 2026*
 
 Solana (SOL) supply changes **+1.25%** over the next 90 days and **+5.20%** over a year (checked Nov 28 2026).
 
@@ -51,7 +51,7 @@ Good for the price: More big buyers. Bad for it: Fewer. Now: ▼ down side.
 
 ### ▲ Network stops
 
-Solana stopped 6 times by 2024. None in 1027 days.
+Solana stopped 6 times by 2024. None in 1031 days.
 
 ▲ Price up if: No stops. ▼ Price down if: A new stop. Today: the price-up case.
 
@@ -64,7 +64,7 @@ Solana stopped 6 times by 2024. None in 1027 days.
 | Jul 2025 | 0 stops |
 | Jul 2026 | 0 stops |
 
-*Checked Nov 29 2026*
+*Checked Dec 3 2026*
 
 ## Solana (SOL) supply: questions people ask
 

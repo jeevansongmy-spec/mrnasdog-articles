@@ -8,7 +8,7 @@ published:     true
 ---
 # Starknet (STRK) Supply & Demand: +8.79% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/strk · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/strk · checked Dec 3 2026*
 
 Starknet (STRK) supply changes **+8.79%** over the next 90 days and **+22.42%** over a year (checked Nov 25 2026).
 
@@ -56,7 +56,7 @@ Over the next 90 days STRK supply changes +8.79%; across a full year, +22.42%. T
 
 ## How strong is Starknet demand?
 
-People's appetite for Starknet is **weak**: 2/5, ranked #63 of 109.
+People's appetite for Starknet is **weak**: 2/5, ranked #64 of 109.
 
 (Members see more STRK demand detail on the page; it is not repeated here.)
 

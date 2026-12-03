@@ -8,7 +8,7 @@ published:     true
 ---
 # Plasma (XPL) Inflation Rate: +9.13% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/xpl — numbers checked Nov 29 2026*
+*Source: https://mrnasdog.com/research/xpl — numbers checked Dec 3 2026*
 
 **+9.13%** in 90 days, **+54.79%** in a year: that is how fast Plasma (XPL) supply changes as of Nov 26 2026.
 
@@ -56,7 +56,7 @@ Expect +9.13% more XPL in 90 days (+54.79% over the year). On supply alone Plasm
 
 ## Demand: how much people want XPL
 
-How much do people want XPL? **very weak** — 1.5 out of 5, #76 of 109.
+How much do people want XPL? **very weak** — 1.5 out of 5, #74 of 109.
 
 (Members see more XPL demand detail on the page; it is not repeated here.)
 
@@ -72,10 +72,10 @@ More dollars on Plasma → price up · Dollars leave Plasma → price down. Now:
 
 | Date | Stablecoins |
 |---|---|
-| Aug 31 2026 | $1.05B |
 | Sep 30 2026 | $1.45B |
 | Oct 31 2026 | $1.34B |
-| Nov 29 2026 | $1.11B |
+| Nov 30 2026 | $1.1B |
+| Dec 3 2026 | $1.05B |
 
 *Checked Nov 26 2026*
 
@@ -87,10 +87,10 @@ Good for the price: Aave deposits grow. Bad for it: Aave deposits shrink. Today:
 
 | Date | Aave on Plasma |
 |---|---|
-| Aug 31 2026 | $0.509B |
 | Sep 30 2026 | $0.474B |
 | Oct 31 2026 | $0.426B |
-| Nov 29 2026 | $0.337B |
+| Nov 30 2026 | $0.336B |
+| Dec 3 2026 | $0.334B |
 
 *Checked Nov 26 2026*
 

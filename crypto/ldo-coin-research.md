@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Lido DAO (LDO) Inflationary? +5.08% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/ldo, updated Nov 29 2026*
+*From https://mrnasdog.com/research/ldo, updated Dec 3 2026*
 
 How much new LDO is coming? **+5.08%** in the next 90 days, **+0.72%** in the next year — checked Nov 26 2026.
 
@@ -30,10 +30,10 @@ Good for the price: More ETH staked. Bad for it: ETH leaves Lido. Right now it p
 
 | Date | ETH staked in Lido |
 |---|---|
-| Aug 31 2026 | 9.63 M ETH |
 | Sep 30 2026 | 9.87 M ETH |
 | Oct 31 2026 | 9.69 M ETH |
-| Nov 29 2026 | 9.7 M ETH |
+| Nov 30 2026 | 9.69 M ETH |
+| Dec 3 2026 | 9.67 M ETH |
 
 *Checked Nov 26 2026*
 
@@ -45,10 +45,10 @@ Staking yield holds up → price up · Staking yield gets cut → price down. To
 
 | Date | stETH yield |
 |---|---|
-| Aug 31 2026 | 2.27% |
 | Sep 30 2026 | 2.25% |
 | Oct 31 2026 | 4.16% |
-| Nov 29 2026 | 2.32% |
+| Nov 30 2026 | 2.31% |
+| Dec 3 2026 | 2.31% |
 
 *Checked Nov 26 2026*
 
@@ -60,7 +60,7 @@ Lido DAO adds +5.08% new supply in the next 90 days and +0.72% over a year — s
 
 ## Demand: how much people want LDO
 
-Demand reads **very weak** (1.5/5), #76 of 109 coins we track — that is how much people want LDO now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #74 of 109 coins we track — that is how much people want LDO now and how much buying could still come.
 
 (Members see more LDO demand detail on the page; it is not repeated here.)
 

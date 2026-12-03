@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Pyth Network (PYTH) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/pyth, updated Nov 29 2026*
+*From https://mrnasdog.com/research/pyth, updated Dec 3 2026*
 
 How much new PYTH is coming? **0.00%** in the next 90 days, **+26.98%** in the next year — checked Nov 25 2026.
 
 - **Signal today:** mixed for Pyth Network
-- **MrNasDog score:** 6/10 — supply 4.5/5, demand 1.5/5
+- **MrNasDog score:** 5.5/10 — supply 4.5/5, demand 1/5
 - **New coins:** 0.00% in 90 days · +26.98% in a year
-- **Demand:** very weak (1.5/5)
+- **Demand:** low (1/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Pyth Network (PYTH) supply: questions people ask
@@ -44,9 +44,9 @@ Almost no new PYTH reaches the market over the next 90 days (checked Nov 25 2026
 
 About 7.87B PYTH is in circulation (checked Nov 25 2026). Over the next 90 days that changes 0.00%, and over a year +26.98%.
 
-### Does PYTH have more new supply than AERO, RAY or FF?
+### Does PYTH have more new supply than WLFI, FF or RAY?
 
-Over the next 90 days (checked Nov 25 2026): PYTH 0.00%, AERO +5.10%, RAY +0.16%, FF +17.18%. PYTH has the least new supply of these 4 coins.
+Over the next 90 days (checked Nov 25 2026): PYTH 0.00%, WLFI −1.19%, FF +17.18%, RAY +0.16%. PYTH sits in the middle of these 4 coins.
 
 ## New PYTH hitting the market
 
@@ -56,7 +56,7 @@ Pyth Network adds 0.00% new supply in the next 90 days and +26.98% over a year �
 
 ## Demand: how much people want PYTH
 
-Demand reads **very weak** (1.5/5), #76 of 109 coins we track — that is how much people want PYTH now and how much buying could still come.
+Demand reads **low** (1/5), #92 of 109 coins we track — that is how much people want PYTH now and how much buying could still come.
 
 Members get the rest of the Pyth Network demand read on mrnasdog.com.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # PancakeSwap (CAKE) Supply & Demand: −0.57% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/cake · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/cake · checked Dec 3 2026*
 
 PancakeSwap (CAKE) supply changes **−0.57%** over the next 90 days and **−2.29%** over a year (checked Nov 24 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days CAKE supply changes −0.57%; across a full year, −2.29%
 
 ## Demand today
 
-People's appetite for PancakeSwap is **strong**: 3.5/5, ranked #20 of 109.
+People's appetite for PancakeSwap is **strong**: 3.5/5, ranked #19 of 109.
 
 A deeper CAKE demand breakdown is on the page for members.
 
@@ -92,9 +92,9 @@ In our count, about 1.78M new CAKE reaches the market over the next 90 days (che
 
 PancakeSwap (CAKE) has about 317M coins in circulation as of Nov 24 2026; the next 90 days change that by −0.57% (−2.29% over a year).
 
-### Does CAKE have more new supply than XDC, STX or ZRO?
+### Does CAKE have more new supply than XDC, STX or FIL?
 
-Over the next 90 days (checked Nov 24 2026): CAKE −0.57%, XDC +4.31%, STX +1.26%, ZRO +17.38%. CAKE has the least new supply of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): CAKE −0.57%, XDC +4.31%, STX +1.26%, FIL +2.75%. CAKE has the least new supply of these 4 coins.
 
 ## Go deeper on PancakeSwap
 

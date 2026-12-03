@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Algorand (ALGO) Inflationary? +0.35% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/algo, updated Nov 29 2026*
+*From https://mrnasdog.com/research/algo, updated Dec 3 2026*
 
 How much new ALGO is coming? **+0.35%** in the next 90 days, **+1.37%** in the next year — checked Nov 23 2026.
 
@@ -44,9 +44,9 @@ In our count, about 31.6M new ALGO reaches the market over the next 90 days (che
 
 About 9.08B ALGO is in circulation (checked Nov 23 2026). Over the next 90 days that changes +0.35%, and over a year +1.37%.
 
-### Does ALGO have more new supply than KAS, GT or ATOM?
+### Does ALGO have more new supply than KAS, GT or RENDER?
 
-Over the next 90 days (checked Nov 23 2026): ALGO +0.35%, KAS +0.50%, GT −3.06%, ATOM +3.17%. ALGO sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 23 2026): ALGO +0.35%, KAS +0.50%, GT −1.97%, RENDER +0.08%. ALGO sits in the middle of these 4 coins.
 
 ## How fast Algorand supply grows
 
@@ -56,7 +56,7 @@ Algorand adds +0.35% new supply in the next 90 days and +1.37% over a year — s
 
 ## How strong is Algorand demand?
 
-Demand reads **very weak** (1.5/5), #76 of 109 coins we track — that is how much people want ALGO now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #74 of 109 coins we track — that is how much people want ALGO now and how much buying could still come.
 
 (Members see more ALGO demand detail on the page; it is not repeated here.)
 

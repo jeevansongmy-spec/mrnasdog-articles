@@ -8,7 +8,7 @@ published:     true
 ---
 # Is STABLE Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/stable, updated Nov 29 2026*
+*From https://mrnasdog.com/research/stable, updated Dec 3 2026*
 
 How much new STABLE is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Nov 24 2026.
 
@@ -44,9 +44,9 @@ Almost no new STABLE reaches the market over the next 90 days (checked Nov 24 20
 
 About 18B STABLE is in circulation (checked Nov 24 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does STABLE have more new supply than FLR, VET or AERO?
+### Does STABLE have more new supply than ZRO, VET or AERO?
 
-Over the next 90 days (checked Nov 24 2026): STABLE 0.00%, FLR +1.00%, VET 0.00%, AERO +5.10%. STABLE sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): STABLE 0.00%, ZRO +17.30%, VET 0.00%, AERO +5.10%. STABLE sits in the middle of these 4 coins.
 
 ## New STABLE hitting the market
 
@@ -56,7 +56,7 @@ Stable adds 0.00% new supply in the next 90 days and 0.00% over a year — suppl
 
 ## Who wants Stable right now
 
-Demand reads **very low** (0.5/5), #99 of 109 coins we track — that is how much people want STABLE now and how much buying could still come.
+Demand reads **very low** (0.5/5), #100 of 109 coins we track — that is how much people want STABLE now and how much buying could still come.
 
 A deeper STABLE demand breakdown is on the page for members.
 

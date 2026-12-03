@@ -8,12 +8,12 @@ published:     true
 ---
 # Celestia (TIA) Supply & Demand: +2.30% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/tia · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/tia · checked Dec 3 2026*
 
 Celestia (TIA) supply changes **+2.30%** over the next 90 days and **+8.82%** over a year (checked Nov 25 2026).
 
-- **Signal:** mixed (by the law of supply and demand)
-- **Score:** 4/10 — supply 1.5/5, demand 2.5/5
+- **Signal:** negative (by the law of supply and demand)
+- **Score:** 3.5/10 — supply 1/5, demand 2.5/5
 - **Supply growth:** +2.30% in 90 days · +8.82% in a year
 - **How much people want it:** modest (2.5/5)
 - **Price drivers:** 1 ▲ price up · 0 ▼ price down
@@ -26,7 +26,7 @@ As of Nov 25 2026, Celestia (TIA) supply moves +2.30% in 90 days and +8.82% in a
 
 ### What is the TIA inflation rate in 2026?
 
-Celestia (TIA) supply grows +8.82% over the next 12 months and +2.30% over the next 90 days (checked Nov 25 2026). That puts TIA #29 of 100 coins we track for new supply (#1 = the most new supply).
+Celestia (TIA) supply grows +8.82% over the next 12 months and +2.30% over the next 90 days (checked Nov 25 2026). That puts TIA #28 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next TIA token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Nov 25 2026): TIA +2.30%, APT +2.02%, BSV +0.20%,
 
 Celestia's Foundation unlocks about 183.5K TIA a day until Oct 30 2027 and stakers earn new TIA, with no fee burn. Supply grew +3.36% in 90 days and should grow about +2.30% next, with no cap.
 
-Over the next 90 days TIA supply changes +2.30%; across a full year, +8.82%. That puts supply at 1.5/5 (heavy).
+Over the next 90 days TIA supply changes +2.30%; across a full year, +8.82%. That puts supply at 1/5 (very heavy).
 
 ## Who wants Celestia right now
 
-People's appetite for Celestia is **modest**: 2.5/5, ranked #47 of 109.
+People's appetite for Celestia is **modest**: 2.5/5, ranked #50 of 109.
 
 (Members see more TIA demand detail on the page; it is not repeated here.)
 

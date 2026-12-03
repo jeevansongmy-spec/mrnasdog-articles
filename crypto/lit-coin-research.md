@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Lighter (LIT) Inflationary? +11.11% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/lit, updated Nov 29 2026*
+*From https://mrnasdog.com/research/lit, updated Dec 3 2026*
 
 How much new LIT is coming? **+11.11%** in the next 90 days, **+61.11%** in the next year — checked Nov 23 2026.
 
@@ -56,7 +56,7 @@ Lighter adds +11.11% new supply in the next 90 days and +61.11% over a year — 
 
 ## How strong is Lighter demand?
 
-Demand reads **strong** (3.5/5), #20 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
+Demand reads **strong** (3.5/5), #19 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
 
 A deeper LIT demand breakdown is on the page for members.
 
@@ -72,10 +72,10 @@ Down about two-thirds since Dec 2025; dropped after Nov 16 key leak.
 
 | Date | Deposits |
 |---|---|
-| Aug 31 2026 | $591M |
 | Sep 30 2026 | $656M |
 | Oct 31 2026 | $582M |
-| Nov 29 2026 | $499M |
+| Nov 30 2026 | $505M |
+| Dec 3 2026 | $504M |
 
 *Checked Nov 23 2026*
 
@@ -87,10 +87,10 @@ Good for the price: Robinhood users add money. Bad for it: Robinhood users pull 
 
 | Date | Robinhood deposits |
 |---|---|
-| Aug 31 2026 | $47.6M |
 | Sep 30 2026 | $107M |
 | Oct 31 2026 | $112M |
-| Nov 29 2026 | $95.7M |
+| Nov 30 2026 | $97M |
+| Dec 3 2026 | $99M |
 
 *Checked Nov 23 2026*
 

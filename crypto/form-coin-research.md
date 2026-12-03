@@ -8,7 +8,7 @@ published:     true
 ---
 # Four (FORM) Inflation Rate: +0.01% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/form — numbers checked Nov 29 2026*
+*Source: https://mrnasdog.com/research/form — numbers checked Dec 3 2026*
 
 **+0.01%** in 90 days, **+0.05%** in a year: that is how fast Four (FORM) supply changes as of Nov 28 2026.
 
@@ -45,10 +45,10 @@ Good for the price: More trading. Bad for it: Less trading. Now: ▼ down side.
 
 | Date | 30-day volume |
 |---|---|
-| Aug 31 2026 | $52.3M |
 | Sep 30 2026 | $33.4M |
 | Oct 31 2026 | $21.8M |
-| Nov 29 2026 | $19.6M |
+| Nov 30 2026 | $19.6M |
+| Dec 3 2026 | $19.9M |
 
 *Checked Nov 28 2026*
 
@@ -60,7 +60,7 @@ Expect +0.01% more FORM in 90 days (+0.05% over the year). On supply alone Four 
 
 ## Demand: how much people want FORM
 
-How much do people want FORM? **very low** — 0.5 out of 5, #99 of 109.
+How much do people want FORM? **very low** — 0.5 out of 5, #100 of 109.
 
 The members-only part of FORM's demand section is not included.
 
@@ -90,9 +90,9 @@ In our count, about 49.6K new FORM reaches the market over the next 90 days (che
 
 Four (FORM) has about 382M coins in circulation as of Nov 28 2026; the next 90 days change that by +0.01% (+0.05% over a year).
 
-### Does FORM have more new supply than IMX, PONS or HNT?
+### Does FORM have more new supply than PONS, HNT or SYRUP?
 
-Over the next 90 days (checked Nov 28 2026): FORM +0.01%, IMX +2.12%, PONS −33.56%, HNT +9.11%. FORM sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 28 2026): FORM +0.01%, PONS −4.58%, HNT +9.11%, SYRUP +0.81%. FORM sits in the middle of these 4 coins.
 
 ## Go deeper on Four
 

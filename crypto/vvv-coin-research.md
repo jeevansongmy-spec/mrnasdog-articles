@@ -8,7 +8,7 @@ published:     true
 ---
 # Venice Token (VVV) Supply & Demand: +2.80% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/vvv · checked Dec 2 2026*
+*Live page: https://mrnasdog.com/research/vvv · checked Dec 3 2026*
 
 Venice Token (VVV) supply changes **+2.80%** over the next 90 days and **+6.25%** over a year (checked Dec 2 2026).
 

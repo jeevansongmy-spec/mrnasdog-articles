@@ -8,11 +8,11 @@ published:     true
 ---
 # ASTER Tokenomics: +0.26% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aster (checked Dec 1 2026)*
+*Originally published at https://mrnasdog.com/research/aster (checked Dec 3 2026)*
 
 As of Dec 1 2026, new Aster supply runs at **+0.26%** over 90 days and **+2.08%** over 12 months.
 
-- **Signal:** mixed (Dec 1 2026)
+- **Signal:** mixed (Dec 3 2026)
 - **Score:** 6/10 — supply 3/5, demand 3/5
 - **Supply growth:** +0.26% in 90 days · +2.08% in a year
 - **How much people want it:** moderate (3/5)
@@ -39,7 +39,7 @@ Open bets slid in the last 30 days after a September high.
 | Sep 30 2026 | $1.41B |
 | Oct 31 2026 | $1.37B |
 | Nov 30 2026 | $1.08B |
-| Dec 2 2026 | $1.08B |
+| Dec 3 2026 | $1.07B |
 
 *Checked Dec 1 2026*
 
@@ -94,9 +94,9 @@ In our count, about 6.75M new ASTER reaches the market over the next 90 days (ch
 
 About 2.57B ASTER is in circulation (checked Dec 1 2026). Over the next 90 days that changes +0.26%, and over a year +2.08%.
 
-### Does ASTER have more new supply than JST, DOT or MORPHO?
+### Does ASTER have more new supply than JST, SKY or VVV?
 
-Over the next 90 days (checked Dec 1 2026): ASTER +0.26%, JST −1.13%, DOT +0.80%, MORPHO +6.03%. ASTER sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 1 2026): ASTER +0.26%, JST −1.13%, SKY −0.57%, VVV +2.80%. ASTER sits in the middle of these 4 coins.
 
 ## Where to read the rest of ASTER
 

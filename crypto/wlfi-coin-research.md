@@ -8,14 +8,14 @@ published:     true
 ---
 # World Liberty Financial (WLFI) Inflation Rate: −1.19% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 1 2026*
+*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 3 2026*
 
 **−1.19%** in 90 days, **−4.77%** in a year: that is how fast World Liberty Financial (WLFI) supply changes as of Dec 1 2026.
 
 - **Long-run signal:** mixed — WLFI, read by supply and demand
-- **Score:** 9.5/10 — supply 5/5, demand 4.5/5
+- **Score:** 10/10 — supply 5/5, demand 5/5
 - **New supply:** −1.19% in 90 days · −4.77% in a year
-- **Demand:** very strong (4.5/5)
+- **Demand:** exceptional (5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## Supply — new WLFI in the next 90 days
@@ -26,7 +26,7 @@ Expect −1.19% more WLFI in 90 days (−4.77% over the year). On supply alone W
 
 ## Demand today
 
-How much do people want WLFI? **very strong** — 4.5 out of 5, #6 of 109.
+How much do people want WLFI? **exceptional** — 5 out of 5, #1 of 109.
 
 The members-only part of WLFI's demand section is not included.
 
@@ -45,7 +45,7 @@ USD1 shrank fast after its Nov 28 depeg to $0.94.
 | Sep 30 2026 | $4.43B |
 | Oct 31 2026 | $3.89B |
 | Nov 30 2026 | $2.59B |
-| Dec 2 2026 | $2.44B |
+| Dec 3 2026 | $2.42B |
 
 *Checked Dec 1 2026*
 

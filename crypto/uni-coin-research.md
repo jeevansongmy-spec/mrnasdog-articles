@@ -8,12 +8,12 @@ published:     true
 ---
 # Uniswap (UNI) Supply & Demand: −0.36% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/uni · checked Nov 30 2026*
+*Live page: https://mrnasdog.com/research/uni · checked Dec 3 2026*
 
 Uniswap (UNI) supply changes **−0.36%** over the next 90 days and **−1.44%** over a year (checked Nov 30 2026).
 
 - **Signal:** positive (by the law of supply and demand)
-- **Score:** 8.5/10 — supply 5/5, demand 3.5/5
+- **Score:** 8/10 — supply 4.5/5, demand 3.5/5
 - **Supply growth:** −0.36% in 90 days · −1.44% in a year
 - **How much people want it:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
@@ -22,7 +22,7 @@ Uniswap (UNI) supply changes **−0.36%** over the next 90 days and **−1.44%**
 
 Uniswap mints no new UNI, yet its growth budget sent 19M UNI to the market in 90 days, four times the 4.81M UNI the fee burn destroyed.
 
-Over the next 90 days UNI supply changes −0.36%; across a full year, −1.44%. That puts supply at 5/5 (shrinking).
+Over the next 90 days UNI supply changes −0.36%; across a full year, −1.44%. That puts supply at 4.5/5 (shrinking).
 
 ## Demand: how much people want UNI
 
@@ -45,7 +45,7 @@ Treasury keeps its UNI → price up · Treasury pays out UNI → price down. Now
 | Sep 30 2026 | 267 M UNI |
 | Oct 31 2026 | 262 M UNI |
 | Nov 30 2026 | 262 M UNI |
-| Dec 1 2026 | 262 M UNI |
+| Dec 3 2026 | 262 M UNI |
 
 *Checked Nov 30 2026*
 
@@ -92,7 +92,7 @@ As of Nov 30 2026, Uniswap (UNI) supply moves −0.36% in 90 days and −1.44% i
 
 ### What is the UNI inflation rate in 2026?
 
-Uniswap (UNI) supply shrinks −1.44% over the next 12 months and −0.36% over the next 90 days (checked Nov 30 2026). That puts UNI #100 of 100 coins we track for new supply (#1 = the most new supply).
+Uniswap (UNI) supply shrinks −1.44% over the next 12 months and −0.36% over the next 90 days (checked Nov 30 2026). That puts UNI #99 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next UNI token unlock?
 

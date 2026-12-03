@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Pi Network (PI) Inflationary? +3.87% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pi, updated Nov 29 2026*
+*From https://mrnasdog.com/research/pi, updated Dec 3 2026*
 
 How much new PI is coming? **+3.87%** in the next 90 days, **+15.47%** in the next year — checked Nov 23 2026.
 
@@ -22,7 +22,7 @@ How much new PI is coming? **+3.87%** in the next 90 days, **+15.47%** in the ne
 
 Pi Network created all 100B PI at launch, and the float grows as Pioneers migrate mined coins and team and reserve wallets send PI to exchanges. Supply grew +3.87% in 90 days and should grow about the same next, with only a small fee sink.
 
-Pi Network adds +3.87% new supply in the next 90 days and +15.47% over a year — supply scores 1/5 (very heavy), #20 of 100 for new supply.
+Pi Network adds +3.87% new supply in the next 90 days and +15.47% over a year — supply scores 1/5 (very heavy), #21 of 100 for new supply.
 
 ## Big wallets, votes and dates behind PI
 
@@ -65,7 +65,7 @@ Good for the price: Real uses go live. Bad for it: Upgrades bring no use.
 
 ## Who wants Pi Network right now
 
-Demand reads **very weak** (1.5/5), #76 of 109 coins we track — that is how much people want PI now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #74 of 109 coins we track — that is how much people want PI now and how much buying could still come.
 
 (Members see more PI demand detail on the page; it is not repeated here.)
 
@@ -77,7 +77,7 @@ Pi Network (PI) is inflationary right now: its supply changes +3.87% over the ne
 
 ### What is the PI inflation rate in 2026?
 
-About +15.47% a year: that is how much Pi Network (PI) supply changes over the next 12 months, with +3.87% in the next 90 days (checked Nov 23 2026). That puts PI #20 of 100 coins we track for new supply (#1 = the most new supply).
+About +15.47% a year: that is how much Pi Network (PI) supply changes over the next 12 months, with +3.87% in the next 90 days (checked Nov 23 2026). That puts PI #21 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next PI token unlock?
 

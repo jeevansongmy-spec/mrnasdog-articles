@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Stacks (STX) Inflationary? +1.26% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/stx, updated Nov 29 2026*
+*From https://mrnasdog.com/research/stx, updated Dec 3 2026*
 
 How much new STX is coming? **+1.26%** in the next 90 days, **+5.51%** in the next year — checked Nov 24 2026.
 
 - **Long-run signal:** mixed for Stacks
-- **Score:** 4/10 — supply 2/5, demand 2/5
+- **Score:** 4.5/10 — supply 2/5, demand 2.5/5
 - **New supply:** +1.26% in 90 days · +5.51% in a year
-- **Demand:** weak (2/5)
+- **Demand:** modest (2.5/5)
 - **Price drivers:** 2 ▲ price up · 1 ▼ price down
 
 ## New STX hitting the market
@@ -26,7 +26,7 @@ Stacks adds +1.26% new supply in the next 90 days and +5.51% over a year — sup
 
 ## Demand: how much people want STX
 
-Demand reads **weak** (2/5), #63 of 109 coins we track — that is how much people want STX now and how much buying could still come.
+Demand reads **modest** (2.5/5), #50 of 109 coins we track — that is how much people want STX now and how much buying could still come.
 
 The members-only part of STX's demand section is not included.
 
@@ -42,10 +42,10 @@ More BTC flows in → price up · BTC leaves Stacks → price down. Right now it
 
 | Date | sBTC supply |
 |---|---|
-| Aug 31 2026 | 2,441 BTC |
 | Sep 30 2026 | 2,481 BTC |
 | Oct 31 2026 | 2,481 BTC |
-| Nov 29 2026 | 2,482 BTC |
+| Nov 30 2026 | 2,482 BTC |
+| Dec 3 2026 | 2,482 BTC |
 
 *Checked Nov 24 2026*
 
@@ -110,9 +110,9 @@ In our count, about 23.8M new STX reaches the market over the next 90 days (chec
 
 About 1.89B STX is in circulation (checked Nov 24 2026). Over the next 90 days that changes +1.26%, and over a year +5.51%.
 
-### Does STX have more new supply than CAKE, ZRO or FIL?
+### Does STX have more new supply than CAKE, FIL or ETHFI?
 
-Over the next 90 days (checked Nov 24 2026): STX +1.26%, CAKE −0.57%, ZRO +17.38%, FIL +2.75%. STX sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): STX +1.26%, CAKE −0.57%, FIL +2.75%, ETHFI 0.00%. STX sits in the middle of these 4 coins.
 
 ## More on Stacks
 

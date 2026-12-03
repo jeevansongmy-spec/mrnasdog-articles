@@ -8,7 +8,7 @@ published:     true
 ---
 # Gnosis (GNO) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/gno · checked Nov 29 2026*
+*Live page: https://mrnasdog.com/research/gno · checked Dec 3 2026*
 
 Gnosis (GNO) supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Nov 27 2026).
 
@@ -56,7 +56,7 @@ Over the next 90 days GNO supply changes 0.00%; across a full year, 0.00%. That 
 
 ## GNO demand
 
-People's appetite for Gnosis is **low**: 1/5, ranked #94 of 109.
+People's appetite for Gnosis is **low**: 1/5, ranked #92 of 109.
 
 Extra Gnosis demand detail for members stays on the live page.
 
@@ -72,10 +72,10 @@ Good for the price: Backing per GNO grows. Bad for it: Backing shrinks. Right no
 
 | Date | GNO price | Treasury per GNO |
 |---|---|---|
-| Aug 31 2026 | 117 USD | — |
 | Sep 30 2026 | 118 USD | — |
 | Oct 31 2026 | 105 USD | 123 USD |
-| Nov 29 2026 | 83.4 USD | 105 USD |
+| Nov 30 2026 | 86.2 USD | 105 USD |
+| Dec 3 2026 | 89.1 USD | 102 USD |
 
 *Checked Nov 27 2026*
 
