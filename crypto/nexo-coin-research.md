@@ -1,6 +1,6 @@
 ---
 title:         "NEXO Supply & Demand: 0.00% Supply in 90 Days"
-description:   "NEXO supply changes 0.00% over the next 90 days and 0.00% over a year (checked Nov 25 2026)."
+description:   "NEXO supply changes 0.00% over the next 90 days and 0.00% over a year (checked Dec 5 2026)."
 canonical_url: "https://mrnasdog.com/research/nexo"
 content_type:  "coin_hub"
 tags:          ["crypto", "nexo", "nexo", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # NEXO Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/nexo · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/nexo · checked Dec 5 2026*
 
-NEXO supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Nov 25 2026).
+NEXO supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 5 2026).
 
 - **Long-run signal:** mixed (by the law of supply and demand)
 - **Score:** 5.5/10 — supply 4.5/5, demand 1/5
@@ -37,11 +37,11 @@ Good for the price: New markets open. Bad for it: Regulators push it out. Right 
 | Aug 2026 | Listed on Bithumb |
 | Oct 22 2026 | Listed on Kraken |
 
-*Checked Nov 25 2026*
+*Checked Dec 5 2026*
 
 ### • Bulgaria $3B claim
 
-Case still fights over jurisdiction; no hearing date is public.
+Nexo answered Bulgaria on jurisdiction Nov 24 2026; no hearing date yet.
 
 ▲ Price up if: Nexo wins damages. ▼ Price down if: Claim thrown out.
 
@@ -52,18 +52,19 @@ Case still fights over jurisdiction; no hearing date is public.
 | Jan 22 2026 | Jurisdiction step first |
 | Jul 10 2026 | Nexo jurisdiction brief |
 | Sep 16 2026 | Bulgaria reply filed |
+| Nov 24 2026 | Nexo files rejoinder |
 
-*Checked Nov 25 2026*
+*Checked Dec 5 2026*
 
 ## Supply — new NEXO in the next 90 days
 
-Nexo's lending-app token: a fixed 1B NEXO, all made at launch, no vesting left and no burn, so supply moved 0.00% in 90 days.
+Nexo's lending-app token: a fixed 1B NEXO, all made at launch, no vesting left, no burn and no buyback, so supply moved 0.00% in 90 days.
 
 Over the next 90 days NEXO supply changes 0.00%; across a full year, 0.00%. That puts supply at 4.5/5 (flat) (place 82 of 100).
 
 ## Demand today
 
-People's appetite for Nexo is **low**: 1/5, ranked #92 of 109.
+People's appetite for Nexo is **low**: 1/5, ranked #93 of 109.
 
 A deeper NEXO demand breakdown is on the page for members.
 
@@ -71,31 +72,31 @@ A deeper NEXO demand breakdown is on the page for members.
 
 ### Is NEXO inflationary or deflationary?
 
-As of Nov 25 2026, NEXO supply moves 0.00% in 90 days and 0.00% in a year, so NEXO is about flat. What is created and what is removed roughly match.
+As of Dec 5 2026, NEXO supply moves 0.00% in 90 days and 0.00% in a year, so NEXO is about flat. What is created and what is removed roughly match.
 
 ### What is the NEXO inflation rate in 2026?
 
-NEXO supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Nov 25 2026). That puts NEXO #82 of 100 coins we track for new supply (#1 = the most new supply).
+NEXO supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 5 2026). That puts NEXO #82 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NEXO token unlock?
 
-No dated NEXO unlock is scheduled in the next 90 days (checked Nov 25 2026).
+No dated NEXO unlock is scheduled in the next 90 days (checked Dec 5 2026).
 
 ### Is any NEXO burned or bought back?
 
-Not in a way that removes NEXO today: nothing takes NEXO off the market over the next 90 days (checked Nov 25 2026). No burn and no buyback in the window. Past buybacks sit in a 114.80M NEXO reserve that did not change; the last round was announced on Aug 30 2022.
+Not in a way that removes NEXO today: nothing takes NEXO off the market over the next 90 days (checked Dec 5 2026). No burn and no buyback in the window. Past buybacks sit in a 114.80M NEXO reserve that did not change; the last round was announced on Aug 30 2022.
 
 ### Where does new NEXO supply come from?
 
-Almost no new NEXO reaches the market over the next 90 days (checked Nov 25 2026). No new NEXO can be made: all 1B were created in 2018 and the token's vesting ended in 2022. Nexo still holds 353.85M in old release slots plus big company wallets, but none moved in the 90 days to Nov 25 2026.
+Almost no new NEXO reaches the market over the next 90 days (checked Dec 5 2026). No new NEXO can be made: all 1B were created in 2018 and the token's vesting ended in 2022. Nexo still controls about 768M NEXO in old reserve slots and company wallets, but none of it moved between Sep 6 and Dec 5 2026.
 
 ### How much NEXO is in circulation?
 
-NEXO has about 1B coins in circulation as of Nov 25 2026; the next 90 days change that by 0.00% (0.00% over a year).
+NEXO has about 1B coins in circulation as of Dec 5 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does NEXO have more new supply than INJ, LIT or XDC?
+### Does NEXO have more new supply than PI, XDC or BLIFE?
 
-Over the next 90 days (checked Nov 25 2026): NEXO 0.00%, INJ +0.78%, LIT +11.11%, XDC +4.31%. NEXO has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 5 2026): NEXO 0.00%, PI +3.58%, XDC +4.31%, BLIFE 0.00%. NEXO sits in the middle of these 4 coins.
 
 ## Next steps for NEXO
 

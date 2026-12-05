@@ -1,74 +1,66 @@
 ---
-title:         "TRUMP Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "TRUMP supply grew +11.00% in 90 days as 31.00M TRUMP left the creators' vesting vault. Nothing burns or buys back, and 718.13M TRUMP still waits inside."
+title:         "TRUMP Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "TRUMP supply grew +10.88% in 90 days as the team took 31.99M TRUMP out of its locked vault. Nothing burns or buys back, and 706.13M TRUMP still sit inside."
 canonical_url: "https://mrnasdog.com/research/trump/inflation"
 tags:          ["crypto", "trump", "official-trump", "memecoin"]
 published:     true
 ---
-Originally published at [TRUMP Inflation Analysis · November 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/trump/inflation).
+Originally published at [TRUMP Inflation Analysis · December 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/trump/inflation).
 
-# TRUMP Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# TRUMP Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Official Trump, see [mrnasdog.com/research/trump](https://mrnasdog.com/research/trump).
-TRUMP supply is growing fast: between Aug 27 and Nov 25 2026 the creators' vesting vault let out **31.00M TRUMP**, and nothing took any back, so the coins on the market rose **+11.00%** in 90 days. TRUMP can never mint a new coin, because all **1 billion** were made on launch day, but **718.13M** still wait in that vault, and we expect about the same **31.00M** to come out in the next 90 days.
+TRUMP supply is growing fast, and all of it comes from one place. Between Sep 6 and Dec 5 2026 the team behind the Official Trump meme coin took **31.99M TRUMP** out of its locked vault, nothing bought or burned any back, and the circulating supply rose a net **+10.88%** in 90 days. TRUMP can never pass 1B coins, but **706.13M** of them still sit in the vault, and other trackers put the same 90 days at **+12.32%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 25 2026, the number of TRUMP on the market grew by **31.00M**, a net rise of **+11.00%**, and the next 90 days project the same **+11.00%**. Other trackers print **+12.54%**, a gap of **1.54 points**. Both count the same September releases; theirs is measured against the smaller float of late August, so the coin page carries no warning note. TRUMP is a strongly inflationary coin today, not because new coins are created, but because the creators keep taking coins out of a vault that still holds almost three times what is already on the market.
+Over the 90 days to Dec 5 2026 the TRUMP circulating supply grew by a net **+10.88%**, from about 261.88M to 293.87M coins. Other trackers show **+12.32%** for the same stretch, a difference of **1.44** percentage points, but both count the same coins, about 32M taken out of the team's vault, so the coin page carries no warning note. The next 90 days look the same, about **+10.88%**, because nothing has changed in how the coins come out. The plain label for TRUMP today: **a capped meme coin with a large insider vault that keeps letting coins out**, and with nothing on the other side to take them back.
 
 ## Sell pressure: where new TRUMP comes from
 
-**Protocol inflation: 0.** All 1 billion TRUMP were created when the coin launched in January 2025, and the power to create more was switched off on-chain, so no new TRUMP can ever appear.
+Protocol inflation is zero. Official Trump pays no rewards to anyone, and the power to make new TRUMP on Solana was switched off at launch on Jan 17 2025, so the 1B cap is real there. A small TRON version of about **146K TRUMP** also exists; it is too small to change the count, and we watch it.
 
-**Vesting unlocks: 31.00M TRUMP.** At launch, 800M TRUMP, the share of CIC Digital and Fight Fight Fight, the two Trump-linked owners, went into one vesting vault in six rounds. The rounds unlock about **27M to 29M TRUMP** a month, but a coin only reaches the market when someone takes it out of the vault. That happened three times in the window: **11.01M TRUMP** on Sep 1 2026, **11.26M TRUMP** on Sep 6 2026 and **8.73M TRUMP** on Sep 20 2026. The unlocks alone would have freed more than **80M TRUMP** over the 90 days, so most of what unlocked stayed inside. Nothing has left the vault since Sep 20 2026, and we expect about **31.00M TRUMP** to come out over the next 90 days, the same pace as the last 90.
+Vesting unlocks are the whole story on this side. At launch, 200M TRUMP went to the market and the other 800M, kept by the creators and CIC Digital, an affiliate of The Trump Organization, went into one locked vault that frees a little every day over three years. Unlocked coins do not reach the market by themselves: they stay in the vault until the team pulls them out. Between Sep 6 and Dec 5 2026 the team pulled out **31.99M TRUMP** in three moves: **11.26M** on Sep 6, **8.73M** on Sep 20 and **12M** on Nov 26 2026. Each pull went to the same receiving wallet, which then passed most of the coins on to other wallets within days. The pulls follow no public calendar, so we expect the next 90 days to see about the same, another **31.99M TRUMP**.
 
-**Foundation and unscheduled unlocks: 0.** Coins that leave the vault are counted once, in the row above. When the owners later move them on to exchanges, the count does not change again.
-
-**Long-term locked or bankruptcy: 0.** No bankrupt firm or court holds TRUMP for a later payout.
+Foundation and unscheduled unlocks book zero, because every coin the team takes out of the vault is already counted in the vesting row above. There is no foundation wallet outside the vault. Long-term locks and bankruptcy also book zero: no court case or failed company holds TRUMP for a later payout.
 
 ## Buy pressure: where new TRUMP goes
 
-**Programmatic buyback: 0.** No contract or company buys TRUMP back. A plan reported in October 2025 to raise money for a company that would buy and hold TRUMP has not turned into a purchase.
+Nothing on the buy side moved in the window. There is no buyback: a plan announced in Oct 2025 to raise money for a company that would buy and hold TRUMP has shown no purchase so far, so it books zero. There is no fee burn either. TRUMP takes no fee of its own, and only about **1.29K TRUMP** has been destroyed in total since launch, far too little to matter.
 
-**Protocol fee burn: 0.** TRUMP has no built-in burn. Holders have burned about **1,246 TRUMP** by hand since launch, far too little to count.
-
-**Foundation buy: 0.** The Trump-linked owners sell TRUMP and have bought none back. Holder prizes such as the Nov 22 2026 dinner pull in buyers, but those buyers trade coins that are already on the market.
-
-**New long-term lock: 0.** TRUMP has no staking. Coins placed in lending pools to earn rewards can be pulled back at any time, so they stay on the market.
+The team does not buy TRUMP; it sells and hands out coins it already holds, so the foundation-buy row is zero. New long-term locks are zero too. The Coin Club contests reward people who hold TRUMP for longer, and the current one runs to Feb 7 2027, but nothing is locked: a holder can sell at any moment, so those coins still count as circulating. With **0 TRUMP** on the buy side, every coin that leaves the vault adds straight to supply.
 
 ## Foundation and overhang
 
-The one large holder outside the market is the creators' vesting vault, with **718.13M TRUMP**, or 71.8% of all coins. About **500M** of that has already unlocked and could be taken out on any day; the remaining **210M** or so keeps unlocking until about January 2028. Since launch the vault has let out **81.87M TRUMP** in total, all of it between January and September 2026.
+The one big overhang is the team's vault. It holds **706.13M TRUMP** today, more than twice the coins in circulation. Unlock trackers count about 759.49M of all TRUMP as unlocked, which means roughly **465.6M** inside the vault is already free to take out whenever the team wants, and about **240.5M** is still waiting to unlock, a little each day, into 2028. The vault has released 93.87M TRUMP in total since launch, all of it since Jan 2026, so the backlog of unlocked but untaken coins keeps growing.
 
-In a Jul 15 2026 update, the project said it might deploy, sell or give away less than **9.6%** of all TRUMP, about **96M**, over the following months, drawn only from coins that had already unlocked. Some **44.45M TRUMP** has left the vault since that update. A Nov 22 2026 news report asked whether Trump's side had been selling ahead of the holder dinner; on-chain, the most recent coins to leave the vault went out in September and were passed on to other wallets by Oct 14 2026.
+The receiving wallet that takes each pull holds **11.89M TRUMP** right now; those coins already count as circulating. On Jul 15 2026 the team wrote that it may sell, hand out or otherwise use less than 9.6% of all TRUMP, drawn from coins that have already unlocked, over the coming months. Since then **56.45M TRUMP** has left the vault. We read the vault balance on-chain at every rebuild: if it falls between checks, the outflow enters the vesting row at the next refresh.
 
-## How TRUMP compares to other Solana meme coins
+## How TRUMP compares to other meme coins
 
-Most Solana meme coins put their whole supply on the market early, so their supply barely moves. BONK has no vesting left and buys some of its own coins back, so its count can shrink. TRUMP is the opposite case: no new coins can be made, yet the market count still grows by double digits in a quarter, because most of the supply sits with the creators and leaves their vault in large batches.
+Most large meme coins have no insider vault at all. Dogecoin has no cap and adds about 10,000 DOGE with every block forever, so it grows by a steady few percent a year. Coins such as Pepe put almost the whole supply into the market on day one, so after launch their supply barely moves. Shiba Inu started with a fixed supply and shrinks a little through burns. In all three, the size of the float is set by code or by history, not by a team's decision.
 
-PENGU is the closest match, with team coins that also unlock over several years. The difference is timing: TRUMP's creators do not take coins out on a fixed day, so the vault can stay shut for two months and then release more than 11M TRUMP in one transfer. With no buyback, no burn and no staking, nothing on TRUMP's side ever pulls coins back to offset those batches.
+TRUMP is built the other way round. It has a hard cap like Pepe or Shiba Inu, but 80% of that cap was kept by the creators and CIC Digital, and the circulating supply grows whenever they choose to pull coins out of the vault. That makes TRUMP's supply growth far faster than Dogecoin's: **+10.88%** in 90 days against a few percent a year. It also makes it lumpy, because three pulls did all the work this window. TRUMP has no burn and no buyback, so unlike Shiba Inu nothing pushes back.
+
+The cap still matters. Once all 1B TRUMP are out, the supply stops growing for good, which a no-cap coin like Dogecoin never does. But with 706.13M TRUMP still in the vault and about 293.87M circulating, TRUMP is far closer to the start of that road than the end.
 
 ## What to watch in the next 90 days
 
-**The next withdrawal from the vault.** None has happened since Sep 20 2026. The three September transfers each moved between 8.73M and 11.26M TRUMP, and one more of that size would add 3% to 4% to the coins on the market.
+**The next vault pull.** The last one was 12M TRUMP on Nov 26 2026, and none of them come with a date, so each new pull shows up first on-chain.
 
-**The rest of the Jul 15 2026 ceiling.** About 51.55M TRUMP of the 96M the project said it might deploy has not left the vault yet.
+**Jan 18 2027.** Two years since launch; the vault keeps unlocking every day, and the backlog of unlocked coins the team can take out grows with it.
 
-**December 2026 to February 2027.** Another 27M to 29M TRUMP unlocks inside the vault each month, so the pile that could leave on any day keeps growing even in months when nothing moves.
+**Feb 7 2027.** The Super Bowl LXI Coin Club snapshot; the holding contest scored since Nov 22 2026 ends that day, and holders who bought to climb the board are free to sell after it.
 
-**Any buyer for the long run.** The October 2025 plan for a company that would buy and hold TRUMP is the only buy-side idea on record; a real purchase would be the first thing to take coins off the market.
+**The Jul 15 2026 sales plan.** If less than 9.6% of all TRUMP is the ceiling and 56.45M has already left the vault since then, we watch for a new team update that resets or ends that plan.
+
+**The Oct 2025 treasury-company plan.** A first purchase of TRUMP by that company would be the first real buyer on the buy side; none has been seen.
 
 ## Summary
 
-TRUMP's supply on the market grew **+11.00%** in the 90 days to Nov 25 2026, because the creators' vault let out **31.00M TRUMP** in three September transfers.
-
-TRUMP can never create a new coin, and it has no buyback, no burn and no staking to take coins back.
-
-The vault still holds **718.13M TRUMP**, about **500M** of it already free to leave, so the next 90 days project another **+11.00%**.
-
-Other trackers show **+12.54%** for the same coins, and the coin page carries no warning note.
+TRUMP, the Official Trump meme coin, grew its circulating supply by **+10.88%** in the 90 days to Dec 5 2026, all of it from **31.99M TRUMP** the team pulled out of its locked vault. Nothing on the other side takes coins back: there is no buyback, no fee burn and no lock, so we expect about the same **+10.88%** over the next 90 days. The main risk is the vault itself, which still holds **706.13M TRUMP**, about 465.6M of it already unlocked. The ceiling is the 1B cap: no new TRUMP can be made on Solana, but most of the coins that will ever circulate are not out yet.
 
 ---
 
-*MrNasDog Pressure Framework analysis of TRUMP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 25 2026.*
+*MrNasDog Pressure Framework analysis of TRUMP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 5 2026.*

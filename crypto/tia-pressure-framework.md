@@ -1,6 +1,6 @@
 ---
-title:         "TIA Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "Celestia (TIA) supply rose 3.36% in 90 days: 26.83M TIA unlocked and 6.53M paid to stakers, only 500 TIA burned. About +2.30% next as the team unlock has ended."
+title:         "TIA Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "Celestia (TIA) supply rose 3.18% in 90 days: 25.21M TIA unlocked and 6.50M paid to stakers, only 500 TIA burned. About +2.29% next as the team unlock has ended."
 canonical_url: "https://mrnasdog.com/research/tia/inflation"
 tags:          ["crypto", "tia", "celestia", "data-availability"]
 published:     true
@@ -10,72 +10,56 @@ published:     true
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the TIA coin page, with demand and price drivers: [mrnasdog.com/research/tia](https://mrnasdog.com/research/tia)
 
-# TIA Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# TIA Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-TIA supply is growing, and it should keep growing over the next 90 days. Two things add coins: locked batches that open a little every day, and new TIA created for stakers, with no supply cap. From Aug 27 to Nov 25 2026 the unlocks added **26.83M TIA** and staking pay added **6.53M TIA**, while only **500 TIA** was destroyed, so supply grew **+3.36%**, close to the **+3.48%** other trackers show.
+TIA supply is growing fast, and most of the growth is not new coins but old ones being let out. Between Sep 6 and Dec 5 2026 Celestia paid stakers **6.50M TIA** of freshly made coins, while locked pots released another **25.21M TIA**. Nothing was bought back and only **500 TIA** was destroyed, so supply rose a net **+3.18%** in 90 days; other trackers put the same stretch at **+3.31%**. TIA has no supply cap.
 
 ## The verdict, in one paragraph
 
-Celestia added about **33.36M TIA** to its circulating supply in the 90 days to Nov 25 2026 and removed almost none of it, so supply grew **+3.36%** on about **994.2M TIA** in circulation. Other trackers show **+3.48%** for the same stretch, just **0.13 points** higher, so the coin page carries no warning note. The pace is slowing: the early team's batch finished on Oct 30 2026 and the yearly staking rate stepped down on Oct 31 2026, so the next 90 days should add about **22.83M TIA**, or **+2.30%**. The label is simple: a growing supply, with growth cooling but still well above zero.
+Over the 90 days to Dec 5 2026 the TIA counted as circulating grew by a net **+3.18%**, and the next 90 days should add about **+2.29%** more. Other trackers read **+3.31%** for the same 90 days, a difference of about **0.12** percentage points, so the coin page carries no warning note. The pace slows from here because the core team's last unlock stream ended on Oct 30 2026 and the staking reward rate stepped down a day later. Even so, a pot held by the Celestia Foundation keeps opening every day until Oct 30 2027. The plain label for TIA today: **a young staking chain still working through its launch unlocks**, with no burn to push back.
 
 ## Sell pressure: where new TIA comes from
 
-The largest source is vesting. Celestia launched on Oct 31 2023 with 1 billion TIA, and most of the insider shares were locked and then opened a little each day. In this window those locked batches released **26.83M TIA**.
+**Protocol inflation** is the steady part. Celestia makes new TIA every block and hands it to the people who stake, with 2% set aside for a shared community fund. The amount depends on time passed, not on how many blocks are made, so faster blocks would not change it. From Sep 6 to Dec 5 2026 the chain made **6,500,322 TIA**. On Oct 31 2026 the network turned three years old and the yearly rate dropped as planned, from **2.32%** to **2.17%**. At the new rate the next 90 days bring about **6.31M TIA**, near 70,100 a day.
 
-The early team's share, about 176.37M TIA in all, released **10.31M TIA** between Aug 27 and Oct 30 2026, at roughly 161,000 TIA a day, and then it was done. Nothing of it is left to unlock.
+**Vesting unlocks** are the bigger part. Two pots were opening a little every day. The first was the core team's share, which released about **8.70M TIA** in the window before it finished on Oct 30 2026. The second is the research and ecosystem pot held by the Celestia Foundation. It released **16.52M TIA** in the window, about **183,500 TIA** a day, and it keeps that pace until Oct 30 2027. So the next 90 days bring another **16.52M TIA** from this pot alone, with about **60.38M TIA** still left in it today.
 
-The Celestia Foundation's research and ecosystem share, about 267.94M TIA, released **16.52M TIA**, close to 183,524 TIA a day. This stream runs until Oct 30 2027, so it adds about the same **16.52M TIA** in the next 90 days and is now the single biggest source of new TIA. The coins sit with the Foundation rather than in a locked account on the chain, so the published calendar is what counts them.
-
-The second source is staking pay. Every block the network creates new TIA for stakers and puts 2% of it in a shared community fund. That came to **6.53M TIA** in the window. On Oct 31 2026 the yearly rate fell from about 2.32% to **2.17%** of total supply, exactly as scheduled, so the next 90 days should bring about **6.31M TIA**. The rate drops by about a fifteenth each year until it settles at 1.5%, which on today's schedule happens early in the next decade.
-
-The seed and Series A and B investors finished unlocking on Oct 30 2025, so they add nothing new. No bankrupt firm or court holds TIA for a later payout.
+**Foundation and unscheduled unlocks** add nothing this time. The Foundation does pay grants from its wallets, but those coins already count as circulating. **Long-term locked or bankruptcy** also adds nothing: no court case or failed company is sitting on TIA waiting for a payout.
 
 ## Buy pressure: where new TIA goes
 
-Very little TIA leaves the supply. The only coins destroyed in the window were **500 TIA** on Oct 6 2026, when a governance proposal was withdrawn and half of its deposit was burned under the chain's rules. That only happens when a proposal is pulled or vetoed, and none is open, so the next 90 days book zero.
+Very little TIA leaves the supply. There is **no buyback**: fees and data payments go to validators and stakers, and nothing is used to buy TIA back. There is **no fee burn** either. A plan to pay validators more from fees and less from new coins was put up for comment on Sep 22 2026, and a separate idea to burn part of every data fee was posted on Nov 7 2026, but neither has reached a vote.
 
-Celestia burns no fees today. What rollups pay to post their data, including the new Fibre lane that went live in October 2026, goes to validators and stakers. Nothing buys TIA back on a schedule, and the Foundation announced no purchase in the window. Its one buyback, about 43.45M TIA taken from an early investor in July 2025, was handed on to new holders and has finished unlocking.
-
-Staking takes nothing out either. About **466.17M TIA** is staked, close to half of the circulating supply, but staked coins still count as circulating and staking rewards can be sold as soon as they arrive.
+The Foundation made **no purchase** in the window; its last one was in July 2025, when it took over 43.4M TIA from an early investor and passed the coins on to new holders. Staking does not count as a lock, because staked TIA still counts as circulating, so the roughly **477.6M TIA** staked today removes nothing. The only coins destroyed in the window were **500 TIA** on Oct 6 2026, half the deposit of a proposal that was withdrawn before its vote ended. That kind of burn is rare, and nothing like it is expected in the next 90 days.
 
 ## Foundation and overhang
 
-Two pools sit outside the circulating supply. The first is about **125.94M TIA** set aside at launch for future public programs. It is unlocked but not counted as circulating, and it can only be spent after a public vote. No such vote is open, and none of it moved into circulation in the window.
+Two large Foundation pots sit outside the circulating count. The first is **125.94M TIA** set aside at launch for future community plans. Those coins only start to count when the network votes to spend them, and no such vote is open. The second is the **60.38M TIA** still left in the research and ecosystem pot, which opens on a fixed daily timetable and is already counted above.
 
-The second is the Foundation's research and ecosystem share still on its calendar, **62.21M TIA** on Nov 25 2026. It is not a surprise risk: it is the same stream counted above, opening at about 183,524 TIA a day until Oct 30 2027. Together the two pools come to about **188.16M TIA**, the whole gap between the 1.18B TIA that exist and the 994.2M that circulate.
+Inside the circulating count, the shared community fund holds about **3.67M TIA** and grows a little every day from its 2% share of new coins; it can only be spent by a vote. A further group of **41,963** accounts whose keys leaked through a social-login wallet in November 2026 can now only send coins to a recovery address, under the emergency upgrade that went live on Nov 30 2026. Those coins were already circulating, so moving them changes nothing in the supply count.
 
-The shared community fund holds about **3.66M TIA**, up from 3.52M TIA on Aug 27 2026 with no spending. Those coins already count as circulating, so a grant from it would add nothing new.
+## How TIA compares to other data-availability chains
 
-## How TIA compares to other proof-of-stake chains
+Celestia sells space for other chains to post their data, and it pays for its own security by printing coins for stakers. Ethereum, the biggest rival for that data, works the other way round on one point: it destroys the fee that rollups pay for their data space, so heavy use shrinks supply a little. Celestia has no such brake, so more use does not take any TIA out of the count.
 
-By mechanism, Celestia sits between two common designs. Like most proof-of-stake chains it pays stakers in new coins with no cap, but its rate is fixed in the code and falls on a set date each year, rather than moving with how much of the supply is staked, as on the Cosmos Hub.
-
-Unlike Ethereum, it has no fee burn to offset that new supply, so every new coin stays. Celestia sells space for other chains' data, and those fees are still small next to the value of the network, so even a burn would take back little for now.
-
-What really sets TIA apart today is the unlock calendar. Many chains that launched in the same years are past their insider unlocks by now. Celestia still has a Foundation share opening every day for another eleven months, and that stream adds roughly two and a half times as much TIA as staking pay does.
+Like most chains built with the same Cosmos toolkit, Celestia pays stakers mostly in new coins, and its rate falls on a fixed path: from **2.17%** now, down about 6.7% each year, until it reaches a floor of **1.5%**. What sets TIA apart today is less the printing than the unlocks: for almost another year, the Foundation pot that opens every day adds more than two and a half times as many TIA as the staking rewards do.
 
 ## What to watch in the next 90 days
 
-**Every day to Feb 23 2027:** the Foundation's share keeps opening at about 183,524 TIA a day, about **16.52M TIA** over the 90 days. Watch whether those coins stay with the Foundation or reach exchanges.
+**Every day until Oct 30 2027:** about 183,500 TIA from the Foundation's research and ecosystem pot joins the circulating count. Any change to that timetable, or a large sale from it, would move the numbers more than anything else on this page.
 
-**The blob fee plan (shared Sep 22 2026):** a set of proposals would add a base fee for posting data and could burn part of it. The first step is a public vote on a small feasibility budget, and as of Nov 25 2026 no vote has been filed. A fee burn would need its own later vote.
+**Jan 14 2027:** a cross-chain bridge voted on from Dec 3 to Dec 6 2026 on whether to drop Celestia and 22 other chains. If it goes ahead, TIA held through that bridge on other chains has until this date to come home. That moves coins between places, not the supply.
 
-**The fee-burning idea (posted Nov 7 2026):** a separate forum post asks for blob fee burning and a staking requirement for rollups. It is a discussion, not a proposal with a vote date.
+**Late Q1 2027:** Celestia plans to add a quantum-safe signature for accounts, after it brought its plan forward on Dec 4 2026, with the old signature type phased out from Q3 2027. This is about safety, not supply, but a governance vote is needed to switch it on.
 
-**Faster blocks (draft dated Oct 30 2026):** a planned upgrade would let blocks come as often as every 0.8 seconds. Staking pay is set by the clock, not by the block count, so this does not change how much TIA is created.
-
-**Oct 30 and Oct 31 2027:** the Foundation's stream ends, and the yearly staking rate steps down again to about **2.02%**. After that, new TIA will come almost only from staking pay.
+**Any time:** the fee plan from Sep 22 2026 or the burn idea from Nov 7 2026 reaching a real vote. Either one would be the first change to the TIA supply rules since the Nov 2025 rate cut. A faster block upgrade, already running on a test network since Dec 2 2026, would not change how many TIA are made.
 
 ## Summary
 
-TIA supply grew **+3.36%** from Aug 27 to Nov 25 2026, as locked batches released **26.83M TIA** and stakers were paid **6.53M TIA**.
+TIA supply grew a net **+3.18%** in the 90 days to Dec 5 2026, mostly from launch pots opening rather than from new coins. Stakers received **6.50M** new TIA, and locked pots released **25.21M TIA**, while only **500 TIA** was destroyed.
 
-Only **500 TIA** was destroyed in that time, and Celestia has no fee burn or buyback, so almost every new TIA stays in circulation.
-
-With the early team's batch finished and the staking rate lower since Oct 31 2026, the next 90 days should add about **+2.30%**, mostly from the Foundation's share.
-
-That Foundation stream ends on Oct 30 2027; after it, TIA supply grows only by staking pay of about 2% a year, falling toward 1.5%.
+The pace slows to about **+2.29%** for the next 90 days, because the core team's stream ended on Oct 30 2026 and the reward rate stepped down on Oct 31 2026. The Foundation's research and ecosystem pot keeps opening every day until Oct 30 2027, and Celestia has no buyback or burn to take coins back. Until a fee plan reaches a vote, every TIA made or unlocked needs a buyer.
 
 ---
 
-*MrNasDog Pressure Framework analysis of TIA, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 25 2026.*
+*MrNasDog Pressure Framework analysis of TIA, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 5 2026.*

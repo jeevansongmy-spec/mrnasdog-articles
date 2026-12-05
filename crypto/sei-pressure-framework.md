@@ -1,6 +1,6 @@
 ---
-title:     "SEI Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:  "SEI supply keeps growing: 293.33M SEI from monthly team and investor unlocks plus 40.80M new SEI for stakers in 90 days, +4.96% net, with no burn at all."
+title:     "SEI Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:  "SEI supply is growing: 292.70M SEI from monthly team and investor unlocks plus 40.80M to stakers in 90 days, no burn, +4.95% net. Next 90 days: +4.97%."
 canonical_url: "https://mrnasdog.com/research/sei/inflation"
 tags:     ["crypto", "sei", "layer1", "staking"]
 published:   true
@@ -9,64 +9,59 @@ published:   true
 
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Sei Network, see [mrnasdog.com/research/sei](https://mrnasdog.com/research/sei).
-# SEI Inflation Analysis · November 2026 · Supply growing · projected to keep growing
 
-*Checked Nov 25 2026*
+# SEI Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-SEI supply grew by a net **+4.96%** from Aug 27 to Nov 25 2026, and the next 90 days look almost the same at about **+4.97%**: supply growing, and projected to keep growing. Two streams feed it. Monthly unlocks for the team and private-sale investors freed **293.33M SEI**, and the chain paid stakers **40.80M** brand-new SEI. Nothing takes SEI back, and the total can never pass **10B SEI**. Other trackers still show about **0%**.
+**SEI** supply is growing, and it will keep growing at about the same speed. Between Sep 6 and Dec 5 2026, **292.70M SEI** reached the market through monthly team and investor unlocks and stakers were paid **40.80M** new SEI, while nothing was burned or bought back. That is a net rise of **+4.95%** in 90 days, with **+4.97%** expected next. Total SEI can never pass the **10B** cap, which the staking calendar reaches in 2033.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Aug 27 to Nov 25 2026, Sei added **334.13M SEI** to the coins that can be traded, a net **+4.96%** on the **6.73B SEI** counted as circulating, with nothing removed. The next 90 days hold three more monthly unlocks and the same staking pay, about **+4.97%**. Other trackers show close to **0%**, a difference of about **4.94 percentage points**, so the coin page carries a warning note. The reason is simple: the circulating figure they use has stood at exactly 6,733,333,333 SEI every day since Mar 15 2026, while the chain kept paying stakers and the monthly unlocks kept landing. SEI is a capped coin still deep in its unlock years, and right now it grows by roughly a fifth every year with no brake on the other side.
+Over the 90 days to Dec 5 2026 the Sei network added **333.50M SEI** to a circulating supply of **6.74B SEI**, a net rise of **+4.95%**, and the next 90 days carry **334.76M SEI**, or **+4.97%**. Other trackers show only **+0.12%** for the same 90 days, a gap of **4.82 points**. The reason is plain: the circulating figure they use has stayed near 6.73B SEI since Feb 16 2026, while the project's own count has kept climbing with every monthly unlock and now reads about 7.82B SEI. Because the gap is real and dated, the SEI coin page carries a warning note next to its supply number. In one line, SEI is a **heavy-unlock chain**: most of its new supply comes from insiders' coins opening on a calendar, not from staking pay.
 
 ## Sell pressure: where new SEI comes from
 
-**Protocol inflation.** Sei pays its stakers by creating new SEI once a day, following a ten-year calendar built into the chain that ends in 2033. The calendar adds **1.5B SEI** on top of the 8.5B created at launch, and the yearly share shrinks over time. The year that started on Aug 15 2026 carries 165M SEI, about 453,297 a day, so the window held **40.80M SEI**. The amount per day stays put until Aug 15 2027, when the year's share drops to 135M.
+**Protocol inflation: 40.80M SEI.** Sei pays its stakers in newly created SEI on a fixed ten-year calendar that started on Aug 15 2023. Each yearly slice is smaller than the last: the year that began on Aug 15 2026 creates **165M SEI**, about **453,297 SEI** a day, and the next year, from Aug 15 2027, drops to 135M. The 90-day window from Sep 6 to Dec 5 2026 held 90 payments, one a day, **40.80M SEI**, and the next 90 days sit inside the same yearly slice, so they bring the same amount. About **744M SEI** are still to be created before the cap.
 
-**Vesting unlocks.** This is the big one. On the 15th of every month a batch of team and investor coins unlocks. Sep 15, Oct 15 and Nov 15 2026 released **293.33M SEI**: 55.56M a month to private-sale investors and 42.22M a month from the two team vesting contracts, which paid every batch out to the team's wallet. The same **97.78M SEI** lands on Dec 15 2026, Jan 15 2027 and Feb 15 2027.
+**Vesting unlocks: 292.70M SEI.** This is the big row. Team coins sit in two lockers on the Sei chain that pay out on the 15th of each month: one sends about 22.22M SEI a month until Aug 15 2027, the other 20M SEI a month until Aug 15 2029. On Sep 15, Oct 15 and Nov 15 2026 the two lockers paid out **126.03M SEI** together. Private-sale investors receive **55.56M SEI** on the same dates, **166.67M SEI** across the window, and their schedule ends on Aug 15 2027. The next three dates, Dec 15 2026, Jan 15 2027 and Feb 15 2027, release about **293.97M SEI** more, which includes a small leftover of about 635K SEI from the November team payment that has not yet been collected.
 
-**Foundation and unscheduled unlocks.** Zero. The Foundation's own share finished unlocking in 2025, and no wallet tied to the project released coins outside the monthly calendar in the window.
+**Foundation and unscheduled unlocks: 0.** No SEI moved out of a reserve or foundation wallet outside the monthly calendar in the window, so this row books nothing. The coins that could still move are listed in the overhang section below.
 
-**Long-term locked or bankruptcy.** Zero. No court or bankrupt firm holds SEI for a later payout.
+**Long-term locked or bankruptcy: 0.** No court case, failed lender or estate holds SEI for a later payout.
 
 ## Buy pressure: where new SEI goes
 
-**Programmatic buyback.** Zero. Sei has no contract or treasury that buys SEI back, and it has never announced one.
+**Programmatic buyback: 0.** Sei has no buyback. No contract, treasury or company buys SEI back from the market on a rule.
 
-**Protocol fee burn.** Zero. Unlike Ethereum, Sei does not destroy the base fee; every fee goes to validators and the people who stake with them. Since launch in 2023 the chain has lost only about 1,000 SEI in total, far too little to matter.
+**Protocol fee burn: 0.** Sei does not burn fees. The chain accepts the same kind of transactions as Ethereum, but the base fee that Ethereum destroys goes, on Sei, to validators and stakers instead. The total SEI on chain has only ever moved up with the staking calendar; since launch it sits about 1,032 SEI below that calendar, which is too small to matter.
 
-**Foundation buy.** Zero. Neither the Foundation nor the team buys SEI on the market. Fund managers have filed to run US funds that would hold and stake SEI, but any coins they buy are already circulating, so they would not change the count.
+**Foundation buy: 0.** No foundation or company has said it will buy SEI. Fund managers have filed to launch a US fund that would hold and stake SEI, but no such fund was trading on Dec 5 2026, and when one does it will buy coins that already circulate.
 
-**New long-term lock.** Zero. About **4.09B SEI** is staked, yet staked SEI still counts as circulating, so staking takes nothing out of the market. A draft plan would shorten the wait to unstake from 21 days to 7.
+**New long-term lock: 0.** About **4.10B SEI** is staked, but staked SEI still counts as circulating, so staking takes nothing out. A governance vote that passed on Nov 30 2026 cut the wait to unstake from 21 days to 7 days, and the shorter wait is already live; it makes staked SEI quicker to sell, not harder.
 
 ## Foundation and overhang
 
-The largest overhang is the team's. Its two vesting contracts still hold **860.63M SEI**, all of it staked: the first holds 200.63M and pays about 22.22M a month until Aug 2027, the second holds 660M and pays 20M a month until Aug 2029. The team's payout wallet keeps only about 7.58M SEI loose, which means the monthly batches do not pile up there.
+The largest pool of SEI waiting to reach the market is the team's. The two team lockers still hold **860.63M SEI**: **200.63M SEI** in the first, which empties by Aug 15 2027, and **660.00M SEI** in the second, which pays 20M SEI a month until Aug 15 2029. Both lockers stake their coins, and their staking rewards go to the team's payout wallet. Private-sale investors still have **500.00M SEI** to receive over nine more monthly dates. Both of these follow a fixed calendar and are counted in the vesting row on their dates.
 
-Private-sale investors have **500M SEI** still to unlock, in nine monthly batches of 55.56M that end on Aug 15 2027. The staking calendar has another **748.31M SEI** to create between now and 2033. The project's own count also releases about 22M SEI a month from its ecosystem reserve, but no wallet shows those coins moving yet, so they sit as a watched overhang, not as new supply. Add it up and about **2.18B SEI**, close to a fifth of the 10B cap, is still to reach the market.
+Outside that calendar, about **76M SEI** of the ecosystem reserve is still locked by the project's own count, and no wallet for it has been published. No release from it was seen in the window. We check both team lockers and the project's own count at every rebuild. If either locker's balance falls faster than its calendar, or the reserve pays out between rebuilds, that outflow enters the foundation and unscheduled unlocks row at the next rebuild.
 
 ## How SEI compares to other proof-of-stake Layer 1 chains
 
-Ethereum pays validators in new ETH but burns part of every fee, and it has no unlock calendar left, so its supply grew only **+0.21%** in its latest 90 days. Sei has neither a burn nor finished unlocks, which is why its number is more than twenty times larger.
+Most proof-of-stake Layer 1 chains grow their supply in one of two ways: they print new coins for stakers, or they open locked insider coins on a schedule. SEI does both, and the unlock half is by far the larger. In the last 90 days, insider unlocks were more than seven times the staking pay. Chains of the same age, such as Sui and Aptos, also open insider coins every month, so SEI's shape is common for a chain launched in 2023. What sets those chains apart is how large each monthly batch is next to the coins already trading, and SEI's batch, close to 100M SEI against 6.74B in circulation, is on the heavy side.
 
-The closer peers are the chains that launched with big team and investor batches on a monthly calendar. Aptos grew about **+3.54%** in its latest 90 days and Sui about **+1.55%**, both with large shares still locked. Sei grows faster than both because its investor schedule is short, three years after a one-year wait, so the batches are big and close together until Aug 2027. That month both the private sale and the first team contract finish, the monthly batch falls to 20M SEI, and the pace should drop by nearly three quarters.
+Against Ethereum, the contrast is the burn. Ethereum also pays validators in new coins, but it destroys part of every fee, which takes back some of that pay. Sei sends every fee to validators, so nothing offsets either its staking pay or its unlocks. Against the Cosmos Hub, which keeps printing ATOM with no end date, Sei has a hard cap: its staking pay shrinks every year and stops in 2033, and the last team coins open in 2029. SEI's supply story is therefore front-loaded. The pressure is heavy now and fades on a known calendar.
 
 ## What to watch in the next 90 days
 
-**Dec 15 2026, Jan 15 2027 and Feb 15 2027:** three monthly unlocks of about **97.78M SEI** each, the bulk of the next 90 days' new supply. A batch that stays in the team's contracts instead of being paid out would show up here first.
+**Dec 15 2026:** the monthly unlock releases about **98.41M SEI** to the team and private-sale investors, the largest dated supply event of the quarter.
 
-**SIP-7, the shorter unstaking wait:** a draft from Oct 26 2026 that would cut the exit time from 21 days to 7 with one vote. It moves no coins by itself, but it makes it quicker for stakers to sell.
+**Jan 15 2027 and Feb 15 2027:** two more unlocks of about **97.78M SEI** each follow on the same pattern.
 
-**Autobahn and Giga:** governance passed the Autobahn upgrade on Nov 5 2026 and the chain moved to version 6.8 on Nov 24 2026. Neither changes the staking calendar or adds a burn, so both are about speed, not supply.
+**Jan 14 2027:** if the bridge network Axelar removes Sei, as a vote closing on Dec 6 2026 proposes, users must move bridged assets off Sei through Axelar by this date. It moves no SEI supply, but it can move SEI demand.
 
-**The staked SEI funds:** fund managers have filed to list US funds that would hold and stake SEI. A launch would add a new buyer of coins already circulating; it would not change the supply count.
+**The ecosystem reserve:** the project's own count still shows about 76M SEI of reserve coins locked. Any payout from it would be new pressure that the monthly calendar does not cover.
 
 ## Summary
 
-SEI supply grew **+4.96%** from Aug 27 to Nov 25 2026, and the next 90 days look about the same at **+4.97%**.
+SEI's supply is growing fast: **+4.95%** in the 90 days to Dec 5 2026 and **+4.97%** expected in the next 90, with nothing burned and nothing bought back. Most of the new supply comes from team and private-sale coins that open on the 15th of each month, close to **98M SEI** a time, while staking pay adds about 13.6M SEI a month on top. The main risk is that this steady flow needs steady buyers, and the investor unlocks run until Aug 15 2027 and the team unlocks until Aug 15 2029. Total SEI is capped at **10B**, and the staking calendar reaches that cap in 2033.
 
-Monthly team and investor unlocks of about 97.78M SEI do most of the work, and staking pay adds about 453,297 SEI more.
-
-Sei has no fee burn and no buyback, so nothing offsets the new coins, and about 2.18B SEI is still to come before the 10B cap.
-
-Other trackers show about 0% only because their circulating figure has not moved since Mar 15 2026; the coin page carries a warning note for that.
+*MrNasdog Pressure Framework analysis of SEI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 5 2026.*
