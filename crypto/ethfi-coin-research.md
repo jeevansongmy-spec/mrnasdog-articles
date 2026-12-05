@@ -8,7 +8,7 @@ published:     true
 ---
 # ether.fi (ETHFI) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ethfi · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/ethfi · checked Dec 4 2026*
 
 ether.fi (ETHFI) supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Nov 24 2026).
 
@@ -60,7 +60,7 @@ Good for the price: More money in Cash. Bad for it: Users pull money. Now: ▲ u
 | Sep 30 2026 | $242M |
 | Oct 31 2026 | $242M |
 | Nov 30 2026 | $237M |
-| Dec 3 2026 | $239M |
+| Dec 4 2026 | $233M |
 
 *Checked Nov 24 2026*
 

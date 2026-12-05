@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Stacks (STX) Inflationary? +1.26% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/stx, updated Dec 3 2026*
+*From https://mrnasdog.com/research/stx, updated Dec 4 2026*
 
 How much new STX is coming? **+1.26%** in the next 90 days, **+5.51%** in the next year — checked Nov 24 2026.
 
@@ -26,7 +26,7 @@ Stacks adds +1.26% new supply in the next 90 days and +5.51% over a year — sup
 
 ## Demand: how much people want STX
 
-Demand reads **modest** (2.5/5), #50 of 109 coins we track — that is how much people want STX now and how much buying could still come.
+Demand reads **modest** (2.5/5), #49 of 109 coins we track — that is how much people want STX now and how much buying could still come.
 
 The members-only part of STX's demand section is not included.
 
@@ -45,7 +45,7 @@ More BTC flows in → price up · BTC leaves Stacks → price down. Right now it
 | Sep 30 2026 | 2,481 BTC |
 | Oct 31 2026 | 2,481 BTC |
 | Nov 30 2026 | 2,482 BTC |
-| Dec 3 2026 | 2,482 BTC |
+| Dec 4 2026 | 2,482 BTC |
 
 *Checked Nov 24 2026*
 
@@ -110,9 +110,9 @@ In our count, about 23.8M new STX reaches the market over the next 90 days (chec
 
 About 1.89B STX is in circulation (checked Nov 24 2026). Over the next 90 days that changes +1.26%, and over a year +5.51%.
 
-### Does STX have more new supply than CAKE, FIL or ETHFI?
+### Does STX have more new supply than CAKE, XDC or FIL?
 
-Over the next 90 days (checked Nov 24 2026): STX +1.26%, CAKE −0.57%, FIL +2.75%, ETHFI 0.00%. STX sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 24 2026): STX +1.26%, CAKE −0.57%, XDC +4.31%, FIL +2.75%. STX sits in the middle of these 4 coins.
 
 ## More on Stacks
 

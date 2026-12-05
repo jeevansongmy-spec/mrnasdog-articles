@@ -7,6 +7,9 @@ published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/stable/inflation](https://mrnasdog.com/research/stable/inflation).*
 
+<!-- main-page -->
+Looking for the buy-or-sell answer? It is on the STABLE coin page, with demand and price drivers: [mrnasdog.com/research/stable](https://mrnasdog.com/research/stable)
+
 # STABLE Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
 STABLE supply was **flat** between Sep 5 and Dec 4 2026: no new STABLE was minted or unlocked, and one cancelled governance proposal burned **25,000.5 STABLE**, a change of about **−0.0001%**. Stable made all **100B** STABLE once, at its Dec 8 2025 launch, and its chain blocks any new STABLE from being minted, so the only way supply grows is through unlocks, and the **82B** locked coins release nothing before **Dec 8 2027**. Other trackers show **−30.90%** for the same 90 days because of a change in how they count Foundation coins, not because any STABLE left the market.
