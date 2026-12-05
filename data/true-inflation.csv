@@ -1,9 +1,9 @@
 symbol,name,inflation_90d_pct,inflation_1y_pct,checked_on,source_url
 AAVE,Aave,0.120,0.469,2026-12-01,https://mrnasdog.com/research/aave/inflation
 ADA,Cardano,0.293,1.120,2026-11-29,https://mrnasdog.com/research/ada/inflation
-AERO,Aerodrome,5.099,20.681,2026-11-24,https://mrnasdog.com/research/aero/inflation
+AERO,Aerodrome,5.679,22.716,2026-12-04,https://mrnasdog.com/research/aero/inflation
 ALGO,Algorand,0.336,1.313,2026-12-03,https://mrnasdog.com/research/algo/inflation
-APT,Aptos,2.016,8.091,2026-11-24,https://mrnasdog.com/research/apt/inflation
+APT,Aptos,2.014,8.081,2026-12-04,https://mrnasdog.com/research/apt/inflation
 ARB,Arbitrum,4.588,6.231,2026-12-02,https://mrnasdog.com/research/arb/inflation
 ASTER,Aster,0.262,2.076,2026-12-01,https://mrnasdog.com/research/aster/inflation
 ATOM,Cosmos Hub,3.126,13.304,2026-12-03,https://mrnasdog.com/research/atom/inflation
@@ -16,21 +16,21 @@ BONK,Bonk,-0.000,-0.001,2026-11-27,https://mrnasdog.com/research/bonk/inflation
 BSV,Bitcoin SV,0.201,0.814,2026-11-26,https://mrnasdog.com/research/bsv/inflation
 BTC,Bitcoin,0.206,0.834,2026-11-27,https://mrnasdog.com/research/btc/inflation
 BTT,BitTorrent,-2.616,-10.464,2026-11-26,https://mrnasdog.com/research/btt/inflation
-CAKE,PancakeSwap,-0.572,-2.287,2026-11-24,https://mrnasdog.com/research/cake/inflation
+CAKE,PancakeSwap,-0.833,-3.377,2026-12-04,https://mrnasdog.com/research/cake/inflation
 CC,Canton Coin,1.604,6.504,2026-11-30,https://mrnasdog.com/research/cc/inflation
 CFX,Conflux,0.432,1.753,2026-11-28,https://mrnasdog.com/research/cfx/inflation
 CRO,Cronos,7.004,27.758,2026-11-30,https://mrnasdog.com/research/cro/inflation
 CRV,Curve DAO,1.954,6.738,2026-11-25,https://mrnasdog.com/research/crv/inflation
-DASH,Dash,0.702,2.809,2026-11-24,https://mrnasdog.com/research/dash/inflation
+DASH,Dash,0.668,2.668,2026-12-04,https://mrnasdog.com/research/dash/inflation
 DOGE,Dogecoin,0.783,3.175,2026-11-28,https://mrnasdog.com/research/doge/inflation
 DOT,Polkadot,0.804,3.260,2026-12-01,https://mrnasdog.com/research/dot/inflation
 ENA,Ethena,2.083,8.333,2026-12-01,https://mrnasdog.com/research/ena/inflation
 ETC,Ethereum Classic,0.593,2.406,2026-12-02,https://mrnasdog.com/research/etc/inflation
-ETH,Ethereum,0.213,0.865,2026-11-25,https://mrnasdog.com/research/eth/inflation
-ETHFI,ether.fi,0.000,0.000,2026-11-24,https://mrnasdog.com/research/ethfi/inflation
+ETH,Ethereum,0.213,0.864,2026-12-04,https://mrnasdog.com/research/eth/inflation
+ETHFI,ether.fi,0.000,0.000,2026-12-04,https://mrnasdog.com/research/ethfi/inflation
 FET,ASI Alliance,5.496,5.496,2026-11-26,https://mrnasdog.com/research/fet/inflation
 FF,Falcon Finance,17.178,68.714,2026-11-26,https://mrnasdog.com/research/ff/inflation
-FIL,Filecoin,2.749,8.837,2026-11-24,https://mrnasdog.com/research/fil/inflation
+FIL,Filecoin,2.721,7.492,2026-12-04,https://mrnasdog.com/research/fil/inflation
 FLOKI,Floki,-0.034,-0.135,2026-11-28,https://mrnasdog.com/research/floki/inflation
 FLR,Flare,1.003,4.068,2026-11-25,https://mrnasdog.com/research/flr/inflation
 FORM,Four,0.013,0.052,2026-11-28,https://mrnasdog.com/research/form/inflation
@@ -39,7 +39,7 @@ GRAM,Gram,4.233,12.258,2026-11-30,https://mrnasdog.com/research/gram/inflation
 GRT,The Graph,1.059,4.274,2026-11-27,https://mrnasdog.com/research/grt/inflation
 GT,Gate,-1.968,-7.866,2026-12-02,https://mrnasdog.com/research/gt/inflation
 HBAR,Hedera,1.165,4.658,2026-11-30,https://mrnasdog.com/research/hbar/inflation
-HNT,Helium,9.113,35.475,2026-11-24,https://mrnasdog.com/research/hnt/inflation
+HNT,Helium,9.000,34.830,2026-12-04,https://mrnasdog.com/research/hnt/inflation
 HYPE,Hyperliquid,-0.461,-1.844,2026-11-28,https://mrnasdog.com/research/hype/inflation
 ICP,Internet Computer,0.564,2.254,2026-12-02,https://mrnasdog.com/research/icp/inflation
 IMX,Immutable,2.122,8.606,2026-12-02,https://mrnasdog.com/research/imx/inflation
@@ -84,9 +84,9 @@ SHIB,Shiba Inu,-0.000,-0.001,2026-11-30,https://mrnasdog.com/research/shib/infla
 SKY,Sky,-0.569,-2.308,2026-12-02,https://mrnasdog.com/research/sky/inflation
 SOL,Solana,1.253,5.201,2026-11-28,https://mrnasdog.com/research/sol/inflation
 SPX,SPX6900,-0.000,-0.000,2026-11-26,https://mrnasdog.com/research/spx/inflation
-STABLE,Stable,0.000,0.000,2026-11-24,https://mrnasdog.com/research/stable/inflation
+STABLE,Stable,0.000,0.000,2026-12-04,https://mrnasdog.com/research/stable/inflation
 STRK,Starknet,8.794,22.424,2026-11-25,https://mrnasdog.com/research/strk/inflation
-STX,Stacks,1.264,5.511,2026-11-24,https://mrnasdog.com/research/stx/inflation
+STX,Stacks,1.255,5.498,2026-12-04,https://mrnasdog.com/research/stx/inflation
 SUI,Sui Network,1.450,5.222,2026-11-30,https://mrnasdog.com/research/sui/inflation
 SUN,SUN,-0.044,-0.177,2026-11-27,https://mrnasdog.com/research/sun/inflation
 SYRUP,Maple Finance,0.808,3.279,2026-11-27,https://mrnasdog.com/research/syrup/inflation
@@ -95,7 +95,7 @@ TIA,Celestia,2.296,8.823,2026-11-25,https://mrnasdog.com/research/tia/inflation
 TRUMP,Official Trump,10.998,43.992,2026-11-25,https://mrnasdog.com/research/trump/inflation
 TRX,TRON,0.142,0.575,2026-11-28,https://mrnasdog.com/research/trx/inflation
 UNI,Uniswap,-0.360,-1.438,2026-11-30,https://mrnasdog.com/research/uni/inflation
-VET,VeChain,0.000,0.000,2026-11-24,https://mrnasdog.com/research/vet/inflation
+VET,VeChain,0.000,0.000,2026-12-04,https://mrnasdog.com/research/vet/inflation
 VIRTUAL,Virtuals Protocol,0.045,0.045,2026-11-26,https://mrnasdog.com/research/virtual/inflation
 VVV,Venice Token,2.800,6.255,2026-12-02,https://mrnasdog.com/research/vvv/inflation
 WLD,World,3.122,23.730,2026-12-01,https://mrnasdog.com/research/wld/inflation
