@@ -1,75 +1,71 @@
 ---
-title:         "FF Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "Falcon Finance can never mint more FF, yet its locked pots released 481M FF in 90 days with no buyback or burn: supply +13.57%, and about +17.18% next."
+title:         "FF Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "Falcon Finance (FF) supply grew +16.25% in 90 days as locked wallets released 609.17M FF, with no buyback or burn. The next 90 days add the same again."
 canonical_url: "https://mrnasdog.com/research/ff/inflation"
 tags:          ["crypto", "ff", "falconfinance", "defi"]
 published:     true
 ---
-Originally published at [FF Inflation Analysis · November 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/ff/inflation).
+Originally published at [FF Inflation Analysis · December 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/ff/inflation).
 
-# FF Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# FF Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
 <!-- main-page -->
 ➜ Start with the Falcon Finance coin page for the short answer (should you buy FF?) and its price drivers: [mrnasdog.com/research/ff](https://mrnasdog.com/research/ff)
 
-FF supply is growing fast: Falcon Finance made all **10B** FF at once and can never make more, but four locked pots released **481.11M FF** from Aug 28 to Nov 26 2026 and nothing was bought back or burned, so supply grew **+13.57%**. The next 90 days should add about **609.17M FF**, or **+17.18%**. Other trackers show **+15.56%** for the last 90 days only because they count from the smaller float of late August.
+FF supply is growing fast, and it will keep growing at the same pace: between Sep 7 and Dec 6 2026 the circulating supply of **Falcon Finance (FF)** rose by **609.17M FF**, a net **+16.25%**, with no buyback and no burn to take any of it back. Every new coin comes out of four locked wallets that open on a monthly calendar, because the token itself can never mint more than its fixed **10B FF**. Market data shows **+19.49%** for the same 90 days, and the next 90 days repeat the pattern: three more monthly unlocks of **203.06M FF** each.
 
 ## The verdict, in one paragraph
 
-FF is a fixed-supply coin whose supply still climbs every month. On Nov 26 2026 about **3.55B FF** were on the market out of 10B, so about **6.45B FF** still waits in the four locked pots. In the 90 days to Nov 26 2026 the pots released 481.11M FF, a net rise of **+13.57%**, and the next 90 days look bigger at **+17.18%** because the team and investor slices now arrive every month. Other trackers read +15.56% because they start from the late-August float of about 3.07B FF instead of today's 3.55B. Counted from late August, the releases above also come to about +15.7%, so the gap of about 2 points comes from where the count starts, not from any missing coins. The coin page carries no warning note. Label: supply growing, and projected to keep growing.
+In the 90 days to Dec 6 2026, the FF that counts as circulating went from **3.14B FF** to **3.75B FF**, a net **+16.25%** of today's circulating supply. Market data shows **+19.49%** for the same window because it counts from the smaller Sep 7 float of 3.14B FF instead of today's 3.75B FF. Counted from Sep 7, the same unlocks come to about +19.40%, so the **3.24-point** difference comes from where the count starts, not from any missing coins, and the coin page carries no warning note. The next 90 days, to Mar 6 2027, look the same: **609.17M FF** more, another **+16.25%**. The label that fits FF today is **unlock-driven inflation on a fixed supply**: the total never changes, but the share that can be sold grows by roughly a sixth every quarter.
 
 ## Sell pressure: where new FF comes from
 
-Protocol inflation is **zero**. The FF token created all 10B coins on Sep 19 2025 and has no function to create more, and the staking rewards paid to FF stakers come out of coins that already exist.
+**Protocol inflation is zero.** Falcon Finance created all 10B FF in a single step when the token launched in Sep 2025, and the FF token has no function that can create more. Stakers are rewarded in FF, but those rewards are paid from coins that already exist, so no new FF enters the world that way.
 
-Vesting unlocks added **136.11M FF**. The team and the early investors waited a full year after launch, and since Sep 29 2026 they receive a slice every month for three years. The team pot released **55.56M FF** on Oct 1 2026 and again on Nov 2 2026, and the investor pot **12.5M FF** on the same two days. Three more slices of about 68.06M FF are due in the next 90 days, about **204.17M FF** in all.
+**Vesting unlocks added 204.17M FF.** The Falcon Finance team and early contributors hold 20% of the supply and investors hold 4.5%, both on a one-year cliff followed by three years of monthly vesting. The cliff ended on Sep 29 2026. Since then the team receives **55.56M FF** and investors **12.5M FF** each month; the slices were paid on Oct 1, Nov 2 and Dec 1 2026. A Falcon Finance governance vote that closed on Sep 28 2026 sends every team and investor slice unlocked between Sep 29 and Dec 29 2026 into staking for three months, and on-chain each slice went into staking within about 20 minutes of being paid. Those staked FF still count as circulating, and they start returning to their owners on Dec 29 2026. The next three slices, dated Dec 29, Jan 29 and Feb 28, add another **204.17M FF**.
 
-Foundation and other unlocks added **345M FF**. The ecosystem pot paid out **75M FF** on Sep 2, Oct 1 and Nov 2 2026, and the Foundation pot **60M FF** on Oct 1 and Nov 2 2026. Falcon Finance does not publish a timetable for these two pots, but both have paid out every month since mid-2026, so the next 90 days should bring about **405M FF** more.
+**Foundation and ecosystem releases added 405M FF.** The ecosystem fund (35% of supply) and the FF Foundation (24%) have no published vesting schedule, but their locked wallets have paid out on the same monthly rhythm: **75M FF** from the ecosystem fund and **60M FF** from the Foundation on Oct 1, Nov 2 and Dec 1 2026. The ecosystem fund has now paid out seven months in a row, starting with a 523M FF catch-up payment on Jun 3 2026. Because the pattern is that regular, we count another **405M FF** for the next 90 days, expected around Jan 1, Feb 1 and Mar 1 2027.
 
-Long-term locked or bankruptcy coins are **zero**. No court or failed firm holds FF for a later payout. The lawsuit filed in October 2026 over FF said to have been sold early concerns coins already on the market, so it adds no supply.
+**Long-term locked or bankruptcy supply is zero.** No court estate or failed lender is holding FF for a later payout. The $141M lawsuit filed in Oct 2026 by companies linked to a large market maker against a crypto custodian concerns FF bought in a private deal and allegedly sold before its lock-up ended; those coins already count as circulating, so the case adds no new FF.
 
 ## Buy pressure: where new FF goes
 
-The programmatic buyback is **zero**. Falcon Finance earns income from its USDf dollar, but none of it is used to buy FF, and no buyback has been announced.
+**The programmatic buyback is zero.** Falcon Finance has never announced an FF buyback, its tokenomics page describes none, and no project wallet was seen buying FF back between Sep 7 and Dec 6 2026.
 
-The fee burn is **zero**. FF has no burn, the total stayed at exactly 10B FF across the whole window, and the burn address holds no FF.
+**The fee burn is zero.** The FF token has no burn function. The total supply read exactly **10B FF** on Sep 7 and again on Dec 6 2026, and the common dead wallet holds a fraction of one FF, unchanged across the window.
 
-Foundation buying is **zero**. The Foundation releases FF to other wallets and has bought none back.
+**The Foundation buy is zero.** The FF Foundation is a seller on the calendar, not a buyer: it released 180M FF in the window and published no plan to buy FF on the market.
 
-The new long-term lock is **zero**, even though a real lock exists. Holders voted on Sep 28 2026 to stake every team, investor and airdrop slice released between Sep 29 and Dec 29 2026 for three months before handing it over. About **274M FF** now sits in staking. Staked FF can be taken out after a three-day wait and still counts as circulating, so the vote slows selling without taking coins off the market.
+**New long-term locks are zero.** FF staking grew from **138.58M FF** to **342.06M FF** between Sep 7 and Dec 6 2026, mostly the team and investor slices. Staked FF can be withdrawn after a three-day wait and still counts as circulating, so the larger stake takes nothing out of the supply count.
 
 ## Foundation and overhang
 
-The biggest overhang is the ecosystem pot, with **2.1B FF** still locked and 75M FF leaving it each month. The Foundation pot holds **2.04B FF** and releases 60M FF a month.
+Four locked wallets still hold **6.25B FF**, 62.5% of all FF, and every coin they release is new circulating supply. The ecosystem fund wallet holds **2.03B FF** and pays 75M FF a month, enough for 27 more months. The Foundation wallet holds **1.98B FF** and pays 60M FF a month. The team wallet holds **1.83B FF** and the investor wallet **412.5M FF**, both vesting monthly until Sep 2029.
 
-The team pot holds **1.89B FF** and the investor pot **425M FF**; they release about 55.56M FF and 12.5M FF a month until Sep 2029.
+Two more Falcon Finance wallets already count as circulating but could still reach the market. The ecosystem payout wallet holds **973M FF**, every monthly release since Jun 2026, and has not sent any of it out. The Foundation payout wallet received 180M FF in the window and passed **360M FF** on to five other wallets between Oct 3 and Nov 6 2026, keeping 60M FF. We read all of these wallets at every rebuild: if a locked wallet's balance falls between refreshes, the outflow enters the sell side at the next refresh.
 
-Coins already released can still move. The wallet that receives the ecosystem slices holds **898M FF** and has never sent any out. The Foundation passed its October and November 2026 slices on to other wallets within days. These coins already count as circulating, so moving them adds nothing to supply, but they are the coins that could reach the market fastest.
+## How FF compares to other stablecoin-protocol governance tokens
 
-## How FF compares to other stablecoin-protocol tokens
+FF belongs to the large group of DeFi governance tokens with a fixed total supply and a long vesting tail. On paper a fixed 10B FF sounds like a hard cap in the Bitcoin sense, but the two work very differently. Bitcoin adds a small, shrinking number of new coins through mining; FF adds nothing to its total, yet releases a big, flat amount of already-made coins every month. For a holder, what matters is the share that can be sold, and for FF that share is growing by about a sixth every quarter.
 
-Ethena, the maker of the USDe dollar, is the closest match. ENA also has a fixed supply that reaches the market through scheduled unlocks, and its float rose about **14.49%** in its last 90 days. The difference is the road ahead: Ethena's big pots have mostly opened, so its next 90 days look near **2%**, while FF's monthly release is only getting larger. Ethena holders have also voted for buybacks once USDe grows past a set size, and FF has no such plan.
+Many DeFi tokens pair their unlocks with a buyback or a fee burn paid from protocol income, which takes back part of what vesting adds. Falcon Finance earns money from its USDf dollar and the yield behind it, but none of that income is routed into buying or burning FF today. Stakers are paid in FF from existing supply, so staking moves coins around inside the circulating count rather than removing any.
 
-Sky, the maker of USDS, sits at the other end. Sky spends part of its income buying SKY back, and its supply fell about **0.2%** in its last 90 days. FF has the opposite setup: no buyer, and about 203M new coins a month.
+Compared with tokens whose insiders unlock in one large cliff, FF spreads its releases into equal monthly slices, which avoids single-day shocks but means the pressure never pauses. Unlike chains that pay validators in new coins, FF has no issuance to vote down: the only way the pace slows is when the locked wallets run dry, starting with the ecosystem fund in 2029.
 
 ## What to watch in the next 90 days
 
-**Nov 29 2026**: the next monthly unlock of about **203.06M FF** across the ecosystem, Foundation, team and investor pots. So far the coins have landed a few days after the 29th.
+**Dec 29 2026:** the monthly unlock of 203.06M FF, and the first team and investor slices coming back out of their three-month staking period, which leaves those owners free to sell.
 
-**Dec 29 2026**: another 203.06M FF unlock, and the first handover under the Sep 28 2026 vote. The Sep 29 slice for the team and investors finishes its three months in staking and goes to its owners, who can then sell after a three-day wait.
+**Jan 29 2027:** the next 203.06M FF monthly unlock, and the second set of staked slices returning to their owners.
 
-**Jan 29 2027**: the third unlock in the window, again about 203.06M FF. The one after that, on Feb 28 2027, falls just outside it.
+**Feb 28 2027:** the third monthly unlock of 203.06M FF. Recent payments landed two to four days after the date, so it should fall inside this window.
 
-**Any month**: a first transfer out of the ecosystem receiving wallet, which has kept all 898M FF it was sent. A buyback plan from Falcon Finance would be the first real buyer of FF; none is on the table today.
+**Any FF buyback or burn proposal:** a vote that routes USDf income into buying FF would be the first thing on the buy side, and it would show up in the Falcon Finance governance space before it goes live.
+
+**The 973M FF ecosystem payout wallet:** it has never sent coins out; a large transfer to an exchange would be the clearest early sign of extra selling.
 
 ## Summary
 
-Falcon Finance can never mint more FF, but its four locked pots released 481.11M FF from Aug 28 to Nov 26 2026, a rise of +13.57%.
+Falcon Finance's FF has a fixed total of 10B FF, yet its circulating supply grew **+16.25%** between Sep 7 and Dec 6 2026, because four locked wallets released **609.17M FF** to the ecosystem fund, the Foundation, the team and investors. Nothing offsets that growth: FF has no buyback, no burn and no lock that removes coins from the count. The next 90 days bring the same 609.17M FF, and the team and investor slices staked since Sep 29 2026 start returning to their owners on Dec 29 2026. With **6.25B FF** still locked and releasing every month until 2029, FF stays an unlock-driven, inflationary token on its circulating supply for years.
 
-With the team and investor slices now monthly, the next 90 days should add about 609.17M FF, or +17.18%.
-
-Nothing on the other side takes FF back: no buyback, no burn, and staking that still counts as circulating.
-
-About 6.45B FF stays locked and keeps opening until Sep 2029, so steady monthly supply is the main fact to weigh for anyone holding FF.
-
-*MrNasDog Pressure Framework analysis of FF, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 26 2026.*
+*MrNasDog Pressure Framework analysis of FF, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 6 2026.*

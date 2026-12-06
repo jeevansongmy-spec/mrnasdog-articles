@@ -1,6 +1,6 @@
 ---
-title:         "XPL Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "Plasma's Sep 25 2026 team and investor cliff and monthly unlocks freed 2.21B XPL in 90 days, +44.3% net. No buyback, no staking pay, 455.56M more by Jan 25"
+title:         "XPL Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "Plasma's team and investor cliff and monthly unlocks freed 2.21B XPL in 90 days, +44.32% net. No buyback, no staking pay yet, 683.33M more by Feb 25 2027."
 canonical_url: "https://mrnasdog.com/research/xpl/inflation"
 tags:          ["crypto", "xpl", "plasma", "stablecoin"]
 published:     true
@@ -10,58 +10,64 @@ published:     true
 <!-- main-page -->
 **Main page:** the full XPL coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/xpl](https://mrnasdog.com/research/xpl)
 
-# XPL Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# XPL Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-XPL supply is growing fast, and all of it comes from unlocks. Between Aug 28 and Nov 26 2026, **2.21B XPL** joined the market, most of it on Sep 25 2026, when a third of the team and investor coins opened in one go. Nothing took any XPL back, so supply grew a net **+44.3%** in 90 days, and the next 90 days add another **455.56M XPL**, or **+9.1%**.
+XPL supply is growing fast, and it will keep growing. Between Sep 7 and Dec 6 2026, scheduled unlocks freed **2.21B XPL**, and nothing took any back, so the coins that can trade rose by **+44.32%**. The next 90 days bring **683.33M XPL** more, about **+13.70%**, and the monthly unlocks run until Sep 25 2028, when all **10B XPL** will be free.
 
 ## The verdict, in one paragraph
 
-In the 90 days to Nov 26 2026, Plasma's unlocked supply rose from about **2.78B XPL** to **4.99B XPL**, a net **+44.3%** of today's circulating supply. Other supply trackers show **+79.7%** for the same 90 days because they start from the late-August float of about 2.78B XPL instead of today's 4.99B. Counted from late August, the same unlocks come to about +79.6%, so the difference comes from where the count starts, not from any missing coins, and the coin page carries no warning note. The next 90 days slow down to **+9.1%**, two monthly tranches of **227.78M XPL**. The label that fits XPL today is **unlock-driven inflation**: no staking pay, no buyback, and a burn too small to count, so the only thing that moves supply is the vesting calendar, and it runs until Sep 25 2028.
+Over the 90 days to Dec 6 2026, Plasma added **2.21B XPL** to the coins that count as circulating and removed none, for a net change of **+44.32%**. Our inflation monitor read **+79.42%** for the same 90 days, **35.10 points** higher. The two readings count the same 2.21B new coins; the monitor's figure is larger because it compares them with the much smaller supply of early September, before the Sep 25 2026 unlock. The coin page carries no warning note. The fair label for XPL right now is a coin diluted by its own unlock schedule: all new supply comes from team, investor and ecosystem coins becoming free, not from staking pay.
 
 ## Sell pressure: where new XPL comes from
 
-**Protocol inflation is zero.** Plasma's design pays stakers in new XPL, starting at 5% a year and easing by half a point a year to a 3% floor. That pay switches on only when outside validators and staking for ordinary holders go live, and Plasma has not given a date for either. On the chain itself, the block producer receives only the tips users add to their transactions, checked at both ends of the window, so no new XPL is being created today.
+Staking pay adds nothing yet. Plasma's rules promise stakers about 5% a year in new XPL, falling by half a point a year to 3%, but the payments start only when outside validators and staked delegation go live. Plasma has not set a date, its own team still runs the validators, and the chain itself shows that blocks create no new XPL: the wallet that collects fees gains exactly the tips users pay, not one coin more.
 
-**Vesting unlocks are 2.21B XPL.** Plasma started with 10B XPL on Sep 25 2025. The team and the investors each got 2.5B, locked for a year. On **Sep 25 2026** one third of both piles opened at once, **1.67B XPL**, and the rest now opens in 24 equal monthly steps of **138.89M XPL**, the first on Oct 25 2026. The ecosystem fund adds **88.89M XPL** on the 25th of every month until Sep 25 2028. Put together, Sep 25, Oct 25 and Nov 25 2026 freed **2.21B XPL** in this window, and from now on **227.78M XPL** opens on the 25th of each month.
+Vesting unlocks are the whole story, at **2.21B XPL** in the 90 days. On Sep 25 2026 the one-year lock on team and investor coins ended, and one third of their **5B XPL** opened on the same day as a regular ecosystem tranche: **1.76B XPL** in a single day. Since then **227.78M XPL** opens on the 25th of every month, made of **138.89M** for the team and investors and **88.89M** for the ecosystem fund. The Oct 25 and Nov 25 2026 tranches complete the 90-day total. The next three, on Dec 25 2026, Jan 25 2027 and Feb 25 2027, add **683.33M XPL**.
 
-**Foundation and unscheduled unlocks are zero.** We found no XPL released outside that public calendar. Plasma's labelled wallets did send coins out, the team wallet to staff every month and the ecosystem wallet in step with its tranches, but those moves follow the same schedule that the count above already includes.
+Foundation and unscheduled unlocks add nothing on top of the schedule. The project's own wallets move a lot of XPL, but those coins either already count as circulating or are still waiting for their monthly date, so spending them creates no new supply.
 
-**Long-term locked or bankruptcy supply is zero.** No court case or failed company holds XPL waiting for a payout.
+Long-term locks and bankruptcy payouts add nothing. No court case or failed company is holding XPL for a later release.
 
 ## Buy pressure: where new XPL goes
 
-**Programmatic buyback is zero.** Plasma has no buyback, and no contract or treasury buys XPL from the market. No plan for one was announced in the last 90 days.
+There is no buyback. No contract, foundation or treasury buys XPL on the market, and Plasma has not announced a plan to start one.
 
-**Protocol fee burn is zero in practice.** Plasma burns the base fee of every transaction, the same rule Ethereum uses, but gas on Plasma is almost free, and plain USDT transfers cost nothing at all. Across all **7.75M blocks** from Aug 28 to Nov 26 2026, the burn came to about **101 XPL**, most of it during a short fee spike on Nov 13 2026. The tips users add on top, about **353K XPL** in the same 90 days, are not burned; they pile up in a multisig wallet.
+The fee burn is real but tiny. Plasma destroys the base fee on every transaction, as Ethereum does, but the base fee is kept close to zero and stablecoin transfers are free for users. Across all of Sep 7 to Dec 6 2026 the burn came to about 101 XPL, and 85 of them went in one 17-minute rush on Nov 13 2026. Next to billions of unlocked coins that is nothing, so the burn books zero.
 
-**Foundation buy is zero.** The Foundation has not bought XPL on the market. Trading on exchanges only moves coins that are already circulating.
+The foundation does not buy XPL. Its ecosystem fund gives XPL out, as card cashback and growth deals, rather than taking it in.
 
-**New long-term lock is zero.** Plasma One card users can lock XPL for 12 months to reach a higher tier, 20K XPL for Core and 150K XPL for Platinum. Those coins were already circulating, so the locks change how many coins sit still, not how many exist.
+New long-term locks take nothing out of the count. The Plasma One card asks top-tier members to lock XPL for 12 months, and on Dec 5 2026 the amounts doubled to 200K XPL for Platinum and 40K XPL for Premium. Locked card coins still count as circulating, and the total locked is not published, so this helps demand more than it changes supply.
 
 ## Foundation and overhang
 
-About **5.01B XPL**, half of all XPL, is still locked. Roughly **3.06B XPL** belongs to the team and the investors and opens monthly until Sep 25 2028, and about **1.96B XPL** belongs to the ecosystem fund on the same end date. On the chain, the wallet Plasma labels as its Ecosystem Treasury holds **2.15B XPL**, down 249M in 90 days, and the labelled Team wallet holds **1.03B XPL**, down from 2.5B at the end of August as it paid out the cliff and the monthly shares. Six new wallets of exactly 100M XPL each were filled from the Team wallet on Sep 24 2026 and have not moved since. None of this changes the count until coins open on the schedule, but it shows where future selling could come from.
+Three groups of project wallets hold most of the XPL that has not reached the market. The ecosystem fund's wallet holds **2.15B XPL** and sent out about **101M XPL** between Sep 7 and Dec 6 2026, well under the 266.67M its schedule allowed. The team's main wallet holds **1.03B XPL**, and six wallets it filled with 100M XPL each on Sep 24 2026 now hold **579.58M XPL**, because one of them sent 20.42M XPL to another wallet on Dec 5 2026.
 
-## How XPL compares to other payment-focused Layer 1 chains
+Still locked by the schedule: **1.96B XPL** for the ecosystem fund and **3.06B XPL** for the team and investors, about **5.01B XPL** in all, opening in equal monthly steps until Sep 25 2028. We read these wallets at every rebuild. If the ecosystem fund or team wallets send out more than the schedule frees between two checks, that extra joins the foundation row at the next check.
 
-Plasma is built for moving stablecoins cheaply, and that choice shapes its supply. Chains that charge real fees, such as Ethereum, burn part of what users pay, and on Ethereum that burn takes back a small slice of the new coins paid to validators. Plasma makes USDT transfers free and keeps gas prices tiny, which is good for users, but it means the burn will stay close to nothing unless paid activity grows by many times. XPL's supply is also younger than most: only about half of all XPL is unlocked, so for the next two years the vesting calendar matters far more than any fee rule. When staking pay starts, a second source of new XPL will be added on top of the unlocks.
+## How XPL compares to other stablecoin payment chains
+
+Most proof-of-stake Layer 1 chains grow their supply by paying validators in new coins every block, and many burn part of their fees to win some of it back. Ethereum pays validators and burns the base fee; Tron pays its block producers and burns fees paid for network use. XPL is different today: its staking pay is switched off, so none of its growth comes from the chain itself. All of it comes from a vesting calendar written before launch.
+
+That makes XPL look more like a young venture-backed token than a mature chain. Half of its 10B coins went to the team and investors, and those coins are now opening every month. A chain that pays validators grows by a few percent a year at a steady pace; XPL grows in steps of 227.78M on the 25th of each month, more than 4% of what trades today each time.
+
+Plasma also chose not to make users pay much. Free stablecoin transfers and a near-zero base fee are good for payments, but they mean the burn, which is the main offset on chains like Ethereum, does almost nothing here. When staking pay does start, it adds about 5% a year on top of the unlocks, with no burn large enough to cancel it unless fees rise a great deal.
 
 ## What to watch in the next 90 days
 
-**Dec 25 2026:** the next monthly unlock of **227.78M XPL**, 138.89M for the team and investors and 88.89M for the ecosystem fund.
+Dec 25 2026: the next monthly unlock opens **227.78M XPL** for the team, investors and ecosystem fund.
 
-**Jan 25 2027:** another **227.78M XPL**. With it, the two unlocks add **455.56M XPL**, the **+9.1%** we expect for the next 90 days. The Feb 25 2027 tranche lands one day after this window closes.
+Jan 25 2027 and Feb 25 2027: two more tranches of the same size, bringing the 90-day total to **683.33M XPL**.
 
-**Staking going live:** when outside validators and staking for holders switch on, new XPL starts flowing to stakers at a planned 5% a year. Plasma has published no date; its Oct 1 2026 post on handing over between validator sets describes work that is still being rolled out.
+Staking launch: if Plasma opens staked delegation to outside validators, the planned 5% yearly pay starts and adds new XPL every day on top of the unlocks. No date has been given.
 
-**Where the unlocked coins go:** the Team wallet pays staff each month, and the six 100M XPL wallets filled on Sep 24 2026 have stayed still. Coins moving from those wallets to exchanges would be the first sign of selling.
+Project wallets: the six team wallets that took 100M XPL each on Sep 24 2026 had barely moved until one sent 20.42M XPL on Dec 5 2026. More sends from them would show where team coins are heading.
+
+Plasma One card locks: the Dec 5 2026 change doubled the XPL needed for the top tiers. If many members lock, it takes XPL off the market for a year, even though those coins still count as circulating.
 
 ## Summary
 
-XPL supply grew **+44.3%** between Aug 28 and Nov 26 2026, almost all of it from the Sep 25 2026 team and investor cliff.
+XPL is inflationary on its unlock schedule: **2.21B XPL** entered circulation between Sep 7 and Dec 6 2026, a **+44.32%** rise, led by the Sep 25 2026 team and investor cliff. Another **683.33M XPL**, about **+13.70%**, opens over the next 90 days through the monthly tranches of **227.78M XPL**. Plasma has no buyback and its fee burn is too small to matter, so nothing offsets the new coins. Every XPL will be unlocked by Sep 25 2028, and the planned 5% staking pay, once it starts, will keep supply growing after that.
 
-From now on **227.78M XPL** unlocks on the 25th of every month until Sep 25 2028, which adds about **+9.1%** in the next 90 days.
+---
 
-Nothing takes XPL back: there is no buyback, staking pay has not started, and the fee burn came to only about 101 XPL in 90 days.
-
-Half of all XPL, about **5.01B**, is still locked, so unlocks will keep driving XPL supply for the next two years.
+*MrNasdog Pressure Framework analysis of XPL, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 6 2026.*

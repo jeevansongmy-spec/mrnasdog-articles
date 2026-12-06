@@ -1,67 +1,59 @@
 ---
-title:         "KITE Inflation Analysis · November 2026 · Mixed last 90D · projected to grow"
-description:   "KITE supply was flat in 90 days: no new coins and no KITE left the locked wallets after the Nov 3 cliff. 526.91M unlocks by Feb 3 2027, +22.04% ahead."
+title:         "KITE Inflation Analysis · December 2026 · Mixed last 90D · projected to grow"
+description:   "KITE supply was flat over 90 days: the Nov 3 2026 lock ended but 8.60B KITE in 88 wallets has not moved. The plan lists 420M KITE next. No burn or buyback."
 canonical_url: "https://mrnasdog.com/research/kite/inflation"
 tags:          ["crypto", "kite", "ai-payments", "token-unlocks"]
 published:     true
 ---
-Originally published at [KITE Inflation Analysis · November 2026 · Mixed last 90D · projected to grow](https://mrnasdog.com/research/kite/inflation).
-
-# KITE Inflation Analysis · November 2026 · Mixed last 90D · projected to grow
+*Originally published at [https://mrnasdog.com/research/kite/inflation](https://mrnasdog.com/research/kite/inflation)*
 
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the KITE coin page, with demand and price drivers: [mrnasdog.com/research/kite](https://mrnasdog.com/research/kite)
 
-KITE supply did not grow at all in the last 90 days, but it is set to grow fast in the next 90. Kite made all 10B KITE at launch and prints no new coins, so every coin that reaches the market comes out of a project wallet. From Aug 28 to Nov 26 2026 those wallets released **0 KITE** and nothing was bought back or burned, for a net change of **0.00%**, while the market supply figure moved **−0.03%**. The release plan frees **526.91M KITE** by Feb 3 2027, about **+22.04%** on the **2.39B KITE** that circulate today.
+# KITE Inflation Analysis · December 2026 · Mixed last 90D · projected to grow
+
+KITE supply was **flat** from Sep 7 to Dec 6 2026, **0.00%** of the **2.39B** KITE that count as circulating, because the team and investor lock ended on Nov 3 2026 but the wallets holding those shares, about **8.60B KITE** in 88 multi-signature wallets, did not send a single coin. The release plan still lists **420M KITE** for the next 90 days, about **+17.56%**, while Kite has a hard cap of **10B**, no burn and no buyback.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Nov 26 2026 KITE supply moved **0.00%**: no KITE was created, none left the locked project wallets, and none was destroyed. The market supply figure for KITE moved **−0.03%** over the same days, a gap of only **0.03 points**, so the coin page carries no warning note. The next 90 days look very different. Three monthly releases on Dec 3 2026, Jan 3 2027 and Feb 3 2027 are planned at **175.64M KITE** each, which would add **+22.04%** to the coins in circulation. In short, KITE is a fixed-supply coin on a heavy unlock ramp, where the team has so far held back.
+Over the 90 days to Dec 6 2026 the Kite ledger books **0** KITE of sell pressure and **0** KITE of buy pressure, a net change of **0.00%**. The circulating count in market data moved **−0.02%** over the same 90 days, a gap of **0.02** points, so the two readings agree and the coin page carries no warning note. The next 90 days book the plan's three monthly releases, **420M KITE** or **+17.56%**. The label for KITE today is a big unlock on paper that has not reached the market yet: four release dates passed, the coins stayed put.
 
 ## Sell pressure: where new KITE comes from
 
-Protocol inflation is **0**. The cap of 10B KITE was minted in full when KITE launched on Nov 3 2025, and the Kite chain pays its stakers from that same pool rather than printing new coins. The reward vault on the Kite chain has held the same 50,000 KITE since Feb 11 2026, so no staking pay left it in the window.
+Protocol inflation is **0**. KITE launched with a fixed supply of **10B** in November 2025, and no contract pays out new KITE as rewards. After the Aug 6 2026 hack, Kite moved KITE to a new Ethereum contract at one new coin per old coin, and the new contract was filled once, on Aug 24 2026. The only fresh coins in the window were **3M** native KITE that the Kite Foundation made on its own chain on Nov 24 2026 and staked at once as three of its own validators, so they never reached a buyer.
 
-Vesting unlocks booked **0 KITE** in the last 90 days and **526.91M KITE** for the next 90. The one-year cliff for the team, advisors, early contributors and investors ended on Nov 3 2026, and the release plan also kept opening small monthly slices of the ecosystem and modules pools. On paper the plan let **1.23B KITE** out between Aug 28 and Nov 26 2026. On-chain, not one KITE left the locked Kite wallets. Coins that are allowed out but never move are not selling anyone can see, so the last 90 days book zero. From Dec 3 2026 the plan adds **175.64M KITE** a month, and three of those steps land before Feb 24 2027.
+Vesting unlocks book **0** for the last 90 days and **420M** KITE for the next 90. Kite splits its 10B KITE four ways: **48%** for the ecosystem and community, **20%** for modules, **20%** for the team, advisors and early contributors, and **12%** for investors. The ecosystem and module shares release monthly over four years, and the team and investor shares sat behind a one-year lock that ended on Nov 3 2026, with monthly releases after it. Each 3rd of the month the plan now frees about **140M** KITE: 70M for the ecosystem, 16.67M for modules and 53.33M for the team and investors. On chain, none of the Sep 3, Oct 3, Nov 3 or Dec 3 2026 releases moved: the wallet holding exactly **1.2B** KITE, the size of the investor pool, has had one transfer in its life, the Aug 24 2026 delivery. The KITE ledger counts the last 90 days by what reached the market, and books the plan's Jan 3, Feb 3 and Mar 3 2027 releases in full for the next 90.
 
-Foundation and unscheduled unlocks are **0**. The only large move by a Kite wallet in the window was on Oct 27 2026, when a team wallet sent **263.22M KITE** to an ecosystem wallet. Both wallets belong to the project, so no KITE reached buyers.
-
-Long-term locked or bankruptcy supply is **0**. No court or failed firm holds KITE. After an attack on the first KITE contract in Aug 2026, the foundation froze transfers and swapped every holder one for one into a new contract before Aug 28 2026, so the attack added no KITE to the market.
+Foundation and unscheduled unlocks book **0**, because no Foundation wallet sent KITE to the market between Sep 7 and Dec 6 2026. The one large move, **263.22M** KITE on Oct 27 2026, went from one Kite multi-signature wallet to a sister wallet and stayed inside the same group. Long-term locked or bankruptcy coins are **0**: no court case holds KITE, and the coins the attacker held in August were left out of the new contract instead of being kept for a later payout.
 
 ## Buy pressure: where new KITE goes
 
-Programmatic buyback is **0**. Kite plans to take a small cut of the fees paid for AI services and swap it into KITE, but no contract or wallet does this yet.
-
-Protocol fee burn is **0**. Gas on the Kite chain goes to validators, and the usual burn addresses held no KITE at either end of the window. KITE that leaves one chain through the bridge reappears on the other side, so bridging changes nothing.
-
-Foundation buy is **0**. The Kite foundation did not buy KITE on the market in the window and has no public plan to.
-
-New long-term lock is **0**. About **13M KITE** is staked by validators on the Kite chain, and staked KITE still counts as circulating. The rule that module owners must lock KITE into permanent pools has not started.
+The programmatic buyback is **0**. Kite plans to take a small cut of AI service payments and swap it into KITE on the open market, but there is no start date and no buyer wallet on chain yet. The protocol fee burn is **0**: the burn addresses hold no KITE and the total count did not fall in the window. A Foundation buy is **0**, since the Foundation only moved KITE between its own wallets. A new long-term lock is **0** too: validators on the Kite chain post **1M** KITE each, but the **6M** staked today is the Foundation's own native coin, not KITE taken off the market. Module owners are meant to lock KITE in permanent pools while their module runs; no such lock showed up in the window.
 
 ## Foundation and overhang
 
-Kite keeps every locked allocation in multisig wallets that anyone can read on-chain, and together they hold about **8.63B KITE**. The investor wallet holds **1.2B KITE**, the full investor share, untouched after the Nov 3 2026 cliff. Two team wallets hold **500M KITE** each. The modules wallet holds **800M KITE**. The ecosystem and community reserve is spread over five wallets with about **3.53B KITE**, the largest at **1.08B KITE** after the Oct 27 2026 transfer. Dozens of smaller multisigs hold between 1.5M and 168M KITE each, and none of them moved in the last 90 days.
+The overhang is the whole story for KITE. About **8.60B** KITE sit in 88 multi-signature wallets that received their coins in the Aug 24 2026 contract swap and have not sent one since. The biggest hold **1.2B**, **1.08B**, **800M**, **754M**, **740M**, **726M** and two of **500M** each; dozens more hold between 10M and 227M. Market data counts **7.61B** KITE as not yet circulating, less than these wallets hold, so some of them are already treated as circulating. On the Kite chain the Foundation also holds **15.19M** native KITE, most of it staked behind its validators. The KITE ledger re-reads these wallets at every rebuild; if any of their balances falls between rebuilds, that outflow enters the Foundation and unscheduled unlock row at the next one.
 
-These balances are read from the chain every day. If any of these Kite wallets sends KITE to an exchange or a new holder, that outflow enters the sell side of the KITE ledger at the next refresh. Exchange wallets and market makers are not counted here, because their KITE already trades.
+## How KITE compares to other AI and payment Layer 1 chains
 
-## How KITE compares to other young Layer 1 chains
+KITE runs on a fixed-cap model like Bittensor's TAO, but the two reach the market in opposite ways. TAO has no team or investor pool at all; every new TAO is mined into existence by its subnets on a halving schedule, so its supply grows a little every day. KITE minted all 10B coins up front and parked most of them with the team, investors and the project's pools, so KITE supply grows in steps, whenever one of those wallets decides to send.
 
-Most new Layer 1 chains grow their supply in two ways at once: they print new coins to pay stakers and they unlock insider coins on a schedule. Chains such as Aptos and Near mint fresh coins for staking every day, so their supply keeps rising even after every unlock is done. KITE works like Sui instead: the whole supply was made on day one, and staking pay comes out of a pre-made pool. For KITE that means the only real supply risk is the unlock schedule, and once the last allocation is released the count stops at 10B.
+Avalanche, the network Kite is built on, pays its validators in newly minted AVAX and burns every transaction fee, so AVAX supply moves both ways every day. NEAR also pays validators from new coins each epoch. Kite does neither: there is no staking pay made from new KITE and no fee burn, which is why the KITE ledger reads exactly **0** on both sides while nothing moves out of the holding wallets.
 
-The size of that schedule is what sets KITE apart. Only about **24%** of all KITE circulates today, so the coins still to come are roughly three times the coins already trading. Many chains of the same age opened a larger share at launch. KITE also differs in how it holds its locked coins: they sit in plain multisig wallets rather than in vesting contracts that release coins on their own, so each release is a choice the Kite team makes, and so far the team has chosen to wait.
+Against other young AI tokens with large locked pools, the KITE difference is that the cliff has already passed. Most tokens see supply rise on the unlock date itself. KITE passed its Nov 3 2026 cliff and its Dec 3 2026 monthly date with the coins still in place, so the pressure that trackers book as unlocked is still waiting, not gone.
 
 ## What to watch in the next 90 days
 
-Dec 3 2026 is the first monthly release after the cliff, planned at **175.64M KITE**. The first thing to watch is whether the investor wallet or the team wallets finally send KITE out that day.
+**Jan 3 2027, Feb 3 2027 and Mar 3 2027**: the next three monthly releases, about 140M KITE each; if the holding wallets stay still again, the next KITE ledger books 0 for them, as it did for the last four.
 
-Jan 3 2027 and Feb 3 2027 bring two more planned steps of the same size. If the wallets stay full through all three, the plan keeps growing ahead of the real float, and the gap becomes a larger overhang.
+**The 1.2B wallet**: the first outflow from the wallet sized like the investor pool would be the clearest sign that investor coins are reaching the market.
 
-Nov 28 and Nov 29 2026 are the two days of a large exchange conference in Bangkok where Kite is a platinum sponsor. Any news there about mainnet use or fees would matter more to the buyback plan than to supply.
+**The service-fee swap**: if Kite starts turning AI service payments into KITE, the buyback row stops being zero.
 
-Any start date for the fee-to-KITE swap or for module locks would add the first buy-side flow to the KITE ledger.
+**Native KITE on the Kite chain**: the Foundation made 3M native KITE on Nov 24 2026 for its validators; more of these, or native KITE sent to exchanges, would add to the circulating count.
 
 ## Summary
 
-KITE supply was flat at **0.00%** in the 90 days to Nov 26 2026, because none of the **8.63B KITE** in the project's locked wallets reached the market, even after the Nov 3 2026 team and investor cliff. Kite prints no new coins, so the 10B cap is the true ceiling and every new coin in the market has to come from those wallets. The release plan frees **526.91M KITE** by Feb 3 2027, about **+22.04%** on today's float, and nothing on the buy side offsets it yet. The key risk for KITE is the day the team stops waiting and the backlog starts to move.
+KITE supply was flat from Sep 7 to Dec 6 2026, with **0.00%** net change and a market-data reading of **−0.02%**, so the two agree. Kite has a hard cap of 10B KITE, no reward minting, no burn and no buyback, and its release plan lists **420M KITE**, about **+17.56%**, for the next 90 days. The key risk is the overhang: about **8.60B** KITE in 88 wallets whose lock has ended but that have not moved a coin. When those wallets start to send, KITE supply will rise in large steps, and the next KITE ledger will show it.
 
-*MrNasDog Pressure Framework analysis of KITE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 26 2026.*
+*MrNasdog Pressure Framework analysis of KITE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 6 2026.*

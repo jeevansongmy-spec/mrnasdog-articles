@@ -1,6 +1,6 @@
 ---
-title:         "LDO Inflation Analysis · November 2026 · Supply was shrinking · trend softening"
-description:   "LDO supply shrank 1.36% in 90 days as Lido DAO bought back 11.17M LDO, but 48.93M locked LDO open on Jan 1 2027, so the next 90 days turn to +5.08% net."
+title:         "LDO Inflation Analysis · December 2026 · Supply was shrinking · trend softening"
+description:   "LDO supply fell 1.36% in 90 days as Lido DAO bought back 11.17M LDO into its treasury, but 48.93M locked LDO open on Jan 1 2027: about +5.08% net next."
 canonical_url: "https://mrnasdog.com/research/ldo/inflation"
 tags:          ["crypto", "ldo", "lido", "defi"]
 published:     true
@@ -10,58 +10,62 @@ published:     true
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the LDO coin page, with demand and price drivers: [mrnasdog.com/research/ldo](https://mrnasdog.com/research/ldo)
 
-# LDO Inflation Analysis · November 2026 · Supply was shrinking · trend softening
+# LDO Inflation Analysis · December 2026 · Supply was shrinking · trend softening
 
-Over the 90 days from Aug 28 to Nov 26 2026, the tradable supply of **LDO**, the governance token of Lido DAO, shrank by **1.36%**: the DAO bought **11.17M LDO** with treasury staked ETH and parked it outside the float, while no new LDO was created or unlocked. The next 90 days turn the other way, to about **+5.08%**, because **48.93M LDO** locked after a wallet hack all open on **Jan 1 2027**, far more than the **7.16M LDO** the next buyback batch should take back. The hard cap of 1B LDO has not moved, and an independent supply tracker reads the last 90 days at **−1.32%**.
+LDO supply shrank over the last 90 days and is set to grow over the next 90. From Sep 7 to Dec 6 2026 no new LDO reached the market, while the Lido DAO took **11.23M LDO** back into its treasury, so the circulating count fell by **1.36%**; our supply tracker read **−1.38%**. LDO has a fixed total of **1B** coins and no emission, but **48.93M LDO** locked after a 2025 wallet hack open on **Jan 1 2027**, which turns the next 90 days to about **+5.08%**.
 
 ## The verdict, in one paragraph
 
-LDO's net supply change over the last 90 days is **−1.36%** of the **822.98M LDO** in circulation. An independent supply tracker puts the same window at **−1.32%**, a difference of only **0.04 percentage points**, so the two readings agree and the coin page carries no warning note. The forward view is the opposite: about **+5.08%** over the next 90 days, driven by a single dated unlock. The label that fits Lido DAO today is a fixed-supply governance token whose treasury buybacks shrink the float slowly, interrupted by one large scheduled unlock.
+Over the 90 days from Sep 7 to Dec 6 2026, LDO's circulating supply changed by **−1.36%**. Our independent supply tracker measured **−1.38%** for the same window, a difference of only **0.02 points**, so the LDO coin page carries no warning note. All of the shrinking came from the DAO buying its own coin with treasury staked ETH and keeping it. The next 90 days look different: one scheduled unlock of **48.93M LDO** is far larger than the **7.15M LDO** the current buyback batch should take, so the projected change is about **+5.08%**. The label that fits LDO today is a fixed-supply governance coin shrinking by treasury buybacks, with one large unlock ahead.
 
 ## Sell pressure: where new LDO comes from
 
-Protocol inflation is **zero**. Every one of the 1,000,000,000 LDO was created when Lido launched, and the on-chain total supply read exactly 1,000,000,000 LDO on both Aug 28 and Nov 26 2026. The LDO token can only grow if LDO holders vote to mint more, and no such vote has been proposed.
+**Protocol inflation is zero.** All **1B LDO** were created when the token launched in December 2020, and the on-chain total still reads exactly 1B on Dec 6 2026. The token can only make new coins through a vote of LDO holders, and no such vote exists, so nothing is printed to pay stakers or anyone else.
 
-Vesting unlocks were **zero** in the last 90 days, but they are the whole story of the next 90. In late 2025 a large LDO holder lost control of a wallet when a seed phrase was stolen. Lido DAO froze the coins, and an on-chain vote that passed on Jan 1 2026 moved the **48,934,690 LDO** to ten new wallets of the rightful owner, each under a one-year lock. That lock has a single end date: all **48.93M LDO** become free on **Jan 1 2027**, inside the next 90-day window, which is why the forward reading jumps to **+5.08%**. Today none of the ten wallets can move a single LDO.
+**Vesting unlocks: zero in the last 90 days, 48.93M LDO in the next 90.** In December 2025 a large LDO holder lost control of a wallet when its secret recovery words were stolen. LDO holders first froze the coins and then voted to take **48,934,690 LDO** back from the hacked wallet and hand the same amount to ten new wallets of the rightful owner; the change took effect on Jan 1 2026. Those coins carry a one-year lock that ends in a single step at midnight UTC on **Jan 1 2027**. The balances in all ten wallets did not move between Sep 7 and Dec 6 2026, and on Jan 1 2027 the whole amount becomes free to sell at once.
 
-Foundation and unscheduled unlocks are **zero**. The Lido DAO treasury holds **128.09M LDO** and sent out none during the window; it only received coins from the buyback. A standby agreement approved on Oct 19 2026 lets the treasury lend up to **7.5M LDO** to an exchange market maker if LDO trading gets too thin, but it has not been switched on.
+**Foundation and unscheduled unlocks are zero.** The Lido DAO treasury did not send a single LDO out between Sep 7 and Dec 6 2026. A standby loan of up to **7.5M LDO** to market makers, approved on Oct 19 2026 to keep exchange trading healthy, has not been used.
 
-Long-term locked or bankruptcy supply is **zero**. No court or failed company holds LDO for a later payout. The **6.24M LDO** stolen in the Oct 29 2026 Binance hack and sold on-chain was already counted as circulating, so the theft moved LDO between owners without adding any to the market.
+**Long-term locked or bankruptcy supply is zero.** No court or failed company holds LDO for a later payout. The **6.24M LDO** taken in the Binance hot-wallet theft of Oct 29 2026 and sold on-chain were coins that already counted as circulating, so they add nothing new.
 
 ## Buy pressure: where new LDO goes
 
-The programmatic buyback is **zero** for this window. Lido DAO switched on an automatic LDO buyback on Aug 14 2026 that sends anything it buys straight to the DAO treasury. It only spends when Lido's yearly revenue runs above a set baseline, and revenue has stayed below that line, so it bought no LDO between Aug 28 and Nov 26 2026.
+**The automatic buyback bought nothing.** Lido switched on an automatic buyback in August 2026 that spends part of the DAO's staking income on LDO, but only when that income runs above a set yearly level. With ETH near $1,450 the income is below that level, so the buyback has never fired; it would need ETH well above $2,200 to start.
 
-The protocol fee burn is **zero**. Lido takes its staking fee in staked ETH, not in LDO, and nothing in the Lido protocol destroys LDO; the total supply did not fall.
+**There is no fee burn.** Lido earns its fees in staked ETH, and nothing in the protocol destroys LDO.
 
-The foundation buy is the one active row: **11.17M LDO** in 90 days. LDO holders approved a plan to swap up to 10,000 treasury staked ETH for LDO in batches of 1,000, each with a price ceiling measured in ETH. The ecosystem foundation buys on the market and returns every LDO to the DAO treasury, which sits outside the circulating count, so each delivery takes LDO off the market. Two deliveries landed in the window: **4,583,559 LDO** on Sep 25 2026 and **6,588,619 LDO** on Nov 16 2026. Batch 5 received its 1,000 staked ETH on Nov 24 2026, runs until **Jan 15 2027** and only buys below its price ceiling; at today's LDO price it would take back about **7.16M LDO**.
+**The DAO's own buying took 11.17M LDO off the market.** Holders approved a plan on Apr 13 2026 to swap up to 10,000 treasury staked ETH for LDO in batches of up to 1,000. Batch 3 delivered **4.58M LDO** on Sep 25 2026 and batch 4 delivered **6.59M LDO** on Nov 16 2026, both into the DAO treasury, where the coins no longer count as circulating. Batch 5 was funded with **1,000** staked ETH on Nov 24 2026 and runs until Jan 15 2027; at the Dec 6 2026 price it would buy about **7.15M LDO**. After batch 5, about **5,000** staked ETH of the plan remain, but no batch 6 has been set.
 
-A new long-term lock is **zero**. LDO has no staking or lock contract, so no LDO leaves the market that way.
+**No new long-term lock was created.** A community idea to let holders lock LDO for a share of fees has stayed on the forum since May 2026 without a vote.
+
+**Returned grants added a small amount.** When two contributors' reward plans were cancelled on Dec 3 and Dec 5 2026, the part that had not vested, **54,627 LDO**, went back to the treasury. This has no schedule, so nothing is counted for the next 90 days.
 
 ## Foundation and overhang
 
-Two pools of LDO sit outside the float, and together they make up the whole gap between the **1B LDO** total and the **822.98M LDO** in circulation. The first is the Lido DAO treasury at **128.09M LDO**, up from **116.91M LDO** on Aug 28 2026; it is also where every bought-back LDO is kept. It has no release schedule, and the only approved way out today is the unused market-making loan of up to **7.5M LDO**. The second is the ten hack-recovery wallets holding **48.93M LDO** until Jan 1 2027; that one is already booked as the next unlock. Both are read on-chain at every refresh. If the treasury's LDO balance falls between refreshes, the outflow enters the foundation unlocks row at the next refresh.
+The largest holder of LDO is the Lido DAO treasury itself, with **128.14M LDO** on Dec 6 2026, up from **116.91M** on Sep 7 2026 because of the buyback deliveries and returned grants. That is about 12.8% of all LDO, and it sits outside the circulating count. The only approved way for it to leave is the standby market-maker loan, capped at **7.5M LDO** or $1.5M, whichever is lower.
+
+The second overhang is the hack-recovery lock: **48.93M LDO** spread over ten wallets, all opening on Jan 1 2027. The DAO kept the right to cancel these grants, but nobody has proposed doing so. Contributor reward wallets hold about **10.88M LDO** more, but those coins already count as circulating. If the balance of the treasury or of any of the ten locked wallets falls between our checks, the coins that left are added to the foundation and unscheduled unlock line at the next check.
 
 ## How LDO compares to other DeFi governance tokens
 
-DeFi governance tokens split into two supply models. Some keep minting new tokens to reward liquidity providers or stakers every day, so their supply grows on a schedule whatever the treasury does. Others, like LDO, were fully minted on day one and have no emission at all; for them, supply only changes through vesting, treasury spending and buybacks, so the DAO treasury decides the direction. LDO sits firmly in the second group.
+LDO belongs to the group of DeFi governance coins with a fixed supply and no emission, alongside Uniswap's UNI and Aave's AAVE. What sets these coins apart is how, or whether, protocol income turns into buying. Uniswap now destroys UNI every time someone claims the fees collected in its pools, a steady burn that removed millions of UNI in the last quarter. Sky buys SKY on the market every few minutes from its stablecoin income. Aave paused its AAVE buyback in April 2026 and has not restarted it.
 
-Buybacks also come in two shapes. Many DeFi protocols route a fixed share of revenue into buybacks on a steady weekly rhythm, which makes their buy side predictable. Lido DAO runs one discretionary programme, with batch sizes and price ceilings set by a committee, plus an automatic buyback that has not yet fired. That makes the LDO buy side lumpy: **11.17M LDO** in the last 90 days, but no guaranteed amount in any given month. And Lido DAO keeps the LDO it buys in its treasury instead of burning it, so the coins stay a reserve the DAO could one day spend again.
+Lido sits between them. Its buying is real but done by hand: a committee spends treasury staked ETH in batches, under a price cap, and keeps the LDO rather than burning it. Coins kept in a treasury can, in principle, come back out by a later vote, while burned coins cannot. Lido's automatic buyback, the closest thing to Uniswap's or Sky's steady machines, depends on the price of ETH and has not bought anything yet.
 
-What sets LDO apart this quarter is a single, dated unlock. Most mature governance tokens, LDO included, finished their original team and investor vesting long ago. The **48.93M LDO** opening on Jan 1 2027 is not a new allocation; it is a hacked holder's coins coming back after a one-year lock, and it is large enough to outweigh several buyback batches.
+The other difference is the unlock. Most older DeFi governance coins finished their team and investor vesting years ago; LDO did too, but the hack recovery created a fresh one-year lock that ends on a single day. That one event is more than four times what the DAO's buying took off the market in the last 90 days.
 
 ## What to watch in the next 90 days
 
-**Jan 1 2027**: the **48.93M LDO** hack-recovery lock ends in full; watch whether the ten wallets move any LDO to exchanges in the days after.
+**Jan 1 2027:** the **48.93M LDO** hack-recovery lock ends, and the ten wallets can sell or move their coins for the first time.
 
-**Jan 15 2027**: the execution window of buyback batch 5 closes; its report shows how much LDO the 1,000 staked ETH really bought, against the **7.16M LDO** booked here.
+**By Jan 15 2027:** buyback batch 5 must finish, and the committee posts how many LDO the **1,000** staked ETH bought before it asks for a batch 6.
 
-The 2027 budget request from Lido's contributors, expected around the turn of the year, decides whether the remaining buyback budget keeps running and whether the revenue level that switches on the automatic buyback changes.
+**December 2026:** LDO holders vote on Lido's 2027 budget, posted on Nov 30 2026; a yes vote also backs a lower income level for the automatic buyback, which would still need a separate on-chain vote.
 
-Any activation notice for the exchange market-making loan would move up to **7.5M LDO** from the treasury into the market and would enter the ledger as a foundation unlock.
+**Any time:** the market-maker loan of up to **7.5M LDO** would add coins to the market if the committee decides exchange trading needs support.
 
 ## Summary
 
-Lido DAO's LDO has a fixed supply of 1B tokens and no emission, and over the 90 days to Nov 26 2026 its float shrank by **1.36%** because the DAO bought back **11.17M LDO** into its treasury. The next 90 days are set to reverse that, at about **+5.08%**, as **48.93M LDO** from a one-year hack-recovery lock open on Jan 1 2027. The main risk is that the unlocked coins reach exchanges faster than the slow, price-capped buyback can absorb them. The ceiling on new LDO supply is clear: beyond the 128.09M LDO the DAO treasury holds, no more LDO can enter the market without a vote of LDO holders.
+LDO has a fixed supply of 1B coins and no emission, and over the 90 days to Dec 6 2026 its circulating supply shrank by **1.36%** because the Lido DAO bought **11.17M LDO** with treasury staked ETH and kept it. The trend turns on Jan 1 2027, when **48.93M LDO** locked after a 2025 wallet hack open in one step, far more than the roughly **7.15M LDO** the current buyback batch should take. Net, LDO's circulating supply is set to rise about **5.08%** over the next 90 days. The treasury's **128.14M LDO** stays off the market unless holders vote otherwise or the standby market-maker loan is used.
 
-*MrNasDog Pressure Framework analysis of LDO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 26 2026.*
+*MrNasdog Pressure Framework analysis of LDO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 6 2026.*

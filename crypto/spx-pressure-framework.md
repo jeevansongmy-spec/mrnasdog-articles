@@ -1,6 +1,6 @@
 ---
-title:         "SPX Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "SPX6900 supply is fixed: the contract can never mint more SPX, nothing unlocks, and holders burned 157 SPX in 90 days, so supply stayed flat at 0.00%."
+title:         "SPX Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
+description:   "SPX6900 has a fixed 1B supply: no new SPX in 90 days, no unlocks, no buyback, and holders burned 10.07 SPX. Supply is flat at 0.00%, and the same next."
 canonical_url: "https://mrnasdog.com/research/spx/inflation"
 tags:          ["crypto", "spx", "spx6900", "memecoin"]
 published:     true
@@ -10,56 +10,62 @@ published:     true
 <!-- main-page -->
 ➜ Start with the SPX6900 coin page for the short answer (should you buy SPX?) and its price drivers: [mrnasdog.com/research/spx](https://mrnasdog.com/research/spx)
 
-# SPX Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
+# SPX Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-**TL;DR:** SPX supply is flat and can never grow. From Aug 28 to Nov 26 2026 not a single new SPX was created, while two community contracts burned **157 SPX**, so the supply of **930.99M SPX** moved by **0.00%** in 90 days. The SPX6900 contract fixed the supply at 1 billion when it launched in August 2023 and has no way to make more; other trackers show about **-0.02%** for the same 90 days.
+**TL;DR:** SPX6900 is one of the few large coins whose supply cannot grow at all: no new SPX was made between Sep 7 and Dec 6 2026, and none can be made in the future. The token was created once, all **1B** SPX at launch, with a hard limit written into its code and no owner left to change it. Over the 90 days new supply was **0 SPX**, holders burned **10.07 SPX**, the net change was **0.00%**, and the independent on-chain monitor read **+0.005%**.
 
 ## The verdict, in one paragraph
 
-In the 90 days to Nov 26 2026, SPX6900 added **0 SPX** and lost **157 SPX** to burns, a net change of **0.00%** on a circulating supply of **930.99M SPX**, and the next 90 days should look the same at **0.00%**. Other supply trackers read **-0.02%** for the same stretch, a gap of only **0.02 percentage points**, so the coin page carries no warning note. The label that fits SPX today is **a fixed-supply meme coin with a tiny voluntary burn**: nothing comes in, and only a trickle goes out.
+SPX supply moved by **0.00%** over the 90 days to Dec 6 2026, and it should move by the same **0.00%** over the 90 days to Mar 6 2027. The independent supply monitor read **+0.005%** for the same window, a gap of **0.005 points**, so the two agree and the coin page carries no warning note. The circulating count is **930.99M** SPX, which leaves out the coins locked away for good in a dead wallet. The plain label for SPX is a fixed-supply meme coin: no printing, no unlocks, and no built-in burn, so every price move comes from people trading coins that already exist.
 
 ## Sell pressure: where new SPX comes from
 
-**Protocol inflation is zero, and it is zero for good.** The SPX6900 contract on Ethereum set its total at 1 billion SPX in the code when the coin launched in August 2023, handed all of it to the launch wallet once, and has no function that can create more. The contract's owner key was given up, so nobody can change those rules either. There is no staking reward, no mining and no yearly issuance.
+Protocol inflation is **0**. The SPX6900 token on Ethereum has no function that can make new coins: the 1B supply is a fixed number in the code, it was handed out once when the token went live, and the contract's owner key was given up, so no one can add a new rule later. The copies of SPX that trade on Solana and Base are not extra coins either. They are backed one for one by about **104.08M** SPX held in a bridge on Ethereum, and the copies add up to a little less than that.
 
-**Vesting unlocks are zero.** SPX6900 never set aside a team, investor or treasury share on a timer. The wallet that launched the coin holds no SPX today, so there is no locked batch waiting to open.
+Vesting unlocks are **0**. SPX6900 had no team share, no investor round and no locked batch for later. The whole supply went to the market at launch, and the wallet that launched the token holds no SPX today, so there is no unlock calendar to watch.
 
-**Foundation and unscheduled unlocks are zero.** SPX6900 has no foundation and, in its own words, no formal team or roadmap. The one pile near the launch setup is **63.93K SPX** held inside the token contract itself, left from early trades. Those coins already count as circulating, so a sale would move coins between holders without adding any.
+Foundation and unscheduled unlocks are **0**. The project's own website says there is no formal team or roadmap, and no foundation or treasury wallet exists. Large private wallets did move coins in the window: one wallet grew from **14M** to **28M** SPX between Sep 7 and Dec 6 2026, while another fell from about 26.85M to 20.36M. Those coins were already part of the circulating count, so buying and selling between holders, however large, adds no new SPX.
 
-**Long-term locked or bankruptcy supply is zero.** No court case or failed company holds SPX for a later payout. About **104.19M SPX** sit in a bridge on Ethereum, but they back the SPX copies people trade on Solana and Base one for one, so each coin is counted only once, on Ethereum.
+Long-term locked or bankruptcy supply is **0**. No court case, failed company or locked fund is holding SPX back for a later payout. The bridge reserve is the one large pool that looks locked, and it is not a hidden stock: it only backs coins already trading on other chains. Holders bridged about **4.5M** SPX back to Ethereum during the window, which changes where coins sit but not how many exist.
 
 ## Buy pressure: where new SPX goes
 
-**The programmatic buyback is zero.** SPX6900 earns no revenue and has no contract or treasury that buys SPX back from the market.
+Programmatic buyback is **0**. SPX6900 has no team, no treasury and no fee income, so there is no one to buy coins back from the market on a schedule.
 
-**The protocol fee burn is zero.** Trading SPX costs no fee to the coin itself, and the contract has no burn built in. The early launch tax has been off for a long time, so a trade destroys nothing.
+Protocol fee burn is **0**. Moving SPX costs nothing beyond the normal network fee, and the token has no built-in burn. A coin only leaves the count when someone chooses to send it to a dead wallet.
 
-**Foundation buying is zero.** No company or fund holds SPX as a treasury plan. Well-known holders and the community buy and sell coins that already exist, which leaves the supply count unchanged.
+Foundation buy is **0**. There is no foundation, and this check found no fund, listed company or planned spot fund buying SPX for its own balance sheet.
 
-**New long-term locks are zero.** SPX has no staking and no lock-up, so no coins leave the market for a fixed time.
+New long-term lock is **0**. SPX has no staking and no lock-up product, so holding SPX never takes coins out of circulation.
 
-**Holder burns removed 157 SPX.** The only way SPX supply shrinks is when someone sends coins to the dead address, a wallet nobody can ever spend from. Between Aug 28 and Nov 26 2026 two community contracts did that: one sent **147 SPX** on Sep 1 and Sep 3 2026, and the other sent three small amounts of **0.36, 0.75 and 9.32 SPX** on Sep 1, Oct 1 and Nov 3 2026. The second contract has sent a few SPX at the start of almost every month since July 2026, so about **10 SPX** more should be burned in the next 90 days. The dead address now holds **69.01M SPX**, almost all of it from the big launch burn in 2023.
+The one buy-side flow is a fifth row, holder burns. About **69.01M** SPX already sit in a dead wallet that no one can spend from, almost all of it from the launch. In the 90 days to Dec 6 2026 two outside tools added **10.07 SPX** to it: **0.75 SPX** on Oct 1 2026 and **9.32 SPX** on Nov 3 2026, plus a speck on Nov 26 2026. The larger of the two tools has burned about once a month since at least August 2026, so about **10.44 SPX** should go the same way over the next 90 days. Against 930.99M SPX in circulation that is too small to move the total.
 
 ## Foundation and overhang
 
-SPX6900 has very little overhang because it has almost no insiders on record. The launch wallet is empty, there is no foundation, no DAO treasury and no investor allocation. The only pile tied to the launch setup is the **63.93K SPX** sitting inside the token contract, which the launch wallet is allowed to sell. It is checked every day: if that balance falls, the drop shows up in the Foundation row at the next check. The **104.19M SPX** in the bridge is not an overhang, because it is the backing for coins already trading on other chains. The biggest single holders hold between about 20M and 28M SPX each, but they are private wallets with coins already in circulation, so their selling would push on the price without adding to the supply.
+SPX6900 has no foundation, no treasury and no team wallet, so there is very little overhang to track. The one balance tied to the launch is the token contract itself, which holds about **63.93K** SPX left from the trading fees charged in the first days after launch. Only the launch wallet can sell that balance, and it is already part of the circulating count. If the contract's balance falls between checks, the sale shows up in the foundation row at the next check, even though it would add no new coins.
 
-## How SPX compares to other meme coins
+The bigger thing to watch is ordinary holders. The largest private wallets hold between about 14M and 28M SPX each, and the bridge reserve of about 104.08M SPX moves whenever people shift coins between Ethereum, Solana and Base. None of this can change the supply, but large holders selling at once would weigh on the price in the same way an unlock would on another coin.
 
-SPX sits in the plainest group of meme coins: a fixed supply set at launch, no team share and no tax. PEPE on Ethereum works the same way, with a supply fixed in its contract and no mint, so for both coins the supply side is close to silent and the price is set almost entirely by demand. Dogecoin is the opposite: it pays miners about 5 billion new DOGE every year with no end date, so DOGE holders absorb steady new supply that SPX holders never face.
+## How SPX compares to other fixed-supply meme coins
 
-Shiba Inu is closer to SPX in design, a fixed supply with no mint, but its community runs a much louder burn campaign and has destroyed a large share of the original supply over the years. SPX had one big burn at launch and only a trickle since, so its supply is effectively frozen. Newer meme coins such as TRUMP or PENGU still carry large team and investor shares that unlock on a schedule, which adds new coins every month. SPX has none of that, so the only supply risk it carries is the selling of coins that are already out.
+SPX sits in the same family as PEPE: one batch of coins made at launch, no mint, no vesting and no team spending. Like PEPE, the only thing that can shrink SPX is a holder sending coins to a dead wallet, and like PEPE that flow is tiny next to the supply. The difference is the size of the early burn: SPX locked away about 6.9% of its supply in a dead wallet at the start, so its circulating count sits below its 1B cap.
+
+Dogecoin is the opposite design. It has no cap at all, and miners receive a fixed stream of new DOGE every minute, so its supply grows a little every day. Shiba Inu is closer to SPX in having no mint, but it was built with its own network meant to burn coins as people use it, and half its supply was sent to Vitalik Buterin at launch. SPX has neither a network burn nor a big early gift: its supply line is flat by design.
+
+Against tokens with a team and investors, the gap is wider still. Those coins often release new supply every month for years, and buyers have to absorb it. SPX buyers never face that, which is the strongest part of its supply story; the weaker part is that nothing pushes the other way either, since there is no fee income to fund a buyback or a burn.
 
 ## What to watch in the next 90 days
 
-**Early December 2026:** the monthly community burn is due again around Dec 1 2026; past sends were between 0.36 and 9.32 SPX, so it will not move the supply figure in any visible way.
+First, the monthly holder burn. The outside tool that burned SPX on Sep 1, Oct 1 and Nov 3 2026 had not burned again by Dec 6 2026; a firing in early January 2027 would confirm the pattern, and none by early February 2027 would end it. Either way the amount is a few SPX.
 
-**Early January and early February 2027:** the same contract should fire again around Jan 1 2027 and Feb 1 2027. If it stops, the burn row drops to zero and the next-90-day view stays at 0.00%.
+Second, the bridge reserve. Coins flowed back from Solana and Base to Ethereum between Sep 7 and Dec 6 2026, and the reserve fell by about 4.5M SPX. A sharp move in either direction by early March 2027 would show where trading is moving, without changing the supply.
 
-**The 63.93K SPX in the token contract:** any sale would be a small sale of coins already circulating, worth watching only as a sign of activity from the launch wallet.
+Third, the largest wallets. One wallet doubled to 28M SPX during the window while another shrank. A large wallet sending coins to an exchange before Mar 6 2027 would be the closest thing SPX has to an unlock.
 
-**Bridge flows:** coins have been moving from Solana back to Ethereum, and the bridge balance on Ethereum fell from **109.21M SPX** on Aug 28 2026 to **104.19M SPX** on Nov 26 2026. This changes where SPX trades, not how many exist.
+Fourth, the launch wallet. It holds no SPX now, and the token contract holds about 63.93K SPX that only it can sell. Any sale of that balance before Mar 6 2027 would be small, but it would be the first move from the launch side in a long time.
 
 ## Summary
 
-SPX6900 is a fixed-supply meme coin: its contract created 1 billion SPX once in August 2023, cannot make more, and its owner key has been given up. About **930.99M SPX** are in circulation after the launch burn, and in the 90 days to Nov 26 2026 the only change was **157 SPX** burned by two community contracts, a net **0.00%**. There is no team share, no unlock, no buyback and no staking, so the supply side puts almost no pressure on the price in either direction. The real risk for SPX holders is not new coins but large holders selling coins that already exist, since demand is the only thing that sets the price of a coin with a frozen supply.
+SPX6900 has a fixed supply: all 1B SPX were made once at launch, about 69.01M sit in a dead wallet for good, and **930.99M** circulate. Over the 90 days to Dec 6 2026 no new SPX was made and holders burned only 10.07 SPX, so supply was flat at **0.00%**, and the next 90 days look the same. The main risk is not new supply but existing holders, since the largest private wallets hold tens of millions of SPX each and there is no buyback to absorb their selling. SPX can never have more than 1B coins, and nothing in its code can change that.
+
+*MrNasdog Pressure Framework analysis of SPX, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 6 2026.*
