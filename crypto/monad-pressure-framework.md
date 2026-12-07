@@ -1,6 +1,6 @@
 ---
-title:         "MON Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "MON supply grew +61.98% in 90 days: the Nov 24 2026 unlock freed 15.61B MON for the team and investors, against a 44.06M MON fee burn. About +11.44% next."
+title:         "MON Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "Monad's one-year lock ended Nov 24 2026 and freed 15.61B MON. Blocks add 18 MON each, the fee burn takes 45.28M, and monthly unlocks of 862M MON follow."
 canonical_url: "https://mrnasdog.com/research/monad/inflation"
 tags:          ["crypto", "mon", "monad", "layer1"]
 published:     true
@@ -10,48 +10,64 @@ published:     true
 <!-- main-page -->
 ➜ Start with the Monad coin page for the short answer (should you buy MON?) and its price drivers: [mrnasdog.com/research/monad](https://mrnasdog.com/research/monad)
 
-# MON Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# MON Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-MON supply grew fast in the last 90 days, and most of the growth came on one day. On **Nov 24 2026**, Monad's first birthday, the one-year lock on team and investor coins ended and **15.61B MON** joined the market. Around it, Monad keeps creating **18 MON** with every block for stakers, and the Monad Foundation keeps paying out grants. Between Aug 29 and Nov 27 2026 new MON added up to **16.05B** against a fee burn of **44.06M**, a net rise of **+61.98%**; other trackers show **+118.16%**. MON has no supply cap.
+Monad's supply grew fast in the last 90 days, and it will keep growing. The big event was Nov 24 2026, the chain's first birthday, when the one-year lock on team and investor coins ended and **15.61B MON** came free at once. On top of that, blocks minted new MON and the Monad Foundation kept paying builders. There is no cap on MON, and the only thing that takes coins away is a small fee burn.
+
+From Sep 8 to Dec 7 2026, **16.04B MON** came onto the market and **45.28M MON** was burned, so supply rose about **+61.86%**. The next 90 days should add about **+11.55%**. Market data shows a bigger 90-day rise of **+118.68%**, because it counts from the smaller number it used before the unlock.
 
 ## The verdict, in one paragraph
 
-Counted on the chain and against the schedule the project published, MON supply on the market grew **+61.98%** in the 90 days to Nov 27 2026, and the next 90 days add about **+11.44%** more as monthly unlocks begin. Other trackers show **+118.16%**, a gap of **56.18 points**, so the coin page carries a warning note. Their supply figure stood still near **11.83B MON** all quarter and then jumped **13.98B MON** on Nov 27 2026, less than the unlock itself, and it never counted the steady staking pay or grants. The label that fits Monad today is simple: an insider-unlock chain, inflationary by schedule until late 2029.
+MON is in its heaviest stretch of new supply so far. In the 90 days to Dec 7 2026, the supply people can trade went up by about **+61.86%**, almost all of it from the Nov 24 2026 unlock. Market data puts the rise at **+118.68%**, a gap of about **56.82 points**, so the coin page carries a warning note. The gap comes from timing and counting, not from a missing flow: market data kept its count at 11.83B MON until Nov 26 2026, raised it to 25.81B MON on Nov 27, and still leaves out about 1.63B MON of the coins that unlocked. For the next 90 days we expect about **+11.55%** more, as monthly unlocks begin. The label is simple: supply growing, and projected to keep growing.
 
 ## Sell pressure: where new MON comes from
 
-The first source is the block reward. Every Monad block creates **18 MON**, a rate set on Jul 23 2026 when blocks got faster and the reward was cut from 25 MON, so the yearly total stayed about the same. From Aug 29 to Nov 27 2026 the chain made 25.68M blocks and **462.18M** new MON. The Monad Foundation owns about 72% of all staked MON, and its share of the rewards goes back into Foundation wallets rather than onto the market. What reached validators and other stakers was **178.63M MON**, and about **176.97M** more is expected in the next 90 days.
+**Protocol inflation.** Every Monad block mints **18 MON** for the validator that made it and the people staking with it. Monad makes a block about every 0.3 seconds, so from Sep 8 to Dec 7 2026 the chain minted about **462.30M MON**. The Monad Foundation has staked a large part of its own MON with validators, and the rewards on that stake, about **289.63M MON**, stay in the Foundation's pool. That leaves about **172.67M MON** of new coins that reached other holders. For the next 90 days we expect about **189.64M MON**, a little more, because team members and investors are now staking their freed coins and taking a bigger slice of the reward.
 
-The second source is vesting, and it dwarfs everything else this quarter. At launch on Nov 24 2025 about 50.6B MON, half of the first 100B, was locked for the team, early investors and Category Labs, the company that builds Monad. The lock ended on Nov 24 2026. That day the team received about **10.7B MON** and the investors a quarter of their 19.65B, or **4.91B MON**, for a total of **15.61B MON**. From here investors receive **409.32M MON** on the 24th of each month and team MON opens a little every day, about **2.57B MON** in the next 90 days.
+**Vesting unlocks.** This is the big one. When Monad launched on Nov 24 2025, about half of all MON was locked for at least a year. On Nov 24 2026 that year ended. The team received about **10.70B MON**, roughly 10.7% of the starting supply, and early investors received a quarter of their share, about **4.91B MON**. Together that is **15.61B MON**, more than the whole tradable supply before the unlock. From here the unlocks turn monthly. Investors get about **409.32M MON** on the 24th of every month until November 2029, and the team's remaining coins should arrive at about **452.48M MON** a month. Three of those monthly steps fall in the next 90 days, about **2.59B MON** in all.
 
-The third source is the Monad Foundation spending its ecosystem fund. Its payout wallets send 15M to 30M MON every week or two to builders, incentive programs and service providers, and they paid out **255.66M MON** in this window. The fourth row, long-term locked or bankruptcy coins, is **0**: no court or failed firm is sitting on MON for a later payout.
+**Foundation and other unscheduled releases.** The Monad Foundation looks after the ecosystem pool, which started with about 38.54B MON. It pays builders, partners and service providers from a small group of payout wallets, which it tops up in steps of 15M to 30M MON every week or two. From Sep 8 to Dec 7 2026 about **257.36M MON** left those wallets for outside hands. We expect about the same pace in the next 90 days.
+
+**Long-term locks and bankruptcy.** Nothing here. No court case or failed company is holding MON for a later payout. The coins still under the team and investor schedules come in through the vesting row, month by month.
 
 ## Buy pressure: where new MON goes
 
-Monad has no programmatic buyback, so that row is **0**; no contract uses fees to buy MON back. The only built-in sink is the fee burn. The base part of every Monad fee is destroyed, and Monad charges for the full gas a transaction asks for, not just the gas it uses. From Aug 29 to Nov 27 2026 the burn removed about **44.06M MON**, close to a tenth of the new MON the blocks created and well under 1% of the unlock.
+**Programmatic buyback.** There is none. Monad has no contract or fee share that buys MON back.
 
-The Foundation-buy row is **0**. Category Labs said it may buy up to $80M of MON on the open market until Dec 31 2026, but no purchase has been shown, so nothing is booked. The Foundation's offer to buy locked MON from early investors closed on Aug 18 2026, before this window, and almost everyone said no; any MON it did buy stays locked on the original schedule. The new-lock row is **0** too: about 22.44B MON is staked, but staked MON can be withdrawn, so it still counts as circulating.
+**Fee burn.** Like Ethereum, Monad destroys the base part of every transaction fee. One detail makes the burn bigger than it looks: Monad charges for the full amount of gas a transaction asks for, not only what it ends up using. From Sep 8 to Dec 7 2026 the burn removed about **45.28M MON**, close to a tenth of what the blocks minted. The tip part of each fee goes to validators and is not burned. Busy trading apps that set high gas limits have done much of the burning this year.
+
+**Foundation buy.** Category Labs, the company that builds Monad, has said it may buy up to **$80M** of MON on the open market until Dec 31 2026. It has not said that it bought any, and no purchase shows up, so we count nothing. If it does buy, those coins would leave the market.
+
+**New long-term lock.** Nothing to count. About **23.84B MON** is staked today, up from 15.92B MON on Sep 8 2026, but staked MON can be taken back out, so staking does not lock coins away.
 
 ## Foundation and overhang
 
-The Monad Foundation holds the largest pile of MON that is not yet on the market. Its main ecosystem wallet holds **9.91B MON** after it moved 7.23B on Oct 23 2026: 3.5B into a new holding wallet that still has **3.38B MON**, and the rest into the 20 wallets it uses to stake, which now have **16.09B MON** staked. Its payout wallets keep a working balance of about 234M MON. None of these coins counts as circulating until the Foundation spends it.
+A lot of MON sits outside the market and can arrive later. The Monad Foundation's main wallet holds about **9.91B MON**, down from 17.14B MON on Sep 8 2026 after it moved coins into its own staking and holding wallets on Oct 23 2026. A second Foundation wallet holds about **2.53B MON**. Its twenty staking wallets have about **16.17B MON** staked with validators and about 1.57B MON more that is not staked. None of this is counted until it is paid out.
 
-Category Labs also became a large holder on Nov 24 2026, when **997M MON** of its 3.99B treasury opened for future staff pay, with 83.09M more each month. Behind them sit about 31B locked team and investor MON that will open every month until late 2029. If any Foundation or company wallet balance falls between our checks, that outflow enters Sell #3 at the next check.
+Two newer piles matter too. On Dec 2 2026, the hour Binance opened MON trading, the Foundation sent **850M MON** to a wallet set aside for future Binance campaigns. Those coins have not reached users yet. And the Category Labs treasury, meant for future staff pay, received about **997M MON** on Nov 24 2026 and gets about 83.09M MON more each month. Behind all of this, about 16.29B team coins and 14.74B investor coins are still locked and will keep unlocking until November 2029.
 
-## How MON compares to other new Layer 1 chains
+## How MON compares to other fast EVM Layer 1 chains
 
-MON follows the pattern of most venture-funded Layer 1 coins launched in the last few years: a small float at launch, a large insider share under a one-year cliff, then three years of monthly releases. Aptos, for example, kept its investor and team coins under a one-year lock with monthly releases after it, and other young chains have gone through the same first-year cliff, and each saw the coins on the market jump far more than any staking reward could. What sets MON apart is the size of the first step. The Nov 24 2026 unlock alone was larger than all the MON that traded before it.
+Monad pays for security the usual way for a proof-of-stake chain: a fixed reward per block, here about 2% of the starting supply a year, with a fee burn that wins back only a small part. In that sense it looks like Ethereum, which also burns its base fee, except that Ethereum has no locked insider coins left to release.
 
-On the issuance side MON is moderate. The block reward works out to roughly 1.9B MON a year, under 2% of supply, which is lower than many proof-of-stake chains that pay 5% to 7% a year. Like Ethereum, Monad burns the base fee, but Monad traffic is cheap, so the burn takes back only about a tenth of the reward. Unlike Ethereum or Bitcoin, MON's supply story for the next three years is driven by vesting, not by mining or staking.
+The bigger story is the unlock shape. Like Aptos and Sui before it, Monad kept insider coins locked for a year and then started releasing them every month. What stands out is the size: on its first birthday Monad freed more coins than were trading before, so the tradable supply more than doubled in a single day. Chains with this design tend to face a long run of monthly selling pressure while the insider share is paid out, and the burn would need far more activity to make a dent in it.
 
 ## What to watch in the next 90 days
 
-The first monthly investor unlock of **409.32M MON** lands on **Dec 24 2026**, followed by the same amount on **Jan 24 2027** and **Feb 24 2027**. Category Labs' up-to-$80M buyback window closes on **Dec 31 2026**; a disclosed purchase would be the first real buyer on the books. Watch how much of the newly unlocked MON moves into staking: the stake has already risen to 22.44B MON, and every coin staked by insiders also dilutes the Foundation's share of the rewards. Watch the Foundation's holding wallet with 3.38B MON, which has not spent anything since Oct 23 2026 apart from one 125M MON payment on Nov 20 2026. And watch for the Foundation's next quarterly holder report, which should cover the cliff and any MON the Foundation sold.
+**Dec 24 2026:** the first monthly unlock after the cliff, about 409.32M MON for investors and about 452.48M MON for the team.
+
+**Dec 31 2026:** the end of Category Labs' permission to buy up to $80M of MON. Any purchase it reports would be the first real buyer on this ledger.
+
+**Jan 24 2027 and Feb 24 2027:** the next two monthly unlocks, each about 861.80M MON for investors and the team.
+
+**The Binance campaign pool:** 850M MON moved on Dec 2 2026 for future campaigns, with no dates given. When those coins go out to users, they join the market.
 
 ## Summary
 
-MON is in its heaviest supply phase. The first-year unlock on Nov 24 2026 added **15.61B MON** for the team and investors, and with staking pay and Foundation grants net supply grew **+61.98%** in 90 days, against a fee burn of only **44.06M MON**. Monthly unlocks of about 0.86B MON for the team and investors keep supply growing by about **+11.44%** in the next 90 days and continue to late 2029. MON has no supply cap, and the Monad Foundation and Category Labs still control more than 30B MON outside the market.
+MON supply rose about **+61.86%** in the 90 days to Dec 7 2026, mostly because the one-year lock on team and investor coins ended on Nov 24 2026 and freed **15.61B MON**.
 
----
+Blocks minted 462.30M MON, of which about 172.67M reached holders outside the Foundation, and the Foundation paid out about 257.36M MON, while the fee burn removed only **45.28M MON**.
 
-*MrNasDog Pressure Framework analysis of MON, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 27 2026.*
+The next 90 days should add about **+11.55%**, driven by monthly unlocks of about 861.80M MON on Dec 24 2026, Jan 24 2027 and Feb 24 2027.
+
+Large piles stay outside the market, including the Foundation's 9.91B MON main wallet, its staked coins, an 850M MON Binance campaign pool and about 31.02B MON still locked for the team and investors.

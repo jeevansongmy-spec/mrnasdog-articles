@@ -1,67 +1,73 @@
 ---
-title:         "XTZ Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "XTZ supply keeps growing: 7.77M new XTZ to bakers and stakers in 90 days against a 41.1K XTZ burn, +0.70% net. No vesting left and no supply cap at all."
+title:         "XTZ Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "Tezos paid 7.71M new XTZ to bakers and stakers in 90 days while burns removed 39.17K, so supply rose +0.70%. No vesting, no cap, a rate set by staking."
 canonical_url: "https://mrnasdog.com/research/tezos/inflation"
 tags:          ["crypto", "xtz", "tezos", "layer1"]
 published:     true
 ---
-Originally published at [XTZ Inflation Analysis · November 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/tezos/inflation).
-
-# XTZ Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+*Originally published at [https://mrnasdog.com/research/tezos/inflation](https://mrnasdog.com/research/tezos/inflation)*
 
 <!-- main-page -->
 ➜ Start with the Tezos coin page for the short answer (should you buy XTZ?) and its price drivers: [mrnasdog.com/research/tezos](https://mrnasdog.com/research/tezos)
 
-**Tezos (XTZ)** supply is growing and is set to keep growing at about the same pace. Tezos pays its bakers and stakers in brand-new XTZ, and it has no supply cap: from Aug 29 to Nov 26 2026 that staking pay created **7,767,556 XTZ**, and claims of old 2017 fundraiser coins added **38,997 XTZ**, while burns destroyed **41,134 XTZ**. Net, XTZ supply rose **+0.70%** in 90 days, against **+0.73%** on other trackers.
+# XTZ Inflation Analysis · December 2026 · Supply growing · projected to keep growing
+
+XTZ supply is growing at a slow, steady pace. Between Sep 8 and Dec 6 2026 Tezos paid bakers and stakers **7,707,405 XTZ** in new coins, early fundraiser buyers claimed another **38,997 XTZ**, and two burns removed **39,171 XTZ**, so supply rose a net **+0.70%** in 90 days. Tezos has no supply cap and no vesting, and other trackers put the same 90 days at **+0.68%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Aug 29 to Nov 26 2026, the number of XTZ in circulation grew by **+0.70%**, or about **7.77M XTZ** on a base of 1,102.50M. Other trackers show **+0.73%** for the same stretch, a gap of only **0.03 percentage points**, so the two readings agree and the Tezos coin page carries no warning note. For the next 90 days, to Feb 25 2027, Tezos is on course for about **+0.70%** again, because staking pay runs every block and nothing on the calendar changes it. The label that fits Tezos is simple: **inflationary by design, at a slow and steady pace**.
+Over the 90 days to Dec 6 2026 the circulating XTZ supply rose by a net **+0.70%**, to about 1.103B coins. Other trackers show **+0.68%** for the same stretch, a difference of only **0.02** percentage points, so the coin page carries no warning note. Almost all of the growth comes from staking rewards, and the burns win back only about half of one percent of them. The plain label for XTZ today: **a staking chain that inflates by design**, at a rate that eases a little each time more XTZ is staked.
 
 ## Sell pressure: where new XTZ comes from
 
-Protocol inflation is almost all of it. Tezos pays bakers, and the people who stake with bakers, for every block they make and every vote they cast, and that pay is newly created XTZ. Between Aug 29 and Nov 26 2026 Tezos created **7,767,556 XTZ** this way, about **86,300 XTZ a day**. The yearly rate is not fixed: Tezos sets it from the share of XTZ that is staked, and pays less when more is staked. It stood at **2.97%** a year at the start of the window and **2.80%** at the end, as the stake grew. Daily pay fell from about 89,000 XTZ in September to about 84,000 XTZ from mid-October for the same reason. The liquidity-baking subsidy, which once minted extra XTZ for a built-in trading pool, is switched off by a baker vote, so it adds nothing today.
+**Protocol inflation** is the whole story on the sell side. Every block, Tezos creates new XTZ and pays it to the baker who made the block, the bakers who signed it, and the people who staked with them. From Sep 8 to Dec 6 2026 that added **7,707,405 XTZ**, about 85,600 a day. The rate is not fixed: Tezos turns it down when more of the supply is staked and up when less is. It stood near **2.96%** a year when the window opened and near **2.87%** on Dec 7 2026, with about 347M XTZ staked. Each 30-day slice of the window paid a little less than the one before, so the next 90 days should come in close to this figure, or slightly under it.
 
-Vesting unlocks are zero. The only XTZ outside the circulating count are unclaimed coins from the 2017 fundraiser, so no team, investor or Foundation batch is waiting on a lock to open.
+**Vesting unlocks** are zero. XTZ was sold in a 2017 fundraiser with no timed release, and there is no team or investor batch waiting to open.
 
-Unscheduled unlocks come from that old fundraiser. People who bought XTZ in 2017 and never claimed it can still claim it at any time, and a claim moves those coins into circulation. Six claims between Sep 30 and Nov 6 2026 added **38,997 XTZ**, the biggest **24,900 XTZ** on Oct 22 2026. Claims came in 9 of the last 12 months, and their 12-month average is about **29,700 XTZ** per 90 days, which is what the next 90 days carry. About **19.94M XTZ** is still unclaimed.
+**Foundation and unscheduled unlocks** added **38,997 XTZ**. About 19.94M XTZ bought in the 2017 fundraiser has still never been claimed, so it is not counted as circulating. Six of those old buyers claimed their coins between Sep 30 and Nov 6 2026, the largest one 24,900 XTZ on Oct 22. Claims arrive in bursts, so for the next 90 days we expect about **29.7K XTZ**, the average of the past year. The Tezos Foundation adds nothing here, because every coin it holds already circulates.
 
-Long-term locks and bankruptcy estates are zero. No court case, collapsed lender or long lock is holding XTZ for a later payout.
+**Long-term locks and bankruptcies** are zero. No court case, failed lender or long lock is holding XTZ for a later payout; the unclaimed fundraiser coins sit in the row above because their owners can claim them on any day.
 
 ## Buy pressure: where new XTZ goes
 
-Tezos has no programmatic buyback. No contract or treasury buys XTZ back on the network's behalf, so that row is zero.
+**Programmatic buyback** is zero. No contract or treasury buys XTZ back on the network's behalf.
 
-The fee burn is the only thing that takes XTZ away, and it comes in two parts. First, Tezos burns the fee people pay for new storage and new accounts: **31,236 XTZ** from Aug 29 to Nov 26 2026. Second, the Sirius DEX, the built-in liquidity-baking pool, burns 0.1% of every trade by sending it to an address nobody controls: **9,898 XTZ** over 8,164 transfers. Together that is **41,134 XTZ**, about half of one day's staking pay. Tezos can also burn part of a baker's stake as a penalty for signing twice, but no baker was caught doing that in the window, so that part was zero.
+**Protocol fee burns** removed **39,171 XTZ** in two ways. When someone stores new data on Tezos, the storage fee is destroyed, and that came to 28,911 XTZ over the 90 days. The chain also runs a built-in exchange between XTZ and tzBTC, and 0.1% of every trade there is sent to an address no one can ever spend from, which took another 10,261 XTZ. Both are small next to the rewards, so the burn slows supply growth only at the edges.
 
-The Tezos Foundation does not buy XTZ back. It spends on grants and its own work, and the XTZ it moved between its own wallets in the window, about 22M, changes nothing.
+**Foundation buying** is zero. The Tezos Foundation funds grants and development from its reserves and has not announced any plan to buy XTZ. TenX Protocols, a listed company, said it held about 5.54M XTZ in January 2026 to run bakers, but coins bought on the market were already circulating.
 
-New long-term locks remove nothing either. About **350M XTZ** is now staked, up from 338M at the start of the window, but staked XTZ still counts as circulating, so a bigger stake does not shrink the supply.
+**New long-term locks** are zero. Close to a third of all XTZ is staked, but staked coins still count as circulating and can be withdrawn within days, so a bigger stake removes nothing from the count.
 
 ## Foundation and overhang
 
-The Tezos Foundation is the one team-side holder that matters. Its known wallets held **91.99M XTZ** on Nov 26 2026, up from 83.10M on Aug 28: four Foundation bakers with **33.77M XTZ**, ten Foundation delegator wallets with **28.22M XTZ** (six of them were emptied in the window), and two staking wallets that first appeared in late September with **30.00M XTZ**. The Foundation's last report put its XTZ at $76M on Dec 31 2025, close to 146M XTZ at that day's price, including loans and trading liquidity outside these wallets. All of these coins already count as circulating, so a Foundation sale moves XTZ from one holder to another without adding any. We read these wallets at each rebuild; if their balance falls between refreshes, the outflow is shown at the next refresh.
+The Tezos Foundation is the largest known holder. Its 16 wallets that can be read on-chain, four bakers, ten delegating wallets and two staking wallets, held about **92.10M XTZ** at the end of the window, up from 83.21M at the start. Six of the delegating wallets were emptied during the window, about 22.10M XTZ, while two new staking wallets that stake with Foundation bakers now hold 15M XTZ each. The Foundation's latest report, for the second half of 2025, valued its XTZ at about $76 million on Dec 31 2025, roughly 146M XTZ at that day's price, which includes coins lent out or placed with exchanges that cannot be traced to one wallet. All of it already counts as circulating, so a sale would change who holds XTZ, not how much exists.
 
-The other overhang is the **19.94M XTZ** of unclaimed 2017 fundraiser coins. It is not team money and has no schedule; it enters circulation only when an old buyer claims it.
+The second pool is the **19.94M XTZ** of unclaimed 2017 fundraiser coins. It is not controlled by the team; each part belongs to an early buyer who can claim it at any time, with no deadline. We read both pools from the chain at every rebuild. If the Foundation wallets fall between refreshes, or the unclaimed pool shrinks faster than it has, the outflow enters the unscheduled unlocks row at the next refresh.
 
 ## How XTZ compares to other proof-of-stake Layer 1 chains
 
-Tezos belongs to the group of proof-of-stake Layer 1 chains that pay validators in new coins with no hard cap. What sets Tezos apart is how the rate is chosen. Tezos ties its rate to the staked share, paying more when too little is staked and less when plenty is, much like the Cosmos Hub ties its rate to its bonded share. Solana instead lowers its rate on a fixed yearly schedule, and Cardano pays from a fixed reserve under a hard cap, so its supply can never pass a set number.
+Tezos belongs to the group of proof-of-stake chains with no supply cap, where new coins pay the people who secure the network. What sets it apart is that its issuance follows the share of supply that is staked: more staking means lower pay, less staking means higher pay. Chains with a fixed schedule, such as a yearly rate that steps down by a set amount, will issue the same coins whatever holders do; on Tezos, holders' own choices move the rate.
 
-On the burn side, Tezos is closer to the chains with small burns than to Ethereum, where a busy chain can burn a large share of new issuance. Tezos burns the storage fee and a slice of one pool's trades, which together offset only about half a percent of the new XTZ. Tezos also has no unlock calendar, unlike younger proof-of-stake chains where team and investor batches open every month. For XTZ, almost all of the change in supply is the staking pay itself.
+Against Ethereum, the nearest well-known peer, the difference is the burn. Ethereum destroys the base fee of every transaction, so on busy days its burn can win back a real share of validator pay. Tezos destroys only storage fees and a slice of one exchange's trades, which together cancelled about 0.5% of new XTZ in this window. Tezos also has a pool of never-claimed fundraiser coins that can still enter circulation, something chains with a fully distributed launch do not have.
+
+Compared with chains that have a hard cap, Tezos trades certainty for flexibility. A capped coin has a known final supply; XTZ has a known rule instead, a yearly rate kept between 0.25% and 10% by the protocol, and today it runs under 3%.
 
 ## What to watch in the next 90 days
 
-On Dec 2 2026 the main Tezos core teams move their day-to-day work on the Tezos protocol and Etherlink to a private repository, with released code still public. That changes no supply rule, but it shapes how future upgrades are built and reviewed.
+**Dec 17 2026:** the current proposal period for the next Tezos upgrade closes. No proposal had been filed by Dec 7 2026; any new protocol that changes reward rules would show up here first.
 
-The current on-chain proposal period ends on Dec 3 2026 with no upgrade proposed. Each Tezos vote runs in five stages of about two weeks, so even a proposal in the next period could not go live before about Feb 11 2027, and none that changes XTZ issuance has been announced.
+**The staked share:** about 347M XTZ is staked now. If it keeps rising, the reward rate keeps easing below 2.87%; if stakers leave, the rate climbs back and new supply grows faster.
 
-Watch the staked share. The yearly rate was **2.80%** on Nov 26 2026; if more XTZ is staked, Tezos pays less per coin and the rate keeps sliding, and if stakers leave, the rate rises.
+**Old fundraiser claims:** 19.94M XTZ is still unclaimed. A single large claim, like the 24,900 XTZ on Oct 22 2026, can lift the unscheduled unlocks row well above the 29.7K XTZ we expect.
 
-Watch for a large claim from the **19.94M XTZ** of unclaimed fundraiser coins, and for the Tezos Foundation's next report covering the first half of 2026, which will show how much XTZ it still holds.
+**Ushuaia2 follow-up:** the security upgrade that went live on Dec 1 2026 fixed 17 issues and left reward rules unchanged. Any further fix that touches staking rewards would move the issuance row.
+
+**Foundation reporting:** no report for the first half of 2026 had been published by Dec 7 2026. A new report, or large moves from the 16 known wallets, would update the overhang picture.
 
 ## Summary
 
-Tezos (XTZ) supply is growing at about **+0.70%** every 90 days, almost all of it new XTZ paid to bakers and stakers. The Tezos burns, from storage fees and the Sirius DEX trade burn, took back **41,134 XTZ**, a tiny slice of the **7.77M XTZ** created. Tezos has no supply cap and no unlock calendar, so the main risk is steady dilution, with the Foundation's 92M XTZ and 19.94M unclaimed fundraiser XTZ as the holders to watch. The Tezos staking rate, 2.80% a year and falling as more is staked, is the one dial that sets how fast new XTZ arrives.
+XTZ supply rose **+0.70%** in the 90 days to Dec 6 2026, with **7,707,405 XTZ** paid in staking rewards, **38,997 XTZ** of old fundraiser coins claimed, and **39,171 XTZ** burned. Tezos has no supply cap and no vesting; its reward rate, near 2.87% a year on Dec 7 2026, falls as more XTZ is staked. The main risk to holders is that almost every new coin stays in circulation, because the burns are tiny. Foundation moves and company buying change who owns XTZ, not how much of it exists.
 
-*MrNasdog Pressure Framework analysis of XTZ, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 27 2026.*
+---
+
+*MrNasDog Pressure Framework analysis of XTZ, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 7 2026.*

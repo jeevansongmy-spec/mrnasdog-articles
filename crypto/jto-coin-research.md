@@ -1,32 +1,32 @@
 ---
-title:         "Jito (JTO) Tokenomics: +0.63% New Supply in 90 Days"
-description:   "As of Nov 27 2026, new Jito supply runs at +0.63% over 90 days and +0.47% over 12 months."
+title:         "Jito (JTO) Tokenomics: −0.02% Supply in 90 Days"
+description:   "As of Dec 7 2026, new Jito supply runs at −0.02% over 90 days and −0.09% over 12 months."
 canonical_url: "https://mrnasdog.com/research/jto"
 content_type:  "coin_hub"
 tags:          ["crypto", "jto", "jito", "should-i-buy"]
 published:     true
 ---
-# Jito (JTO) Tokenomics: +0.63% New Supply in 90 Days
+# Jito (JTO) Tokenomics: −0.02% Supply in 90 Days
 
 *Originally published at https://mrnasdog.com/research/jto (checked Dec 7 2026)*
 
-As of Nov 27 2026, new Jito supply runs at **+0.63%** over 90 days and **+0.47%** over 12 months.
+As of Dec 7 2026, new Jito supply runs at **−0.02%** over 90 days and **−0.09%** over 12 months.
 
 - **Signal today:** mixed (Dec 7 2026)
-- **MrNasDog score:** 5.5/10 — supply 2.5/5, demand 3/5
-- **New coins:** +0.63% in 90 days · +0.47% in a year
+- **MrNasDog score:** 7.5/10 — supply 4.5/5, demand 3/5
+- **New coins:** −0.02% in 90 days · −0.09% in a year
 - **Demand:** moderate (3/5)
 - **Drivers:** 1 ▲ price up · 2 ▼ price down
 
 ## Where new Jito comes from
 
-Jito's governance token: team and investor vesting runs out on Dec 7 2026, while trading-fee buybacks and a rare burn take back only a sliver.
+Jito's token just finished its team and investor unlock on Dec 7 2026. Supply rose 5.92% in 90 days; with no minting and a small fee buyback, the next 90 days should be near flat.
 
-New JTO: +0.63% in 90 days, +0.47% in a year. Supply score 2.5/5, "moderate" (place 54 of 100).
+New JTO: −0.02% in 90 days, −0.09% in a year. Supply score 4.5/5, "shrinking" (place 92 of 99).
 
 ## JTO demand
 
-Jito demand: 3/5 (**moderate**), place #34 among 109 coins — interest today plus the buying that could come later.
+Jito demand: 3/5 (**moderate**), place #34 among 108 coins — interest today plus the buying that could come later.
 
 Extra Jito demand detail for members stays on the live page.
 
@@ -42,12 +42,12 @@ Half the 2025 peak gone; still slipping in the last 30 days.
 
 | Date | SOL in JitoSOL |
 |---|---|
-| Sep 30 2026 | 10.4 M SOL |
-| Oct 31 2026 | 10.3 M SOL |
 | Nov 17 2026 | 10.1 M SOL |
 | Nov 27 2026 | 10.1 M SOL |
+| Nov 30 2026 | 10.1 M SOL |
+| Dec 7 2026 | 10 M SOL |
 
-*Checked Nov 27 2026*
+*Checked Dec 7 2026*
 
 ### ▲ BAM adoption
 
@@ -62,7 +62,7 @@ Good for the price: More validators run BAM. Bad for it: Validators drop BAM. To
 | Oct 5 2026 | 37% |
 | Nov 15 2026 | 40.5% |
 
-*Checked Nov 27 2026*
+*Checked Dec 7 2026*
 
 ### ▼ JitoSOL ETF
 
@@ -78,37 +78,37 @@ Good for the price: ETF approved. Bad for it: ETF rejected. Now: ▼ down side.
 | Sep 9 2026 | SEC extends 60 days |
 | Oct 14 2026 | Nasdaq withdraws filing |
 
-*Checked Nov 27 2026*
+*Checked Dec 7 2026*
 
 ## Questions about JTO supply
 
 ### Is Jito (JTO) inflationary or deflationary?
 
-Jito (JTO) is inflationary right now: its supply changes +0.63% over the next 90 days and +0.47% over the next year (checked Nov 27 2026). More JTO is added than removed.
+Jito (JTO) is deflationary right now: its supply changes −0.02% over the next 90 days and −0.09% over the next year (checked Dec 7 2026). More JTO is removed than added.
 
 ### What is the JTO inflation rate in 2026?
 
-About +0.47% a year: that is how much Jito (JTO) supply changes over the next 12 months, with +0.63% in the next 90 days (checked Nov 27 2026). That puts JTO #54 of 100 coins we track for new supply (#1 = the most new supply).
+About −0.09% a year: that is how much Jito (JTO) supply changes over the next 12 months, with −0.02% in the next 90 days (checked Dec 7 2026). That puts JTO #92 of 99 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next JTO token unlock?
 
-The next Jito (JTO) unlock we track is on Dec 7 2026: about 3.72M JTO, 0.68% of the JTO in circulation (Last day of team and investor unlocks — added to market by then, then this flow stops). Checked Nov 27 2026.
+No dated Jito (JTO) unlock is scheduled in the next 90 days (checked Dec 7 2026). New JTO still arrives: about 300K JTO in 90 days.
 
 ### Does Jito burn or buy back JTO?
 
-Yes. In our count, about 583K JTO is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 27 2026). How it works: Trading fees on Jito's JTX app bought 582,962 JTO that the DAO treasury keeps off the market, and a DAO buyback group burned 681,971 JTO on Nov 6 2026.
+Yes. In our count, about 412K JTO is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 7 2026). How it works: A subDAO burned 681,971 JTO on Nov 6 2026, and trading-app fees sent 412,046 JTO into the DAO treasury, where it waits for a promised burn.
 
 ### Where does new JTO supply come from?
 
-In our count, about 4.02M new JTO reaches the market over the next 90 days (checked Nov 27 2026). How it works: No new JTO can be minted, but team and investor vesting added 33.46M JTO in 90 days and a DAO incentive wallet paid out 300K more; only about 3.72M is left before vesting ends on Dec 7 2026.
+In our count, about 300K new JTO reaches the market over the next 90 days (checked Dec 7 2026). How it works: Team and investor vesting released 33.46M JTO in 90 days and ended on Dec 7 2026; a DAO incentive wallet pays 100,000 JTO a month. No new JTO can be minted.
 
 ### How much JTO is in circulation?
 
-About 549M JTO is in circulation (checked Nov 27 2026). Over the next 90 days that changes +0.63%, and over a year +0.47%.
+About 552M JTO is in circulation (checked Dec 7 2026). Over the next 90 days that changes −0.02%, and over a year −0.09%.
 
-### Does JTO have more new supply than FLOKI, XPL or IMX?
+### Does JTO have more new supply than OP, IMX or PONS?
 
-Over the next 90 days (checked Nov 27 2026): JTO +0.63%, FLOKI −0.03%, XPL +13.70%, IMX +2.12%. JTO sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 7 2026): JTO −0.02%, OP +0.35%, IMX +2.12%, PONS −4.58%. JTO sits in the middle of these 4 coins.
 
 ## Next steps for JTO
 

@@ -1,6 +1,6 @@
 ---
 title:         "Is Tezos (XTZ) Inflationary? +0.70% New Supply in 90 Days"
-description:   "How much new XTZ is coming? +0.70% in the next 90 days, +2.81% in the next year — checked Nov 27 2026."
+description:   "How much new XTZ is coming? +0.70% in the next 90 days, +2.79% in the next year — checked Dec 7 2026."
 canonical_url: "https://mrnasdog.com/research/tezos"
 content_type:  "coin_hub"
 tags:          ["crypto", "xtz", "tezos", "should-i-buy"]
@@ -10,11 +10,11 @@ published:     true
 
 *From https://mrnasdog.com/research/tezos, updated Dec 7 2026*
 
-How much new XTZ is coming? **+0.70%** in the next 90 days, **+2.81%** in the next year — checked Nov 27 2026.
+How much new XTZ is coming? **+0.70%** in the next 90 days, **+2.79%** in the next year — checked Dec 7 2026.
 
 - **Signal today:** negative for Tezos
 - **MrNasDog score:** 5/10 — supply 2.5/5, demand 2.5/5
-- **New coins:** +0.70% in 90 days · +2.81% in a year
+- **New coins:** +0.70% in 90 days · +2.79% in a year
 - **Demand:** modest (2.5/5)
 - **Drivers:** 1 ▲ price up · 2 ▼ price down
 
@@ -33,28 +33,28 @@ Good for the price: More money on Etherlink. Bad for it: Money leaves Etherlink.
 | Sep 30 2026 | $16.1M |
 | Oct 31 2026 | $17.4M |
 | Nov 30 2026 | $14.9M |
-| Dec 7 2026 | $14.7M |
+| Dec 8 2026 | $14.7M |
 
-*Checked Nov 27 2026*
+*Checked Dec 7 2026*
 
 ### ▲ Upgrade votes
 
-No upgrade proposal since Ushuaia; next window ends Dec 3 2026.
+Security fix went live Dec 1 2026; still no new upgrade proposal.
 
 Upgrades keep shipping → price up · Upgrades stall → price down. Today: the price-up case.
 
 | Date | What happened / what is coming |
 |---|---|
-| May 4 2026 | Tezos X Previewnet |
 | Jun 30 2026 | Ushuaia upgrade live |
 | Sep 24 2026 | Quantumnet testnet |
 | Oct 21 2026 | No proposal, window shut |
-| Nov 4 2026 | 2nd window, no proposal |
 | Nov 14 2026 | Small baker proposal |
 | Nov 18 2026 | Baker idea misses quorum |
-| Dec 3 2026 | Next window closes (coming) |
+| Dec 1 2026 | Ushuaia2 security fix |
+| Dec 3 2026 | 3rd window, no proposal |
+| Dec 17 2026 | Next window closes (coming) |
 
-*Checked Nov 27 2026*
+*Checked Dec 7 2026*
 
 ### ▼ Foundation treasury
 
@@ -69,17 +69,17 @@ Treasury fell from $767M to $530M in about 640 days.
 | Jun 30 2025 | $641M | $72M |
 | Dec 31 2025 | $530M | $76M |
 
-*Checked Nov 27 2026*
+*Checked Dec 7 2026*
 
 ## New XTZ hitting the market
 
-Tezos pays bakers and stakers about 7.77M new XTZ every 90 days, and its burns take back only about 41K. Supply grows about 0.70% a quarter, with no cap.
+Tezos pays bakers and stakers in new XTZ, about 2.87% a year and easing as more is staked. Burns win back only about 0.5%, so supply grows about 0.70% a quarter, with no vesting and no cap.
 
-Tezos adds +0.70% new supply in the next 90 days and +2.81% over a year — supply scores 2.5/5 (moderate).
+Tezos adds +0.70% new supply in the next 90 days and +2.79% over a year — supply scores 2.5/5 (moderate).
 
 ## How strong is Tezos demand?
 
-Demand reads **modest** (2.5/5), #47 of 109 coins we track — that is how much people want XTZ now and how much buying could still come.
+Demand reads **modest** (2.5/5), #47 of 108 coins we track — that is how much people want XTZ now and how much buying could still come.
 
 Extra Tezos demand detail for members stays on the live page.
 
@@ -87,31 +87,31 @@ Extra Tezos demand detail for members stays on the live page.
 
 ### Is Tezos (XTZ) inflationary or deflationary?
 
-Tezos (XTZ) is inflationary right now: its supply changes +0.70% over the next 90 days and +2.81% over the next year (checked Nov 27 2026). More XTZ is added than removed.
+Tezos (XTZ) is inflationary right now: its supply changes +0.70% over the next 90 days and +2.79% over the next year (checked Dec 7 2026). More XTZ is added than removed.
 
 ### What is the XTZ inflation rate in 2026?
 
-About +2.81% a year: that is how much Tezos (XTZ) supply changes over the next 12 months, with +0.70% in the next 90 days (checked Nov 27 2026). That puts XTZ #52 of 100 coins we track for new supply (#1 = the most new supply).
+About +2.79% a year: that is how much Tezos (XTZ) supply changes over the next 12 months, with +0.70% in the next 90 days (checked Dec 7 2026). That puts XTZ #50 of 99 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XTZ token unlock?
 
-No dated Tezos (XTZ) unlock is scheduled in the next 90 days (checked Nov 27 2026). New XTZ still arrives: about 7.8M XTZ in 90 days.
+No dated Tezos (XTZ) unlock is scheduled in the next 90 days (checked Dec 7 2026). New XTZ still arrives: about 7.74M XTZ in 90 days.
 
 ### Does Tezos burn or buy back XTZ?
 
-Yes. In our count, about 41.1K XTZ is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 27 2026). How it works: Storage fees and the Sirius DEX trade burn destroyed 41,134 XTZ in 90 days. No buyback. Staked XTZ and the Tezos Foundation's wallets already count as circulating, so they remove nothing.
+Yes. In our count, about 39.2K XTZ is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 7 2026). How it works: Storage-fee and built-in exchange burns removed 39.17K XTZ, about 0.5% of new supply.
 
 ### Where does new XTZ supply come from?
 
-In our count, about 7.8M new XTZ reaches the market over the next 90 days (checked Nov 27 2026). How it works: Staking pay is almost all new supply: 7.77M new XTZ to bakers and stakers from Aug 29 to Nov 26 2026, at a yearly rate of 2.80% that falls as more XTZ is staked. Claims of old 2017 fundraiser coins added 38,997 XTZ. Nothing vests.
+In our count, about 7.74M new XTZ reaches the market over the next 90 days (checked Dec 7 2026). How it works: 7.71M new XTZ to bakers and stakers in 90 days, plus 39.00K of old 2017 fundraiser coins claimed.
 
 ### How much XTZ is in circulation?
 
-About 1.1B XTZ is in circulation (checked Nov 27 2026). Over the next 90 days that changes +0.70%, and over a year +2.81%.
+About 1.1B XTZ is in circulation (checked Dec 7 2026). Over the next 90 days that changes +0.70%, and over a year +2.79%.
 
-### Does XTZ have more new supply than LUNC, SPX or TIA?
+### Does XTZ have more new supply than LUNC, PENGU or GNO?
 
-Over the next 90 days (checked Nov 27 2026): XTZ +0.70%, LUNC −0.17%, SPX 0.00%, TIA +2.29%. XTZ sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 7 2026): XTZ +0.70%, LUNC −0.21%, PENGU +2.18%, GNO 0.00%. XTZ sits in the middle of these 4 coins.
 
 ## Where to read the rest of XTZ
 

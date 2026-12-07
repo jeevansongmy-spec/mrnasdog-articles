@@ -1,32 +1,32 @@
 ---
-title:         "Maple Finance (SYRUP) Tokenomics: +0.81% New Supply in 90 Days"
-description:   "As of Nov 27 2026, new Maple Finance supply runs at +0.81% over 90 days and +3.28% over 12 months."
+title:         "Maple Finance (SYRUP) Tokenomics: +0.57% New Supply in 90 Days"
+description:   "As of Dec 7 2026, new Maple Finance supply runs at +0.57% over 90 days and +2.29% over 12 months."
 canonical_url: "https://mrnasdog.com/research/syrup"
 content_type:  "coin_hub"
 tags:          ["crypto", "syrup", "maplefinance", "should-i-buy"]
 published:     true
 ---
-# Maple Finance (SYRUP) Tokenomics: +0.81% New Supply in 90 Days
+# Maple Finance (SYRUP) Tokenomics: +0.57% New Supply in 90 Days
 
 *Originally published at https://mrnasdog.com/research/syrup (checked Dec 7 2026)*
 
-As of Nov 27 2026, new Maple Finance supply runs at **+0.81%** over 90 days and **+3.28%** over 12 months.
+As of Dec 7 2026, new Maple Finance supply runs at **+0.57%** over 90 days and **+2.29%** over 12 months.
 
 - **Signal today:** mixed (Dec 7 2026)
 - **MrNasDog score:** 5.5/10 — supply 2.5/5, demand 3/5
-- **New coins:** +0.81% in 90 days · +3.28% in a year
+- **New coins:** +0.57% in 90 days · +2.29% in a year
 - **Demand:** moderate (3/5)
 - **Drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## New SYRUP hitting the market
 
-Maple Finance stopped printing SYRUP on Oct 1 2026, but its treasury keeps paying coins out to staff and the market: 9.69M in 90 days, +0.83%. The revenue buyback removes none.
+Maple Finance's token. Printing ended in Oct 2026 at 1.27B SYRUP, but the treasury still pays out about 2M SYRUP a month, so circulating supply grows about 0.57% per 90 days.
 
-New SYRUP: +0.81% in 90 days, +3.28% in a year. Supply score 2.5/5, "moderate" (place 48 of 100).
+New SYRUP: +0.57% in 90 days, +2.29% in a year. Supply score 2.5/5, "moderate" (place 54 of 99).
 
 ## Who wants Maple Finance right now
 
-Maple Finance demand: 3/5 (**moderate**), place #34 among 109 coins — interest today plus the buying that could come later.
+Maple Finance demand: 3/5 (**moderate**), place #34 among 108 coins — interest today plus the buying that could come later.
 
 The members-only part of SYRUP's demand section is not included.
 
@@ -42,12 +42,12 @@ Good for the price: More money to lend. Bad for it: Lenders pull money out. Toda
 
 | Date | Maple AUM |
 |---|---|
-| Oct 31 2026 | $4.43B |
-| Nov 7 2026 | $4.25B |
 | Nov 17 2026 | $3.97B |
-| Nov 27 2026 | $3.03B |
+| Nov 27 2026 | $3.04B |
+| Nov 30 2026 | $3B |
+| Dec 7 2026 | $2.72B |
 
-*Checked Nov 27 2026*
+*Checked Dec 7 2026*
 
 ### • Big partners
 
@@ -66,37 +66,37 @@ New big partners join → price up · Partners leave or default → price down.
 | Oct 6 2026 | IRACE bank for fiat |
 | Oct 13 2026 | Q3 results call |
 
-*Checked Nov 27 2026*
+*Checked Dec 7 2026*
 
 ## Questions about SYRUP supply
 
 ### Is Maple Finance (SYRUP) inflationary or deflationary?
 
-Maple Finance (SYRUP) is inflationary right now: its supply changes +0.81% over the next 90 days and +3.28% over the next year (checked Nov 27 2026). More SYRUP is added than removed.
+Maple Finance (SYRUP) is inflationary right now: its supply changes +0.57% over the next 90 days and +2.29% over the next year (checked Dec 7 2026). More SYRUP is added than removed.
 
 ### What is the SYRUP inflation rate in 2026?
 
-About +3.28% a year: that is how much Maple Finance (SYRUP) supply changes over the next 12 months, with +0.81% in the next 90 days (checked Nov 27 2026). That puts SYRUP #48 of 100 coins we track for new supply (#1 = the most new supply).
+About +2.29% a year: that is how much Maple Finance (SYRUP) supply changes over the next 12 months, with +0.57% in the next 90 days (checked Dec 7 2026). That puts SYRUP #54 of 99 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SYRUP token unlock?
 
-No dated Maple Finance (SYRUP) unlock is scheduled in the next 90 days (checked Nov 27 2026). New SYRUP still arrives: about 9.44M SYRUP in 90 days.
+No dated Maple Finance (SYRUP) unlock is scheduled in the next 90 days (checked Dec 7 2026). New SYRUP still arrives: about 6.68M SYRUP in 90 days.
 
 ### Does Maple Finance burn or buy back SYRUP?
 
-Not in a way that removes SYRUP today: nothing takes SYRUP off the market over the next 90 days (checked Nov 27 2026). Maple buys back SYRUP each month with 10-30% of revenue (3.13M in 90 days), but keeps the coins in a wallet that still counts as circulating, so nothing is burned or locked.
+Not in a way that removes SYRUP today: nothing takes SYRUP off the market over the next 90 days (checked Dec 7 2026). Maple buys SYRUP back with 10% to 30% of monthly revenue (3.13M in 90 days), but the coins stay in a wallet that already counts as circulating.
 
 ### Where does new SYRUP supply come from?
 
-In our count, about 9.44M new SYRUP reaches the market over the next 90 days (checked Nov 27 2026). How it works: Printing ended Oct 1 2026, so new SYRUP now comes only from Maple's treasury: it paid 9.69M into the market in 90 days, about once a month, and still holds 90.9M.
+In our count, about 6.68M new SYRUP reaches the market over the next 90 days (checked Dec 7 2026). How it works: No new SYRUP has been printed since Oct 2026, but Maple's treasury paid 6.68M SYRUP into the market in 90 days, mostly to staff and partners.
 
 ### How much SYRUP is in circulation?
 
-About 1.17B SYRUP is in circulation (checked Nov 27 2026). Over the next 90 days that changes +0.81%, and over a year +3.28%.
+About 1.17B SYRUP is in circulation (checked Dec 7 2026). Over the next 90 days that changes +0.57%, and over a year +2.29%.
 
-### Does SYRUP have more new supply than IMX, PONS or FORM?
+### Does SYRUP have more new supply than PONS, FORM or HNT?
 
-Over the next 90 days (checked Nov 27 2026): SYRUP +0.81%, IMX +2.12%, PONS −4.58%, FORM +0.01%. SYRUP sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 7 2026): SYRUP +0.57%, PONS −4.58%, FORM +0.01%, HNT +9.00%. SYRUP sits in the middle of these 4 coins.
 
 ## Read more on SYRUP
 
