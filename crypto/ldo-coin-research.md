@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Lido DAO (LDO) Inflationary? +5.08% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/ldo, updated Dec 6 2026*
+*From https://mrnasdog.com/research/ldo, updated Dec 7 2026*
 
 How much new LDO is coming? **+5.08%** in the next 90 days, **+0.73%** in the next year — checked Dec 6 2026.
 
@@ -60,7 +60,7 @@ Lido DAO adds +5.08% new supply in the next 90 days and +0.73% over a year — s
 
 ## Demand: how much people want LDO
 
-Demand reads **very weak** (1.5/5), #76 of 109 coins we track — that is how much people want LDO now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #78 of 109 coins we track — that is how much people want LDO now and how much buying could still come.
 
 (Members see more LDO demand detail on the page; it is not repeated here.)
 

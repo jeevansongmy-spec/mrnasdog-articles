@@ -8,7 +8,7 @@ published:     true
 ---
 # Ethereum Classic (ETC) Supply & Demand: +0.59% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/etc · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/etc · checked Dec 7 2026*
 
 Ethereum Classic (ETC) supply changes **+0.59%** over the next 90 days and **+2.41%** over a year (checked Dec 2 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days ETC supply changes +0.59%; across a full year, +2.41%. Tha
 
 ## How strong is Ethereum Classic demand?
 
-People's appetite for Ethereum Classic is **very weak**: 1.5/5, ranked #74 of 109.
+People's appetite for Ethereum Classic is **very weak**: 1.5/5, ranked #78 of 109.
 
 A deeper ETC demand breakdown is on the page for members.
 
@@ -60,7 +60,7 @@ More mining power → price up · Miners leave → price down. Today: the price-
 | Sep 30 2026 | 182 TH/s |
 | Oct 31 2026 | 198 TH/s |
 | Nov 30 2026 | 181 TH/s |
-| Dec 3 2026 | 159 TH/s |
+| Dec 7 2026 | 162 TH/s |
 
 *Checked Dec 2 2026*
 
@@ -108,9 +108,9 @@ In our count, about 945K new ETC reaches the market over the next 90 days (check
 
 Ethereum Classic (ETC) has about 159M coins in circulation as of Dec 2 2026; the next 90 days change that by +0.59% (+2.41% over a year).
 
-### Does ETC have more new supply than WLD, ARB or KCS?
+### Does ETC have more new supply than ALGO, NIGHT or ARB?
 
-Over the next 90 days (checked Dec 2 2026): ETC +0.59%, WLD +3.12%, ARB +4.59%, KCS 0.00%. ETC sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): ETC +0.59%, ALGO +0.34%, NIGHT 0.00%, ARB +4.59%. ETC sits in the middle of these 4 coins.
 
 ## More on Ethereum Classic
 

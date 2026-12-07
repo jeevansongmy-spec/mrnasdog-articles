@@ -8,7 +8,7 @@ published:     true
 ---
 # Zcash (ZEC) Supply & Demand: +0.95% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/zec · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/zec · checked Dec 7 2026*
 
 Zcash (ZEC) supply changes **+0.95%** over the next 90 days and **+3.84%** over a year (checked Nov 28 2026).
 
@@ -39,7 +39,7 @@ They hold more → price up · They sell → price down. Now: ▼ down side.
 
 ### ▲ Private pool bug
 
-313K ZEC still in the old pool; 4.3M moved safely.
+311K ZEC still in the old pool; 4.3M moved safely.
 
 Good for the price: Old pool empties. Bad for it: Old pool grows. Today: the price-up case.
 
@@ -48,9 +48,9 @@ Good for the price: Old pool empties. Bad for it: Old pool grows. Today: the pri
 | Sep 30 2026 | 0.379 M ZEC | 4.06 M ZEC |
 | Oct 31 2026 | 0.344 M ZEC | 4.18 M ZEC |
 | Nov 29 2026 | 0.319 M ZEC | 4.25 M ZEC |
-| Dec 3 2026 | 0.313 M ZEC | 4.29 M ZEC |
+| Dec 6 2026 | 0.311 M ZEC | 4.28 M ZEC |
 
-*Checked Dec 2 2026*
+*Checked Dec 6 2026*
 
 ### ▲ Privacy-coin rules
 

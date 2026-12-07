@@ -8,7 +8,7 @@ published:     true
 ---
 # NEAR Protocol (NEAR) Inflation Rate: +0.61% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/near — numbers checked Dec 3 2026*
+*Source: https://mrnasdog.com/research/near — numbers checked Dec 7 2026*
 
 **+0.61%** in 90 days, **+2.46%** in a year: that is how fast NEAR Protocol (NEAR) supply changes as of Nov 29 2026.
 
@@ -26,7 +26,7 @@ Expect +0.61% more NEAR in 90 days (+2.46% over the year). On supply alone NEAR 
 
 ## Who wants NEAR Protocol right now
 
-How much do people want NEAR? **strong** — 4 out of 5, #11 of 109.
+How much do people want NEAR? **strong** — 4 out of 5, #9 of 109.
 
 (Members see more NEAR demand detail on the page; it is not repeated here.)
 

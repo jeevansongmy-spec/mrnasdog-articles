@@ -8,11 +8,11 @@ published:     true
 ---
 # Virtuals Protocol (VIRTUAL) Tokenomics: +0.04% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/virtual (checked Dec 6 2026)*
+*Originally published at https://mrnasdog.com/research/virtual (checked Dec 7 2026)*
 
 As of Dec 6 2026, new Virtuals Protocol supply runs at **+0.04%** over 90 days and **+0.04%** over 12 months.
 
-- **Signal:** mixed (Dec 6 2026)
+- **Signal:** mixed (Dec 7 2026)
 - **Score:** 5.5/10 — supply 3.5/5, demand 2/5
 - **Supply growth:** +0.04% in 90 days · +0.04% in a year
 - **How much people want it:** weak (2/5)

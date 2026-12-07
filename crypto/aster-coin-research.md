@@ -8,11 +8,11 @@ published:     true
 ---
 # ASTER Tokenomics: +0.26% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aster (checked Dec 3 2026)*
+*Originally published at https://mrnasdog.com/research/aster (checked Dec 7 2026)*
 
 As of Dec 1 2026, new Aster supply runs at **+0.26%** over 90 days and **+2.08%** over 12 months.
 
-- **Signal:** mixed (Dec 3 2026)
+- **Signal:** mixed (Dec 7 2026)
 - **Score:** 6/10 — supply 3/5, demand 3/5
 - **Supply growth:** +0.26% in 90 days · +2.08% in a year
 - **How much people want it:** moderate (3/5)
@@ -39,7 +39,7 @@ Open bets slid in the last 30 days after a September high.
 | Sep 30 2026 | $1.41B |
 | Oct 31 2026 | $1.37B |
 | Nov 30 2026 | $1.08B |
-| Dec 3 2026 | $1.07B |
+| Dec 7 2026 | $0.865B |
 
 *Checked Dec 1 2026*
 
@@ -64,7 +64,7 @@ Good for the price: US opens to Aster. Bad for it: Only rivals get US. Today: th
 
 ## Demand: how much people want ASTER
 
-Aster demand: 3/5 (**moderate**), place #36 among 109 coins — interest today plus the buying that could come later.
+Aster demand: 3/5 (**moderate**), place #34 among 109 coins — interest today plus the buying that could come later.
 
 Extra Aster demand detail for members stays on the live page.
 

@@ -8,11 +8,11 @@ published:     true
 ---
 # Jupiter (JUP) Tokenomics: −0.01% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/jup (checked Dec 3 2026)*
+*Originally published at https://mrnasdog.com/research/jup (checked Dec 7 2026)*
 
 As of Nov 29 2026, new Jupiter supply runs at **−0.01%** over 90 days and **−0.05%** over 12 months.
 
-- **Long-run signal:** positive (Dec 3 2026)
+- **Long-run signal:** positive (Dec 7 2026)
 - **Score:** 8/10 — supply 4.5/5, demand 3.5/5
 - **New supply:** −0.01% in 90 days · −0.05% in a year
 - **Demand:** strong (3.5/5)
@@ -26,7 +26,7 @@ New JUP: −0.01% in 90 days, −0.05% in a year. Supply score 4.5/5, "shrinking
 
 ## Who wants Jupiter right now
 
-Jupiter demand: 3.5/5 (**strong**), place #19 among 109 coins — interest today plus the buying that could come later.
+Jupiter demand: 3.5/5 (**strong**), place #21 among 109 coins — interest today plus the buying that could come later.
 
 A deeper JUP demand breakdown is on the page for members.
 
@@ -60,7 +60,7 @@ Lending keeps growing → price up · Deposits leave → price down. Now: ▲ up
 | Sep 30 2026 | $1.17B | $1.42B |
 | Oct 31 2026 | $0.93B | $1.23B |
 | Nov 30 2026 | $0.964B | $1.13B |
-| Dec 3 2026 | $1.01B | $1.11B |
+| Dec 7 2026 | $0.891B | $1.01B |
 
 *Checked Nov 29 2026*
 
@@ -90,9 +90,9 @@ Almost no new JUP reaches the market over the next 90 days (checked Nov 29 2026)
 
 About 3.32B JUP is in circulation (checked Nov 29 2026). Over the next 90 days that changes −0.01%, and over a year −0.05%.
 
-### Does JUP have more new supply than KCS, POL or NIGHT?
+### Does JUP have more new supply than ARB, KCS or GT?
 
-Over the next 90 days (checked Nov 29 2026): JUP −0.01%, KCS 0.00%, POL −0.31%, NIGHT 0.00%. JUP sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 29 2026): JUP −0.01%, ARB +4.59%, KCS 0.00%, GT −1.97%. JUP sits in the middle of these 4 coins.
 
 ## Read more on JUP
 

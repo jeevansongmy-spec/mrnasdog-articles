@@ -8,7 +8,7 @@ published:     true
 ---
 # World Liberty Financial (WLFI) Inflation Rate: −1.19% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 3 2026*
+*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 7 2026*
 
 **−1.19%** in 90 days, **−4.77%** in a year: that is how fast World Liberty Financial (WLFI) supply changes as of Dec 1 2026.
 
@@ -45,7 +45,7 @@ USD1 shrank fast after its Nov 28 depeg to $0.94.
 | Sep 30 2026 | $4.43B |
 | Oct 31 2026 | $3.89B |
 | Nov 30 2026 | $2.59B |
-| Dec 3 2026 | $2.42B |
+| Dec 7 2026 | $2.14B |
 
 *Checked Dec 1 2026*
 
@@ -94,9 +94,9 @@ In our count, about 4.28M new WLFI reaches the market over the next 90 days (che
 
 World Liberty Financial (WLFI) has about 26.7B coins in circulation as of Dec 1 2026; the next 90 days change that by −1.19% (−4.77% over a year).
 
-### Does WLFI have more new supply than AERO, PYTH or FF?
+### Does WLFI have more new supply than STRK, FIL or RAY?
 
-Over the next 90 days (checked Dec 1 2026): WLFI −1.19%, AERO +5.10%, PYTH 0.00%, FF +17.18%. WLFI has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 1 2026): WLFI −1.19%, STRK +8.63%, FIL +2.72%, RAY +0.16%. WLFI has the least new supply of these 4 coins.
 
 ## Go deeper on World Liberty Financial
 

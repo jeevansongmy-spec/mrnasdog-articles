@@ -8,11 +8,11 @@ published:     true
 ---
 # Bitcoin SV (BSV) Tokenomics: +0.20% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/bsv (checked Dec 6 2026)*
+*Originally published at https://mrnasdog.com/research/bsv (checked Dec 7 2026)*
 
 As of Dec 6 2026, new Bitcoin SV supply runs at **+0.20%** over 90 days and **+0.81%** over 12 months.
 
-- **Signal:** mixed (Dec 6 2026)
+- **Signal:** mixed (Dec 7 2026)
 - **Score:** 4.5/10 — supply 3.5/5, demand 1/5
 - **Supply growth:** +0.20% in 90 days · +0.81% in a year
 - **How much people want it:** low (1/5)
@@ -64,7 +64,7 @@ New BSV: +0.20% in 90 days, +0.81% in a year. Supply score 3.5/5, "steady", #69 
 
 ## How strong is Bitcoin SV demand?
 
-Bitcoin SV demand: 1/5 (**low**), place #93 among 109 coins — interest today plus the buying that could come later.
+Bitcoin SV demand: 1/5 (**low**), place #92 among 109 coins — interest today plus the buying that could come later.
 
 The members-only part of BSV's demand section is not included.
 

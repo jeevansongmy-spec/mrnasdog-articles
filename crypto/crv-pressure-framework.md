@@ -5,8 +5,6 @@ canonical_url: "https://mrnasdog.com/research/crv/inflation"
 tags: ["crypto", "crv", "curve", "defi"]
 published: true
 ---
-
-
 <!-- main-page -->
 The Curve DAO coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/crv](https://mrnasdog.com/research/crv). Below: supply, line by line.
 

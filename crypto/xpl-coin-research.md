@@ -8,14 +8,14 @@ published:     true
 ---
 # Plasma (XPL) Inflation Rate: +13.70% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/xpl — numbers checked Dec 6 2026*
+*Source: https://mrnasdog.com/research/xpl — numbers checked Dec 7 2026*
 
 **+13.70%** in 90 days, **+54.79%** in a year: that is how fast Plasma (XPL) supply changes as of Dec 6 2026.
 
 - **Long-run signal:** negative — XPL, read by supply and demand
-- **Score:** 1.5/10 — supply 0/5, demand 1.5/5
+- **Score:** 2/10 — supply 0/5, demand 2/5
 - **New supply:** +13.70% in 90 days · +54.79% in a year
-- **Demand:** very weak (1.5/5)
+- **Demand:** weak (2/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Plasma (XPL) supply: questions people ask
@@ -56,7 +56,7 @@ Expect +13.70% more XPL in 90 days (+54.79% over the year). On supply alone Plas
 
 ## Demand: how much people want XPL
 
-How much do people want XPL? **very weak** — 1.5 out of 5, #76 of 109.
+How much do people want XPL? **weak** — 2 out of 5, #65 of 109.
 
 (Members see more XPL demand detail on the page; it is not repeated here.)
 

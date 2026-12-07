@@ -8,7 +8,7 @@ published:     true
 ---
 # Ethena (ENA) Supply & Demand: +2.08% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ena · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/ena · checked Dec 7 2026*
 
 Ethena (ENA) supply changes **+2.08%** over the next 90 days and **+8.33%** over a year (checked Dec 1 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days ENA supply changes +2.08%; across a full year, +8.33%. Tha
 
 ## How strong is Ethena demand?
 
-People's appetite for Ethena is **weak**: 2/5, ranked #64 of 109.
+People's appetite for Ethena is **weak**: 2/5, ranked #65 of 109.
 
 The members-only part of ENA's demand section is not included.
 
@@ -45,7 +45,7 @@ Good for the price: More USDe in use. Bad for it: USDe shrinks. Now: ▲ up side
 | Sep 30 2026 | 4.9 B USDe |
 | Oct 31 2026 | 4.53 B USDe |
 | Nov 30 2026 | 4.94 B USDe |
-| Dec 3 2026 | 4.83 B USDe |
+| Dec 7 2026 | 4.62 B USDe |
 
 *Checked Dec 1 2026*
 
@@ -78,7 +78,7 @@ Ethena (ENA) supply grows +8.33% over the next 12 months and +2.08% over the nex
 
 ### When is the next ENA token unlock?
 
-The next Ethena (ENA) unlock we track is on Dec 5 2026: about 93.8M ENA, 0.69% of the ENA in circulation (Monthly team unlock). Checked Dec 1 2026.
+The next Ethena (ENA) unlock we track is on Jan 5 2027: about 93.8M ENA, 0.69% of the ENA in circulation (Monthly team unlock). Checked Dec 1 2026.
 
 ### Does Ethena burn or buy back ENA?
 

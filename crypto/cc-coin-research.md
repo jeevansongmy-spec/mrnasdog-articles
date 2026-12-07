@@ -8,7 +8,7 @@ published:     true
 ---
 # Canton Coin (CC) Inflation Rate: +1.60% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/cc — numbers checked Dec 3 2026*
+*Source: https://mrnasdog.com/research/cc — numbers checked Dec 7 2026*
 
 **+1.60%** in 90 days, **+6.50%** in a year: that is how fast Canton Coin (CC) supply changes as of Nov 30 2026.
 
@@ -64,7 +64,7 @@ Expect +1.60% more CC in 90 days (+6.50% over the year). On supply alone Canton 
 
 ## How strong is Canton Coin demand?
 
-How much do people want CC? **strong** — 3.5 out of 5, #19 of 109.
+How much do people want CC? **strong** — 3.5 out of 5, #21 of 109.
 
 (Members see more CC demand detail on the page; it is not repeated here.)
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Kaspa (KAS) Inflationary? +0.49% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kas, updated Dec 3 2026*
+*From https://mrnasdog.com/research/kas, updated Dec 7 2026*
 
 How much new KAS is coming? **+0.49%** in the next 90 days, **+1.55%** in the next year — checked Dec 3 2026.
 
@@ -50,7 +50,7 @@ Good for the price: Miners return. Bad for it: Miners leave.
 | Sep 30 2026 | 346 PH/s |
 | Oct 31 2026 | 365 PH/s |
 | Nov 30 2026 | 312 PH/s |
-| Dec 4 2026 | 278 PH/s |
+| Dec 7 2026 | 277 PH/s |
 
 *Checked Dec 3 2026*
 
@@ -62,7 +62,7 @@ Kaspa adds +0.49% new supply in the next 90 days and +1.55% over a year — supp
 
 ## Demand: how much people want KAS
 
-Demand reads **moderate** (3/5), #36 of 109 coins we track — that is how much people want KAS now and how much buying could still come.
+Demand reads **moderate** (3/5), #34 of 109 coins we track — that is how much people want KAS now and how much buying could still come.
 
 The members-only part of KAS's demand section is not included.
 
@@ -92,9 +92,9 @@ In our count, about 135M new KAS reaches the market over the next 90 days (check
 
 About 27.8B KAS is in circulation (checked Dec 3 2026). Over the next 90 days that changes +0.49%, and over a year +1.55%.
 
-### Does KAS have more new supply than PIEVERSE, NEXO or INJ?
+### Does KAS have more new supply than PIEVERSE, INJ or LIT?
 
-Over the next 90 days (checked Dec 3 2026): KAS +0.49%, PIEVERSE +21.84%, NEXO 0.00%, INJ +0.78%. KAS sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): KAS +0.49%, PIEVERSE +21.84%, INJ +0.78%, LIT +16.67%. KAS has the least new supply of these 4 coins.
 
 ## Where to read the rest of KAS
 

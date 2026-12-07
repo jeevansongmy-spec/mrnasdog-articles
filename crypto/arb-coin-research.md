@@ -8,14 +8,14 @@ published:     true
 ---
 # Arbitrum (ARB) Tokenomics: +4.59% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/arb (checked Dec 3 2026)*
+*Originally published at https://mrnasdog.com/research/arb (checked Dec 7 2026)*
 
 As of Dec 2 2026, new Arbitrum supply runs at **+4.59%** over 90 days and **+6.23%** over 12 months.
 
-- **Signal:** negative (Dec 3 2026)
-- **Score:** 4/10 — supply 0.5/5, demand 3.5/5
+- **Signal:** negative (Dec 7 2026)
+- **Score:** 4.5/10 — supply 0.5/5, demand 4/5
 - **Supply growth:** +4.59% in 90 days · +6.23% in a year
-- **How much people want it:** strong (3.5/5)
+- **How much people want it:** strong (4/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## New ARB hitting the market
@@ -26,7 +26,7 @@ New ARB: +4.59% in 90 days, +6.23% in a year. Supply score 0.5/5, "flooding".
 
 ## ARB demand
 
-Arbitrum demand: 3.5/5 (**strong**), place #19 among 109 coins — interest today plus the buying that could come later.
+Arbitrum demand: 4/5 (**strong**), place #9 among 109 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Arbitrum demand read on mrnasdog.com.
 
@@ -45,7 +45,7 @@ Robinhood Chain grows → price up · Robinhood Chain fades → price down. Toda
 | Sep 30 2026 | $1.01B |
 | Oct 31 2026 | $1.09B |
 | Nov 30 2026 | $1B |
-| Dec 3 2026 | $1.02B |
+| Dec 7 2026 | $0.922B |
 
 *Checked Dec 2 2026*
 
@@ -94,9 +94,9 @@ In our count, about 321M new ARB reaches the market over the next 90 days (check
 
 About 7B ARB is in circulation (checked Dec 2 2026). Over the next 90 days that changes +4.59%, and over a year +6.23%.
 
-### Does ARB have more new supply than ETC, KCS or JUP?
+### Does ARB have more new supply than NIGHT, JUP or KCS?
 
-Over the next 90 days (checked Dec 2 2026): ARB +4.59%, ETC +0.59%, KCS 0.00%, JUP −0.01%. ARB has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): ARB +4.59%, NIGHT 0.00%, JUP −0.01%, KCS 0.00%. ARB has the most new supply of these 4 coins.
 
 ## Next steps for ARB
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # BitTorrent (BTT) Supply & Demand: −2.76% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/btt · checked Dec 6 2026*
+*Live page: https://mrnasdog.com/research/btt · checked Dec 7 2026*
 
 BitTorrent (BTT) supply changes **−2.76%** over the next 90 days and **−11.06%** over a year (checked Dec 6 2026).
 
@@ -56,7 +56,7 @@ Over the next 90 days BTT supply changes −2.76%; across a full year, −11.06%
 
 ## BTT demand
 
-People's appetite for BitTorrent is **low**: 1/5, ranked #93 of 109.
+People's appetite for BitTorrent is **low**: 1/5, ranked #92 of 109.
 
 A deeper BTT demand breakdown is on the page for members.
 

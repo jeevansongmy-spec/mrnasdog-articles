@@ -8,14 +8,14 @@ published:     true
 ---
 # Terra Luna Classic (LUNC) Supply & Demand: −0.17% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/lunc · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/lunc · checked Dec 7 2026*
 
 Terra Luna Classic (LUNC) supply changes **−0.17%** over the next 90 days and **−0.69%** over a year (checked Nov 27 2026).
 
-- **Long-run signal:** positive (by the law of supply and demand)
-- **Score:** 7/10 — supply 4.5/5, demand 2.5/5
+- **Long-run signal:** mixed (by the law of supply and demand)
+- **Score:** 6.5/10 — supply 4.5/5, demand 2/5
 - **New supply:** −0.17% in 90 days · −0.69% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** weak (2/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## LUNC price drivers the score does not count
@@ -61,7 +61,7 @@ Over the next 90 days LUNC supply changes −0.17%; across a full year, −0.69%
 
 ## LUNC demand
 
-People's appetite for Terra Luna Classic is **modest**: 2.5/5, ranked #50 of 109.
+People's appetite for Terra Luna Classic is **weak**: 2/5, ranked #65 of 109.
 
 Members get the rest of the Terra Luna Classic demand read on mrnasdog.com.
 
@@ -91,9 +91,9 @@ In our count, about 754M new LUNC reaches the market over the next 90 days (chec
 
 Terra Luna Classic (LUNC) has about 5.51T coins in circulation as of Nov 27 2026; the next 90 days change that by −0.17% (−0.69% over a year).
 
-### Does LUNC have more new supply than SPX, XTZ or TRUMP?
+### Does LUNC have more new supply than FF, XTZ or SPX?
 
-Over the next 90 days (checked Nov 27 2026): LUNC −0.17%, SPX 0.00%, XTZ +0.70%, TRUMP +11.00%. LUNC has the least new supply of these 4 coins.
+Over the next 90 days (checked Nov 27 2026): LUNC −0.17%, FF +16.25%, XTZ +0.70%, SPX 0.00%. LUNC has the least new supply of these 4 coins.
 
 ## Read more on LUNC
 

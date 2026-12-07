@@ -8,7 +8,7 @@ published:     true
 ---
 # Is MORPHO Inflationary? +5.97% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/morpho, updated Dec 3 2026*
+*From https://mrnasdog.com/research/morpho, updated Dec 7 2026*
 
 How much new MORPHO is coming? **+5.97%** in the next 90 days, **+23.74%** in the next year — checked Dec 2 2026.
 
@@ -26,7 +26,7 @@ Morpho adds +5.97% new supply in the next 90 days and +23.74% over a year — su
 
 ## MORPHO demand
 
-Demand reads **very weak** (1.5/5), #74 of 109 coins we track — that is how much people want MORPHO now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #78 of 109 coins we track — that is how much people want MORPHO now and how much buying could still come.
 
 Extra Morpho demand detail for members stays on the live page.
 
@@ -45,7 +45,7 @@ More Coinbase loans → price up · Coinbase pulls back → price down. Now: ▼
 | Sep 30 2026 | $1,496M |
 | Oct 31 2026 | $1,616M |
 | Nov 30 2026 | $1,414M |
-| Dec 3 2026 | $1,421M |
+| Dec 7 2026 | $982M |
 
 *Checked Dec 2 2026*
 

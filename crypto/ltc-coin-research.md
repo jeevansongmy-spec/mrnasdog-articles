@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Litecoin (LTC) Inflationary? +0.42% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/ltc, updated Dec 3 2026*
+*From https://mrnasdog.com/research/ltc, updated Dec 7 2026*
 
 How much new LTC is coming? **+0.42%** in the next 90 days, **+1.40%** in the next year — checked Nov 29 2026.
 
@@ -60,7 +60,7 @@ Litecoin adds +0.42% new supply in the next 90 days and +1.40% over a year — s
 
 ## Demand: how much people want LTC
 
-Demand reads **strong** (4/5), #11 of 109 coins we track — that is how much people want LTC now and how much buying could still come.
+Demand reads **strong** (4/5), #9 of 109 coins we track — that is how much people want LTC now and how much buying could still come.
 
 (Members see more LTC demand detail on the page; it is not repeated here.)
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Ondo Finance (ONDO) Supply & Demand: +35.12% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ondo · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/ondo · checked Dec 7 2026*
 
 Ondo Finance (ONDO) supply changes **+35.12%** over the next 90 days and **+35.12%** over a year (checked Dec 1 2026).
 
@@ -62,7 +62,7 @@ Over the next 90 days ONDO supply changes +35.12%; across a full year, +35.12%. 
 
 ## How strong is Ondo Finance demand?
 
-People's appetite for Ondo Finance is **modest**: 2.5/5, ranked #50 of 109.
+People's appetite for Ondo Finance is **modest**: 2.5/5, ranked #47 of 109.
 
 Extra Ondo Finance demand detail for members stays on the live page.
 

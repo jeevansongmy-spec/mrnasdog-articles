@@ -8,7 +8,7 @@ published:     true
 ---
 # Uniswap (UNI) Supply & Demand: −0.36% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/uni · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/uni · checked Dec 7 2026*
 
 Uniswap (UNI) supply changes **−0.36%** over the next 90 days and **−1.44%** over a year (checked Nov 30 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days UNI supply changes −0.36%; across a full year, −1.44%.
 
 ## Demand: how much people want UNI
 
-People's appetite for Uniswap is **strong**: 3.5/5, ranked #19 of 109.
+People's appetite for Uniswap is **strong**: 3.5/5, ranked #21 of 109.
 
 A deeper UNI demand breakdown is on the page for members.
 
@@ -45,7 +45,7 @@ Treasury keeps its UNI → price up · Treasury pays out UNI → price down. Now
 | Sep 30 2026 | 267 M UNI |
 | Oct 31 2026 | 262 M UNI |
 | Nov 30 2026 | 262 M UNI |
-| Dec 3 2026 | 262 M UNI |
+| Dec 7 2026 | 262 M UNI |
 
 *Checked Nov 30 2026*
 

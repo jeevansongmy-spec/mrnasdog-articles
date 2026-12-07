@@ -8,11 +8,11 @@ published:     true
 ---
 # Conflux (CFX) Tokenomics: +0.43% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/cfx (checked Dec 3 2026)*
+*Originally published at https://mrnasdog.com/research/cfx (checked Dec 7 2026)*
 
 As of Nov 28 2026, new Conflux supply runs at **+0.43%** over 90 days and **+1.75%** over 12 months.
 
-- **Signal:** negative (Dec 3 2026)
+- **Signal:** negative (Dec 7 2026)
 - **Score:** 3.5/10 — supply 3/5, demand 0.5/5
 - **Supply growth:** +0.43% in 90 days · +1.75% in a year
 - **How much people want it:** very low (0.5/5)
@@ -39,7 +39,7 @@ More stablecoins on Conflux → price up · Stablecoins leave → price down. Ri
 | Sep 28 2026 | 38.1 M | 20.1 M |
 | Oct 31 2026 | 31.1 M | 20.1 M |
 | Nov 30 2026 | 31.1 M | 20 M |
-| Dec 3 2026 | 31.1 M | 20.1 M |
+| Dec 7 2026 | 31.1 M | 20 M |
 
 *Checked Nov 28 2026*
 
@@ -94,9 +94,9 @@ In our count, about 22.7M new CFX reaches the market over the next 90 days (chec
 
 About 5.26B CFX is in circulation (checked Nov 28 2026). Over the next 90 days that changes +0.43%, and over a year +1.75%.
 
-### Does CFX have more new supply than KAIA, OP or FLOKI?
+### Does CFX have more new supply than VIRTUAL, PENDLE or LDO?
 
-Over the next 90 days (checked Nov 28 2026): CFX +0.43%, KAIA +1.04%, OP +0.35%, FLOKI −0.03%. CFX sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 28 2026): CFX +0.43%, VIRTUAL +0.04%, PENDLE +2.66%, LDO +5.08%. CFX sits in the middle of these 4 coins.
 
 ## More on Conflux
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Pi Network (PI) Inflationary? +3.58% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pi, updated Dec 3 2026*
+*From https://mrnasdog.com/research/pi, updated Dec 7 2026*
 
 How much new PI is coming? **+3.58%** in the next 90 days, **+14.53%** in the next year — checked Dec 3 2026.
 
@@ -68,7 +68,7 @@ Good for the price: Real uses go live. Bad for it: Upgrades bring no use.
 
 ## Who wants Pi Network right now
 
-Demand reads **very weak** (1.5/5), #74 of 109 coins we track — that is how much people want PI now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #78 of 109 coins we track — that is how much people want PI now and how much buying could still come.
 
 (Members see more PI demand detail on the page; it is not repeated here.)
 
@@ -98,9 +98,9 @@ In our count, about 412M new PI reaches the market over the next 90 days (checke
 
 About 11.4B PI is in circulation (checked Dec 3 2026). Over the next 90 days that changes +3.58%, and over a year +14.53%.
 
-### Does PI have more new supply than ATOM, CAKE or STX?
+### Does PI have more new supply than ATOM, NEXO or XDC?
 
-Over the next 90 days (checked Dec 3 2026): PI +3.58%, ATOM +3.13%, CAKE −0.57%, STX +1.26%. PI has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): PI +3.58%, ATOM +3.13%, NEXO 0.00%, XDC +4.31%. PI sits in the middle of these 4 coins.
 
 ## Where to read the rest of PI
 

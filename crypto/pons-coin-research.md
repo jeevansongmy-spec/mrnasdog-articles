@@ -8,14 +8,14 @@ published:     true
 ---
 # PONS Inflation Rate: −4.58% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pons — numbers checked Dec 3 2026*
+*Source: https://mrnasdog.com/research/pons — numbers checked Dec 7 2026*
 
 **−4.58%** in 90 days, **−18.34%** in a year: that is how fast PONS supply changes as of Dec 2 2026.
 
 - **Signal:** positive — PONS, read by supply and demand
-- **Score:** 9.5/10 — supply 5/5, demand 4.5/5
+- **Score:** 9/10 — supply 5/5, demand 4/5
 - **Supply growth:** −4.58% in 90 days · −18.34% in a year
-- **How much people want it:** very strong (4.5/5)
+- **How much people want it:** strong (4/5)
 - **Price drivers:** 2 ▲ price up · 1 ▼ price down
 
 ## PONS supply
@@ -26,7 +26,7 @@ Expect −4.58% more PONS in 90 days (−18.34% over the year). On supply alone 
 
 ## Demand today
 
-How much do people want PONS? **very strong** — 4.5 out of 5, #6 of 109.
+How much do people want PONS? **strong** — 4 out of 5, #9 of 109.
 
 A deeper PONS demand breakdown is on the page for members.
 
@@ -60,7 +60,7 @@ Chain meme trading kept cooling in the last 30 days; PONS follows.
 | Sep 30 2026 | $56B |
 | Oct 31 2026 | $27.8B |
 | Nov 30 2026 | $17.3B |
-| Dec 3 2026 | $17.3B |
+| Dec 7 2026 | $16.4B |
 
 *Checked Dec 2 2026*
 
@@ -111,7 +111,7 @@ PONS has about 667M coins in circulation as of Dec 2 2026; the next 90 days chan
 
 ### Does PONS have more new supply than SYRUP, FORM or HNT?
 
-Over the next 90 days (checked Dec 2 2026): PONS −4.58%, SYRUP +0.81%, FORM +0.01%, HNT +9.11%. PONS has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): PONS −4.58%, SYRUP +0.81%, FORM +0.01%, HNT +9.00%. PONS has the least new supply of these 4 coins.
 
 ## Where to read the rest of PONS
 

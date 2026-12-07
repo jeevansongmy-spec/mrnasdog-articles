@@ -8,11 +8,11 @@ published:     true
 ---
 # ASI Alliance (FET) Tokenomics: +5.50% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/fet (checked Dec 6 2026)*
+*Originally published at https://mrnasdog.com/research/fet (checked Dec 7 2026)*
 
 As of Dec 6 2026, new ASI Alliance supply runs at **+5.50%** over 90 days and **+5.50%** over 12 months.
 
-- **Signal today:** negative (Dec 6 2026)
+- **Signal today:** negative (Dec 7 2026)
 - **MrNasDog score:** 2.5/10 — supply 0.5/5, demand 2/5
 - **New coins:** +5.50% in 90 days · +5.50% in a year
 - **Demand:** weak (2/5)

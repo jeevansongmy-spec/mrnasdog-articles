@@ -8,7 +8,7 @@ published:     true
 ---
 # Falcon Finance (FF) Supply & Demand: +16.25% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ff · checked Dec 6 2026*
+*Live page: https://mrnasdog.com/research/ff · checked Dec 7 2026*
 
 Falcon Finance (FF) supply changes **+16.25%** over the next 90 days and **+64.99%** over a year (checked Dec 6 2026).
 

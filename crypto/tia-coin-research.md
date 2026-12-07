@@ -8,7 +8,7 @@ published:     true
 ---
 # Celestia (TIA) Supply & Demand: +2.29% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/tia · checked Dec 5 2026*
+*Live page: https://mrnasdog.com/research/tia · checked Dec 7 2026*
 
 Celestia (TIA) supply changes **+2.29%** over the next 90 days and **+8.61%** over a year (checked Dec 5 2026).
 
@@ -44,9 +44,9 @@ In our count, about 22.8M new TIA reaches the market over the next 90 days (chec
 
 Celestia (TIA) has about 997M coins in circulation as of Dec 5 2026; the next 90 days change that by +2.29% (+8.61% over a year).
 
-### Does TIA have more new supply than XPL, GNO or TRUMP?
+### Does TIA have more new supply than SPX, GNO or KITE?
 
-Over the next 90 days (checked Dec 5 2026): TIA +2.29%, XPL +9.13%, GNO 0.00%, TRUMP +10.88%. TIA sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 5 2026): TIA +2.29%, SPX 0.00%, GNO 0.00%, KITE +17.56%. TIA sits in the middle of these 4 coins.
 
 ## Supply: how much new TIA is coming
 
@@ -56,7 +56,7 @@ Over the next 90 days TIA supply changes +2.29%; across a full year, +8.61%. Tha
 
 ## Who wants Celestia right now
 
-People's appetite for Celestia is **modest**: 2.5/5, ranked #49 of 109.
+People's appetite for Celestia is **modest**: 2.5/5, ranked #47 of 109.
 
 (Members see more TIA demand detail on the page; it is not repeated here.)
 

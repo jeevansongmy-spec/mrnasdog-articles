@@ -8,7 +8,7 @@ published:     true
 ---
 # Gnosis (GNO) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/gno · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/gno · checked Dec 7 2026*
 
 Gnosis (GNO) supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Nov 27 2026).
 
@@ -44,9 +44,9 @@ Almost no new GNO reaches the market over the next 90 days (checked Nov 27 2026)
 
 Gnosis (GNO) has about 2.64M coins in circulation as of Nov 27 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does GNO have more new supply than XPL, SEI or PENDLE?
+### Does GNO have more new supply than TIA, KITE or FET?
 
-Over the next 90 days (checked Nov 27 2026): GNO 0.00%, XPL +9.13%, SEI +4.97%, PENDLE +2.62%. GNO has the least new supply of these 4 coins.
+Over the next 90 days (checked Nov 27 2026): GNO 0.00%, TIA +2.29%, KITE +17.56%, FET +5.50%. GNO has the least new supply of these 4 coins.
 
 ## Supply — new GNO in the next 90 days
 
@@ -75,7 +75,7 @@ Good for the price: Backing per GNO grows. Bad for it: Backing shrinks. Right no
 | Sep 30 2026 | 118 USD | — |
 | Oct 31 2026 | 105 USD | 123 USD |
 | Nov 30 2026 | 86.2 USD | 105 USD |
-| Dec 3 2026 | 89.1 USD | 102 USD |
+| Dec 7 2026 | 75.7 USD | 90.3 USD |
 
 *Checked Nov 27 2026*
 

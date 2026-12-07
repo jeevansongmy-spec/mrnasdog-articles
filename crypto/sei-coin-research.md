@@ -8,11 +8,11 @@ published:     true
 ---
 # Sei Network (SEI) Tokenomics: +4.97% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/sei (checked Dec 5 2026)*
+*Originally published at https://mrnasdog.com/research/sei (checked Dec 7 2026)*
 
 As of Dec 5 2026, new Sei Network supply runs at **+4.97%** over 90 days and **+16.27%** over 12 months.
 
-- **Long-run signal:** negative (Dec 5 2026)
+- **Long-run signal:** negative (Dec 7 2026)
 - **Score:** 2/10 — supply 0.5/5, demand 1.5/5
 - **New supply:** +4.97% in 90 days · +16.27% in a year
 - **Demand:** very weak (1.5/5)
@@ -44,9 +44,9 @@ In our count, about 335M new SEI reaches the market over the next 90 days (check
 
 About 6.74B SEI is in circulation (checked Dec 5 2026). Over the next 90 days that changes +4.97%, and over a year +16.27%.
 
-### Does SEI have more new supply than BONK, LDO or GRT?
+### Does SEI have more new supply than BONK, GRT or KAIA?
 
-Over the next 90 days (checked Dec 5 2026): SEI +4.97%, BONK 0.00%, LDO +5.08%, GRT +1.06%. SEI sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 5 2026): SEI +4.97%, BONK 0.00%, GRT +1.06%, KAIA +1.04%. SEI has the most new supply of these 4 coins.
 
 ## How fast Sei Network supply grows
 
@@ -56,7 +56,7 @@ New SEI: +4.97% in 90 days, +16.27% in a year. Supply score 0.5/5, "flooding".
 
 ## Demand: how much people want SEI
 
-Sei Network demand: 1.5/5 (**very weak**), place #75 among 109 coins — interest today plus the buying that could come later.
+Sei Network demand: 1.5/5 (**very weak**), place #78 among 109 coins — interest today plus the buying that could come later.
 
 The members-only part of SEI's demand section is not included.
 
@@ -112,7 +112,7 @@ Dollars on Sei are down about 60% since Dec 31 2025.
 | Sep 30 2026 | $48M |
 | Oct 31 2026 | $34.6M |
 | Nov 30 2026 | $39.6M |
-| Dec 6 2026 | $37.1M |
+| Dec 7 2026 | $39.3M |
 
 *Checked Dec 5 2026*
 

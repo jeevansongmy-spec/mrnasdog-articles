@@ -1,6 +1,6 @@
 ---
 title:         "VeChain (VET) Tokenomics: 0.00% Supply in 90 Days"
-description:   "As of Nov 24 2026, new VeChain supply runs at 0.00% over 90 days and 0.00% over 12 months."
+description:   "As of Dec 4 2026, new VeChain supply runs at 0.00% over 90 days and 0.00% over 12 months."
 canonical_url: "https://mrnasdog.com/research/vet"
 content_type:  "coin_hub"
 tags:          ["crypto", "vet", "vechain", "should-i-buy"]
@@ -8,11 +8,11 @@ published:     true
 ---
 # VeChain (VET) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/vet (checked Dec 4 2026)*
+*Originally published at https://mrnasdog.com/research/vet (checked Dec 7 2026)*
 
-As of Nov 24 2026, new VeChain supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
+As of Dec 4 2026, new VeChain supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Signal today:** positive (Dec 4 2026)
+- **Signal today:** positive (Dec 7 2026)
 - **MrNasDog score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **New coins:** 0.00% in 90 days · 0.00% in a year
 - **Demand:** modest (2.5/5)
@@ -20,7 +20,7 @@ As of Nov 24 2026, new VeChain supply runs at **0.00%** over 90 days and **0.00%
 
 ## Where new VeChain comes from
 
-Every VET was made at launch and stakers are paid in VTHO, so VET supply held at 0.00% in 90 days. No unlocks, no VET burn, no buyback.
+VeChain made every VET at launch and pays stakers in its second coin, VTHO, so VET supply stood still: 0 new and 0 burned in 90 days, 0.00% net, and the same expected next.
 
 New VET: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 88 of 100).
 
@@ -36,12 +36,12 @@ Staked VET more than doubled since Dec 2025; flat lately
 
 | Date | VET staked |
 |---|---|
-| Oct 31 2026 | 14.5 B VET |
-| Nov 4 2026 | 14.5 B VET |
 | Nov 14 2026 | 14.5 B VET |
 | Nov 24 2026 | 14.6 B VET |
+| Nov 30 2026 | 14.5 B VET |
+| Dec 4 2026 | 14.6 B VET |
 
-*Checked Nov 24 2026*
+*Checked Dec 4 2026*
 
 ### ▲ Network upgrades
 
@@ -57,11 +57,11 @@ Good for the price: Upgrades ship smoothly. Bad for it: Delays or bugs. Today: t
 | Sep 16 2026 | Interstellar EVM upgrade |
 | No date yet | Next: Ethereum tx match (coming) |
 
-*Checked Nov 24 2026*
+*Checked Dec 4 2026*
 
 ## Demand today
 
-VeChain demand: 2.5/5 (**modest**), place #49 among 109 coins — interest today plus the buying that could come later.
+VeChain demand: 2.5/5 (**modest**), place #47 among 109 coins — interest today plus the buying that could come later.
 
 Extra VeChain demand detail for members stays on the live page.
 
@@ -69,31 +69,31 @@ Extra VeChain demand detail for members stays on the live page.
 
 ### Is VeChain (VET) inflationary or deflationary?
 
-VeChain (VET) is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and 0.00% over the next year (checked Nov 24 2026). New VET and removed VET about cancel out.
+VeChain (VET) is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and 0.00% over the next year (checked Dec 4 2026). New VET and removed VET about cancel out.
 
 ### What is the VET inflation rate in 2026?
 
-About 0.00% a year: that is how much VeChain (VET) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Nov 24 2026). That puts VET #88 of 100 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much VeChain (VET) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 4 2026). That puts VET #88 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VET token unlock?
 
-No dated VeChain (VET) unlock is scheduled in the next 90 days (checked Nov 24 2026).
+No dated VeChain (VET) unlock is scheduled in the next 90 days (checked Dec 4 2026).
 
 ### Does VeChain burn or buy back VET?
 
-Not in a way that removes VET today: nothing takes VET off the market over the next 90 days (checked Nov 24 2026). Nothing removes VET: fees are paid and burned in VTHO, there is no buyback, and the stake rose to 15.01B VET, but staked coins still count.
+Not in a way that removes VET today: nothing takes VET off the market over the next 90 days (checked Dec 4 2026). Nothing removes VET: fees burn VTHO, there is no buyback, and a burn proposal has been idle since Mar 11 2026. Staked VET rose to 15.01B, but it still counts as circulating.
 
 ### Where does new VET supply come from?
 
-Almost no new VET reaches the market over the next 90 days (checked Nov 24 2026). No new VET is made: every coin dates from launch, stakers are paid in VTHO, nothing vests, and the 727.58M VET frozen since January 2020 did not move.
+Almost no new VET reaches the market over the next 90 days (checked Dec 4 2026). No new VET can be made: every coin was created at launch and stakers are paid in VTHO. Nothing vests, and 727.58M VET has stayed frozen in blocked wallets since Jan 2020.
 
 ### How much VET is in circulation?
 
-About 86B VET is in circulation (checked Nov 24 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
+About 86B VET is in circulation (checked Dec 4 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does VET have more new supply than STABLE, AERO or WLFI?
+### Does VET have more new supply than AERO, APT or FLR?
 
-Over the next 90 days (checked Nov 24 2026): VET 0.00%, STABLE 0.00%, AERO +5.10%, WLFI −1.19%. VET sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 4 2026): VET 0.00%, AERO +5.68%, APT +2.01%, FLR +0.96%. VET has the least new supply of these 4 coins.
 
 ## More on VeChain
 

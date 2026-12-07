@@ -8,7 +8,7 @@ published:     true
 ---
 # Solana (SOL) Supply & Demand: +1.25% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/sol · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/sol · checked Dec 7 2026*
 
 Solana (SOL) supply changes **+1.25%** over the next 90 days and **+5.20%** over a year (checked Nov 28 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days SOL supply changes +1.25%; across a full year, +5.20%. Tha
 
 ## Demand: how much people want SOL
 
-People's appetite for Solana is **strong**: 4/5, ranked #11 of 109.
+People's appetite for Solana is **strong**: 4/5, ranked #9 of 109.
 
 (Members see more SOL demand detail on the page; it is not repeated here.)
 
@@ -51,7 +51,7 @@ Good for the price: More big buyers. Bad for it: Fewer. Now: ▼ down side.
 
 ### ▲ Network stops
 
-Solana stopped 6 times by 2024. None in 1031 days.
+Solana stopped 6 times by 2024. None in 1035 days.
 
 ▲ Price up if: No stops. ▼ Price down if: A new stop. Today: the price-up case.
 
@@ -64,7 +64,7 @@ Solana stopped 6 times by 2024. None in 1031 days.
 | Jul 2025 | 0 stops |
 | Jul 2026 | 0 stops |
 
-*Checked Dec 3 2026*
+*Checked Dec 7 2026*
 
 ## Solana (SOL) supply: questions people ask
 
@@ -92,9 +92,9 @@ In our count, about 7.51M new SOL reaches the market over the next 90 days (chec
 
 Solana (SOL) has about 592M coins in circulation as of Nov 28 2026; the next 90 days change that by +1.25% (+5.20% over a year).
 
-### Does SOL have more new supply than XRP, TRX or HYPE?
+### Does SOL have more new supply than BNB, TRX or HYPE?
 
-Over the next 90 days (checked Nov 28 2026): SOL +1.25%, XRP +1.42%, TRX +0.14%, HYPE −0.46%. SOL sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 28 2026): SOL +1.25%, BNB −1.27%, TRX +0.14%, HYPE −0.46%. SOL has the most new supply of these 4 coins.
 
 ## Next steps for SOL
 

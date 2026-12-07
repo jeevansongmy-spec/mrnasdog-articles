@@ -8,7 +8,7 @@ published:     true
 ---
 # Is LayerZero (ZRO) Inflationary? +17.30% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/zro, updated Dec 3 2026*
+*From https://mrnasdog.com/research/zro, updated Dec 7 2026*
 
 How much new ZRO is coming? **+17.30%** in the next 90 days, **+34.18%** in the next year — checked Dec 2 2026.
 
@@ -65,7 +65,7 @@ LayerZero adds +17.30% new supply in the next 90 days and +34.18% over a year �
 
 ## Demand today
 
-Demand reads **strong** (3.5/5), #19 of 109 coins we track — that is how much people want ZRO now and how much buying could still come.
+Demand reads **strong** (3.5/5), #21 of 109 coins we track — that is how much people want ZRO now and how much buying could still come.
 
 The members-only part of ZRO's demand section is not included.
 
@@ -95,9 +95,9 @@ In our count, about 70M new ZRO reaches the market over the next 90 days (checke
 
 About 400M ZRO is in circulation (checked Dec 2 2026). Over the next 90 days that changes +17.30%, and over a year +34.18%.
 
-### Does ZRO have more new supply than FLR, STABLE or VET?
+### Does ZRO have more new supply than CAKE, STABLE or ETHFI?
 
-Over the next 90 days (checked Dec 2 2026): ZRO +17.30%, FLR +1.00%, STABLE 0.00%, VET 0.00%. ZRO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): ZRO +17.30%, CAKE −0.83%, STABLE 0.00%, ETHFI 0.00%. ZRO has the most new supply of these 4 coins.
 
 ## Read more on ZRO
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Official Trump (TRUMP) Inflation Rate: +10.88% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/trump — numbers checked Dec 5 2026*
+*Source: https://mrnasdog.com/research/trump — numbers checked Dec 7 2026*
 
 **+10.88%** in 90 days, **+43.54%** in a year: that is how fast Official Trump (TRUMP) supply changes as of Dec 5 2026.
 
 - **Signal today:** negative — TRUMP, read by supply and demand
-- **MrNasDog score:** 3/10 — supply 0/5, demand 3/5
+- **MrNasDog score:** 2.5/10 — supply 0/5, demand 2.5/5
 - **New coins:** +10.88% in 90 days · +43.54% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** modest (2.5/5)
 - **Drivers:** 0 ▲ price up · 3 ▼ price down
 
 ## Official Trump (TRUMP) supply: questions people ask
@@ -44,9 +44,9 @@ In our count, about 32M new TRUMP reaches the market over the next 90 days (chec
 
 Official Trump (TRUMP) has about 294M coins in circulation as of Dec 5 2026; the next 90 days change that by +10.88% (+43.54% over a year).
 
-### Does TRUMP have more new supply than GNO, PENDLE or PENGU?
+### Does TRUMP have more new supply than FET, PENGU or CRV?
 
-Over the next 90 days (checked Dec 5 2026): TRUMP +10.88%, GNO 0.00%, PENDLE +2.62%, PENGU +2.18%. TRUMP has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 5 2026): TRUMP +10.88%, FET +5.50%, PENGU +2.18%, CRV +1.96%. TRUMP has the most new supply of these 4 coins.
 
 ## Supply — new TRUMP in the next 90 days
 
@@ -56,7 +56,7 @@ Expect +10.88% more TRUMP in 90 days (+43.54% over the year). On supply alone Of
 
 ## Who wants Official Trump right now
 
-How much do people want TRUMP? **moderate** — 3 out of 5, #34 of 109.
+How much do people want TRUMP? **modest** — 2.5 out of 5, #47 of 109.
 
 (Members see more TRUMP demand detail on the page; it is not repeated here.)
 

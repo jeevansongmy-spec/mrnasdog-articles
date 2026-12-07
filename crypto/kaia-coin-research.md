@@ -8,7 +8,7 @@ published:     true
 ---
 # KAIA Inflation Rate: +1.04% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 3 2026*
+*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 7 2026*
 
 **+1.04%** in 90 days, **+4.22%** in a year: that is how fast KAIA supply changes as of Nov 28 2026.
 
@@ -45,7 +45,7 @@ More dollar coins on Kaia → price up · Dollar coins leave → price down. Tod
 | Sep 30 2026 | $242M |
 | Oct 31 2026 | $201M |
 | Nov 30 2026 | $196M |
-| Dec 3 2026 | $196M |
+| Dec 7 2026 | $156M |
 
 *Checked Nov 28 2026*
 
@@ -111,9 +111,9 @@ In our count, about 74.6M new KAIA reaches the market over the next 90 days (che
 
 KAIA has about 6.48B coins in circulation as of Nov 28 2026; the next 90 days change that by +1.04% (+4.22% over a year).
 
-### Does KAIA have more new supply than GRT, CFX or OP?
+### Does KAIA have more new supply than GRT, VIRTUAL or CFX?
 
-Over the next 90 days (checked Nov 28 2026): KAIA +1.04%, GRT +1.06%, CFX +0.43%, OP +0.35%. KAIA sits in the middle of these 4 coins.
+Over the next 90 days (checked Nov 28 2026): KAIA +1.04%, GRT +1.06%, VIRTUAL +0.04%, CFX +0.43%. KAIA sits in the middle of these 4 coins.
 
 ## Next steps for KAIA
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # XRP Supply & Demand: +1.42% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/xrp · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/xrp · checked Dec 7 2026*
 
 XRP supply changes **+1.42%** over the next 90 days and **+5.67%** over a year (checked Nov 28 2026).
 
@@ -33,9 +33,9 @@ Besides supply and demand, we track 3 price drivers for XRP: 0 ▲ and 2 ▼ rig
 | Sep 30 2026 | 31.7 B XRP |
 | Oct 31 2026 | 31.4 B XRP |
 | Nov 30 2026 | 31.1 B XRP |
-| Dec 3 2026 | 30.8 B XRP |
+| Dec 7 2026 | 30.8 B XRP |
 
-*Checked Dec 3 2026*
+*Checked Dec 7 2026*
 
 ### ▼ US crypto law
 
@@ -78,7 +78,7 @@ Over the next 90 days XRP supply changes +1.42%; across a full year, +5.67%. Tha
 
 ## How strong is XRP demand?
 
-People's appetite for XRP is **strong**: 4/5, ranked #11 of 109.
+People's appetite for XRP is **strong**: 4/5, ranked #9 of 109.
 
 (Members see more XRP demand detail on the page; it is not repeated here.)
 
@@ -108,9 +108,9 @@ In our count, about 900M new XRP reaches the market over the next 90 days (check
 
 XRP has about 63.5B coins in circulation as of Nov 28 2026; the next 90 days change that by +1.42% (+5.67% over a year).
 
-### Does XRP have more new supply than BNB, SOL or TRX?
+### Does XRP have more new supply than ETH, BNB or SOL?
 
-Over the next 90 days (checked Nov 28 2026): XRP +1.42%, BNB −1.27%, SOL +1.25%, TRX +0.14%. XRP has the most new supply of these 4 coins.
+Over the next 90 days (checked Nov 28 2026): XRP +1.42%, ETH +0.21%, BNB −1.27%, SOL +1.25%. XRP has the most new supply of these 4 coins.
 
 ## Go deeper on XRP
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is KITE Inflationary? +17.56% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kite, updated Dec 6 2026*
+*From https://mrnasdog.com/research/kite, updated Dec 7 2026*
 
 How much new KITE is coming? **+17.56%** in the next 90 days, **+70.26%** in the next year — checked Dec 6 2026.
 

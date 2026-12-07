@@ -8,14 +8,14 @@ published:     true
 ---
 # PEPE Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/pepe · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/pepe · checked Dec 7 2026*
 
 PEPE supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 1 2026).
 
 - **Signal today:** mixed (by the law of supply and demand)
-- **MrNasDog score:** 5/10 — supply 1.5/5, demand 3.5/5
+- **MrNasDog score:** 4.5/10 — supply 1.5/5, demand 3/5
 - **New coins:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** strong (3.5/5)
+- **Demand:** moderate (3/5)
 - **Drivers:** 0 ▲ price up · 0 ▼ price down
 
 ## Pepe supply questions, answered
@@ -56,7 +56,7 @@ Over the next 90 days PEPE supply changes 0.00%; across a full year, 0.00%. That
 
 ## Who wants Pepe right now
 
-People's appetite for Pepe is **strong**: 3.5/5, ranked #19 of 109.
+People's appetite for Pepe is **moderate**: 3/5, ranked #34 of 109.
 
 A deeper PEPE demand breakdown is on the page for members.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Lighter (LIT) Inflationary? +16.67% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/lit, updated Dec 3 2026*
+*From https://mrnasdog.com/research/lit, updated Dec 7 2026*
 
 How much new LIT is coming? **+16.67%** in the next 90 days, **+66.67%** in the next year — checked Dec 3 2026.
 
@@ -26,7 +26,7 @@ Lighter (LIT) is inflationary right now: its supply changes +16.67% over the nex
 
 ### What is the LIT inflation rate in 2026?
 
-About +66.67% a year: that is how much Lighter (LIT) supply changes over the next 12 months, with +16.67% in the next 90 days (checked Dec 3 2026). That puts LIT #6 of 100 coins we track for new supply (#1 = the most new supply).
+About +66.67% a year: that is how much Lighter (LIT) supply changes over the next 12 months, with +16.67% in the next 90 days (checked Dec 3 2026). That puts LIT #5 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LIT token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 3 2026): LIT +16.67%, INJ +0.78%, ATOM +3.13%
 
 Lighter's LIT: 250M of 1B circulate. Flat for 90 days, then about 13.89M team and investor LIT unlock every month from late December 2026.
 
-Lighter adds +16.67% new supply in the next 90 days and +66.67% over a year — supply scores 0/5 (extreme), #6 of 100 for new supply.
+Lighter adds +16.67% new supply in the next 90 days and +66.67% over a year — supply scores 0/5 (extreme), #5 of 100 for new supply.
 
 ## How strong is Lighter demand?
 
-Demand reads **strong** (3.5/5), #18 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
+Demand reads **strong** (3.5/5), #21 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
 
 A deeper LIT demand breakdown is on the page for members.
 
@@ -75,7 +75,7 @@ Down about two-thirds since Dec 2025; dropped after Nov 16 key leak.
 | Sep 30 2026 | $656M |
 | Oct 31 2026 | $582M |
 | Nov 30 2026 | $505M |
-| Dec 4 2026 | $501M |
+| Dec 7 2026 | $482M |
 
 *Checked Dec 3 2026*
 
@@ -90,7 +90,7 @@ Good for the price: Robinhood users add money. Bad for it: Robinhood users pull 
 | Sep 30 2026 | $107M |
 | Oct 31 2026 | $112M |
 | Nov 30 2026 | $97M |
-| Dec 4 2026 | $96.9M |
+| Dec 7 2026 | $88.1M |
 
 *Checked Dec 3 2026*
 

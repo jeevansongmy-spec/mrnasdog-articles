@@ -8,11 +8,11 @@ published:     true
 ---
 # Cosmos Hub (ATOM) Tokenomics: +3.13% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/atom (checked Dec 3 2026)*
+*Originally published at https://mrnasdog.com/research/atom (checked Dec 7 2026)*
 
 As of Dec 3 2026, new Cosmos Hub supply runs at **+3.13%** over 90 days and **+13.30%** over 12 months.
 
-- **Long-run signal:** negative (Dec 3 2026)
+- **Long-run signal:** negative (Dec 7 2026)
 - **Score:** 3.5/10 — supply 1/5, demand 2.5/5
 - **New supply:** +3.13% in 90 days · +13.30% in a year
 - **Demand:** modest (2.5/5)
@@ -68,7 +68,7 @@ New ATOM: +3.13% in 90 days, +13.30% in a year. Supply score 1/5, "very heavy" (
 
 ## Demand today
 
-Cosmos Hub demand: 2.5/5 (**modest**), place #50 among 109 coins — interest today plus the buying that could come later.
+Cosmos Hub demand: 2.5/5 (**modest**), place #47 among 109 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Cosmos Hub demand read on mrnasdog.com.
 
@@ -98,9 +98,9 @@ In our count, about 17M new ATOM reaches the market over the next 90 days (check
 
 About 545M ATOM is in circulation (checked Dec 3 2026). Over the next 90 days that changes +3.13%, and over a year +13.30%.
 
-### Does ATOM have more new supply than LIT, PI or CAKE?
+### Does ATOM have more new supply than LIT, PI or NEXO?
 
-Over the next 90 days (checked Dec 3 2026): ATOM +3.13%, LIT +16.67%, PI +3.58%, CAKE −0.57%. ATOM sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): ATOM +3.13%, LIT +16.67%, PI +3.58%, NEXO 0.00%. ATOM sits in the middle of these 4 coins.
 
 ## Where to read the rest of ATOM
 

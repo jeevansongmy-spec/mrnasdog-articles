@@ -8,7 +8,7 @@ published:     true
 ---
 # PENDLE Inflation Rate: +2.66% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pendle — numbers checked Dec 6 2026*
+*Source: https://mrnasdog.com/research/pendle — numbers checked Dec 7 2026*
 
 **+2.66%** in 90 days, **+10.16%** in a year: that is how fast PENDLE supply changes as of Dec 6 2026.
 
@@ -60,7 +60,7 @@ Ethena share stuck near 5%; new USDe credit market launched Dec 3
 
 ## Who wants Pendle right now
 
-How much do people want PENDLE? **modest** — 2.5 out of 5, #49 of 109.
+How much do people want PENDLE? **modest** — 2.5 out of 5, #47 of 109.
 
 Extra Pendle demand detail for members stays on the live page.
 

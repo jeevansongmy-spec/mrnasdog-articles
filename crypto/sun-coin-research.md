@@ -8,7 +8,7 @@ published:     true
 ---
 # SUN Supply & Demand: −0.04% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/sun · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/sun · checked Dec 7 2026*
 
 SUN supply changes **−0.04%** over the next 90 days and **−0.18%** over a year (checked Nov 27 2026).
 
@@ -44,9 +44,9 @@ Almost no new SUN reaches the market over the next 90 days (checked Nov 27 2026)
 
 SUN has about 19.2B coins in circulation as of Nov 27 2026; the next 90 days change that by −0.04% (−0.18% over a year).
 
-### Does SUN have more new supply than FET, MON or PENGU?
+### Does SUN have more new supply than BSV, MON or BTT?
 
-Over the next 90 days (checked Nov 27 2026): SUN −0.04%, FET +5.50%, MON +11.44%, PENGU +2.18%. SUN has the least new supply of these 4 coins.
+Over the next 90 days (checked Nov 27 2026): SUN −0.04%, BSV +0.20%, MON +11.44%, BTT −2.76%. SUN sits in the middle of these 4 coins.
 
 ## SUN supply
 
@@ -56,7 +56,7 @@ Over the next 90 days SUN supply changes −0.04%; across a full year, −0.18%.
 
 ## Demand today
 
-People's appetite for SUN is **weak**: 2/5, ranked #64 of 109.
+People's appetite for SUN is **weak**: 2/5, ranked #65 of 109.
 
 Members get the rest of the SUN demand read on mrnasdog.com.
 

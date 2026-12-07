@@ -8,7 +8,7 @@ published:     true
 ---
 # TRON (TRX) Supply & Demand: +0.14% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/trx · checked Dec 3 2026*
+*Live page: https://mrnasdog.com/research/trx · checked Dec 7 2026*
 
 TRON (TRX) supply changes **+0.14%** over the next 90 days and **+0.57%** over a year (checked Nov 28 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days TRX supply changes +0.14%; across a full year, +0.57%. Tha
 
 ## How strong is TRON demand?
 
-People's appetite for TRON is **moderate**: 3/5, ranked #36 of 109.
+People's appetite for TRON is **moderate**: 3/5, ranked #34 of 109.
 
 A deeper TRX demand breakdown is on the page for members.
 
@@ -36,7 +36,7 @@ Besides supply and demand, we track 2 price drivers for TRON: 2 ▲ and 0 ▼ ri
 
 ### ▲ USDT on Tron
 
-USDT on Tron grew 17% in 365 days, to 91.3B.
+USDT on Tron grew 16% in 365 days, to 91.2B.
 
 Good for the price: More USDT on Tron. Bad for it: USDT leaves Tron. Right now it points up.
 
@@ -45,9 +45,9 @@ Good for the price: More USDT on Tron. Bad for it: USDT leaves Tron. Right now i
 | Sep 30 2026 | 92.5 B USDT | 73.5 B USDT |
 | Oct 31 2026 | 92.7 B USDT | 71.1 B USDT |
 | Nov 30 2026 | 91.2 B USDT | 65.5 B USDT |
-| Dec 3 2026 | 91.3 B USDT | 65.2 B USDT |
+| Dec 7 2026 | 91.2 B USDT | 64.3 B USDT |
 
-*Checked Dec 2 2026*
+*Checked Dec 6 2026*
 
 ### ▲ Justin Sun
 

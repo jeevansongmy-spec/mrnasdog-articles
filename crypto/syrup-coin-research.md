@@ -8,11 +8,11 @@ published:     true
 ---
 # Maple Finance (SYRUP) Tokenomics: +0.81% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/syrup (checked Dec 3 2026)*
+*Originally published at https://mrnasdog.com/research/syrup (checked Dec 7 2026)*
 
 As of Nov 27 2026, new Maple Finance supply runs at **+0.81%** over 90 days and **+3.28%** over 12 months.
 
-- **Signal today:** mixed (Dec 3 2026)
+- **Signal today:** mixed (Dec 7 2026)
 - **MrNasDog score:** 5.5/10 — supply 2.5/5, demand 3/5
 - **New coins:** +0.81% in 90 days · +3.28% in a year
 - **Demand:** moderate (3/5)
@@ -26,7 +26,7 @@ New SYRUP: +0.81% in 90 days, +3.28% in a year. Supply score 2.5/5, "moderate" (
 
 ## Who wants Maple Finance right now
 
-Maple Finance demand: 3/5 (**moderate**), place #36 among 109 coins — interest today plus the buying that could come later.
+Maple Finance demand: 3/5 (**moderate**), place #34 among 109 coins — interest today plus the buying that could come later.
 
 The members-only part of SYRUP's demand section is not included.
 

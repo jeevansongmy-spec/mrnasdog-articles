@@ -1,32 +1,32 @@
 ---
-title:         "Aptos (APT) Tokenomics: +2.02% New Supply in 90 Days"
-description:   "As of Nov 24 2026, new Aptos supply runs at +2.02% over 90 days and +8.09% over 12 months."
+title:         "Aptos (APT) Tokenomics: +2.01% New Supply in 90 Days"
+description:   "As of Dec 4 2026, new Aptos supply runs at +2.01% over 90 days and +8.08% over 12 months."
 canonical_url: "https://mrnasdog.com/research/apt"
 content_type:  "coin_hub"
 tags:          ["crypto", "apt", "aptos", "should-i-buy"]
 published:     true
 ---
-# Aptos (APT) Tokenomics: +2.02% New Supply in 90 Days
+# Aptos (APT) Tokenomics: +2.01% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/apt (checked Dec 4 2026)*
+*Originally published at https://mrnasdog.com/research/apt (checked Dec 7 2026)*
 
-As of Nov 24 2026, new Aptos supply runs at **+2.02%** over 90 days and **+8.09%** over 12 months.
+As of Dec 4 2026, new Aptos supply runs at **+2.01%** over 90 days and **+8.08%** over 12 months.
 
-- **Signal today:** mixed (Dec 4 2026)
+- **Signal today:** mixed (Dec 7 2026)
 - **MrNasDog score:** 4/10 — supply 1.5/5, demand 2.5/5
-- **New coins:** +2.02% in 90 days · +8.09% in a year
+- **New coins:** +2.01% in 90 days · +8.08% in a year
 - **Demand:** modest (2.5/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## How fast Aptos supply grows
 
-Aptos added 3.54% to its circulating supply in 90 days, mostly from monthly unlocks. With team and investor unlocks over, the next 90 days should add about 2.02%.
+Aptos added 31.90M APT in 90 days from unlocks and staking pay against a 449K gas burn, +3.53%. With team unlocks over, the next 90 days look closer to +2.01%.
 
-New APT: +2.02% in 90 days, +8.09% in a year. Supply score 1.5/5, "heavy" (place 33 of 100).
+New APT: +2.01% in 90 days, +8.08% in a year. Supply score 1.5/5, "heavy" (place 33 of 100).
 
 ## Demand today
 
-Aptos demand: 2.5/5 (**modest**), place #49 among 109 coins — interest today plus the buying that could come later.
+Aptos demand: 2.5/5 (**modest**), place #47 among 109 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Aptos demand read on mrnasdog.com.
 
@@ -36,7 +36,7 @@ Members get the rest of the Aptos demand read on mrnasdog.com.
 
 ### ▲ Stablecoins on Aptos
 
-Dollars on Aptos are climbing back; USDT still under half its peak
+USDC on Aptos hit a record Dec 3, then fell back
 
 Good for the price: More dollars on Aptos. Bad for it: Dollars leave Aptos. Right now it points up.
 
@@ -45,9 +45,9 @@ Good for the price: More dollars on Aptos. Bad for it: Dollars leave Aptos. Righ
 | Sep 30 2026 | $522M | $358M |
 | Oct 31 2026 | $377M | $246M |
 | Nov 30 2026 | $460M | $476M |
-| Dec 4 2026 | $490M | $431M |
+| Dec 7 2026 | $480M | $285M |
 
-*Checked Nov 24 2026*
+*Checked Dec 4 2026*
 
 ### ▼ US APT ETF
 
@@ -64,37 +64,37 @@ ETF approved, new buyers → price up · Stays stuck → price down. Today: the 
 | Mar 17 2026 | SEC calls APT commodity |
 | Nov 19 2026 | Bitwise withdraws S-1 |
 
-*Checked Nov 24 2026*
+*Checked Dec 4 2026*
 
 ## Aptos supply questions, answered
 
 ### Is Aptos (APT) inflationary or deflationary?
 
-Aptos (APT) is inflationary right now: its supply changes +2.02% over the next 90 days and +8.09% over the next year (checked Nov 24 2026). More APT is added than removed.
+Aptos (APT) is inflationary right now: its supply changes +2.01% over the next 90 days and +8.08% over the next year (checked Dec 4 2026). More APT is added than removed.
 
 ### What is the APT inflation rate in 2026?
 
-About +8.09% a year: that is how much Aptos (APT) supply changes over the next 12 months, with +2.02% in the next 90 days (checked Nov 24 2026). That puts APT #33 of 100 coins we track for new supply (#1 = the most new supply).
+About +8.08% a year: that is how much Aptos (APT) supply changes over the next 12 months, with +2.01% in the next 90 days (checked Dec 4 2026). That puts APT #33 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next APT token unlock?
 
-The next Aptos (APT) unlock we track is on Dec 11 2026: about 4.54M APT, 0.51% of the APT in circulation (December unlock (Community + Foundation)). Checked Nov 24 2026.
+The next Aptos (APT) unlock we track is on Dec 11 2026: about 4.54M APT, 0.51% of the APT in circulation (Dec unlock · Community + Foundation). Checked Dec 4 2026.
 
 ### Does Aptos burn or buy back APT?
 
-Yes. In our count, about 426K APT is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 24 2026). How it works: The gas burn is the only removal: about 426K APT in 90 days after the share paid back to validators, under a tenth of staking pay. No buyback runs yet.
+Yes. In our count, about 449K APT is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 4 2026). How it works: The gas burn is the only removal: about 449K APT in 90 days after the small share paid back to block makers, under a tenth of staking pay. No buyback runs yet.
 
 ### Where does new APT supply come from?
 
-In our count, about 18.4M new APT reaches the market over the next 90 days (checked Nov 24 2026). How it works: Three monthly unlocks freed 27.16M APT in 90 days, the last of the team and early investor batches in October 2026, and stakers were paid 4.73M new APT. From November only the Community and Foundation pools unlock, about 4.54M a month.
+In our count, about 18.4M new APT reaches the market over the next 90 days (checked Dec 4 2026). How it works: Three monthly unlocks freed 27.16M APT from Sep 5 to Dec 4 2026, the last two for the team and early backers, and stakers were paid 4.74M new APT. From November only the community and Foundation unlocks remain, 4.54M APT a month until Oct 2032.
 
 ### How much APT is in circulation?
 
-About 889M APT is in circulation (checked Nov 24 2026). Over the next 90 days that changes +2.02%, and over a year +8.09%.
+About 890M APT is in circulation (checked Dec 4 2026). Over the next 90 days that changes +2.01%, and over a year +8.08%.
 
-### Does APT have more new supply than KITE, TIA or BSV?
+### Does APT have more new supply than VET, FLR or PYTH?
 
-Over the next 90 days (checked Nov 24 2026): APT +2.02%, KITE +22.04%, TIA +2.30%, BSV +0.20%. APT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 4 2026): APT +2.01%, VET 0.00%, FLR +0.96%, PYTH 0.00%. APT has the most new supply of these 4 coins.
 
 ## Next steps for APT
 

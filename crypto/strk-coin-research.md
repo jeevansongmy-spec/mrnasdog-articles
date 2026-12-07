@@ -8,14 +8,14 @@ published:     true
 ---
 # Starknet (STRK) Supply & Demand: +8.63% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/strk · checked Dec 5 2026*
+*Live page: https://mrnasdog.com/research/strk · checked Dec 7 2026*
 
 Starknet (STRK) supply changes **+8.63%** over the next 90 days and **+18.97%** over a year (checked Dec 5 2026).
 
 - **Signal today:** negative (by the law of supply and demand)
-- **MrNasDog score:** 3/10 — supply 0.5/5, demand 2.5/5
+- **MrNasDog score:** 3.5/10 — supply 0.5/5, demand 3/5
 - **New coins:** +8.63% in 90 days · +18.97% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** moderate (3/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Questions about STRK supply
@@ -56,7 +56,7 @@ Over the next 90 days STRK supply changes +8.63%; across a full year, +18.97%. T
 
 ## How strong is Starknet demand?
 
-People's appetite for Starknet is **modest**: 2.5/5, ranked #49 of 109.
+People's appetite for Starknet is **moderate**: 3/5, ranked #34 of 109.
 
 (Members see more STRK demand detail on the page; it is not repeated here.)
 

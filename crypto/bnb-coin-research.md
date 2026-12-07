@@ -8,7 +8,7 @@ published:     true
 ---
 # BNB Supply & Demand: −1.27% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/bnb · checked Dec 5 2026*
+*Live page: https://mrnasdog.com/research/bnb · checked Dec 7 2026*
 
 BNB supply changes **−1.27%** over the next 90 days and **−5.53%** over a year (checked Dec 5 2026).
 
@@ -64,7 +64,7 @@ They hold more → price up · They sell → price down. Right now it points up.
 
 ## Demand: how much people want BNB
 
-People's appetite for BNB is **strong**: 3.5/5, ranked #20 of 109.
+People's appetite for BNB is **strong**: 3.5/5, ranked #21 of 109.
 
 The members-only part of BNB's demand section is not included.
 
