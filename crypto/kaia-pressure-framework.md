@@ -1,6 +1,6 @@
 ---
-title:         "KAIA Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "Kaia creates 9.6 KAIA every block: 74.61M in 90 days against 5.04M burned, supply up 1.07%. Reward-pool burns of about 7.13M KAIA come by Feb 18 2027."
+title:         "KAIA Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "Kaia mints 9.6 KAIA per block: 74.61M in 90 days vs 5.04M burned, supply up 1.07%. Three reward burns, about 7.25M KAIA in all, are due by Feb 18 2027."
 canonical_url: "https://mrnasdog.com/research/kaia/inflation"
 tags:          ["crypto", "kaia", "klaytn", "layer1"]
 published:     true
@@ -10,66 +10,62 @@ published:     true
 <!-- main-page -->
 The Kaia coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/kaia](https://mrnasdog.com/research/kaia). Below: supply, line by line.
 
-# KAIA Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# KAIA Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-KAIA is inflationary, and it is likely to stay that way. Kaia creates **9.6 KAIA** with every block, about once a second, with no cap and no halving. From Aug 30 to Nov 28 2026 that made **74.61M KAIA**, while burns took back **5.04M KAIA**, so supply grew about **1.07%** in 90 days. Other trackers show about **1.09%**, and we expect about **1.04%** over the next 90 days.
+KAIA supply keeps climbing at a steady pace. Between Sep 9 and Dec 8 2026 Kaia minted **74,611,843 KAIA**, a fixed **9.6 KAIA** with every block, while burns removed **5,035,491 KAIA**, so supply rose a net **+1.07%** in 90 days. Kaia has no supply cap and no vesting, and other trackers see nearly the same thing, **+1.11%** for the same stretch.
 
 ## The verdict, in one paragraph
 
-KAIA supply is growing. Between Aug 30 and Nov 28 2026 the network minted **74,606,976 KAIA** and burned **5,037,571 KAIA**, a net rise of **1.07%** on a circulating supply of about **6.48B KAIA**. Other trackers read the same 90 days at about **1.09%**, close to our figure, and the coin page carries no warning note. For the next 90 days we expect about **1.04%**: the mint stays the same, and three more monthly burns of unearned rewards take back a little more. Our label: supply growing, and projected to keep growing.
+Over the 90 days to Dec 8 2026 the KAIA supply grew by a net **+1.07%**, from about 6.41B to 6.48B coins. Other trackers put the same stretch at **+1.11%**, only **0.04** percentage points away, so the coin page carries no warning note. The block mint is the only real source of new KAIA, and the burns win back about one coin in fifteen. For the next 90 days the picture barely changes: about **+1.04%**, a touch lower because three reward burns land in that stretch instead of two. The plain label for KAIA today: **a steadily inflating payments chain**, where every block adds coins and the burns only trim the edges.
 
 ## Sell pressure: where new KAIA comes from
 
-**Protocol inflation** is the only source of new KAIA. Every block creates 9.6 KAIA, and between Aug 30 and Nov 28 2026 the chain produced 7,771,560 blocks, so the mint came to **74,606,976 KAIA**. Stakers and validators receive 40% of each block, the Kaia Ecosystem Fund and the Kaia Infrastructure Fund receive 25% each, and the final 10% goes to a reward pool for people who stake and also deposit dollar coins on Kaia. The rate does not fall over time, so the next 90 days should bring about the same amount again.
+Protocol inflation does all the work on this side. Kaia creates **9.6 KAIA** in every block, and a block arrives about once a second. Over the **7,772,067** blocks from Sep 9 to Dec 8 2026 that added up to **74,611,843 KAIA**, roughly 829,000 a day. The chain splits each batch the same way every time: stakers and the validators they back get 40%, the Kaia Ecosystem Fund 25%, the Kaia Infrastructure Fund 25%, and a reward pool for active users 10%.
 
-**Vesting unlocks** add nothing. Kaia has no investor or team schedule waiting to open, and almost every KAIA that exists already counts as circulating.
+The mint rate has not moved this year, and nothing scheduled will move it in the next 90 days. The network upgrade set for Jan 7 2027 opens validation to anyone who stakes enough and performs well, but it does not touch the 9.6 KAIA per block. Kaia has said it will review the overall inflation rate later, with no date and no proposal yet, so the next 90 days should bring about the same **74.61M KAIA**.
 
-**Foundation and unscheduled unlocks** also add nothing. The two Foundation funds moved **60M KAIA** from their main wallets to their working wallets in the window, 20M around Sep 2 and 40M on Nov 11 2026, but those coins were already in circulation when they were minted.
-
-**Long-term locked or bankruptcy** coins add nothing either. No court case or failed firm is holding KAIA for a later payout.
+Vesting unlocks add nothing. KAIA was formed in 2024 by merging the Klaytn and Finschia coins, and no locked batch for a team or investors is waiting to open. No court case or failed company is holding KAIA for a later payout either.
 
 ## Buy pressure: where new KAIA goes
 
-The **unpaid reward burn** is the biggest buyer of supply. Since Jul 23 2026 the 10% reward share has been paid only to people who both stake KAIA and keep dollar coins deposited in approved Kaia apps. The monthly budget is about **2.5M KAIA**, and whatever nobody earns is burned two months after that month ends. Very few people have joined so far, so almost all of it burns: **2,463,579 KAIA** on Oct 21 2026 and **2,441,567 KAIA** on Nov 20 2026, **4.91M KAIA** in the window. Three more burns fall inside the next 90 days: the already announced **2,431,005 KAIA** around Dec 20 2026, then about **2.40M** around Jan 19 2027 and about **2.30M** around Feb 18 2027, roughly **7.13M KAIA** in all. We sized the last two a little lower because more people are starting to take part.
+The biggest burn comes from rewards that nobody earned. Since mid-2026 the 10% share that once went to block proposers flows into a reward pool instead. Each month the pool can pay up to **2.5M KAIA** to people who stake KAIA and deposit stablecoins on Kaia, and whatever is not earned is burned two months later. Uptake is still low, under 3% of the target, so nearly all of it burns. The pool sent **2,463,579 KAIA** to a dead address on Oct 21 2026 and **2,441,567 KAIA** on Nov 20 2026, **4,905,146 KAIA** in all.
 
-The **protocol fee burn** destroys part of every transaction fee. Fees on Kaia are very small, so the burn took back only **132,420 KAIA** from Aug 30 to Nov 28 2026, less than 0.2% of the mint.
+Three more of these burns fall in the next 90 days: **2,431,005 KAIA** around Dec 20 2026, about **2,421,726 KAIA** around Jan 19 2027, and about **2.40M KAIA** around Feb 18 2027, close to **7.25M KAIA** together. The last figure is an estimate that leaves room for more people to join; the payouts have grown every month, from about 36,000 KAIA to 78,000 KAIA.
 
-There is no **programmatic buyback**. The Foundation names a buy-and-burn paid for by network fees as a long-term goal, but only once the chain earns enough, and no plan or date exists.
+The fee burn is small. Half of the fees in every block are destroyed and the block maker keeps the other half, but fees on Kaia cost a fraction of a cent, so only **130,345 KAIA** burned this way between Sep 9 and Dec 8 2026.
 
-There is no **Foundation buy** either. The Foundation spends KAIA rather than buying it, and companies or exchanges that trade KAIA move coins that already circulate.
-
-A **new long-term lock** removes nothing. Staked KAIA still counts as circulating, and the current move of staked coins into new contracts before the permissionless upgrade keeps them in circulation too.
+Kaia has no buyback today. It has named a buyback paid for by fees as a later goal, without a plan or a date. No foundation or company has said it will buy KAIA on the market, and staking takes nothing out of the count, because staked KAIA still counts as circulating.
 
 ## Foundation and overhang
 
-The Kaia Foundation's funds and the reward pool together hold about **245.8M KAIA**, a little under 4% of supply. The Kaia Ecosystem Fund keeps **151.40M** in its main wallet and **23.40M** in its working wallet. The Kaia Infrastructure Fund keeps **50.41M** in its main wallet and **15.08M** in its working wallet. The reward pool holds **5.54M**, most of it waiting for the next burns.
+Two funds receive half of every mint, and they hold a lot of KAIA. As of Dec 8 2026 the Kaia Ecosystem Fund held about **153.47M KAIA** in its main wallet and **23.40M KAIA** in its spending wallet. The Kaia Infrastructure Fund held about **52.48M KAIA** in its main wallet and **15.08M KAIA** in its spending wallet. On Nov 11 2026 each fund moved **20M KAIA** from its main wallet to its spending wallet for grants and running costs.
 
-All of these coins already count as circulating, so when the funds pay grants or partners, the supply count does not change. What matters for sellers is pace: each fund receives about 2.4 KAIA every block, roughly 18.65M KAIA every 90 days, and the funds move budget to their working wallets every few months. That money can reach the market as projects get paid.
+Every one of these coins already counts as circulating, so a grant or a sale from these wallets adds no new KAIA to the count. It can still add selling on the market, and both funds spend steadily, which is worth keeping in mind. The reward pool itself held about **6.29M KAIA** on Dec 8 2026, most of it waiting for the next burns.
 
 ## How KAIA compares to other proof-of-stake Layer 1 chains
 
-Most proof-of-stake chains pay validators with new coins, but they set the amount in different ways. Ethereum ties new issuance to how much is staked and burns the base fee of every transaction, so busy weeks can cancel a real share of the new coins. Solana starts high and lowers its inflation rate a little every year toward a floor. Avalanche has a hard cap on total supply and burns all fees.
+Most proof-of-stake chains pay for security with new coins, and Kaia does the same. What sets Kaia apart is how simple its rule is: a flat amount per block that never shrinks on its own, with no halving and no taper. Solana and Cosmos-style chains set their inflation as a yearly rate that falls over time or moves with the amount staked. Ethereum pays validators according to how much ETH is staked and destroys part of every fee, so busy weeks can pull its supply down.
 
-Kaia sits at the simple end of this range. It mints a fixed number of coins per block, so the yearly rate only drifts down slowly as the supply base grows, and its fees are too small to matter for the burn. What makes Kaia different is the reward-pool burn: a share of the mint is held back and burned when nobody earns it. That cancels about a tenth of the new KAIA today, but the burn shrinks if more people join the reward program, because then more of the pool is paid out instead of burned.
+Kaia's fee burn cannot do that, because its fees are so low. Its main brake is the monthly burn of unearned rewards, which works like a cut to the mint that shrinks as more people take part. If the reward program finds many more users, less KAIA burns and supply grows a little faster. That is the reverse of chains where more use means more burning.
 
 ## What to watch in the next 90 days
 
-**Dec 20 2026:** the third reward-pool burn, **2,431,005 KAIA**, is due. The same day is the last point at which staked KAIA left in the old contracts still counts for the reward program.
+**Dec 18 2026:** Marblex and Netmarble leave the group of companies that run Kaia, two weeks after Hex Trust and BCW left on Dec 4 2026. Departures do not change the supply, but they show who still backs the chain.
 
-**Jan 19 2027:** the fourth burn, about **2.40M KAIA**. Its exact size is set when the Foundation posts its monthly report in mid-December, and deposits of a yen stablecoin count for the first time in that month.
+**Dec 20 2026:** the next reward burn of **2,431,005 KAIA** is due, followed by about **2.42M KAIA** around Jan 19 2027 and about **2.40M KAIA** around Feb 18 2027. A late or smaller burn would push supply growth up.
 
-**Feb 18 2027:** the fifth burn, about **2.30M KAIA**, only eight days before this window ends. A slip of more than a week would push it into the next quarter.
+**Jan 7 2027:** the network upgrade that lets any qualified validator join is set for this day. It leaves the mint alone. Stakers who have not moved to the new staking contracts, including everyone backing Verichain, which was dropped on Dec 8 2026, stop earning rewards until they do.
 
-**No date yet:** the permissionless upgrade, which ran on Kaia's test network on Nov 18 2026. It changes who can run a validator and how stakers are paid, not how many KAIA each block creates. The Foundation also plans a separate review of the block mint itself; no proposal has been posted, but a cut would be the biggest change to this picture.
+**Any day:** a proposal to cut the 9.6 KAIA mint, or to start a fee-funded buyback. Kaia has promised both as later steps but has set no date for either.
 
 ## Summary
 
-Kaia creates 9.6 KAIA every block with no cap, which came to **74.61M KAIA** between Aug 30 and Nov 28 2026.
+KAIA supply grew by **+1.07%** in the 90 days to Dec 8 2026 and should grow about **+1.04%** in the next 90 days.
 
-Burns of unearned rewards and fees took back **5.04M KAIA**, so supply grew about **1.07%** in 90 days, close to the **1.09%** other trackers show.
+Kaia mints a fixed **9.6 KAIA** per block, which came to **74,611,843 KAIA** over the 90 days, with no cap, no vesting and no buyback.
 
-Three monthly burns worth about **7.13M KAIA** are due by Feb 18 2027, so supply should grow about **1.04%** over the next 90 days.
+Burns of unearned rewards removed **4,905,146 KAIA** and fee burns **130,345 KAIA**, about one coin for every fifteen created.
 
-The Foundation's funds hold about **245.8M KAIA**, already circulating, and the one thing that would change the trend is a cut to the block mint, which is planned but not yet proposed.
+The Kaia Ecosystem Fund and the Kaia Infrastructure Fund hold about **244M KAIA** between them, all already counted as circulating, and they spend it steadily.
 
-*Checked Nov 28 2026. Data and explanation only, not financial advice.*
+*Checked Dec 8 2026. Data and explanation only, not financial advice.*

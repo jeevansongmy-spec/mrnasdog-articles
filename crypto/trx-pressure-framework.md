@@ -1,67 +1,61 @@
 ---
-title:         "TRX Inflation Analysis · November 2026 · Mixed flows · supply roughly steady"
-description:   "TRX supply rose +0.14% in 90 days: 352.39M new TRX in block rewards vs a 217.61M TRX fee burn, about 62% handed back. No supply cap, no vesting, no buyback."
+title:         "TRX Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
+description:   "TRX supply rose +0.14% in 90 days: 352.39M new TRX in block rewards vs a 216.95M TRX fee burn, about 62% of it. No supply cap, no vesting and no buyback."
 canonical_url: "https://mrnasdog.com/research/trx/inflation"
 tags:          ["crypto", "trx", "tron", "payments"]
 published:     true
 ---
-# TRX Inflation Analysis · November 2026 · Mixed flows · supply roughly steady
+# TRX Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
 *Originally published at [mrnasdog.com/research/trx/inflation](https://mrnasdog.com/research/trx/inflation).*
 
 <!-- main-page -->
 **Main page:** the full TRX coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/trx](https://mrnasdog.com/research/trx)
 
-TRX supply is creeping up, but only just. Between Aug 30 and Nov 28 2026 TRON paid out **352.39M TRX** in block rewards and burned **217.61M TRX** of fees, so the supply grew a net **+0.14%** in 90 days. TRX has no supply cap and no vesting, and other trackers show almost the same figure, **+0.12%**.
+TRX supply is roughly steady and growing slowly: over the 90 days to Dec 8 2026 it rose about **+0.14%**. TRON mints **136 TRX** with every block, which came to **352.39M TRX**, and destroys the fees people pay to use the chain, which came to **216.95M TRX**. There is no supply cap, nothing left to vest and no buyback, and an independent supply reading over the same 90 days shows **+0.15%**.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days TRON created about **134.77M** more TRX than it destroyed. Measured against the **95.06B TRX** in circulation, that is a rise of **+0.14%**, and we expect about the same over the next 90 days because neither the reward nor the fee price is due to change. Other trackers put the same period at **+0.12%**, a difference of just **0.02 points**, so the coin page carries no warning note. The label for TRX this quarter is **mixed flows, supply roughly steady**: a large mint, a large burn, and a small gap between them that leans towards growth.
+From Sep 9 to Dec 8 2026 TRON added **352.39M TRX** and burned **216.95M TRX**, so **135.44M** more TRX exist than 90 days ago, a net rise of **+0.14%** on about **95.08B** circulating TRX. An independent reading of the circulating supply over the same window shows **+0.15%**. The gap between the two is about **0.005 percentage points**, far too small to matter, so the TRX coin page carries no warning note. The next 90 days should look the same, because block pay is fixed by a network setting and the fee burn has held near the same level, day after day, for months. In one label: TRX is a fee-burning, uncapped chain whose burn currently covers about three fifths of its new coins, so supply creeps up slowly.
 
 ## Sell pressure: where new TRX comes from
 
-**Block rewards.** Every block on TRON creates **136 new TRX**. Eight of them go to the Super Representative that produced the block, and 128 go into a voting pool that is shared by the top 127 candidates and the people who voted for them. A block comes every three seconds, and from Aug 30 to Nov 28 2026 the chain made **2,591,073 blocks**, a handful short of a perfect record because a few slots were missed and missed slots pay nothing. That works out to **352,385,928 TRX**, or about **3.92M TRX a day**. The reward has stood at 136 TRX since June 2025, when the network halved the producer reward and trimmed the voting reward.
+Protocol inflation is the only real source of new TRX. Every block pays **8 TRX** to the Super Representative that produced it and **128 TRX** into a pool shared by the people who vote for the top 127 candidates, and from Sep 9 to Dec 8 2026 the network produced **2,591,133** blocks, so it minted **352.39M TRX**, close to **3.92M** a day. A slot that a producer misses pays nothing, which is why the count sits a little under the 28,800 blocks a day the three-second rhythm allows. This pay was cut to its present level in June 2025, and no vote to change it is open today.
 
-**Vesting unlocks.** Zero. TRX has no team or investor tokens waiting on a schedule. All but about **96K TRX** already counts as circulating.
-
-**Foundation and other unscheduled releases.** Zero. No team pool sits outside the circulating count, so there is nothing locked away that could suddenly be released into the market.
-
-**Long-term locks and bankruptcies.** Zero. No court case or failed company is holding TRX for a future payout.
+Vesting unlocks add nothing. TRX has no vesting schedule left, so no locked batch is still waiting for a date. Foundation and unscheduled unlocks also add nothing, because every large holder's coins already count as circulating: only about **93,165 TRX** sits outside the circulating count at all. Long-term locked coins add nothing either: no court case, failed company or locked pool is holding TRX back for a later release.
 
 ## Buy pressure: where new TRX goes
 
-**Buyback.** Zero. TRON has no programme that buys TRX back with network income.
+TRON has no programmatic buyback for TRX. The buyback and burn programs in the wider TRON family are for other tokens, such as JST and SUN, and none of them buys TRX.
 
-**Fee burn.** To send a transaction on TRON you need energy and bandwidth. People who stake TRX get these for free; everyone else pays in TRX, and that TRX is destroyed. From Aug 30 to Nov 28 2026 the burn took **217,611,482 TRX**, about **2.42M a day**, which covered **62%** of the new coins. The burn crept up through the quarter, from about 2.36M a day in September to about 2.48M a day in November, and its busiest day was **Nov 2 2026** at 3.64M TRX. Still, it was **10%** smaller than in the 90 days before, and well below the 332M TRX burned in the same stretch of 2025, before cheaper fees and more staking took hold.
+The protocol fee burn is the one big buyer. When a user pays TRX for energy or bandwidth, mostly to send USDT, the network destroys those coins. From Sep 9 to Dec 8 2026 that burn came to **216.95M TRX**, about **2.41M** a day, and it cancelled about **62%** of the new coins. The burn moves with use: it ran near **2.33M** a day in September, near **2.43M** in October and November and about **2.52M** in the first week of December, with weekends always the quietest days. The same 90 days a year ago burned **334.45M TRX**, so the burn is about a third smaller than it was. Two choices explain that: TRON cut the price of energy by more than half in August 2025, and more users now stake TRX to get energy for free instead of burning it.
 
-**Foundation buying.** Zero. The Foundation is not buying TRX. Tron Inc., a company listed on Nasdaq, keeps buying small lots of about 160K TRX and held more than **724.8M TRX** after its Nov 22 2026 purchase, and the TRXS spot fund has held TRX since it began trading on Sep 9 2026. Both buy coins that are already circulating, so the count does not change.
-
-**New long-term locks.** Zero. Staked TRX still counts as circulating. About **45.22B TRX** was staked on Nov 27 2026, a little below the 45.69B at the end of August.
+There is no foundation buy. Tron Inc., a company listed in New York, keeps buying small lots of TRX and held more than **726.8M TRX** after adding **174,222** on Dec 4 2026, and a US fund that holds and stakes TRX has traded since Sep 9 2026. Both buy coins that already circulate, so neither takes TRX out of the count. New long-term locks remove nothing as well: about **45.05B TRX** is staked for votes and energy, but staked TRX still counts as circulating and can be unstaked after 14 days.
 
 ## Foundation and overhang
 
-TRON has no locked reserve hanging over the market. The two old Foundation wallets from the 2018 launch now hold only about **283 TRX** between them. The biggest question mark is the founder. Reports from September 2025 said wallets tied to Justin Sun hold around **60B TRX**, roughly six in ten coins; he disputes that figure. Whatever the true amount, those coins are already part of the circulating supply, so if they were sold they would change who owns TRX, not how much TRX exists. The same goes for Tron Inc.'s 724.8M TRX and for the coins sitting on exchanges.
+The largest single holder is the founder, Justin Sun. Press reports in 2025, based on wallets his team showed to a news group, put him near **60B TRX**, close to two thirds of all TRX; he disputes the figure and took the matter to court, and his wallets are not published. The TRON DAO Reserve, which manages money for the TRON ecosystem, does not publish its TRX balance either. The two old foundation wallets from the 2018 main network launch hold only about **283 TRX** and have not moved since 2020.
+
+All of these coins are already part of the circulating count, so a sale would add selling, but not new TRX. We re-read these holders at every rebuild, and if a team-held balance falls between two rebuilds, the outflow is booked as a foundation release at the next one.
 
 ## How TRX compares to other proof-of-stake Layer 1 chains
 
-Most big proof-of-stake chains pay their validators with new coins and win some of it back by burning fees. The difference is in the balance between the two. Ethereum ties its issuance to how much ETH is staked, and its burn has been small since rollups moved most activity off the main chain. Solana pays validators on a yearly rate that steps down over time. TRON pays a fixed **136 TRX** a block, so the mint barely moves from one quarter to the next, while the burn rises and falls with how many people pay fees in TRX rather than staking for free energy.
+TRX sits in the same family as Ethereum: no supply cap, a steady stream of new coins to the people who run the network, and a burn that destroys part of every fee. The difference is weight. On TRON the burn is large next to the mint and cancels most of it, while on Ethereum the burn has recently taken back only a small slice of validator pay. TRON's burn is tied to stablecoin traffic, mostly USDT transfers, so it behaves more like a toll on payments than a toll on trading.
 
-That makes TRON unusual. Its burn is huge by the standards of the sector, mainly because so many people move dollar stablecoins on it every day; in the same three months of 2025 the burn covered about 94% of the new coins. Since the fee price was cut in August 2025 and staking has grown, the burn now covers only about six in ten. TRX now sits in the middle of the group: it is not shrinking, but it grows far more slowly than chains with a high fixed inflation rate.
+BNB works the other way round: it has a fixed supply and a scheduled quarterly burn, so its count only goes down. Solana mints new SOL on a schedule that falls each year and burns part of its fees, so its new supply comes from a planned curve rather than from a fixed pay per block. Against these, TRX is the chain where the outcome depends most on one setting, the energy price: a higher price or busier days can flip TRX to shrinking, as it did in every month from March 2024 to August 2025, while cheaper energy and more staking keep it growing slowly.
 
 ## What to watch in the next 90 days
 
-**Fee proposals.** No change to the block reward or the fee price was open on the network on Nov 28 2026. A proposal to cut the multi-signature fee, last updated on Nov 12 2026, is still only a discussion. Any vote to lower fees would shrink the burn and push supply growth up.
+The java-tron v4.8.3 upgrade, named Antisthenes, became a required update on TRON's Nile test network on Dec 7 2026 and is planned for the main network in December 2026; it tightens checks and starts closing the old built-in Bancor exchange, but it does not change block pay or fee prices.
 
-**The next quarterly fee review.** TRON's community posts a review of fees after each quarter; the third-quarter one came on Oct 21 2026 and said staking now pays for more than 90% of all energy. The review of the last quarter of 2026 should follow in early 2027.
+Justin Sun said on Dec 5 2026 that TRON plans to deliver a complete post-quantum security solution in the first quarter of 2027; that is a security change, not a supply change, but any vote it brings could carry fee or resource settings with it.
 
-**Stablecoin traffic.** Most of the burn comes from people moving dollar stablecoins. The total supply of USDT shrank sharply in late November 2026; if fewer dollars move on TRON, fewer fees get paid and less TRX is burned.
+Any new committee proposal on the energy price or block pay would move this reading at once. None was open on Dec 8 2026, and a vote needs 18 of the 27 Super Representatives within three days.
 
-**Tron Inc.'s buying.** On Oct 14 2026 Tron Inc. set up a share sale of up to **$200M** to buy more TRX. Its buying does not change the supply, but it is one of the few steady buyers of the new coins.
-
-**Next check.** The next 90-day window ends on **Feb 26 2027**. At today's pace that window should add another **352.39M TRX** and burn about **217.61M TRX**.
+The burn per day is the number that decides the direction: it would need to rise from about **2.41M** to above **3.92M TRX** a day for supply to start shrinking, so a wave of new USDT traffic is what to look for.
 
 ## Summary
 
-TRX supply rose **+0.14%** from Aug 30 to Nov 28 2026, a slow climb rather than a real inflation problem. TRON mints a fixed 136 TRX a block, **352.39M TRX** over the quarter, and burned **217.61M TRX** of fees, about 62% of the new coins. TRX has no vesting, no locked team pool and no buyback, so the block reward and the fee burn are the only things that change the supply. Whether TRX shrinks again depends on fees: more paid traffic or a higher fee price would tip it back towards deflation, while more staking and cheaper fees keep it growing slowly.
+TRX supply grew about **+0.14%** in the 90 days to Dec 8 2026, a roughly steady reading with mixed flows. TRON mints **352.39M TRX** every 90 days through fixed block pay and burns user fees, which removed **216.95M TRX** in the same window, about 62% of the new coins. TRX has no supply cap, no vesting and no buyback, so the fee burn is the only brake, and it is weaker than a year ago because energy is cheaper and more users stake for it. The main risk to holders is not new supply but the founder's very large holding, which already counts as circulating and could reach the market at any time.
 
-*Checked Nov 28 2026. Data and explanation only, not financial advice.*
+*Checked Dec 8 2026. Data and explanation only, not financial advice.*

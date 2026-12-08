@@ -1,6 +1,6 @@
 ---
-title:         "HYPE Inflation Analysis · November 2026 · Supply was growing · trend cooling"
-description:   "HYPE supply grew +1.01% in 90 days: 4.36M HYPE of team payouts and 758K of staking pay against 2.51M of fee buybacks and 312K of burns. About -0.46% next. Checked Nov 28 2026"
+title:         "HYPE Inflation Analysis · December 2026 · Supply was growing · trend cooling"
+description:   "HYPE supply rose 0.58% in 90 days as 3.99M HYPE of team payouts beat a 3.03M fee buyback; with payouts small, it is set to shrink 0.61% by Mar 8 2027."
 canonical_url: "https://mrnasdog.com/research/hype/inflation"
 tags:          ["crypto", "hype", "hyperliquid", "defi"]
 published:     true
@@ -10,56 +10,52 @@ published:     true
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Hyperliquid, see [mrnasdog.com/research/hype](https://mrnasdog.com/research/hype).
 
-# HYPE Inflation Analysis · November 2026 · Supply was growing · trend cooling
+# HYPE Inflation Analysis · December 2026 · Supply was growing · trend cooling
 
-HYPE supply grew **+1.01%** in the 90 days to Nov 28 2026 and is set to shrink about **−0.46%** in the next 90 days. Hyperliquid's core team released **4.36M HYPE** and staking paid **758K HYPE** to ordinary holders, while the Assistance Fund bought back **2.51M HYPE** with trading fees and burns removed about **312K HYPE**. The on-chain cap is 1 billion HYPE, and other trackers show **+6.83%** because of two one-day jumps in their count that no on-chain flow matches.
+HYPE supply grew a little over the last 90 days and should shrink over the next 90. Between Sep 9 and Dec 8 2026, **4.79M HYPE** reached the market, mostly from Hyperliquid team payouts, while the fee-funded Assistance Fund and outright fee burns took **3.40M HYPE** away, a net change of **+0.58%** on **237.57M** circulating HYPE. HYPE has a hard cap of one billion coins, and other trackers show **+6.82%** for the same 90 days because their supply count jumped in one step on Oct 28 2026.
 
 ## The verdict, in one paragraph
 
-From Aug 30 to Nov 28 2026, **5.22M HYPE** reached the market and **2.82M HYPE** left it, so the HYPE float grew **+1.01%**. Other trackers put the same 90 days at **+6.83%**, a gap of **5.82 points**, so the coin page carries a warning note. The difference comes from the supply count those trackers use: it sat near 222.4M HYPE from Aug 18 to Oct 27 2026, jumped 17.0M HYPE in one day on Oct 28 and fell 1.66M HYPE on Nov 14. No HYPE of that size moved on-chain on either day. Looking ahead, team payouts slow down while the fee buyback keeps the same dollar pace at a lower price, so the next 90 days point to about **−0.46%**. HYPE is a buyback-driven coin whose supply rises only when the team pays itself in bulk.
+HYPE supply rose **+0.58%** in the 90 days to Dec 8 2026 and is on course to fall about **0.61%** in the 90 days to Mar 8 2027. Other trackers read **+6.82%** for the same window, a gap of **6.24 percentage points**, so the HYPE coin page carries a warning note. The gap is not hidden selling: the supply count those trackers use stood near **222.4M HYPE** until Oct 27 2026, rose **17.0M HYPE** in a single day on Oct 28 2026 and dropped **1.66M HYPE** on Nov 14 2026, and no coins of that size moved on the Hyperliquid chain on either day. The honest label for HYPE today is a capped exchange token whose buyback nearly matches its unlocks, and which tips into shrinking once the team payouts stay small.
 
 ## Sell pressure: where new HYPE comes from
 
-**Protocol inflation added 757.92K HYPE.** Hyperliquid pays stakers from a reserve set aside at launch, about 2.24% a year on the 437M HYPE staked today, and the rate falls as more HYPE is staked. The reserve paid out roughly 2.42M HYPE in the window, but most of that went to wallets whose HYPE is not counted as circulating: the core team, the Hyper Foundation and the grants wallet. Only the part paid to ordinary stakers, 758K HYPE, enters the float. The reserve still holds 409.55M HYPE.
+Protocol inflation added **744.80K HYPE** to the market. Hyperliquid pays stakers from a future-emissions reserve at about **2.27%** a year with **435.46M HYPE** staked, roughly **2.44M HYPE** every 90 days, but seven of every ten staked HYPE belong to the team, the Hyper Foundation and the grants wallet, and their staking pay never leaves those wallets.
 
-**Vesting unlocks added 4.36M HYPE.** The core team's 238.40M HYPE sits staked in one wallet and is paid out about once a month, around the 6th. The team released 433,416 HYPE on Sep 6, 3,750,000 HYPE on Oct 7, which was sold in one block to a single buyer, and 179,706 HYPE on Nov 6 2026. The team's calendar allows about 9.92M HYPE a month, so HYPE's team has been taking a small share of what it could. For the next 90 days, 60,000 HYPE is already queued for Dec 6 2026, and January and February should bring about the past year's average, some 810K HYPE each, for **1.68M HYPE** in total.
+Vesting unlocks were the largest source, at **3.99M HYPE**. The core contributors hold **238.49M HYPE** in one wallet that vests on paper at about **9.92M HYPE** a month, yet Hyperliquid Labs pays out only a slice of that each month, always around the 6th. On Oct 7 2026 the team wallet sent **3.75M HYPE** to a single buyer in a private sale, and the buyer has since staked most of it; the Nov 6 payout was **179,700 HYPE** and the Dec 6 payout **60,000 HYPE**. Team payouts over the last 12 months averaged about **670K HYPE** a month, which puts the Jan 6, Feb 6 and Mar 6 2027 payouts at about **2.01M HYPE** together.
 
-**Foundation and unscheduled unlocks added 101.5K HYPE.** The Hyper Foundation sent out 50,000 HYPE on Aug 31 and another 50,000 HYPE on Nov 13 2026, and the community-grants wallet paid 1,500 HYPE in small grants. These sends come at no fixed time, so the next 90 days book nothing until the next one happens.
-
-**Long-term locked or bankruptcy: zero.** No court case, bankrupt firm or frozen estate holds HYPE for a later payout.
+Foundation and unscheduled unlocks came to **51.50K HYPE**: the Hyper Foundation sent **50,000 HYPE** out on Nov 13 2026 and the grants wallet paid **1,500 HYPE** in small grants. These sends have no schedule, so the next 90 days carry none. Long-term locked or bankruptcy supply is zero, because no court case or failed company holds HYPE for a later payout.
 
 ## Buy pressure: where new HYPE goes
 
-**The programmatic buyback removed 2.51M HYPE.** Hyperliquid's Assistance Fund turns nearly all trading fees into HYPE bought on the open market, and since October 2026 it also receives most of the interest earned on the USDC users keep on the exchange. Its balance rose from 46.87M to 49.38M HYPE between Aug 29 and Nov 27 2026, for about $201M. The fund sits at a system address with no private key, and validators voted in December 2025 to treat its HYPE as burned. At today's price of about $62.50, the same dollars buy about **3.22M HYPE** in the next 90 days, which is why the outlook turns negative.
+The programmatic buyback removed **3.03M HYPE**. About 99% of Hyperliquid trading fees, plus a share of the interest earned on stablecoins parked on the exchange, flow to the Assistance Fund, which buys HYPE on the open market every few minutes. The fund lives at a system address with no private key, and validators voted in December 2025 to count its HYPE as burned. Its balance climbed from **47.07M** to **50.11M HYPE** between Sep 9 and Dec 8 2026, close to **$229M** of buying. Because the fund spends dollars, a lower HYPE price buys more coins: at today's price the same dollars would take about **3.84M HYPE** off the market over the next 90 days.
 
-**The protocol fee burn removed 311.70K HYPE.** Gas paid on HyperEVM and the fees for launching new tokens are destroyed. HYPE total supply fell from about 998.98M to 998.67M in the window, and the pace rose through November.
+The protocol fee burn destroyed **362.88K HYPE**. HyperEVM gas, the priority fees traders pay to jump the order queue and the HYPE spent in token-listing auctions are burned outright, and the HYPE total supply shows it. Busy days burn the most: about **52,000 HYPE** went in the five days after the Dec 3 2026 sell-off.
 
-**Foundation buy: zero.** The Hyper Foundation has announced no HYPE buying. Hyperliquid Strategies and the US spot HYPE funds trade coins that already circulate, so their buying leaves the count unchanged.
-
-**New long-term lock: zero.** Staked HYPE still counts as circulating, and so does the HYPE that market builders stake to launch new markets.
+A Foundation buy is zero, because the Hyper Foundation does not buy HYPE; Hyperliquid Strategies, the US spot HYPE funds and the HYPE fund Fidelity filed for on Dec 4 2026 trade coins that already circulate. A new long-term lock is also zero: staked HYPE, including the **500K HYPE** each HIP-3 market builder must stake, still counts as circulating and can leave in seven days.
 
 ## Foundation and overhang
 
-Four pools of HYPE sit outside the float, and each one is tracked on-chain. The largest is the staking reserve, **409.55M HYPE**, which drains only as staking pay. Next is the core team's wallet, **238.40M HYPE**, all staked, with 60,000 HYPE already in the unstaking queue for the Dec 6 2026 payout. The Hyper Foundation holds **60.67M HYPE**, all staked, and a grants wallet holds about **2.98M HYPE**. The Assistance Fund's **49.40M HYPE** only ever grows and counts as burned. If the team, Foundation or grants balance falls between checks, that outflow enters the HYPE ledger at the next check.
+Most HYPE has not reached the market yet. The future-emissions reserve holds **409.28M HYPE** and releases it only as staking pay. The core-contributor wallet holds **238.49M HYPE**, all of it staked, and pays out monthly around the 6th. The Hyper Foundation holds **60.71M HYPE**, staked, and its sends come without notice. The community grants wallet holds **2.98M HYPE**, and the Foundation's five validator operators hold about **401K HYPE** of their own stake. The Assistance Fund holds **50.13M HYPE** and only ever buys. Every one of these balances sits at a public address that is read again at each refresh, and if any of them falls between refreshes, the outflow enters the Foundation and unscheduled unlocks row at the next refresh.
 
-## How HYPE compares to other trading-platform chains
+## How HYPE compares to other buyback-funded exchange chains
 
-Most exchange coins shrink supply on a timetable. BNB, for example, burns coins once a quarter by a published rule. HYPE does it continuously: the Assistance Fund buys every day with the fees it receives, so the size of the buyback follows trading activity and the HYPE price, not a calendar. When the HYPE price falls, the same fees buy more HYPE, which is what tips the next 90 days below zero.
+HYPE belongs with exchange tokens whose fees buy back the coin, but the HYPE buyback is unusual in two ways. It runs all day in small pieces straight from protocol fees rather than in a quarterly batch decided by a company, and the coins it buys land at an address nobody can spend from. Exchange tokens that burn on a quarterly schedule remove supply in steps on announced dates; HYPE removes it continuously, so the HYPE buyback rises and falls with Hyperliquid trading volume week by week.
 
-Against fee-burn chains such as Ethereum, HYPE's new supply is small and mostly goes to insiders: staking pay to ordinary holders was only 758K HYPE in 90 days. The real supply risk for HYPE is not staking but the team's 238.40M HYPE. The team has taken far less than its calendar allows so far, but a single large payout, like the 3.75M HYPE on Oct 7 2026, can outweigh a month of buybacks.
+Where HYPE differs from fixed-supply exchange tokens is the overhang. Close to three quarters of the HYPE that exists still sits with the team, the Foundation and the emissions reserve, so the HYPE supply story depends as much on how fast Hyperliquid Labs pays out as on how much the buyback spends. Tokens with all supply already out have only the buyback side to watch; HYPE has both sides moving, and the team payout is the side that can swing a quarter, as the single **3.75M HYPE** sale on Oct 7 2026 showed.
 
 ## What to watch in the next 90 days
 
-**Dec 6 2026:** the team's monthly payout, 60,000 HYPE already in the unstaking queue.
+**Jan 6 2027**: the next HYPE team payout, the first of three in the window; the team wallet starts its seven-day unstake about a week earlier, so the amount shows on-chain around Dec 30 2026.
 
-**Early December 2026:** the next monthly payment of USDC interest to the Assistance Fund, which adds to the HYPE it buys.
+**Feb 6 2027** and **Mar 6 2027**: the second and third payouts; a repeat of the Oct 7 2026 private sale would add millions of HYPE at once, while payouts near the recent **60,000 HYPE** would leave the buyback well ahead.
 
-**Jan 6 2027 and Feb 6 2027:** the next two team payouts. We expect about 810K HYPE each; a bulk sale like October's would push the HYPE ledger back above zero.
+Trading volume and fees through January 2027: the week to Dec 7 2026 brought Hyperliquid its largest fee week on record, and every such week means more HYPE bought for the Assistance Fund.
 
-**Any Foundation send:** the Hyper Foundation last sent 50,000 HYPE on Nov 13 2026, with no public schedule for the next one.
+The HIP-5 proposal, which would send 5% of fees to a second fund and cut the HYPE buyback share to 94%, is still only a proposal; if it passes, the HYPE buyback would shrink by about a twentieth.
 
 ## Summary
 
-Hyperliquid's HYPE supply grew **+1.01%** in the 90 days to Nov 28 2026, mainly because the core team released **4.36M HYPE**, including one 3.75M block sold on Oct 7. The Assistance Fund bought back **2.51M HYPE** with trading fees and burns took about 312K HYPE, so most new HYPE was taken back. With smaller team payouts ahead and the buyback buying more at a lower price, the next 90 days point to about **−0.46%**. The key risk is the team's 238.40M HYPE, and the on-chain cap stays at 1 billion HYPE.
+HYPE supply grew **+0.58%** in the 90 days to Dec 8 2026, as **3.99M HYPE** of Hyperliquid team payouts and **745K HYPE** of staking pay outran a **3.03M HYPE** buyback and a **363K HYPE** fee burn. With the team's recent monthly payouts small and the buyback buying more coins at a lower price, HYPE supply is on course to shrink about **0.61%** by Mar 8 2027. The key risk is the overhang: the team, the Hyper Foundation and the emissions reserve still hold about **712M HYPE** under a one-billion cap, and one large private sale can flip a quarter. Other trackers show **+6.82%** for the same 90 days because their supply count was raised in one step, not because more HYPE was sold.
 
-*MrNasdog Pressure Framework analysis of HYPE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 28 2026.*
+*MrNasdog Pressure Framework analysis of HYPE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 8 2026.*

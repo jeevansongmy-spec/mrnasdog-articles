@@ -1,6 +1,6 @@
 ---
 title:         "Monero (XMR) Tokenomics: +0.21% New Supply in 90 Days"
-description:   "As of Nov 28 2026, new Monero supply runs at +0.21% over 90 days and +0.84% over 12 months."
+description:   "As of Dec 8 2026, new Monero supply runs at +0.21% over 90 days and +0.84% over 12 months."
 canonical_url: "https://mrnasdog.com/research/xmr"
 content_type:  "coin_hub"
 tags:          ["crypto", "xmr", "monero", "should-i-buy"]
@@ -8,11 +8,11 @@ published:     true
 ---
 # Monero (XMR) Tokenomics: +0.21% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/xmr (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/xmr (checked Dec 8 2026)*
 
-As of Nov 28 2026, new Monero supply runs at **+0.21%** over 90 days and **+0.84%** over 12 months.
+As of Dec 8 2026, new Monero supply runs at **+0.21%** over 90 days and **+0.84%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 7 2026)
+- **Long-run signal:** mixed (Dec 8 2026)
 - **Score:** 6.5/10 — supply 3/5, demand 3.5/5
 - **New supply:** +0.21% in 90 days · +0.84% in a year
 - **Demand:** strong (3.5/5)
@@ -20,13 +20,13 @@ As of Nov 28 2026, new Monero supply runs at **+0.21%** over 90 days and **+0.84
 
 ## Where new Monero comes from
 
-Monero pays miners a fixed 0.6 XMR per block with no cap and burns nothing, so supply rises a steady 0.21% every 90 days.
+Monero pays miners 0.6 new XMR every block with no cap and burns nothing, so supply grows about 0.21% every 90 days.
 
-New XMR: +0.21% in 90 days, +0.84% in a year. Supply score 3/5, "light" (place 66 of 100).
+New XMR: +0.21% in 90 days, +0.84% in a year. Supply score 3/5, "light" (place 64 of 99).
 
 ## Demand today
 
-Monero demand: 3.5/5 (**strong**), place #21 among 109 coins — interest today plus the buying that could come later.
+Monero demand: 3.5/5 (**strong**), place #19 among 108 coins — interest today plus the buying that could come later.
 
 Extra Monero demand detail for members stays on the live page.
 
@@ -36,7 +36,7 @@ Extra Monero demand detail for members stays on the live page.
 
 ### ▼ Exchange bans
 
-KuCoin drops XMR Nov 30 after MEXC; EU ban Jul 10 2027.
+KuCoin dropped XMR Nov 30 after MEXC; EU ban Jul 10 2027.
 
 Good for the price: Exchanges list XMR. Bad for it: More delistings. Today: the price-down case.
 
@@ -48,14 +48,14 @@ Good for the price: Exchanges list XMR. Bad for it: More delistings. Today: the 
 | Jun 15 2026 | Philippines bans XMR |
 | Oct 24 2026 | Kraken keeps XMR listed |
 | Nov 17 2026 | MEXC delists XMR |
-| Nov 30 2026 | KuCoin delists XMR (coming) |
+| Nov 30 2026 | KuCoin delists XMR |
 | Jul 10 2027 | EU privacy-coin ban (coming) |
 
-*Checked Nov 28 2026*
+*Checked Dec 8 2026*
 
 ### ▲ Mining attacks
 
-Hashrate 5.86 GH/s, record 6.86; worst attack was Sep 14 2025.
+Hashrate 5.9 GH/s, record 6.86; worst attack was Sep 14 2025.
 
 Strong, no attacks → price up · An attack → price down. Now: ▲ up side.
 
@@ -64,9 +64,9 @@ Strong, no attacks → price up · An attack → price down. Now: ▲ up side.
 | Sep 30 2026 | 6.17 GH/s |
 | Oct 31 2026 | 6.5 GH/s |
 | Nov 30 2026 | 6.86 GH/s |
-| Dec 7 2026 | 5.86 GH/s |
+| Dec 9 2026 | 5.9 GH/s |
 
-*Checked Dec 7 2026*
+*Checked Dec 9 2026*
 
 ### • FCMP++ upgrade
 
@@ -84,37 +84,37 @@ Upgrade ships → price up · Delay or bug → price down.
 | Nov 23 2026 | XMRig ready for FCMP++ |
 | Nov 28 2026 | Mainnet: no date yet |
 
-*Checked Nov 28 2026*
+*Checked Dec 8 2026*
 
 ## Questions about XMR supply
 
 ### Is Monero (XMR) inflationary or deflationary?
 
-Monero (XMR) is inflationary right now: its supply changes +0.21% over the next 90 days and +0.84% over the next year (checked Nov 28 2026). More XMR is added than removed.
+Monero (XMR) is inflationary right now: its supply changes +0.21% over the next 90 days and +0.84% over the next year (checked Dec 8 2026). More XMR is added than removed.
 
 ### What is the XMR inflation rate in 2026?
 
-About +0.84% a year: that is how much Monero (XMR) supply changes over the next 12 months, with +0.21% in the next 90 days (checked Nov 28 2026). That puts XMR #66 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.84% a year: that is how much Monero (XMR) supply changes over the next 12 months, with +0.21% in the next 90 days (checked Dec 8 2026). That puts XMR #64 of 99 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XMR token unlock?
 
-No dated Monero (XMR) unlock is scheduled in the next 90 days (checked Nov 28 2026). New XMR still arrives: about 38.9K XMR in 90 days.
+No dated Monero (XMR) unlock is scheduled in the next 90 days (checked Dec 8 2026). New XMR still arrives: about 38.8K XMR in 90 days.
 
 ### Does Monero burn or buy back XMR?
 
-Not in a way that removes XMR today: nothing takes XMR off the market over the next 90 days (checked Nov 28 2026). Nothing comes back out: Monero has no fee burn and no buyback. Fees go to miners.
+Not in a way that removes XMR today: nothing takes XMR off the market over the next 90 days (checked Dec 8 2026). Nothing takes XMR off the market: no fee burn (all 641 XMR of fees went to miners), no buyback, no staking lock.
 
 ### Where does new XMR supply come from?
 
-In our count, about 38.9K new XMR reaches the market over the next 90 days (checked Nov 28 2026). How it works: Miners earn 0.6 new XMR every block, forever: 38,852 XMR from Aug 30 to Nov 28 2026. No vesting, no team treasury.
+In our count, about 38.8K new XMR reaches the market over the next 90 days (checked Dec 8 2026). How it works: Mining is the only new XMR: 0.6 coins a block, forever, which came to 38,825 XMR from Sep 9 to Dec 8 2026 (about 431 a day). No premine, no vesting, no team treasury.
 
 ### How much XMR is in circulation?
 
-About 18.8M XMR is in circulation (checked Nov 28 2026). Over the next 90 days that changes +0.21%, and over a year +0.84%.
+About 18.8M XMR is in circulation (checked Dec 8 2026). Over the next 90 days that changes +0.21%, and over a year +0.84%.
 
-### Does XMR have more new supply than LEO, LINK or ADA?
+### Does XMR have more new supply than LINK, ADA or XLM?
 
-Over the next 90 days (checked Nov 28 2026): XMR +0.21%, LEO −0.06%, LINK +1.47%, ADA +0.29%. XMR sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 8 2026): XMR +0.21%, LINK +1.47%, ADA +0.29%, XLM +2.26%. XMR has the least new supply of these 4 coins.
 
 ## Where to read the rest of XMR
 
