@@ -1,69 +1,73 @@
 ---
-title: "XLM Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description: "XLM supply is growing: no new coins from the network, but the Foundation paid out 803.69M XLM in 90 days against 636K XLM of fees held back, +2.26% net."
+title: "XLM Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description: "Stellar mints no new XLM, yet supply rose +2.06% in 90 days: the Foundation paid out 733.89M XLM, while the fee pool locked away only 624K XLM in return."
 canonical_url: "https://mrnasdog.com/research/xlm/inflation"
 tags: ["crypto", "xlm", "stellar", "payments"]
 published: true
 ---
 Originally published at [https://mrnasdog.com/research/xlm/inflation](https://mrnasdog.com/research/xlm/inflation) by MrNasDog.
 
-# XLM Inflation Analysis · November 2026 · Supply growing · projected to keep growing
+# XLM Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
 <!-- main-page -->
 **Main page:** the full XLM coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/xlm](https://mrnasdog.com/research/xlm)
 
-**XLM** supply is growing: the circulating count rose about **+2.26%** in the 90 days to Nov 29 2026, and the same pace is expected for the next 90 days. The Stellar network itself has created no new XLM since inflation was switched off in 2019, so every new coin in the market comes from the Stellar Development Foundation, which paid out **803.69M XLM** in the window. Fees held in Stellar's locked fee pool took back only **636,287 XLM**, and the total supply stays capped at about **50.0B XLM**.
+*Checked Dec 9 2026.*
+
+**TL;DR:** Stellar has not made a single new XLM since 2019, yet the amount of XLM on the market keeps rising, because the Stellar Development Foundation pays out coins from its large reserve every week. From Sep 10 to Dec 9 2026 the Foundation released **733.89M XLM**, while fees locked away only **624,125 XLM**. Net, circulating supply rose about **+2.06%** in 90 days, the market-wide supply reading shows **+2.17%**, and the next 90 days should look about the same.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Aug 31 to Nov 29 2026, XLM added **803.69M XLM** of sell pressure against **636,287 XLM** of buy pressure, a net rise of **+2.26%** on a circulating supply of **35.49B XLM**. Other trackers show **+2.35%** for the same 90 days, a gap of **0.09 percentage points**, so the two readings agree and the coin page carries no warning note. The next 90 days project the same **+2.26%**, because the Foundation has paid out at a steady pace for more than a year. The cite-able label for Stellar today: a fixed-supply network whose float grows only through Foundation distributions.
+XLM supply is growing, and the growth comes from one place: the Stellar Development Foundation. Over the 90 days from Sep 10 to Dec 9 2026 the Foundation's accounts paid out **733.89M XLM** to the market, about **8.15M XLM** a day. Against that, the network's locked fee pool took in **624,125 XLM**, less than a tenth of one percent of the Foundation's flow. The net result is about **+2.06%** more XLM in circulation in 90 days. The market-wide supply reading for the same window is **+2.17%**, a gap of about **0.11** points, so the two agree and the coin page carries no warning note. We label XLM: supply growing, and projected to keep growing.
 
 ## Sell pressure: where new XLM comes from
 
-Protocol inflation is **zero**. Stellar used to add 1% a year through an inflation payout, but validators voted that payout off on Oct 28 2019, and the network's total coin count read exactly the same on Aug 31 and Nov 29 2026. No XLM is minted per block, per ledger or per vote.
+Network inflation adds nothing. Stellar used to create 1% new XLM a year, but a network vote switched that off in October 2019, and the total coin count on the Stellar ledger read exactly the same on Sep 10, Oct 23 and Dec 9 2026, even though three network upgrades went live in between (on Sep 16, Oct 1 and Nov 23 2026).
 
-Vesting unlocks are **zero**. The 2019 plan put Foundation XLM into two escrow accounts that opened in January 2022 and January 2023; both are now empty apart from 2 XLM each, and no other vesting calendar exists for XLM.
+Vesting adds nothing either. Stellar has no vesting calendar for a team or for investors. The two old time-locked escrow accounts that once held Foundation coins are down to about **2 XLM** each.
 
-Foundation and unscheduled unlocks are the whole story: **803.69M XLM** in 90 days. The Stellar Development Foundation holds XLM that does not count as circulating and spends it on grants, partner deals, staff and sales on exchanges. Its accounts fell from **15.05B XLM** on Aug 31 2026 to **14.24B XLM** on Nov 29 2026, and every coin that left those accounts joined the circulating count. Some went straight to exchanges, which matches the Foundation's own statement that it sells XLM on public exchanges and in direct sales to pay its costs. The pace is steady: roughly 9M XLM a day in this window, and between about 700M and 1B XLM per 90 days across the last sixteen months, which is why the next 90 days carry the same **803.69M XLM**.
+The Foundation is the whole story. The Stellar Development Foundation keeps its XLM in 15 known accounts, split into four programmes: growth, product and innovation, assets and liquidity, and direct development. Coins in those accounts do not count as circulating; the moment the Foundation sends XLM anywhere else, those coins join the market. Between Sep 10 and Dec 9 2026 the 15 accounts fell from **14.93B XLM** to **14.19B XLM**, a net release of **733.89M XLM**. The money paid for grants, partner deals, market making and the Foundation's own costs, and part of it went straight to exchange deposit accounts at Kraken and Bitstamp. The Foundation says itself that it sells XLM on exchanges and in direct sales to pay its bills.
 
-Long-term locked or bankruptcy supply is **zero**. No court case, exchange estate or bankrupt lender holds XLM for a later payout.
+The pace was not even. From Sep 10 to Nov 3 2026 the Foundation released about **9.3M XLM** a day; from Nov 3 to Dec 9 2026 the rate slowed to about **6.4M XLM** a day. Over the whole year the payouts have run every week with no published schedule, so the next 90 days are projected at the same **733.89M XLM** the last 90 days produced.
+
+No court case, failed company or long lock is holding XLM back for a later payout. The **55.44B XLM** the Foundation sent to a locked account in the 2019 burn can never move again.
 
 ## Buy pressure: where new XLM goes
 
-A programmatic buyback is **zero**. Stellar has no buyback contract, and the Foundation does not buy XLM back.
+Stellar has no buyback. No contract, fund or company buys XLM back on behalf of the network, and the Foundation sells rather than buys.
 
-A protocol fee burn is also **zero**. Stellar does not destroy its fees. The only XLM sent to the 2019 burn address in the window was **2.5 XLM**, small gifts that change nothing at this scale.
+Stellar also does not burn its fees. Instead, every transaction fee lands in a pool that nobody can spend, so those coins leave the market for good unless the network one day votes to change the rule. From Sep 10 to Dec 9 2026 the pool grew by **624,125 XLM**, about **6,935 XLM** a day, and it now holds **11.19M XLM**. Fees on Stellar cost a tiny fraction of a cent, so even a busy network adds very little here.
 
-A Foundation buy is **zero**. In the window one account the Foundation had paid earlier sent 57M XLM back, but that return is already netted inside the 803.69M XLM figure, so it is not counted twice.
-
-A new long-term lock is **zero**. Stellar has no staking and no lock-up programme, so holders cannot take XLM off the market that way.
-
-The one real offset is the fee pool: **636,287 XLM** in 90 days. Every Stellar transaction fee lands in a pool that nobody can spend, so those coins stop circulating. The pool grew from **10.49M XLM** to **11.13M XLM** between Aug 31 and Nov 29 2026. The coins are held, not destroyed, and a future validator vote could release them. Against the Foundation's payouts the fee pool takes back less than one coin in a thousand.
+Stellar has no staking either, so nothing pulls coins into a long lock. An idea floated at the Meridian conference in late October 2026 would pay the fee pool out to holders who lock XLM, but it is only a concept, with no proposal text and no vote.
 
 ## Foundation and overhang
 
-The Stellar Development Foundation is the only large holder outside the market. Its four programmes held **14.24B XLM** on Nov 29 2026: Stellar Growth about **5.19B XLM**, Product and Innovation about **3.31B XLM**, Assets and Liquidity about **3.26B XLM**, and SDF Development about **2.48B XLM**. There is no published schedule for spending them; the Foundation tops up its development account "on a regular basis" and reports each quarter. At the current pace the pile would last a little over four years.
+The Stellar Development Foundation still holds **14.18B XLM**, equal to about 40% of all XLM in circulation today. By programme, the growth accounts hold **5.17B XLM**, product and innovation **3.30B XLM**, assets and liquidity **3.26B XLM**, and direct development **2.46B XLM**. Every one of those coins can move at any time; there is no lock and no calendar.
 
-A separate network upgrade reserve holds **258.89M XLM** and did not move in the window. The fee pool, now **11.13M XLM**, is the third coin bucket kept out of circulation. All three are read straight from the Stellar ledger at every rebuild. If the Foundation's accounts or the upgrade reserve fall between rebuilds, the outflow joins the Foundation release row at the next rebuild; if the fee pool is ever opened, its coins join it too.
+A separate network-upgrade reserve holds **258.89M XLM** and did not move in the window. The locked fee pool holds **11.19M XLM**. At the recent pace the Foundation reserve would last roughly five more years, so this overhang is a slow, steady flow rather than one big cliff.
 
-## How XLM compares to other payment-focused Layer 1 chains
+## How XLM compares to other payment Layer 1 chains
 
-Stellar is most often compared with XRP, and the two share the same basic shape: no mining, no staking rewards, a fixed supply created at launch, and a large company or foundation holding the coins that are not yet circulating. On XRP the overhang sits in time-locked escrow with a monthly release; on Stellar the Foundation's XLM sits in plain accounts with no lock and no calendar, so the release is smoother but entirely at the Foundation's choice. XRP destroys its fees; Stellar parks them in a pool that could, in theory, be opened again.
+XLM sits in a small group of payment chains whose coins were all created at launch. Like XLM, the XRP Ledger creates no new coins, and new supply reaches the market when the company behind it releases coins from its own holdings. The difference is in fees: XRP destroys every fee, while Stellar parks its fees in a pool that still counts toward the total and could, in theory, be paid out later by a network vote.
 
-Against proof-of-stake chains such as Algorand, Hedera or Cardano, the difference is where new coins come from. Those chains pay validators or stakers, so part of their growth goes to people who secure the network. On Stellar nothing is paid to validators at all, so all of the **+2.26%** is Foundation spending. Unlike Ethereum, Stellar has no fee burn strong enough to offset anything, and unlike Bitcoin there is no halving that cuts the pace on a known date. For XLM, the size and pace of Foundation payouts is the only supply number that matters.
+Hedera's HBAR also has a fixed total and a treasury that releases coins over time, so its new supply is a treasury decision as well. Proof-of-stake chains such as Ethereum or Solana are different again: their new supply is paid to validators by code, whatever any foundation decides. For XLM, the only real question about supply is how fast the Stellar Development Foundation spends its reserve.
 
 ## What to watch in the next 90 days
 
-The Foundation's quarterly report for the last quarter of 2026, expected early in 2027, should show how much XLM it spent and sold, and whether the pace of about 9M XLM a day holds.
+The Foundation's weekly pace. The release rate already fell from about 9.3M XLM a day in September and October to about 6.4M XLM a day since Nov 3 2026. If the slower pace holds, the next 90 days will add less than the **733.89M XLM** projected here; a return to the earlier pace would add more.
 
-The Bell upgrade (protocol 30) went live on Nov 23 2026 with smart-account and post-quantum signature features; it changes no supply rule, but growth in paid use would show up as a faster-growing fee pool.
+The Foundation's next holdings report. The Foundation published its holdings for Oct 1 and 2 2026. A figure for the end of December 2026 would show how much the reserve fell in the fourth quarter.
 
-A fee-funded XLM rewards pool was floated as an early idea in October 2026. If it ever becomes a real proposal, fee-pool coins could return to the market, and the small offset in the buy ledger would turn into new supply.
+Quantum-safe keys for normal accounts. The Bell upgrade on Nov 23 2026 let smart contracts check new quantum-safe signatures. In early December 2026 the Foundation moved the next step, quantum-safe signers for ordinary Stellar accounts, up to the first quarter of 2027. It changes no supply rule, but it is the next network upgrade to watch.
 
-Large single transfers out of the Stellar Growth or Assets and Liquidity accounts are the line to watch week to week: those programmes hold the biggest balances and made the largest payouts between Aug 31 and Nov 29 2026.
+The fee-pool rewards idea. If the concept from late October 2026 becomes a real proposal, the **11.19M XLM** fee pool could start flowing back to holders, which would turn today's small buy-side row into a small sell-side one.
 
 ## Summary
 
-XLM supply grew **+2.26%** in the 90 days to Nov 29 2026 and is projected to grow at the same pace over the next 90 days. The Stellar network creates no new XLM; the growth is the Stellar Development Foundation paying out **803.69M XLM** from accounts that do not count as circulating, while Stellar's locked fee pool takes back only **636,287 XLM**. The key risk is the **14.24B XLM** the Foundation still holds, with no lock and no published release schedule. The ceiling is the fixed total of about **50.0B XLM**, of which about 71% circulates today.
+Stellar creates no new XLM, so every coin that joins the market comes from the Stellar Development Foundation's reserve.
 
-*MrNasDog Pressure Framework analysis of XLM, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Nov 29 2026.*
+From Sep 10 to Dec 9 2026 the Foundation released **733.89M XLM**, while the locked fee pool took in only **624,125 XLM**, for a net rise of about **+2.06%** in circulating supply.
+
+The Foundation still holds **14.18B XLM** with no lock or calendar, so XLM supply should keep growing at roughly 2% every 90 days until that pace changes.
+
+*MrNasDog Pressure Framework analysis of XLM, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 9 2026.*

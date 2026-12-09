@@ -1,6 +1,6 @@
 ---
 title:         "OKB Inflation Rate: 0.00% Supply in 90 Days"
-description:   "As of Nov 29 2026, OKB supply moves 0.00% in 90 days and 0.00% in a year, so OKB is about flat. What is created and what is removed roughly match."
+description:   "As of Dec 9 2026, OKB supply moves 0.00% in 90 days and 0.00% in a year, so OKB is about flat. What is created and what is removed roughly match."
 canonical_url: "https://mrnasdog.com/research/okb"
 content_type:  "coin_hub"
 tags:          ["crypto", "okb", "okb", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # OKB Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/okb — numbers checked Dec 7 2026*
+*Source: https://mrnasdog.com/research/okb — numbers checked Dec 9 2026*
 
-**0.00%** in 90 days, **0.00%** in a year: that is how fast OKB supply changes as of Nov 29 2026.
+**0.00%** in 90 days, **0.00%** in a year: that is how fast OKB supply changes as of Dec 9 2026.
 
 - **Signal today:** positive — OKB, read by supply and demand
 - **MrNasDog score:** 7.5/10 — supply 4.5/5, demand 3/5
@@ -22,41 +22,41 @@ published:     true
 
 ### Is OKB inflationary or deflationary?
 
-As of Nov 29 2026, OKB supply moves 0.00% in 90 days and 0.00% in a year, so OKB is about flat. What is created and what is removed roughly match.
+As of Dec 9 2026, OKB supply moves 0.00% in 90 days and 0.00% in a year, so OKB is about flat. What is created and what is removed roughly match.
 
 ### What is the OKB inflation rate in 2026?
 
-OKB supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Nov 29 2026). That puts OKB #84 of 100 coins we track for new supply (#1 = the most new supply).
+OKB supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 9 2026). That puts OKB #82 of 99 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next OKB token unlock?
 
-No dated OKB unlock is scheduled in the next 90 days (checked Nov 29 2026).
+No dated OKB unlock is scheduled in the next 90 days (checked Dec 9 2026).
 
 ### Is any OKB burned or bought back?
 
-Not in a way that removes OKB today: nothing takes OKB off the market over the next 90 days (checked Nov 29 2026). No buyback since the 65.26M OKB burn of Aug 15 2025; X Layer gas fees are kept, not burned.
+Not in a way that removes OKB today: nothing takes OKB off the market over the next 90 days (checked Dec 9 2026). No buyback since the 65.26M OKB burn of Aug 15 2025; X Layer keeps its gas fees (about 1,268 OKB in 90 days) instead of burning them.
 
 ### Where does new OKB supply come from?
 
-Almost no new OKB reaches the market over the next 90 days (checked Nov 29 2026). No new OKB: no block reward, the mint was removed in Aug 2025, and all 21M are unlocked.
+Almost no new OKB reaches the market over the next 90 days (checked Dec 9 2026). No new OKB: the mint was removed in Aug 2025, nothing vests, and all 21M already circulate.
 
 ### How much OKB is in circulation?
 
-OKB has about 21M coins in circulation as of Nov 29 2026; the next 90 days change that by 0.00% (0.00% over a year).
+OKB has about 21M coins in circulation as of Dec 9 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
 ### Does OKB have more new supply than QNT, M or AAVE?
 
-Over the next 90 days (checked Nov 29 2026): OKB 0.00%, QNT 0.00%, M +1.45%, AAVE +0.12%. OKB sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 9 2026): OKB 0.00%, QNT 0.00%, M +1.45%, AAVE +0.12%. OKB sits in the middle of these 4 coins.
 
 ## OKB supply
 
-OKB is fixed at 21M coins: no new OKB and nothing burned in 90 days, 0.00%, since OKX ended its buyback in Aug 2025.
+OKB is locked at 21M. Nothing was minted and nothing was burned from Sep 10 to Dec 9 2026, so supply is flat; the old buyback ended in 2025 and X Layer keeps the gas it collects.
 
-Expect 0.00% more OKB in 90 days (0.00% over the year). On supply alone OKB gets 4.5/5 — flat, #84 of 100 for new supply.
+Expect 0.00% more OKB in 90 days (0.00% over the year). On supply alone OKB gets 4.5/5 — flat, #82 of 99 for new supply.
 
 ## Demand today
 
-How much do people want OKB? **moderate** — 3 out of 5, #34 of 109.
+How much do people want OKB? **moderate** — 3 out of 5, #32 of 108.
 
 A deeper OKB demand breakdown is on the page for members.
 
@@ -66,22 +66,22 @@ OKB has 2 price drivers. Right now: 2 up, 0 down.
 
 ### ▲ X Layer use
 
-X Layer locked value passed $250M; Aave alone holds over $140M.
+X Layer locked value up over 50% since Sep 30 2026.
 
 More use of X Layer → price up · X Layer use fades → price down. Today: the price-up case.
 
 | Date | X Layer TVL |
 |---|---|
-| Aug 31 2026 | $132M |
 | Sep 30 2026 | $173M |
 | Oct 31 2026 | $157M |
-| Nov 29 2026 | $268M |
+| Nov 30 2026 | $268M |
+| Dec 9 2026 | $274M |
 
-*Checked Nov 29 2026*
+*Checked Dec 9 2026*
 
 ### ▲ OKX decisions
 
-OKXICE opened Nov 23 2026; senators now ask SEC to pull exemption.
+OKXICE open with 6 stocks; customer trading tiny so far.
 
 Good for the price: OKX ties more to OKB. Bad for it: OKX cuts OKB's role. Right now it points up.
 
@@ -94,8 +94,9 @@ Good for the price: OKX ties more to OKB. Bad for it: OKX cuts OKB's role. Right
 | Nov 5 2026 | 62 firms object |
 | Nov 23 2026 | Venue opens, 6 stocks |
 | Nov 24 2026 | Senators urge SEC halt |
+| Dec 2 2026 | Users trade only $20K |
 
-*Checked Nov 29 2026*
+*Checked Dec 9 2026*
 
 ## More on OKB
 

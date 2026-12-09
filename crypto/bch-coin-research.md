@@ -1,6 +1,6 @@
 ---
 title:         "Is Bitcoin Cash (BCH) Inflationary? +0.20% New Supply in 90 Days"
-description:   "How much new BCH is coming? +0.20% in the next 90 days, +0.82% in the next year — checked Nov 29 2026."
+description:   "How much new BCH is coming? +0.20% in the next 90 days, +0.82% in the next year — checked Dec 9 2026."
 canonical_url: "https://mrnasdog.com/research/bch"
 content_type:  "coin_hub"
 tags:          ["crypto", "bch", "bitcoincash", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # Is Bitcoin Cash (BCH) Inflationary? +0.20% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/bch, updated Dec 7 2026*
+*From https://mrnasdog.com/research/bch, updated Dec 9 2026*
 
-How much new BCH is coming? **+0.20%** in the next 90 days, **+0.82%** in the next year — checked Nov 29 2026.
+How much new BCH is coming? **+0.20%** in the next 90 days, **+0.82%** in the next year — checked Dec 9 2026.
 
 - **Long-run signal:** mixed for Bitcoin Cash
 - **Score:** 5.5/10 — supply 3.5/5, demand 2/5
@@ -22,41 +22,41 @@ How much new BCH is coming? **+0.20%** in the next 90 days, **+0.82%** in the ne
 
 ### Is Bitcoin Cash (BCH) inflationary or deflationary?
 
-Bitcoin Cash (BCH) is inflationary right now: its supply changes +0.20% over the next 90 days and +0.82% over the next year (checked Nov 29 2026). More BCH is added than removed.
+Bitcoin Cash (BCH) is inflationary right now: its supply changes +0.20% over the next 90 days and +0.82% over the next year (checked Dec 9 2026). More BCH is added than removed.
 
 ### What is the BCH inflation rate in 2026?
 
-About +0.82% a year: that is how much Bitcoin Cash (BCH) supply changes over the next 12 months, with +0.20% in the next 90 days (checked Nov 29 2026). That puts BCH #68 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.82% a year: that is how much Bitcoin Cash (BCH) supply changes over the next 12 months, with +0.20% in the next 90 days (checked Dec 9 2026). That puts BCH #66 of 99 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next BCH token unlock?
 
-No dated Bitcoin Cash (BCH) unlock is scheduled in the next 90 days (checked Nov 29 2026). New BCH still arrives: about 40.7K BCH in 90 days.
+No dated Bitcoin Cash (BCH) unlock is scheduled in the next 90 days (checked Dec 9 2026). New BCH still arrives: about 40.9K BCH in 90 days.
 
 ### Does Bitcoin Cash burn or buy back BCH?
 
-Not in a way that removes BCH today: nothing takes BCH off the market over the next 90 days (checked Nov 29 2026). No buyback and no fee burn: every fee goes to the miners.
+Not in a way that removes BCH today: nothing takes BCH off the market over the next 90 days (checked Dec 9 2026). No buyback and no fee burn: every fee goes to the miners.
 
 ### Where does new BCH supply come from?
 
-In our count, about 40.7K new BCH reaches the market over the next 90 days (checked Nov 29 2026). How it works: Miners get 3.125 new BCH per block: 40,684 BCH in 90 days. No vesting, no unlocks.
+In our count, about 40.9K new BCH reaches the market over the next 90 days (checked Dec 9 2026). How it works: Miners get 3.125 new BCH per block: 40,919 BCH in 90 days. No vesting, no unlocks.
 
 ### How much BCH is in circulation?
 
-About 20.1M BCH is in circulation (checked Nov 29 2026). Over the next 90 days that changes +0.20%, and over a year +0.82%.
+About 20.1M BCH is in circulation (checked Dec 9 2026). Over the next 90 days that changes +0.20%, and over a year +0.82%.
 
-### Does BCH have more new supply than XLM, NEAR or LTC?
+### Does BCH have more new supply than XLM, NEAR or AVAX?
 
-Over the next 90 days (checked Nov 29 2026): BCH +0.20%, XLM +2.26%, NEAR +0.61%, LTC +0.42%. BCH has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 9 2026): BCH +0.20%, XLM +2.06%, NEAR +0.61%, AVAX +0.95%. BCH has the least new supply of these 4 coins.
 
 ## New BCH hitting the market
 
-Bitcoin Cash adds new coins only through mining: 40,684 BCH in 90 days, +0.20%, under a 21M cap, with nothing burned or bought back.
+Bitcoin Cash is a mined coin with a 21M cap. Miners earned 40,919 new BCH in 90 days and nothing takes any back, so supply rises about 0.20% a quarter.
 
-Bitcoin Cash adds +0.20% new supply in the next 90 days and +0.82% over a year — supply scores 3.5/5 (steady) (place 68 of 100).
+Bitcoin Cash adds +0.20% new supply in the next 90 days and +0.82% over a year — supply scores 3.5/5 (steady) (place 66 of 99).
 
 ## Demand: how much people want BCH
 
-Demand reads **weak** (2/5), #65 of 109 coins we track — that is how much people want BCH now and how much buying could still come.
+Demand reads **weak** (2/5), #65 of 108 coins we track — that is how much people want BCH now and how much buying could still come.
 
 The members-only part of BCH's demand section is not included.
 
@@ -77,7 +77,7 @@ Good for the price: More BCH held. Bad for it: Less BCH held. Today: the price-d
 | Jun 30 2026 | 383 K BCH |
 | Sep 30 2026 | 380 K BCH |
 
-*Checked Nov 29 2026*
+*Checked Dec 9 2026*
 
 ### • ETF and futures
 
@@ -94,7 +94,7 @@ ETF and futures open → price up · Delayed or denied → price down.
 | Oct 19 2026 | CME BCH futures live |
 | No date yet | SEC lets ETF list (coming) |
 
-*Checked Nov 29 2026*
+*Checked Dec 9 2026*
 
 ## Read more on BCH
 

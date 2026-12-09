@@ -1,32 +1,32 @@
 ---
-title:         "Render Network (RENDER) Supply & Demand: +0.08% New Supply in 90 Days"
-description:   "Render Network (RENDER) supply changes +0.08% over the next 90 days and +0.32% over a year (checked Nov 29 2026)."
+title:         "Render Network (RENDER) Supply & Demand: +0.06% New Supply in 90 Days"
+description:   "Render Network (RENDER) supply changes +0.06% over the next 90 days and +0.25% over a year (checked Dec 9 2026)."
 canonical_url: "https://mrnasdog.com/research/render"
 content_type:  "coin_hub"
 tags:          ["crypto", "render", "rendernetwork", "should-i-buy"]
 published:     true
 ---
-# Render Network (RENDER) Supply & Demand: +0.08% New Supply in 90 Days
+# Render Network (RENDER) Supply & Demand: +0.06% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/render · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/render · checked Dec 9 2026*
 
-Render Network (RENDER) supply changes **+0.08%** over the next 90 days and **+0.32%** over a year (checked Nov 29 2026).
+Render Network (RENDER) supply changes **+0.06%** over the next 90 days and **+0.25%** over a year (checked Dec 9 2026).
 
 - **Signal today:** positive (by the law of supply and demand)
 - **MrNasDog score:** 7/10 — supply 3.5/5, demand 3.5/5
-- **New coins:** +0.08% in 90 days · +0.32% in a year
+- **New coins:** +0.06% in 90 days · +0.25% in a year
 - **Demand:** strong (3.5/5)
 - **Drivers:** 1 ▲ price up · 0 ▼ price down
 
 ## Supply — new RENDER in the next 90 days
 
-Render Network's RENDER pays for GPU rendering and AI jobs. Monthly batches and a reserve draw added 2.03M RENDER in 90 days and paid jobs burned 797K, so supply grew 0.22%; the batch shrinks from Dec 23 2026.
+Render mints new RENDER every 30 days to pay its network, and paid GPU jobs burn RENDER bought on the market. In the 90 days to Dec 9 2026 about 2.05M came in and 930K were burned, so supply rose about 0.20%.
 
-Over the next 90 days RENDER supply changes +0.08%; across a full year, +0.32%. That puts supply at 3.5/5 (steady).
+Over the next 90 days RENDER supply changes +0.06%; across a full year, +0.25%. That puts supply at 3.5/5 (steady).
 
 ## Demand today
 
-People's appetite for Render Network is **strong**: 3.5/5, ranked #21 of 109.
+People's appetite for Render Network is **strong**: 3.5/5, ranked #19 of 108.
 
 Members get the rest of the Render Network demand read on mrnasdog.com.
 
@@ -45,9 +45,9 @@ Good for the price: OTOY holds, no selling. Bad for it: OTOY moves more out.
 | Sep 30 2026 | 81.9 M RENDER |
 | Oct 31 2026 | 81.9 M RENDER |
 | Nov 30 2026 | 81.9 M RENDER |
-| Dec 7 2026 | 81.9 M RENDER |
+| Dec 10 2026 | 81.9 M RENDER |
 
-*Checked Nov 29 2026*
+*Checked Dec 9 2026*
 
 ### ▲ AI compute push
 
@@ -66,37 +66,37 @@ Salad GPU jobs started on Render; full move set for Q2 2027.
 | Nov 5 2026 | Salad test jobs begin |
 | Early Q2 2027 | Salad fully on RENDER (coming) |
 
-*Checked Nov 29 2026*
+*Checked Dec 9 2026*
 
 ## Render Network (RENDER) supply: questions people ask
 
 ### Is Render Network (RENDER) inflationary or deflationary?
 
-As of Nov 29 2026, Render Network (RENDER) supply moves +0.08% in 90 days and +0.32% in a year, so RENDER is inflationary. New RENDER outweighs what is burned or bought back.
+As of Dec 9 2026, Render Network (RENDER) supply moves +0.06% in 90 days and +0.25% in a year, so RENDER is inflationary. New RENDER outweighs what is burned or bought back.
 
 ### What is the RENDER inflation rate in 2026?
 
-Render Network (RENDER) supply grows +0.32% over the next 12 months and +0.08% over the next 90 days (checked Nov 29 2026). That puts RENDER #73 of 100 coins we track for new supply (#1 = the most new supply).
+Render Network (RENDER) supply grows +0.25% over the next 12 months and +0.06% over the next 90 days (checked Dec 9 2026). That puts RENDER #71 of 99 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next RENDER token unlock?
 
-No dated Render Network (RENDER) unlock is scheduled in the next 90 days (checked Nov 29 2026). New RENDER still arrives: about 1.64M RENDER in 90 days.
+No dated Render Network (RENDER) unlock is scheduled in the next 90 days (checked Dec 9 2026). New RENDER still arrives: about 1.57M RENDER in 90 days.
 
 ### Does Render Network burn or buy back RENDER?
 
-Yes. In our count, about 1.19M RENDER is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 29 2026). How it works: Every paid render or AI job burns RENDER: 796,701 RENDER from Aug 31 to Nov 29 2026, nearly half of it in October, including Salad's burns every day since Nov 6. There is no separate buyback and no staking lock.
+Yes. In our count, about 1.21M RENDER is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 9 2026). How it works: Paid jobs burned 930K RENDER from Sep 10 to Dec 9 2026: 759K from render work, 164K from Salad and 8K from AI compute. Customers pay in dollars and the network buys RENDER on the market to burn it. There is no separate buyback and no staking lock.
 
 ### Where does new RENDER supply come from?
 
-In our count, about 1.64M new RENDER reaches the market over the next 90 days (checked Nov 29 2026). How it works: Each month the network mints a planned batch: three of 492,132 RENDER from Sep 23 to Nov 23 2026, plus 127,817 re-minted for Salad's workers and 367,868 net from the Foundation's reserve vault. From Dec 23 2026 a batch is 380,284. Nothing vests.
+In our count, about 1.57M new RENDER reaches the market over the next 90 days (checked Dec 9 2026). How it works: About 2.05M new RENDER reached the market from Sep 10 to Dec 9 2026: 1.04M from the monthly mint, 800K from a Foundation vault payout on Oct 12, 156K minted back to Salad's node operators and 50K for Polygon swaps. The monthly mint drops to 380,284 RENDER from late December 2026.
 
 ### How much RENDER is in circulation?
 
-Render Network (RENDER) has about 557M coins in circulation as of Nov 29 2026; the next 90 days change that by +0.08% (+0.32% over a year).
+Render Network (RENDER) has about 557M coins in circulation as of Dec 9 2026; the next 90 days change that by +0.06% (+0.25% over a year).
 
-### Does RENDER have more new supply than GT, POL or PIEVERSE?
+### Does RENDER have more new supply than JUP, INJ or LIT?
 
-Over the next 90 days (checked Nov 29 2026): RENDER +0.08%, GT −1.97%, POL −0.31%, PIEVERSE +21.84%. RENDER sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 9 2026): RENDER +0.06%, JUP −0.01%, INJ +0.78%, LIT +16.67%. RENDER sits in the middle of these 4 coins.
 
 ## Where to read the rest of RENDER
 
