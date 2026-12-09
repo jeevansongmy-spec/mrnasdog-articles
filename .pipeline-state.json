@@ -63,10 +63,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/ada-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "f9c847425fda1b87"
+        "sha256": "e02bb7737ab187e6"
       }
     },
     "site": "mrnasdog.com"
@@ -83,16 +83,16 @@
         "sha256": "e0a06af2219878e9"
       },
       "github": {
-        "at": "2026-11-30T21:05:41Z",
-        "note": "committed + pushed \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/ada-pressure-framework.md",
+        "at": "2026-12-09T20:44:44Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/ada-pressure-framework.md",
         "ok": true,
-        "sha256": "4b0f80dc83eb36f7"
+        "sha256": "edda2b66a9c1fb61"
       },
       "telegram": {
-        "at": "2026-11-30T21:05:42Z",
+        "at": "2026-12-09T20:44:45Z",
         "note": "edited in place \u2192 @mrnasdog (msg 130)",
         "ok": true,
-        "sha256": "4b0f80dc83eb36f7"
+        "sha256": "edda2b66a9c1fb61"
       }
     },
     "site": "crypto",
@@ -399,10 +399,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/bch-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "3ccdd21ea152a4bd"
+        "sha256": "3f23b59f0a982a01"
       }
     },
     "site": "mrnasdog.com"
@@ -419,16 +419,16 @@
         "sha256": "f1be9d128924acbd"
       },
       "github": {
-        "at": "2026-11-30T21:07:14Z",
-        "note": "batch commit",
+        "at": "2026-12-09T20:44:49Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/bch-pressure-framework.md",
         "ok": true,
-        "sha256": "27da8e8005ba241c"
+        "sha256": "094d1dab78a90313"
       },
       "telegram": {
-        "at": "2026-11-30T21:05:48Z",
+        "at": "2026-12-09T20:44:50Z",
         "note": "edited in place \u2192 @mrnasdog (msg 131)",
         "ok": true,
-        "sha256": "71075b2b52717fb5"
+        "sha256": "094d1dab78a90313"
       }
     },
     "site": "crypto",
@@ -822,10 +822,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/cc-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "0eb59f68605a9022"
+        "sha256": "88bab455e09cc3a6"
       }
     },
     "site": "mrnasdog.com"
@@ -842,16 +842,16 @@
         "sha256": "813fd3c4adf7a9c4"
       },
       "github": {
-        "at": "2026-11-30T21:05:50Z",
-        "note": "committed + pushed \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/cc-pressure-framework.md",
+        "at": "2026-12-09T20:44:59Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/cc-pressure-framework.md",
         "ok": true,
-        "sha256": "3b2e62c29759da8f"
+        "sha256": "79c36efb49812d34"
       },
       "telegram": {
-        "at": "2026-11-30T21:05:51Z",
+        "at": "2026-12-09T20:45:00Z",
         "note": "edited in place \u2192 @mrnasdog (msg 132)",
         "ok": true,
-        "sha256": "3b2e62c29759da8f"
+        "sha256": "79c36efb49812d34"
       }
     },
     "site": "crypto",
@@ -2214,10 +2214,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/jup-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "8fd156f4aef7b5e3"
+        "sha256": "c21e350a77a21e3f"
       }
     },
     "site": "mrnasdog.com"
@@ -2234,16 +2234,16 @@
         "sha256": "9612b84bca162386"
       },
       "github": {
-        "at": "2026-11-30T21:07:14Z",
-        "note": "batch commit",
+        "at": "2026-12-09T20:44:54Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/jup-pressure-framework.md",
         "ok": true,
-        "sha256": "f27edfecf0cc1c8c"
+        "sha256": "3ef61585a167008d"
       },
       "telegram": {
-        "at": "2026-11-30T21:06:01Z",
+        "at": "2026-12-09T20:44:55Z",
         "note": "edited in place \u2192 @mrnasdog (msg 140)",
         "ok": true,
-        "sha256": "fbac1f3f175943c8"
+        "sha256": "3ef61585a167008d"
       }
     },
     "site": "crypto",
@@ -2476,10 +2476,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/link-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "8dd26c6122b83422"
+        "sha256": "1842221c261ce6e5"
       }
     },
     "site": "mrnasdog.com"
@@ -2497,16 +2497,16 @@
         "sha256": "decee671ac9d2099"
       },
       "github": {
-        "at": "2026-11-30T21:06:07Z",
-        "note": "committed + pushed \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/link-pressure-framework.md",
+        "at": "2026-12-09T20:44:43Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/link-pressure-framework.md",
         "ok": true,
-        "sha256": "d6c6a5907047a655"
+        "sha256": "b7421f27e999b06a"
       },
       "telegram": {
-        "at": "2026-11-30T21:06:08Z",
+        "at": "2026-12-09T20:44:43Z",
         "note": "edited in place \u2192 @mrnasdog (msg 19)",
         "ok": true,
-        "sha256": "d6c6a5907047a655"
+        "sha256": "b7421f27e999b06a"
       }
     },
     "site": "crypto",
@@ -2549,10 +2549,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/ltc-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "dc64fc4db6d28266"
+        "sha256": "72f10727bcd2594b"
       }
     },
     "site": "mrnasdog.com"
@@ -2569,16 +2569,16 @@
         "sha256": "8b37bb7cda93bff4"
       },
       "github": {
-        "at": "2026-11-30T21:07:14Z",
-        "note": "batch commit",
+        "at": "2026-12-09T20:44:51Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/ltc-pressure-framework.md",
         "ok": true,
-        "sha256": "82be6b28e08262d6"
+        "sha256": "965a8464f53be756"
       },
       "telegram": {
-        "at": "2026-11-30T21:06:11Z",
+        "at": "2026-12-09T20:44:52Z",
         "note": "edited in place \u2192 @mrnasdog (msg 50)",
         "ok": true,
-        "sha256": "be355a25da3ac1c3"
+        "sha256": "965a8464f53be756"
       }
     },
     "site": "crypto",
@@ -2833,10 +2833,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/near-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "afb64d02ebbafd6a"
+        "sha256": "bf0238ac2d5a459d"
       }
     },
     "site": "mrnasdog.com"
@@ -2854,16 +2854,16 @@
         "sha256": "33d5fc89fc934d3a"
       },
       "github": {
-        "at": "2026-11-30T21:06:17Z",
-        "note": "committed + pushed \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/near-pressure-framework.md",
+        "at": "2026-12-09T20:44:47Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/near-pressure-framework.md",
         "ok": true,
-        "sha256": "89e3b531c1086b0f"
+        "sha256": "385e42730ad8cd06"
       },
       "telegram": {
-        "at": "2026-11-30T21:06:18Z",
+        "at": "2026-12-09T20:44:48Z",
         "note": "edited in place \u2192 @mrnasdog (msg 16)",
         "ok": true,
-        "sha256": "89e3b531c1086b0f"
+        "sha256": "385e42730ad8cd06"
       }
     },
     "site": "crypto",
@@ -2952,10 +2952,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/okb-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "eadaee1002438302"
+        "sha256": "bf644f689438959f"
       }
     },
     "site": "mrnasdog.com"
@@ -2973,16 +2973,16 @@
         "sha256": "329cdd1a3de03bd7"
       },
       "github": {
-        "at": "2026-11-30T21:07:14Z",
-        "note": "batch commit",
+        "at": "2026-12-09T20:44:53Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/okb-pressure-framework.md",
         "ok": true,
-        "sha256": "3f0ddeec821b8bf1"
+        "sha256": "1373b38818afda27"
       },
       "telegram": {
-        "at": "2026-11-30T21:06:22Z",
+        "at": "2026-12-09T20:44:54Z",
         "note": "edited in place \u2192 @mrnasdog (msg 24)",
         "ok": true,
-        "sha256": "438b172e176328fd"
+        "sha256": "1373b38818afda27"
       }
     },
     "site": "crypto",
@@ -3494,10 +3494,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/ray-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "05cd27a84e5f43da"
+        "sha256": "018daaa6f2920cc1"
       }
     },
     "site": "mrnasdog.com"
@@ -3514,16 +3514,16 @@
         "sha256": "4debf3486f618ffe"
       },
       "github": {
-        "at": "2026-11-30T21:06:28Z",
-        "note": "committed + pushed \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/ray-pressure-framework.md",
+        "at": "2026-12-09T20:44:58Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/ray-pressure-framework.md",
         "ok": true,
-        "sha256": "a84e77bb81b95f01"
+        "sha256": "894dc8a50d2d2147"
       },
       "telegram": {
-        "at": "2026-11-30T21:06:29Z",
+        "at": "2026-12-09T20:44:58Z",
         "note": "edited in place \u2192 @mrnasdog (msg 134)",
         "ok": true,
-        "sha256": "a84e77bb81b95f01"
+        "sha256": "894dc8a50d2d2147"
       }
     },
     "site": "crypto",
@@ -3533,10 +3533,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/render-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "acf23a94d5be945b"
+        "sha256": "512f3b9dd3ba74e5"
       }
     },
     "site": "mrnasdog.com"
@@ -3553,16 +3553,16 @@
         "sha256": "a6cac759f64f55d1"
       },
       "github": {
-        "at": "2026-11-30T21:07:14Z",
-        "note": "batch commit",
+        "at": "2026-12-09T20:44:56Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/render-pressure-framework.md",
         "ok": true,
-        "sha256": "fe49934ba3a17de4"
+        "sha256": "7ebc67e330ec041d"
       },
       "telegram": {
-        "at": "2026-11-30T21:06:32Z",
+        "at": "2026-12-09T20:44:57Z",
         "note": "edited in place \u2192 @mrnasdog (msg 135)",
         "ok": true,
-        "sha256": "93687cc253532f2f"
+        "sha256": "7ebc67e330ec041d"
       }
     },
     "site": "crypto",
@@ -4658,10 +4658,10 @@
     "github_url": "https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/xlm-coin-research.md",
     "receipts": {
       "github": {
-        "at": "2026-12-07T08:31:21Z",
+        "at": "2026-12-09T20:44:31Z",
         "note": "batch commit",
         "ok": true,
-        "sha256": "1fd87a7aa1d7298b"
+        "sha256": "35773444290be3a3"
       }
     },
     "site": "mrnasdog.com"
@@ -4678,16 +4678,16 @@
         "sha256": "93582a49a1cf58c7"
       },
       "github": {
-        "at": "2026-11-30T21:07:14Z",
-        "note": "batch commit",
+        "at": "2026-12-09T20:44:46Z",
+        "note": "already current \u2192 https://github.com/jeevansongmy-spec/mrnasdog-articles/blob/main/crypto/xlm-pressure-framework.md",
         "ok": true,
-        "sha256": "fa7ed392fcbb69a5"
+        "sha256": "4fdacefff9ff6032"
       },
       "telegram": {
-        "at": "2026-11-30T21:06:51Z",
+        "at": "2026-12-09T20:44:47Z",
         "note": "edited in place \u2192 @mrnasdog (msg 137)",
         "ok": true,
-        "sha256": "1d396da2c921b67e"
+        "sha256": "4fdacefff9ff6032"
       }
     },
     "site": "crypto",
