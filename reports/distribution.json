@@ -1,6 +1,6 @@
 {
  "summary": {
-  "checked_at": "2026-12-10T21:00:13.547981+00:00",
+  "checked_at": "2026-12-10T21:17:19.106180+00:00",
   "pages": 128,
   "ok": 128,
   "gaps": 0,
@@ -42,6 +42,7 @@
    "crypto/avax-coin-research.md",
    "crypto/bch-coin-research.md",
    "crypto/bdx-pressure-framework.md",
+   "crypto/beam-coin-research.md",
    "crypto/beat-pressure-framework.md",
    "crypto/bgb-coin-research.md",
    "crypto/binancelife-coin-research.md",
