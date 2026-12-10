@@ -1,6 +1,6 @@
 ---
-title:         "M Inflation Analysis · November 2026 · Supply growing · projected to keep growing"
-description:   "MemeCore M supply grew +1.55% in 90 days: 33.33M M from block rewards and a 2.40M M team payout, a 613 M burn, and 3.14B M still held in team wallets."
+title:         "M Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
+description:   "MemeCore (M) supply grows +1.55% in 90 days: 33.33M new M from block rewards against a 613 M fee burn, while 3.14B M still sits in seven team wallets."
 canonical_url: "https://mrnasdog.com/research/memecore/inflation"
 tags:          ["crypto", "m", "memecore", "layer1"]
 published:     true
@@ -10,60 +10,58 @@ published:     true
 <!-- main-page -->
 **Main page:** the full M coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/memecore](https://mrnasdog.com/research/memecore)
 
-MemeCore's supply is growing. Every block mints **30 new M**, with a hard cap of 10B M of which 5.44B exist today. From Sep 1 to Nov 30 2026 blocks created **33.33M M** and a team payout wallet released **2.40M M**, while the fee burn removed only **613 M**. Net, circulating supply grew **+1.55%** in 90 days, and other trackers show **+1.55%** as well.
+MemeCore (M) is an **inflationary** coin: every block on the MemeCore chain mints **30** new M, which came to **33.33M M** between Sep 11 and Dec 10 2026, while the fee burn removed only **613 M**. A team payout wallet added **2.40M M** more, so the M supply grew **+1.55%** in 90 days (market data shows **+1.85%**) and should grow about **+1.44%** in the next 90. The cap is **10B M**, but **3.14B M** still sits in seven team wallets outside the market.
 
 ## The verdict, in one paragraph
 
-MemeCore is a chain built for meme coins, and M is the coin it runs on. Over the 90 days to Nov 30 2026, about **35.73M M** entered the market and about **613 M** were destroyed, so the **2.30B M** in circulation grew by **+1.55%**. Other trackers read **+1.55%** for the same 90 days, so the two views agree within a hair and the coin page carries no warning note. If nothing changes, the next 90 days add about **+1.45%**, a little less, because the team payout that fired in September has no date to repeat. The label is simple: supply growing, and projected to keep growing. The bigger story sits off the ledger: **3.14B M** wait in seven team wallets, more than the whole circulating supply, and none of it follows a schedule anyone can check on-chain.
+Over the 90 days from Sep 11 to Dec 10 2026, MemeCore created **35.73M M** of new market supply and destroyed **613 M**, a net rise of **+1.55%** on a circulating supply of **2.31B M**. Market data put the same 90 days at **+1.85%**, a gap of **0.31 percentage points**, small enough that the M coin page carries no warning note. For the next 90 days, with block rewards steady and no team release on a calendar that the wallets actually follow, the M supply should rise about **+1.44%**. In one line: MemeCore is a steady block-reward chain with a very large team reserve that has barely moved.
 
 ## Sell pressure: where new M comes from
 
-**Block rewards: 33.33M M.** Every MemeCore block, one every 7 seconds, mints 30 new M for the seven validators and the people who stake with them. From Sep 1 to Nov 30 2026 that was 1,110,855 blocks, so **33,325,650 M**, about 370,000 M a day. The reward was cut from 112.5 M to 30 M per block on Jul 15 2025, and the Nov 6 2026 node update changed nothing in how blocks are made, so the next 90 days should add **33.33M M** again.
+Protocol inflation is the whole story most days. The MemeCore client pays **30 M** into a reward contract with every block, and a block comes every **7 seconds**. The 1,110,856 blocks from Sep 11 to Dec 10 2026 therefore minted **33.33M M**, shared by the seven active validators and the holders who stake M with them. The block reward was cut once before, from 112.5 M to 30 M per block in July 2025, and no further cut is scheduled, so the next 90 days should bring about the same **33.33M M**.
 
-**Vesting unlocks: zero reached the market.** MemeCore's own token table gives the team, the foundation, investors and the community monthly shares that add up to 56.11M M a month, and unlock calendars dated tranches on Sep 2, early October and Nov 1 2026. On-chain, the four wallets that hold those shares did not send out a single coin in the window. The foundation's 700M M wallet, the core team's 650M M and the investors' 600M M have not paid out since mid-2025. So the calendar unlocks are on paper only, and the ledger books zero.
+Vesting unlocks added **0**. Unlock calendars show **56.11M M** opening every month for the community, the investors, the Foundation and the core team, and two of those monthly batches fell inside the window. But the four MemeCore wallets that hold these shares did not send out a single coin between Sep 11 and Dec 10 2026. The investor wallet still holds its full **600M M** and the Foundation wallet its full **700M M**, both untouched since March 2025. Coins that stay in a team wallet never reach the market, so the M ledger counts what leaves, not what the calendar says.
 
-**Team payout wallet: 2.40M M.** One team wallet that pays out from the original community share sent **2,400,101 M** to outside wallets between Sep 19 and Sep 29 2026, in nine transfers of 100 to 600,001 M. These payments come in bursts with long gaps, and MemeCore has published no timetable, so the next 90 days book zero for this wallet.
+Foundation and unscheduled unlocks added **2.40M M**. A MemeCore team payout wallet sent out nine payments between Sep 19 and Sep 29 2026, its first payouts since September 2025. With no schedule behind them, the next 90 days book nothing here until another payout shows up.
 
-**Locked or bankrupt holders: zero.** No court, trustee or failed firm holds M for a later payout.
+Long-term locks and bankruptcy added **0**: no court case or failed company holds M for a later payout.
 
 ## Buy pressure: where new M goes
 
-**Buyback: zero.** MemeCore has no standing buyback. In early July 2026, after the price crash, the foundation said it would buy back at least $10M of M for its treasury wallet. It never named that wallet or a timetable, and no team wallet took in any M between Sep 1 and Nov 30 2026, so the window shows no buying.
+The protocol fee burn is the only way M leaves the supply. MemeCore destroys the base part of every transaction fee, the same rule Ethereum uses, but MemeCore blocks are nearly empty and fees sat at the chain's floor price all window. The burn came to just **613 M** in 90 days, about **7 M a day** against roughly **370,000 M** minted a day.
 
-**Fee burn: 613 M.** MemeCore burns the base part of every gas fee, the same way Ethereum does. Fees sat at the 15 gwei floor for the whole window, so the burn was only **613 M**, about 7 M a day. Each day the chain mints roughly 50,000 times more M than it burns.
+The programmatic buyback row is **0**. In early July 2026 the MemeCore Foundation promised to buy back at least **$10 million** of M for its treasury, without naming a schedule or a wallet. None of the seven team wallets took in a single M between Sep 11 and Dec 10 2026, and coins bought on the open market already count as circulating, so no buyback removed M from the market count.
 
-**Foundation buying: zero.** No foundation purchase showed up. ZeroStack, a Nasdaq-listed company, holds 925.93M M from its August 2026 deal with MemeCore's backers, but those coins were already circulating and the holding has not changed.
-
-**New long-term locks: zero.** Staked M still counts as circulating, so staking takes nothing off the market. The 1.15B M moved into the new LayerZero bridge in October 2026 backs the same amount of M on BNB Chain and Base, so it is a copy across chains, not a lock.
+The Foundation buy row is **0** for the same reason. The new long-term lock row is also **0**: staked M still counts as circulating, and no new lock-up was announced.
 
 ## Foundation and overhang
 
-Seven team wallets hold **3.14B M** that the market does not yet count. The community reserve holds **724.07M M**; in August 2026 it released 926M M in one go for the ZeroStack deal. The foundation wallet holds **700M M**, the core team wallet **650M M** and the investor wallet **600M M**, all untouched since mid-2025. The payout wallet holds **314.92M M** after its September payments. Two smaller wallets hold **100M M** for the meme treasury and **50M M** for the foundation.
+MemeCore's overhang is unusually large for its size. Seven team wallets hold **3.14B M**, more than the **2.31B M** in circulation. The community reserve holds **724.07M M**; its last release, **925.93M M** on Aug 19 2026, went to ZeroStack, a company listed on Nasdaq, in exchange for its shares. The Foundation holds **700M M** plus a second wallet of **50M M**, the core team **650M M**, the investors **600M M**, a meme treasury **100M M**, and the team payout wallet **314.92M M** after its September payments.
 
-All seven are multi-signature wallets the team controls, not time locks. The token table says the shares open month by month, but nothing in the wallets forces that pace, and nothing stops a larger release. On paper, the monthly tranches since late 2025 already add up to several hundred million M that were never sent. Any coin that leaves these wallets enters the next count as new supply.
+We read every one of these MemeCore wallets on-chain at each rebuild. If any of their balances falls between rebuilds, the outflow is counted as new supply at the next rebuild. ZeroStack's **925.93M M** already counts as circulating, so a sale by the company would move coins that are already in the count.
 
-## How M compares to other new proof-of-stake Layer 1 chains
+## How M compares to other proof-of-stake Layer 1 chains
 
-Most young proof-of-stake chains pay validators in new coins and burn some of the fees, and MemeCore does both. What sets it apart is scale and control. A fixed 30 M per block is about **5.9%** of today's float per year, before any team release, and fees are too small to offset it. Chains like Ethereum burn enough in busy weeks to cancel a real share of new issuance; MemeCore's burn is a rounding error next to its rewards.
+MemeCore pays its validators a fixed amount per block, so its issuance in coins is flat and its inflation rate slowly falls as the supply grows. Solana works the other way round: its yearly issuance rate steps down on a set path toward a long-run floor. Ethereum ties validator pay to how much ETH is staked, so its issuance moves with the stake rather than with a block count.
 
-The other difference is the team share. Many new chains lock team and investor coins in contracts that release on a fixed clock anyone can read. MemeCore keeps them in wallets that a small group of signers can move at any time. That has meant long quiet spells, then sudden large moves like the 926M M released in August 2026. For a holder, the steady block reward is easy to plan for; the team wallets are the open question.
+On the burn side, MemeCore copies Ethereum's base-fee burn, but the result depends on traffic. Busy chains burn a meaningful share of their issuance; MemeCore's quiet blocks burn well under a thousandth of the new M. BNB Chain adds a scheduled quarterly burn on top of its fee burn, and MemeCore has no such second engine.
+
+The biggest difference is custody. Many young Layer 1 coins release team and investor shares through vesting contracts that pay out on a fixed calendar. MemeCore keeps these shares in team wallets that release in rare, large blocks, so its market supply can stay flat for months and then jump, as it did on Aug 19 2026.
 
 ## What to watch in the next 90 days
 
-**Dec 12 2026, the next calendar tranche.** Unlock calendars list another 56.11M M for the team, foundation, investors and community. The past three tranches never left the team wallets; if this one does, it would add about 2.4% to the float in a day.
+**Dec 12 2026:** unlock calendars list the next monthly batch of **56.11M M**; watch whether any of it actually leaves the four allocation wallets for the first time.
 
-**Early January and early February 2027, two more tranches.** The same calendar puts a 56.11M M tranche in each month. Paid together with December, they would lift 90-day growth from about 1.45% to about 8.8%.
+**Early January, February and March 2027:** three more calendar batches of the same size fall due, about **168M M** in all, which would lift the 90-day reading to about **+8.7%** if paid out in full.
 
-**Any move from the community reserve.** The 724.07M M reserve made the single biggest release in MemeCore's history in August 2026. A second deal of that kind would swamp everything else on this page.
+**The community reserve:** its **724.07M M** made one release of **925.93M M** on Aug 19 2026; another release of that kind would be the largest single supply event of the quarter.
 
-**Any change to the block reward.** The 30 M reward can only change through a node upgrade agreed by the network. None is announced as of Nov 30 2026; a cut would slow supply growth directly.
+**The Foundation buyback:** any purchase that lands in a disclosed treasury wallet, or any burn of bought M, would start the buy side for the first time.
+
+**MemeCore client upgrades:** a hard fork is the only way to change the 30 M block reward or the burn; the latest release, on Nov 6 2026, changed neither.
 
 ## Summary
 
-MemeCore's circulating supply grew **+1.55%** from Sep 1 to Nov 30 2026, as 30 new M every block added 33.33M M and a team payout wallet released 2.40M M.
+MemeCore (M) is inflationary by design: every block mints 30 new M, which added **33.33M M** in 90 days, and a team payout wallet added **2.40M M** more. The base-fee burn took back only **613 M**, so the M supply rose **+1.55%** from Sep 11 to Dec 10 2026 and should rise about **+1.44%** in the next 90 days. The key risk is the **3.14B M** held in seven MemeCore team wallets, which follow no public release dates and released **925.93M M** in one day in August 2026. The hard cap is **10B M**, reached only after decades of block rewards.
 
-The fee burn took back only 613 M, and there was no buyback in the window, so almost nothing works against the new supply.
-
-Monthly calendar unlocks of 56.11M M exist on paper, but the team wallets have not sent them, which is why the count stays near **+1.45%** for the next 90 days.
-
-The real risk is the **3.14B M** sitting in seven team-controlled wallets with no enforced schedule, and any release from them would add to supply at once.
+_MrNasDog Pressure Framework analysis of M, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 10 2026._
