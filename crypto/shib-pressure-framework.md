@@ -7,6 +7,9 @@ published: true
 ---
 > Originally published at **[mrnasdog.com/research/shib/inflation](https://mrnasdog.com/research/shib/inflation)** by MrNasDog.
 
+<!-- main-page -->
+Looking for the buy-or-sell answer? It is on the SHIB coin page, with demand and price drivers: [mrnasdog.com/research/shib](https://mrnasdog.com/research/shib)
+
 # SHIB Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
 Shiba Inu (SHIB) is roughly steady and very slightly deflationary: from Sep 11 to Dec 10 2026 the SHIB supply fell about **0.0002%**, and the next 90 days should look the same. The SHIB token contract on Ethereum has no way to make new coins, so the only flows are one way: holders burned **577.05M SHIB** and another **725.14M SHIB** got stuck for good in the token's own address, against **0** new SHIB and a circulating supply of **589.24T SHIB**. The market-wide supply count shows **+0.1960%** over the same stretch, close enough that the coin page carries no warning note.

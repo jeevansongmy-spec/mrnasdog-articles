@@ -7,6 +7,9 @@ published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/avax/inflation](https://mrnasdog.com/research/avax/inflation)*
 
+<!-- main-page -->
+➜ Start with the Avalanche coin page for the short answer (should you buy AVAX?) and its price drivers: [mrnasdog.com/research/avax](https://mrnasdog.com/research/avax)
+
 # AVAX Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
 **AVAX** supply grew about **+1.00%** in the 90 days to Dec 10 2026 and should grow about **+0.93%** in the next 90 days. Avalanche pays its stakers in newly made AVAX and opens one locked Foundation batch every 90 days, while every C-Chain fee is burned; the total can never pass the **720M AVAX** cap. In the window stakers received **2,961,856 AVAX** and the Foundation batch added **1,666,800 AVAX**, against **156,865 AVAX** burned; our supply monitor reads **+3.50%**, a gap explained in full below.

@@ -9,6 +9,9 @@ Originally published at [https://mrnasdog.com/research/uni/inflation](https://mr
 
 # UNI Inflation Analysis · December 2026 · Supply was growing · trend cooling
 
+<!-- main-page -->
+This is the long supply read. For the signal, the price drivers and the questions people ask about Uniswap, see [mrnasdog.com/research/uni](https://mrnasdog.com/research/uni).
+
 UNI supply grew by **+2.61%** in the 90 days to Dec 10 2026, and the next 90 days point to a small shrink of about **−0.50%**. Uniswap Labs paid out **19.00M UNI** of its treasury growth budget and the Uniswap Foundation let out **1.51M UNI**, while Uniswap pool fees bought and burned **4.69M UNI**. UNI started with 1 billion coins and none has been minted since, though a governance vote could add up to 2% a year, and the treasury still holds **262.25M UNI** outside the market.
 
 ## The verdict, in one paragraph

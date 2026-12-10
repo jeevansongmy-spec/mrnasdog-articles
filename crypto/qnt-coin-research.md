@@ -1,6 +1,6 @@
 ---
 title:         "Is Quant (QNT) Inflationary? 0.00% Supply in 90 Days"
-description:   "How much new QNT is coming? 0.00% in the next 90 days, 0.00% in the next year — checked Nov 30 2026."
+description:   "How much new QNT is coming? 0.00% in the next 90 days, 0.00% in the next year — checked Dec 10 2026."
 canonical_url: "https://mrnasdog.com/research/qnt"
 content_type:  "coin_hub"
 tags:          ["crypto", "qnt", "quant", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # Is Quant (QNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/qnt, updated Dec 7 2026*
+*From https://mrnasdog.com/research/qnt, updated Dec 10 2026*
 
-How much new QNT is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Nov 30 2026.
+How much new QNT is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 10 2026.
 
 - **Long-run signal:** positive for Quant
 - **Score:** 7/10 — supply 4.5/5, demand 2.5/5
@@ -20,7 +20,7 @@ How much new QNT is coming? **0.00%** in the next 90 days, **0.00%** in the next
 
 ## Where new Quant comes from
 
-Quant's QNT: nothing created since 2018. A team wallet let 12,002 QNT out in October 2026, so supply rose about 0.08% in 90 days, flat next.
+Quant has made no new QNT since 2018. One team wallet let out 12,002 QNT in October 2026, so supply rose 0.08% in 90 days; about flat next.
 
 Quant adds 0.00% new supply in the next 90 days and 0.00% over a year — supply scores 4.5/5 (flat).
 
@@ -45,9 +45,9 @@ Good for the price: Coins stay put. Bad for it: Coins leave wallets. Today: the 
 | Oct 31 2026 | 600 K QNT | 600 K QNT |
 | Nov 29 2026 | 600 K QNT | — |
 | Nov 30 2026 | 600 K QNT | 600 K QNT |
-| Dec 7 2026 | 600 K QNT | 600 K QNT |
+| Dec 11 2026 | 600 K QNT | 600 K QNT |
 
-*Checked Nov 30 2026*
+*Checked Dec 10 2026*
 
 ### ▲ Bank adoption
 
@@ -66,37 +66,37 @@ More banks use Quant → price up · Banks skip QNT token → price down. Now: �
 | Nov 23 2026 | Fusion opens to public |
 | First half 2027 | US network opens (coming) |
 
-*Checked Nov 30 2026*
+*Checked Dec 10 2026*
 
 ## Questions about QNT supply
 
 ### Is Quant (QNT) inflationary or deflationary?
 
-Quant (QNT) is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and 0.00% over the next year (checked Nov 30 2026). New QNT and removed QNT about cancel out.
+Quant (QNT) is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and 0.00% over the next year (checked Dec 10 2026). New QNT and removed QNT about cancel out.
 
 ### What is the QNT inflation rate in 2026?
 
-About 0.00% a year: that is how much Quant (QNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Nov 30 2026). That puts QNT #90 of 100 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much Quant (QNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 10 2026). That puts QNT #89 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next QNT token unlock?
 
-No dated Quant (QNT) unlock is scheduled in the next 90 days (checked Nov 30 2026).
+No dated Quant (QNT) unlock is scheduled in the next 90 days (checked Dec 10 2026).
 
 ### Does Quant burn or buy back QNT?
 
-Yes. In our count, about 15 QNT is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 30 2026). How it works: No buyback and no burn. About 15 QNT a quarter are lost when people send them to the token's own address by mistake.
+Yes. In our count, about 16 QNT is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 10 2026). How it works: Nothing is burned or bought back. Holders lost 15.45 QNT in 90 days by sending it to the token's own address, where it can never move again.
 
 ### Where does new QNT supply come from?
 
-Almost no new QNT reaches the market over the next 90 days (checked Nov 30 2026). No QNT created since June 2018. A Quant team wallet let 12,002 QNT out on Oct 6 and Oct 10 2026; nothing more is scheduled.
+Almost no new QNT reaches the market over the next 90 days (checked Dec 10 2026). No QNT has been created since Jun 25 2018 and no vesting is left. The only new coins came from one Quant team wallet that let out 12,002 QNT on Oct 6 and Oct 10 2026; it still holds 30,376 QNT, with no schedule for more.
 
 ### How much QNT is in circulation?
 
-About 14.6M QNT is in circulation (checked Nov 30 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
+About 14.6M QNT is in circulation (checked Dec 10 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does QNT have more new supply than CRO, OKB or M?
+### Does QNT have more new supply than TAO, OKB or AAVE?
 
-Over the next 90 days (checked Nov 30 2026): QNT 0.00%, CRO +7.00%, OKB 0.00%, M +1.45%. QNT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 10 2026): QNT 0.00%, TAO +2.67%, OKB 0.00%, AAVE +0.12%. QNT sits in the middle of these 4 coins.
 
 ## Read more on QNT
 

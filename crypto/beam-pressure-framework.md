@@ -8,7 +8,7 @@ published:     true
 *Originally published at [mrnasdog.com/research/beam/inflation](https://mrnasdog.com/research/beam/inflation)*
 
 <!-- main-page -->
-This is the long supply read. For the signal, the price drivers and the questions people ask about Beam, see [mrnasdog.com/research/beam](https://mrnasdog.com/research/beam).
+**Main page:** the full BEAM coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/beam](https://mrnasdog.com/research/beam)
 
 BEAM supply shrank over the last 90 days, and nothing new was added. Between Sep 11 and Dec 10 2026 no BEAM was created, while two burns destroyed **1.48B BEAM**: **500M** from the treasury on Sep 20 and **984.25M** stolen in the Oct 29 Binance hack. That is a net fall of **−2.58%**; with no burn on the calendar, the next 90 days look flat at **0.00%**, while other trackers show **+12.06%** for the same 90 days.
 

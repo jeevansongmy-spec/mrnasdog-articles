@@ -1,32 +1,32 @@
 ---
-title:         "Uniswap (UNI) Supply & Demand: −0.36% Supply in 90 Days"
-description:   "Uniswap (UNI) supply changes −0.36% over the next 90 days and −1.44% over a year (checked Nov 30 2026)."
+title:         "Uniswap (UNI) Supply & Demand: −0.50% Supply in 90 Days"
+description:   "Uniswap (UNI) supply changes −0.50% over the next 90 days and −2.01% over a year (checked Dec 10 2026)."
 canonical_url: "https://mrnasdog.com/research/uni"
 content_type:  "coin_hub"
 tags:          ["crypto", "uni", "uniswap", "should-i-buy"]
 published:     true
 ---
-# Uniswap (UNI) Supply & Demand: −0.36% Supply in 90 Days
+# Uniswap (UNI) Supply & Demand: −0.50% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/uni · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/uni · checked Dec 10 2026*
 
-Uniswap (UNI) supply changes **−0.36%** over the next 90 days and **−1.44%** over a year (checked Nov 30 2026).
+Uniswap (UNI) supply changes **−0.50%** over the next 90 days and **−2.01%** over a year (checked Dec 10 2026).
 
 - **Signal:** positive (by the law of supply and demand)
 - **Score:** 8/10 — supply 4.5/5, demand 3.5/5
-- **Supply growth:** −0.36% in 90 days · −1.44% in a year
+- **Supply growth:** −0.50% in 90 days · −2.01% in a year
 - **How much people want it:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Supply — new UNI in the next 90 days
 
-Uniswap mints no new UNI, yet its growth budget sent 19M UNI to the market in 90 days, four times the 4.81M UNI the fee burn destroyed.
+UNI has never been minted since launch, but treasury payouts to Uniswap Labs and the Foundation added 20.5M UNI in 90 days, four times what fees burned. With one 5M slice left before April, the burn may now win.
 
-Over the next 90 days UNI supply changes −0.36%; across a full year, −1.44%. That puts supply at 4.5/5 (shrinking).
+Over the next 90 days UNI supply changes −0.50%; across a full year, −2.01%. That puts supply at 4.5/5 (shrinking).
 
 ## Demand: how much people want UNI
 
-People's appetite for Uniswap is **strong**: 3.5/5, ranked #21 of 109.
+People's appetite for Uniswap is **strong**: 3.5/5, ranked #19 of 109.
 
 A deeper UNI demand breakdown is on the page for members.
 
@@ -45,13 +45,13 @@ Treasury keeps its UNI → price up · Treasury pays out UNI → price down. Now
 | Sep 30 2026 | 267 M UNI |
 | Oct 31 2026 | 262 M UNI |
 | Nov 30 2026 | 262 M UNI |
-| Dec 7 2026 | 262 M UNI |
+| Dec 11 2026 | 262 M UNI |
 
-*Checked Nov 30 2026*
+*Checked Dec 10 2026*
 
 ### ▲ Fee switch votes
 
-Snapshot passed Nov 21 2026: v4 fees on 5 more chains.
+Onchain vote: v4 fees on 5 more chains, ends about Dec 15.
 
 Good for the price: More fees to burns. Bad for it: Fee switch cut back. Today: the price-up case.
 
@@ -62,11 +62,11 @@ Good for the price: More fees to burns. Bad for it: Fee switch cut back. Today: 
 | Mar 4 2026 | Fees on 8 more chains |
 | Jul 12 2026 | v4 fee check passes |
 | Sep 23 2026 | Arc fee check passes |
-| Nov 16 2026 | Vote: v4 fees 5 chains |
 | Nov 21 2026 | 5-chain vote passes |
-| No date yet | Onchain vote, 5 chains (coming) |
+| Dec 7 2026 | Onchain vote opens |
+| About Dec 15 2026 | Onchain vote ends (coming) |
 
-*Checked Nov 30 2026*
+*Checked Dec 10 2026*
 
 ### • ETF and futures
 
@@ -82,37 +82,37 @@ Good for the price: ETF and futures open. Bad for it: ETF denied.
 | Nov 2 2026 | SEC FAQ on gov tokens |
 | No date yet | SEC decides on ETF (coming) |
 
-*Checked Nov 30 2026*
+*Checked Dec 10 2026*
 
 ## UNI tokenomics: questions and answers
 
 ### Is Uniswap (UNI) inflationary or deflationary?
 
-As of Nov 30 2026, Uniswap (UNI) supply moves −0.36% in 90 days and −1.44% in a year, so UNI is deflationary. Burns or buybacks take out more UNI than is created.
+As of Dec 10 2026, Uniswap (UNI) supply moves −0.50% in 90 days and −2.01% in a year, so UNI is deflationary. Burns or buybacks take out more UNI than is created.
 
 ### What is the UNI inflation rate in 2026?
 
-Uniswap (UNI) supply shrinks −1.44% over the next 12 months and −0.36% over the next 90 days (checked Nov 30 2026). That puts UNI #99 of 100 coins we track for new supply (#1 = the most new supply).
+Uniswap (UNI) supply shrinks −2.01% over the next 12 months and −0.50% over the next 90 days (checked Dec 10 2026). That puts UNI #99 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next UNI token unlock?
 
-No dated Uniswap (UNI) unlock is scheduled in the next 90 days (checked Nov 30 2026). New UNI still arrives: about 5M UNI in 90 days.
+No dated Uniswap (UNI) unlock is scheduled in the next 90 days (checked Dec 10 2026). New UNI still arrives: about 5M UNI in 90 days.
 
 ### Does Uniswap burn or buy back UNI?
 
-Yes. In our count, about 7.18M UNI is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Nov 30 2026). How it works: Trading fees paid to burn 4.81M UNI in 90 days; at today's price the same fees would burn about 7.18M UNI next.
+Yes. In our count, about 8.05M UNI is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 10 2026). How it works: Trading fees paid for 4.69M UNI to be burned in 90 days; at today's lower price the same fees would burn about 8.05M UNI next.
 
 ### Where does new UNI supply come from?
 
-In our count, about 5M new UNI reaches the market over the next 90 days (checked Nov 30 2026). How it works: Uniswap Labs paid 19.00M UNI of its growth budget into the market in 90 days and the Foundation a net 1.52M; next comes one 5M slice on Jan 1 2027.
+In our count, about 5M new UNI reaches the market over the next 90 days (checked Dec 10 2026). How it works: Uniswap Labs let 19.00M UNI of its growth budget into the market in 90 days and the Foundation a net 1.51M. Next comes one 5M slice on Jan 1 2027.
 
 ### How much UNI is in circulation?
 
-Uniswap (UNI) has about 607M coins in circulation as of Nov 30 2026; the next 90 days change that by −0.36% (−1.44% over a year).
+Uniswap (UNI) has about 606M coins in circulation as of Dec 10 2026; the next 90 days change that by −0.50% (−2.01% over a year).
 
-### Does UNI have more new supply than AVAX, GRAM or SUI?
+### Does UNI have more new supply than SUI, GRAM or HBAR?
 
-Over the next 90 days (checked Nov 30 2026): UNI −0.36%, AVAX +0.95%, GRAM +4.23%, SUI +1.45%. UNI has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 10 2026): UNI −0.50%, SUI +1.43%, GRAM +3.85%, HBAR +1.16%. UNI has the least new supply of these 4 coins.
 
 ## Read more on UNI
 
