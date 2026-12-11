@@ -8,11 +8,11 @@ published:     true
 ---
 # Aptos (APT) Tokenomics: +2.01% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/apt (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/apt (checked Dec 11 2026)*
 
 As of Dec 4 2026, new Aptos supply runs at **+2.01%** over 90 days and **+8.08%** over 12 months.
 
-- **Signal today:** mixed (Dec 7 2026)
+- **Signal today:** mixed (Dec 11 2026)
 - **MrNasDog score:** 4/10 — supply 1.5/5, demand 2.5/5
 - **New coins:** +2.01% in 90 days · +8.08% in a year
 - **Demand:** modest (2.5/5)
@@ -22,7 +22,7 @@ As of Dec 4 2026, new Aptos supply runs at **+2.01%** over 90 days and **+8.08%*
 
 Aptos added 31.90M APT in 90 days from unlocks and staking pay against a 449K gas burn, +3.53%. With team unlocks over, the next 90 days look closer to +2.01%.
 
-New APT: +2.01% in 90 days, +8.08% in a year. Supply score 1.5/5, "heavy" (place 33 of 100).
+New APT: +2.01% in 90 days, +8.08% in a year. Supply score 1.5/5, "heavy" (place 32 of 100).
 
 ## Demand today
 
@@ -45,7 +45,7 @@ Good for the price: More dollars on Aptos. Bad for it: Dollars leave Aptos. Righ
 | Sep 30 2026 | $522M | $358M |
 | Oct 31 2026 | $377M | $246M |
 | Nov 30 2026 | $460M | $476M |
-| Dec 7 2026 | $480M | $285M |
+| Dec 11 2026 | $480M | $303M |
 
 *Checked Dec 4 2026*
 
@@ -74,7 +74,7 @@ Aptos (APT) is inflationary right now: its supply changes +2.01% over the next 9
 
 ### What is the APT inflation rate in 2026?
 
-About +8.08% a year: that is how much Aptos (APT) supply changes over the next 12 months, with +2.01% in the next 90 days (checked Dec 4 2026). That puts APT #33 of 100 coins we track for new supply (#1 = the most new supply).
+About +8.08% a year: that is how much Aptos (APT) supply changes over the next 12 months, with +2.01% in the next 90 days (checked Dec 4 2026). That puts APT #32 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next APT token unlock?
 
@@ -92,9 +92,9 @@ In our count, about 18.4M new APT reaches the market over the next 90 days (chec
 
 About 890M APT is in circulation (checked Dec 4 2026). Over the next 90 days that changes +2.01%, and over a year +8.08%.
 
-### Does APT have more new supply than VET, FLR or PYTH?
+### Does APT have more new supply than RAY, FLR or PYTH?
 
-Over the next 90 days (checked Dec 4 2026): APT +2.01%, VET 0.00%, FLR +0.96%, PYTH 0.00%. APT has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 4 2026): APT +2.01%, RAY +0.14%, FLR +0.96%, PYTH 0.00%. APT has the most new supply of these 4 coins.
 
 ## Next steps for APT
 

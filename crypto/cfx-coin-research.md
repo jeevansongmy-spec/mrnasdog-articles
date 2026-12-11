@@ -8,11 +8,11 @@ published:     true
 ---
 # Conflux (CFX) Tokenomics: +0.43% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/cfx (checked Dec 8 2026)*
+*Originally published at https://mrnasdog.com/research/cfx (checked Dec 11 2026)*
 
 As of Dec 8 2026, new Conflux supply runs at **+0.43%** over 90 days and **+1.73%** over 12 months.
 
-- **Signal:** negative (Dec 8 2026)
+- **Signal:** negative (Dec 11 2026)
 - **Score:** 3/10 — supply 2.5/5, demand 0.5/5
 - **Supply growth:** +0.43% in 90 days · +1.73% in a year
 - **How much people want it:** very low (0.5/5)
@@ -22,7 +22,7 @@ As of Dec 8 2026, new Conflux supply runs at **+0.43%** over 90 days and **+1.73
 
 Conflux pays stakers and miners about 22.46M new CFX every 90 days, while its burns destroy only 6,853. Supply grows about 0.43% per quarter, with no cap and no unlocks left.
 
-New CFX: +0.43% in 90 days, +1.73% in a year. Supply score 2.5/5, "moderate" (place 57 of 99).
+New CFX: +0.43% in 90 days, +1.73% in a year. Supply score 2.5/5, "moderate" (place 57 of 100).
 
 ## The things that move Conflux
 
@@ -39,7 +39,7 @@ More stablecoins on Conflux → price up · Stablecoins leave → price down. Ri
 | Sep 28 2026 | 38.1 M | 20.1 M |
 | Oct 31 2026 | 31.1 M | 20.1 M |
 | Nov 30 2026 | 31.1 M | 20 M |
-| Dec 9 2026 | 31.1 M | 20 M |
+| Dec 11 2026 | 31.1 M | 20 M |
 
 *Checked Dec 8 2026*
 
@@ -64,7 +64,7 @@ HK licence bill reached LegCo Dec 2 2026; mainland ban stands.
 
 ## Who wants Conflux right now
 
-Conflux demand: 0.5/5 (**very low**), place #99 among 108 coins — interest today plus the buying that could come later.
+Conflux demand: 0.5/5 (**very low**), place #100 among 109 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Conflux demand read on mrnasdog.com.
 
@@ -76,7 +76,7 @@ Conflux (CFX) is inflationary right now: its supply changes +0.43% over the next
 
 ### What is the CFX inflation rate in 2026?
 
-About +1.73% a year: that is how much Conflux (CFX) supply changes over the next 12 months, with +0.43% in the next 90 days (checked Dec 8 2026). That puts CFX #57 of 99 coins we track for new supply (#1 = the most new supply).
+About +1.73% a year: that is how much Conflux (CFX) supply changes over the next 12 months, with +0.43% in the next 90 days (checked Dec 8 2026). That puts CFX #57 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next CFX token unlock?
 

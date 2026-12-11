@@ -8,11 +8,11 @@ published:     true
 ---
 # Ethereum (ETH) Tokenomics: +0.21% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/eth (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/eth (checked Dec 11 2026)*
 
 As of Dec 4 2026, new Ethereum supply runs at **+0.21%** over 90 days and **+0.86%** over 12 months.
 
-- **Signal today:** mixed (Dec 7 2026)
+- **Signal today:** mixed (Dec 11 2026)
 - **MrNasDog score:** 6.5/10 — supply 3/5, demand 3.5/5
 - **New coins:** +0.21% in 90 days · +0.86% in a year
 - **Demand:** strong (3.5/5)
@@ -22,11 +22,11 @@ As of Dec 4 2026, new Ethereum supply runs at **+0.21%** over 90 days and **+0.8
 
 Ethereum pays its validators about 268K new ETH every 90 days and burns back only 7.43K in fees, so supply rises about 0.21% a quarter. Nothing vests and there is no cap.
 
-New ETH: +0.21% in 90 days, +0.86% in a year. Supply score 3/5, "light" (place 65 of 100).
+New ETH: +0.21% in 90 days, +0.86% in a year. Supply score 3/5, "light" (place 63 of 100).
 
 ## Demand today
 
-Ethereum demand: 3.5/5 (**strong**), place #21 among 109 coins — interest today plus the buying that could come later.
+Ethereum demand: 3.5/5 (**strong**), place #19 among 109 coins — interest today plus the buying that could come later.
 
 Extra Ethereum demand detail for members stays on the live page.
 
@@ -91,7 +91,7 @@ Ethereum (ETH) is inflationary right now: its supply changes +0.21% over the nex
 
 ### What is the ETH inflation rate in 2026?
 
-About +0.86% a year: that is how much Ethereum (ETH) supply changes over the next 12 months, with +0.21% in the next 90 days (checked Dec 4 2026). That puts ETH #65 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.86% a year: that is how much Ethereum (ETH) supply changes over the next 12 months, with +0.21% in the next 90 days (checked Dec 4 2026). That puts ETH #63 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ETH token unlock?
 
@@ -109,9 +109,9 @@ In our count, about 268K new ETH reaches the market over the next 90 days (check
 
 About 122M ETH is in circulation (checked Dec 4 2026). Over the next 90 days that changes +0.21%, and over a year +0.86%.
 
-### Does ETH have more new supply than BTC, XRP or BNB?
+### Does ETH have more new supply than BTC, BNB or XRP?
 
-Over the next 90 days (checked Dec 4 2026): ETH +0.21%, BTC +0.20%, XRP +1.42%, BNB −1.27%. ETH sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 4 2026): ETH +0.21%, BTC +0.20%, BNB −1.27%, XRP +1.42%. ETH sits in the middle of these 4 coins.
 
 ## Where to read the rest of ETH
 

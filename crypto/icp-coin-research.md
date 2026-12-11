@@ -8,7 +8,7 @@ published:     true
 ---
 # Internet Computer (ICP) Inflation Rate: +0.56% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/icp — numbers checked Dec 7 2026*
+*Source: https://mrnasdog.com/research/icp — numbers checked Dec 11 2026*
 
 **+0.56%** in 90 days, **+2.25%** in a year: that is how fast Internet Computer (ICP) supply changes as of Dec 2 2026.
 
@@ -22,11 +22,11 @@ published:     true
 
 The Internet Computer creates new ICP for node providers and stakers and burns a little for computing: supply up about 0.54% in 90 days, 0.56% next.
 
-Expect +0.56% more ICP in 90 days (+2.25% over the year). On supply alone Internet Computer gets 2.5/5 — moderate, #57 of 100 for new supply.
+Expect +0.56% more ICP in 90 days (+2.25% over the year). On supply alone Internet Computer gets 2.5/5 — moderate, #55 of 100 for new supply.
 
 ## Demand: how much people want ICP
 
-How much do people want ICP? **moderate** — 3 out of 5, #34 of 109.
+How much do people want ICP? **moderate** — 3 out of 5, #32 of 109.
 
 (Members see more ICP demand detail on the page; it is not repeated here.)
 
@@ -45,7 +45,7 @@ More ICP stays locked → price up · More ICP unstakes → price down. Right no
 | Sep 30 2026 | 290 M ICP | 244 M ICP |
 | Oct 31 2026 | 287 M ICP | 243 M ICP |
 | Nov 30 2026 | 287 M ICP | 243 M ICP |
-| Dec 7 2026 | 288 M ICP | 243 M ICP |
+| Dec 11 2026 | 288 M ICP | 243 M ICP |
 
 *Checked Dec 2 2026*
 
@@ -60,7 +60,7 @@ Good for the price: More apps running. Bad for it: App growth stalls.
 | Sep 30 2026 | 1.16 M apps |
 | Oct 31 2026 | 1.17 M apps |
 | Nov 30 2026 | 1.18 M apps |
-| Dec 7 2026 | 1.17 M apps |
+| Dec 11 2026 | 1.18 M apps |
 
 *Checked Dec 2 2026*
 
@@ -72,7 +72,7 @@ As of Dec 2 2026, Internet Computer (ICP) supply moves +0.56% in 90 days and +2.
 
 ### What is the ICP inflation rate in 2026?
 
-Internet Computer (ICP) supply grows +2.25% over the next 12 months and +0.56% over the next 90 days (checked Dec 2 2026). That puts ICP #57 of 100 coins we track for new supply (#1 = the most new supply).
+Internet Computer (ICP) supply grows +2.25% over the next 12 months and +0.56% over the next 90 days (checked Dec 2 2026). That puts ICP #55 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ICP token unlock?
 

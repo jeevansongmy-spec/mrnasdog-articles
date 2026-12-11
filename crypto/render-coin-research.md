@@ -8,7 +8,7 @@ published:     true
 ---
 # Render Network (RENDER) Supply & Demand: +0.06% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/render · checked Dec 9 2026*
+*Live page: https://mrnasdog.com/research/render · checked Dec 11 2026*
 
 Render Network (RENDER) supply changes **+0.06%** over the next 90 days and **+0.25%** over a year (checked Dec 9 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days RENDER supply changes +0.06%; across a full year, +0.25%. 
 
 ## Demand today
 
-People's appetite for Render Network is **strong**: 3.5/5, ranked #19 of 108.
+People's appetite for Render Network is **strong**: 3.5/5, ranked #19 of 109.
 
 Members get the rest of the Render Network demand read on mrnasdog.com.
 
@@ -45,7 +45,7 @@ Good for the price: OTOY holds, no selling. Bad for it: OTOY moves more out.
 | Sep 30 2026 | 81.9 M RENDER |
 | Oct 31 2026 | 81.9 M RENDER |
 | Nov 30 2026 | 81.9 M RENDER |
-| Dec 10 2026 | 81.9 M RENDER |
+| Dec 11 2026 | 81.9 M RENDER |
 
 *Checked Dec 9 2026*
 
@@ -76,7 +76,7 @@ As of Dec 9 2026, Render Network (RENDER) supply moves +0.06% in 90 days and +0.
 
 ### What is the RENDER inflation rate in 2026?
 
-Render Network (RENDER) supply grows +0.25% over the next 12 months and +0.06% over the next 90 days (checked Dec 9 2026). That puts RENDER #71 of 99 coins we track for new supply (#1 = the most new supply).
+Render Network (RENDER) supply grows +0.25% over the next 12 months and +0.06% over the next 90 days (checked Dec 9 2026). That puts RENDER #71 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next RENDER token unlock?
 

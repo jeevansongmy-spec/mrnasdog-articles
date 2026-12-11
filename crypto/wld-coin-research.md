@@ -8,7 +8,7 @@ published:     true
 ---
 # Is World (WLD) Inflationary? +3.12% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/wld, updated Dec 7 2026*
+*From https://mrnasdog.com/research/wld, updated Dec 11 2026*
 
 How much new WLD is coming? **+3.12%** in the next 90 days, **+23.73%** in the next year — checked Dec 1 2026.
 
@@ -22,7 +22,7 @@ How much new WLD is coming? **+3.12%** in the next 90 days, **+23.73%** in the n
 
 World's WLD can't be minted until 2038, but daily team unlocks and World Foundation releases still grew supply 6.27% in 90 days, with no buyer built in.
 
-World adds +3.12% new supply in the next 90 days and +23.73% over a year — supply scores 1/5 (very heavy) (place 23 of 100).
+World adds +3.12% new supply in the next 90 days and +23.73% over a year — supply scores 1/5 (very heavy) (place 22 of 100).
 
 ## The things that move World
 
@@ -39,7 +39,7 @@ More humans verify → price up · Sign-ups stall → price down. Right now it p
 | Sep 29 2026 | 18.2 M people |
 | Oct 31 2026 | 18.2 M people |
 | Nov 30 2026 | 18.2 M people |
-| Dec 7 2026 | 18.2 M people |
+| Dec 11 2026 | 18.2 M people |
 
 *Checked Dec 1 2026*
 
@@ -72,7 +72,7 @@ World (WLD) is inflationary right now: its supply changes +3.12% over the next 9
 
 ### What is the WLD inflation rate in 2026?
 
-About +23.73% a year: that is how much World (WLD) supply changes over the next 12 months, with +3.12% in the next 90 days (checked Dec 1 2026). That puts WLD #23 of 100 coins we track for new supply (#1 = the most new supply).
+About +23.73% a year: that is how much World (WLD) supply changes over the next 12 months, with +3.12% in the next 90 days (checked Dec 1 2026). That puts WLD #22 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next WLD token unlock?
 

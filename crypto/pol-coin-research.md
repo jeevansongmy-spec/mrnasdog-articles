@@ -8,11 +8,11 @@ published:     true
 ---
 # Polygon (POL) Tokenomics: −0.31% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/pol (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/pol (checked Dec 11 2026)*
 
 As of Dec 3 2026, new Polygon supply runs at **−0.31%** over 90 days and **+0.04%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 7 2026)
+- **Long-run signal:** mixed (Dec 11 2026)
 - **Score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **New supply:** −0.31% in 90 days · +0.04% in a year
 - **Demand:** modest (2.5/5)
@@ -39,7 +39,7 @@ Dollars on Polygon grew about 2.5x since 2024, slipping since May.
 | Sep 30 2026 | $3.42B |
 | Oct 31 2026 | $3.34B |
 | Nov 30 2026 | $3.34B |
-| Dec 7 2026 | $3.22B |
+| Dec 11 2026 | $3.22B |
 
 *Checked Dec 3 2026*
 
@@ -94,9 +94,9 @@ In our count, about 52.4M new POL reaches the market over the next 90 days (chec
 
 About 10.7B POL is in circulation (checked Dec 3 2026). Over the next 90 days that changes −0.31%, and over a year +0.04%.
 
-### Does POL have more new supply than RENDER, PIEVERSE or KAS?
+### Does POL have more new supply than GT, PIEVERSE or KAS?
 
-Over the next 90 days (checked Dec 3 2026): POL −0.31%, RENDER +0.08%, PIEVERSE +21.84%, KAS +0.49%. POL has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): POL −0.31%, GT −1.97%, PIEVERSE +21.84%, KAS +0.49%. POL sits in the middle of these 4 coins.
 
 ## Next steps for POL
 

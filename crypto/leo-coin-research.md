@@ -8,7 +8,7 @@ published:     true
 ---
 # UNUS SED LEO (LEO) Inflation Rate: −0.07% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/leo — numbers checked Dec 8 2026*
+*Source: https://mrnasdog.com/research/leo — numbers checked Dec 11 2026*
 
 **−0.07%** in 90 days, **−0.26%** in a year: that is how fast UNUS SED LEO (LEO) supply changes as of Dec 8 2026.
 
@@ -57,11 +57,11 @@ US sends BTC back → price up · Pile stays frozen → price down. Now: ▲ up 
 
 Bitfinex's exchange token. No new LEO is ever made, and the company keeps buying it back, but the burn has been on hold since Sep 1 2026.
 
-Expect −0.07% more LEO in 90 days (−0.26% over the year). On supply alone UNUS SED LEO gets 4.5/5 — shrinking, #95 of 99 for new supply.
+Expect −0.07% more LEO in 90 days (−0.26% over the year). On supply alone UNUS SED LEO gets 4.5/5 — shrinking, #96 of 100 for new supply.
 
 ## How strong is UNUS SED LEO demand?
 
-How much do people want LEO? **very low** — 0.5 out of 5, #99 of 108.
+How much do people want LEO? **very low** — 0.5 out of 5, #100 of 109.
 
 Extra UNUS SED LEO demand detail for members stays on the live page.
 
@@ -73,7 +73,7 @@ As of Dec 8 2026, UNUS SED LEO (LEO) supply moves −0.07% in 90 days and −0.2
 
 ### What is the LEO inflation rate in 2026?
 
-UNUS SED LEO (LEO) supply shrinks −0.26% over the next 12 months and −0.07% over the next 90 days (checked Dec 8 2026). That puts LEO #95 of 99 coins we track for new supply (#1 = the most new supply).
+UNUS SED LEO (LEO) supply shrinks −0.26% over the next 12 months and −0.07% over the next 90 days (checked Dec 8 2026). That puts LEO #96 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LEO token unlock?
 
@@ -91,9 +91,9 @@ Almost no new LEO reaches the market over the next 90 days (checked Dec 8 2026).
 
 UNUS SED LEO (LEO) has about 920M coins in circulation as of Dec 8 2026; the next 90 days change that by −0.07% (−0.26% over a year).
 
-### Does LEO have more new supply than ZEC, DOGE or LINK?
+### Does LEO have more new supply than ZEC, DOGE or XMR?
 
-Over the next 90 days (checked Dec 8 2026): LEO −0.07%, ZEC +0.95%, DOGE +0.78%, LINK +1.47%. LEO has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 8 2026): LEO −0.07%, ZEC +0.95%, DOGE +0.78%, XMR +0.21%. LEO has the least new supply of these 4 coins.
 
 ## More on UNUS SED LEO
 

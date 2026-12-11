@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Gate (GT) Inflationary? −1.97% Supply in 90 Days
 
-*From https://mrnasdog.com/research/gt, updated Dec 7 2026*
+*From https://mrnasdog.com/research/gt, updated Dec 11 2026*
 
 How much new GT is coming? **−1.97%** in the next 90 days, **−7.87%** in the next year — checked Dec 2 2026.
 
@@ -45,7 +45,7 @@ Gate's reserves fell in the last 30 days, then steadied.
 | Sep 30 2026 | $7.51B |
 | Oct 31 2026 | $6.02B |
 | Nov 30 2026 | $5.27B |
-| Dec 7 2026 | $4.79B |
+| Dec 11 2026 | $4.75B |
 
 *Checked Dec 2 2026*
 
@@ -94,9 +94,9 @@ In our count, about 103K new GT reaches the market over the next 90 days (checke
 
 About 105M GT is in circulation (checked Dec 2 2026). Over the next 90 days that changes −1.97%, and over a year −7.87%.
 
-### Does GT have more new supply than KCS, RENDER or POL?
+### Does GT have more new supply than KCS, POL or PIEVERSE?
 
-Over the next 90 days (checked Dec 2 2026): GT −1.97%, KCS 0.00%, RENDER +0.08%, POL −0.31%. GT has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): GT −1.97%, KCS 0.00%, POL −0.31%, PIEVERSE +21.84%. GT has the least new supply of these 4 coins.
 
 ## More on Gate
 

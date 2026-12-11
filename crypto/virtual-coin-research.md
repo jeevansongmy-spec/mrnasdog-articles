@@ -8,11 +8,11 @@ published:     true
 ---
 # Virtuals Protocol (VIRTUAL) Tokenomics: +0.04% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/virtual (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/virtual (checked Dec 11 2026)*
 
 As of Dec 6 2026, new Virtuals Protocol supply runs at **+0.04%** over 90 days and **+0.04%** over 12 months.
 
-- **Signal:** mixed (Dec 7 2026)
+- **Signal:** mixed (Dec 11 2026)
 - **Score:** 5.5/10 — supply 3.5/5, demand 2/5
 - **Supply growth:** +0.04% in 90 days · +0.04% in a year
 - **How much people want it:** weak (2/5)
@@ -22,7 +22,7 @@ As of Dec 6 2026, new Virtuals Protocol supply runs at **+0.04%** over 90 days a
 
 Virtuals Protocol has a fixed 1B VIRTUAL supply and no burn. Old payment streams added about 65K coins in 90 days, +0.01%, and at most 295K can follow; the 340.65M treasury has not moved since May 2024.
 
-New VIRTUAL: +0.04% in 90 days, +0.04% in a year. Supply score 3.5/5, "steady", #74 of 100 for new supply.
+New VIRTUAL: +0.04% in 90 days, +0.04% in a year. Supply score 3.5/5, "steady", #72 of 100 for new supply.
 
 ## Who wants Virtuals Protocol right now
 
@@ -78,7 +78,7 @@ Virtuals Protocol (VIRTUAL) is inflationary right now: its supply changes +0.04%
 
 ### What is the VIRTUAL inflation rate in 2026?
 
-About +0.04% a year: that is how much Virtuals Protocol (VIRTUAL) supply changes over the next 12 months, with +0.04% in the next 90 days (checked Dec 6 2026). That puts VIRTUAL #74 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.04% a year: that is how much Virtuals Protocol (VIRTUAL) supply changes over the next 12 months, with +0.04% in the next 90 days (checked Dec 6 2026). That puts VIRTUAL #72 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VIRTUAL token unlock?
 
@@ -96,9 +96,9 @@ In our count, about 295K new VIRTUAL reaches the market over the next 90 days (c
 
 About 658M VIRTUAL is in circulation (checked Dec 6 2026). Over the next 90 days that changes +0.04%, and over a year +0.04%.
 
-### Does VIRTUAL have more new supply than KAIA, CFX or PENDLE?
+### Does VIRTUAL have more new supply than SEI, PENDLE or BONK?
 
-Over the next 90 days (checked Dec 6 2026): VIRTUAL +0.04%, KAIA +1.04%, CFX +0.43%, PENDLE +2.66%. VIRTUAL has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 6 2026): VIRTUAL +0.04%, SEI +4.97%, PENDLE +2.66%, BONK 0.00%. VIRTUAL sits in the middle of these 4 coins.
 
 ## Where to read the rest of VIRTUAL
 

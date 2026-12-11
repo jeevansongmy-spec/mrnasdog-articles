@@ -8,14 +8,14 @@ published:     true
 ---
 # Is JUST (JST) Inflationary? −1.13% Supply in 90 Days
 
-*From https://mrnasdog.com/research/jst, updated Dec 7 2026*
+*From https://mrnasdog.com/research/jst, updated Dec 11 2026*
 
 How much new JST is coming? **−1.13%** in the next 90 days, **−4.51%** in the next year — checked Dec 1 2026.
 
 - **Long-run signal:** positive for JUST
-- **Score:** 8/10 — supply 5/5, demand 3/5
+- **Score:** 7.5/10 — supply 5/5, demand 2.5/5
 - **New supply:** −1.13% in 90 days · −4.51% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** modest (2.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## What could move JUST's price
@@ -33,7 +33,7 @@ More money deposited → price up · Deposits leave → price down. Now: ▼ dow
 | Sep 30 2026 | $3.87B |
 | Oct 31 2026 | $3.59B |
 | Nov 30 2026 | $2.88B |
-| Dec 7 2026 | $2.47B |
+| Dec 11 2026 | $2.48B |
 
 *Checked Dec 1 2026*
 
@@ -64,7 +64,7 @@ JUST adds −1.13% new supply in the next 90 days and −4.51% over a year — s
 
 ## Demand: how much people want JST
 
-Demand reads **moderate** (3/5), #34 of 109 coins we track — that is how much people want JST now and how much buying could still come.
+Demand reads **modest** (2.5/5), #47 of 109 coins we track — that is how much people want JST now and how much buying could still come.
 
 A deeper JST demand breakdown is on the page for members.
 
@@ -94,9 +94,9 @@ Almost no new JST reaches the market over the next 90 days (checked Dec 1 2026).
 
 About 8.02B JST is in circulation (checked Dec 1 2026). Over the next 90 days that changes −1.13%, and over a year −4.51%.
 
-### Does JST have more new supply than MNT, ASTER or SKY?
+### Does JST have more new supply than MNT, ASTER or M?
 
-Over the next 90 days (checked Dec 1 2026): JST −1.13%, MNT 0.00%, ASTER +0.26%, SKY −0.57%. JST has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 1 2026): JST −1.13%, MNT 0.00%, ASTER +0.26%, M +1.44%. JST has the least new supply of these 4 coins.
 
 ## More on JUST
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Injective (INJ) Tokenomics: +0.78% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/inj (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/inj (checked Dec 11 2026)*
 
 As of Dec 3 2026, new Injective supply runs at **+0.78%** over 90 days and **+3.16%** over 12 months.
 
-- **Signal today:** mixed (Dec 7 2026)
-- **MrNasDog score:** 6.5/10 — supply 2.5/5, demand 4/5
+- **Signal today:** mixed (Dec 11 2026)
+- **MrNasDog score:** 6/10 — supply 2.5/5, demand 3.5/5
 - **New coins:** +0.78% in 90 days · +3.16% in a year
-- **Demand:** strong (4/5)
+- **Demand:** strong (3.5/5)
 - **Drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Big wallets, votes and dates behind INJ
@@ -60,11 +60,11 @@ Keeps adding INJ → price up · Sells or gets liquidated → price down. Today:
 
 Injective pays stakers about 1.11M new INJ every 90 days and its monthly buyback burns about 74.6K, so supply rises about 0.80% per 90 days with no cap and no unlocks.
 
-New INJ: +0.78% in 90 days, +3.16% in a year. Supply score 2.5/5, "moderate", #51 of 100 for new supply.
+New INJ: +0.78% in 90 days, +3.16% in a year. Supply score 2.5/5, "moderate", #48 of 100 for new supply.
 
 ## How strong is Injective demand?
 
-Injective demand: 4/5 (**strong**), place #9 among 109 coins — interest today plus the buying that could come later.
+Injective demand: 3.5/5 (**strong**), place #19 among 109 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Injective demand read on mrnasdog.com.
 
@@ -76,7 +76,7 @@ Injective (INJ) is inflationary right now: its supply changes +0.78% over the ne
 
 ### What is the INJ inflation rate in 2026?
 
-About +3.16% a year: that is how much Injective (INJ) supply changes over the next 12 months, with +0.78% in the next 90 days (checked Dec 3 2026). That puts INJ #51 of 100 coins we track for new supply (#1 = the most new supply).
+About +3.16% a year: that is how much Injective (INJ) supply changes over the next 12 months, with +0.78% in the next 90 days (checked Dec 3 2026). That puts INJ #48 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next INJ token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 1.11M new INJ reaches the market over the next 90 days (chec
 
 About 129M INJ is in circulation (checked Dec 3 2026). Over the next 90 days that changes +0.78%, and over a year +3.16%.
 
-### Does INJ have more new supply than KAS, LIT or ATOM?
+### Does INJ have more new supply than RENDER, LIT or ATOM?
 
-Over the next 90 days (checked Dec 3 2026): INJ +0.78%, KAS +0.49%, LIT +16.67%, ATOM +3.13%. INJ sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): INJ +0.78%, RENDER +0.06%, LIT +16.67%, ATOM +3.13%. INJ sits in the middle of these 4 coins.
 
 ## More on Injective
 

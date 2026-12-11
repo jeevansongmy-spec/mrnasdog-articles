@@ -8,14 +8,14 @@ published:     true
 ---
 # Falcon Finance (FF) Supply & Demand: +16.25% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ff · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/ff · checked Dec 11 2026*
 
 Falcon Finance (FF) supply changes **+16.25%** over the next 90 days and **+64.99%** over a year (checked Dec 6 2026).
 
 - **Signal:** negative (by the law of supply and demand)
-- **Score:** 0.5/10 — supply 0/5, demand 0.5/5
+- **Score:** 1/10 — supply 0/5, demand 1/5
 - **Supply growth:** +16.25% in 90 days · +64.99% in a year
-- **How much people want it:** very low (0.5/5)
+- **How much people want it:** low (1/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Supply: how much new FF is coming
@@ -26,7 +26,7 @@ Over the next 90 days FF supply changes +16.25%; across a full year, +64.99%. Th
 
 ## Demand: how much people want FF
 
-People's appetite for Falcon Finance is **very low**: 0.5/5, ranked #100 of 109.
+People's appetite for Falcon Finance is **low**: 1/5, ranked #91 of 109.
 
 Members get the rest of the Falcon Finance demand read on mrnasdog.com.
 
@@ -45,7 +45,7 @@ Good for the price: More USDf minted. Bad for it: USDf shrinks. Now: ▼ down si
 | Oct 31 2026 | $1,679M |
 | Nov 30 2026 | $1,555M |
 | Dec 4 2026 | $1,555M |
-| Dec 7 2026 | $1,305M |
+| Dec 11 2026 | $1,306M |
 
 *Checked Dec 6 2026*
 
@@ -90,9 +90,9 @@ In our count, about 609M new FF reaches the market over the next 90 days (checke
 
 Falcon Finance (FF) has about 3.75B coins in circulation as of Dec 6 2026; the next 90 days change that by +16.25% (+64.99% over a year).
 
-### Does FF have more new supply than BTT, LUNC or XTZ?
+### Does FF have more new supply than BTT, SUN or SPX?
 
-Over the next 90 days (checked Dec 6 2026): FF +16.25%, BTT −2.76%, LUNC −0.17%, XTZ +0.70%. FF has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 6 2026): FF +16.25%, BTT −2.76%, SUN −0.05%, SPX 0.00%. FF has the most new supply of these 4 coins.
 
 ## Where to read the rest of FF
 

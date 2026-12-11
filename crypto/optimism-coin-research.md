@@ -8,7 +8,7 @@ published:     true
 ---
 # Optimism (OP) Inflation Rate: +0.35% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/optimism — numbers checked Dec 7 2026*
+*Source: https://mrnasdog.com/research/optimism — numbers checked Dec 11 2026*
 
 **+0.35%** in 90 days, **+1.39%** in a year: that is how fast Optimism (OP) supply changes as of Dec 7 2026.
 
@@ -22,7 +22,7 @@ published:     true
 
 Optimism's OP grows only as Foundation grants unlock, about 7.95M OP a quarter, +0.35% in 90 days. The buyback keeps what it buys, and about 2.0B OP is still held back.
 
-Expect +0.35% more OP in 90 days (+1.39% over the year). On supply alone Optimism gets 3/5 — light (place 59 of 99).
+Expect +0.35% more OP in 90 days (+1.39% over the year). On supply alone Optimism gets 3/5 — light (place 59 of 100).
 
 ## OP price drivers the score does not count
 
@@ -62,7 +62,7 @@ More money on OP → price up · Money leaves → price down. Right now it point
 
 ## How strong is Optimism demand?
 
-How much do people want OP? **very weak** — 1.5 out of 5, #76 of 108.
+How much do people want OP? **very weak** — 1.5 out of 5, #78 of 109.
 
 A deeper OP demand breakdown is on the page for members.
 
@@ -74,7 +74,7 @@ As of Dec 7 2026, Optimism (OP) supply moves +0.35% in 90 days and +1.39% in a y
 
 ### What is the OP inflation rate in 2026?
 
-Optimism (OP) supply grows +1.39% over the next 12 months and +0.35% over the next 90 days (checked Dec 7 2026). That puts OP #59 of 99 coins we track for new supply (#1 = the most new supply).
+Optimism (OP) supply grows +1.39% over the next 12 months and +0.35% over the next 90 days (checked Dec 7 2026). That puts OP #59 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next OP token unlock?
 
@@ -92,9 +92,9 @@ In our count, about 7.95M new OP reaches the market over the next 90 days (check
 
 Optimism (OP) has about 2.29B coins in circulation as of Dec 7 2026; the next 90 days change that by +0.35% (+1.39% over a year).
 
-### Does OP have more new supply than FLOKI, JTO or IMX?
+### Does OP have more new supply than KAIA, FLOKI or JTO?
 
-Over the next 90 days (checked Dec 7 2026): OP +0.35%, FLOKI −0.03%, JTO −0.02%, IMX +2.12%. OP sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 7 2026): OP +0.35%, KAIA +1.04%, FLOKI −0.03%, JTO −0.02%. OP sits in the middle of these 4 coins.
 
 ## Next steps for OP
 

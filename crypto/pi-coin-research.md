@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Pi Network (PI) Inflationary? +3.58% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pi, updated Dec 7 2026*
+*From https://mrnasdog.com/research/pi, updated Dec 11 2026*
 
 How much new PI is coming? **+3.58%** in the next 90 days, **+14.53%** in the next year — checked Dec 3 2026.
 
@@ -22,7 +22,7 @@ How much new PI is coming? **+3.58%** in the next 90 days, **+14.53%** in the ne
 
 Pi Network mints nothing new, but mined PI keeps being paid out and team wallets feed exchanges: supply up about 3.58% in 90 days, with about 81.4B PI still in team hands.
 
-Pi Network adds +3.58% new supply in the next 90 days and +14.53% over a year — supply scores 1/5 (very heavy), #21 of 100 for new supply.
+Pi Network adds +3.58% new supply in the next 90 days and +14.53% over a year — supply scores 1/5 (very heavy), #20 of 100 for new supply.
 
 ## Big wallets, votes and dates behind PI
 
@@ -80,7 +80,7 @@ Pi Network (PI) is inflationary right now: its supply changes +3.58% over the ne
 
 ### What is the PI inflation rate in 2026?
 
-About +14.53% a year: that is how much Pi Network (PI) supply changes over the next 12 months, with +3.58% in the next 90 days (checked Dec 3 2026). That puts PI #21 of 100 coins we track for new supply (#1 = the most new supply).
+About +14.53% a year: that is how much Pi Network (PI) supply changes over the next 12 months, with +3.58% in the next 90 days (checked Dec 3 2026). That puts PI #20 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next PI token unlock?
 

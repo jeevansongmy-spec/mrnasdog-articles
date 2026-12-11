@@ -8,7 +8,7 @@ published:     true
 ---
 # Solana (SOL) Supply & Demand: +1.24% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/sol · checked Dec 8 2026*
+*Live page: https://mrnasdog.com/research/sol · checked Dec 11 2026*
 
 Solana (SOL) supply changes **+1.24%** over the next 90 days and **+5.00%** over a year (checked Dec 8 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days SOL supply changes +1.24%; across a full year, +5.00%. Tha
 
 ## Demand: how much people want SOL
 
-People's appetite for Solana is **strong**: 4/5, ranked #9 of 108.
+People's appetite for Solana is **strong**: 4/5, ranked #9 of 109.
 
 (Members see more SOL demand detail on the page; it is not repeated here.)
 
@@ -51,7 +51,7 @@ Good for the price: More big buyers. Bad for it: Fewer. Now: ▼ down side.
 
 ### ▲ Network stops
 
-Solana stopped 6 times by 2024. None in 1037 days.
+Solana stopped 6 times by 2024. None in 1039 days.
 
 ▲ Price up if: No stops. ▼ Price down if: A new stop. Today: the price-up case.
 
@@ -64,7 +64,7 @@ Solana stopped 6 times by 2024. None in 1037 days.
 | Jul 2025 | 0 stops |
 | Jul 2026 | 0 stops |
 
-*Checked Dec 9 2026*
+*Checked Dec 11 2026*
 
 ## Solana (SOL) supply: questions people ask
 
@@ -74,7 +74,7 @@ As of Dec 8 2026, Solana (SOL) supply moves +1.24% in 90 days and +5.00% in a ye
 
 ### What is the SOL inflation rate in 2026?
 
-Solana (SOL) supply grows +5.00% over the next 12 months and +1.24% over the next 90 days (checked Dec 8 2026). That puts SOL #40 of 99 coins we track for new supply (#1 = the most new supply).
+Solana (SOL) supply grows +5.00% over the next 12 months and +1.24% over the next 90 days (checked Dec 8 2026). That puts SOL #40 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SOL token unlock?
 

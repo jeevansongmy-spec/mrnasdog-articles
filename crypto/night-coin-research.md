@@ -8,7 +8,7 @@ published:     true
 ---
 # Midnight (NIGHT) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/night · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/night · checked Dec 11 2026*
 
 Midnight (NIGHT) supply changes **0.00%** over the next 90 days and **+2.28%** over a year (checked Dec 3 2026).
 
@@ -22,7 +22,7 @@ Midnight (NIGHT) supply changes **0.00%** over the next 90 days and **+2.28%** o
 
 All 24B NIGHT already exist and supply was flat for 90 days. The last airdrop coins finish thawing Dec 4 2026, and a 6B reserve waits to pay block producers.
 
-Over the next 90 days NIGHT supply changes 0.00%; across a full year, +2.28%. That puts supply at 4.5/5 (flat) (place 83 of 100).
+Over the next 90 days NIGHT supply changes 0.00%; across a full year, +2.28%. That puts supply at 4.5/5 (flat) (place 82 of 100).
 
 ## NIGHT price drivers the score does not count
 
@@ -80,7 +80,7 @@ As of Dec 3 2026, Midnight (NIGHT) supply moves 0.00% in 90 days and +2.28% in a
 
 ### What is the NIGHT inflation rate in 2026?
 
-Midnight (NIGHT) supply grows +2.28% over the next 12 months and 0.00% over the next 90 days (checked Dec 3 2026). That puts NIGHT #83 of 100 coins we track for new supply (#1 = the most new supply).
+Midnight (NIGHT) supply grows +2.28% over the next 12 months and 0.00% over the next 90 days (checked Dec 3 2026). That puts NIGHT #82 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NIGHT token unlock?
 
@@ -98,9 +98,9 @@ Almost no new NIGHT reaches the market over the next 90 days (checked Dec 3 2026
 
 Midnight (NIGHT) has about 16.6B coins in circulation as of Dec 3 2026; the next 90 days change that by 0.00% (+2.28% over a year).
 
-### Does NIGHT have more new supply than ETC, ARB or JUP?
+### Does NIGHT have more new supply than ETC, ARB or KCS?
 
-Over the next 90 days (checked Dec 3 2026): NIGHT 0.00%, ETC +0.59%, ARB +4.59%, JUP −0.01%. NIGHT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): NIGHT 0.00%, ETC +0.59%, ARB +4.59%, KCS 0.00%. NIGHT sits in the middle of these 4 coins.
 
 ## Where to read the rest of NIGHT
 

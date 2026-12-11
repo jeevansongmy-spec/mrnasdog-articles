@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Quant (QNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/qnt, updated Dec 10 2026*
+*From https://mrnasdog.com/research/qnt, updated Dec 11 2026*
 
 How much new QNT is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 10 2026.
 

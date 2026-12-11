@@ -8,7 +8,7 @@ published:     true
 ---
 # Is PIEVERSE Inflationary? +21.84% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pieverse, updated Dec 7 2026*
+*From https://mrnasdog.com/research/pieverse, updated Dec 11 2026*
 
 How much new PIEVERSE is coming? **+21.84%** in the next 90 days, **+87.35%** in the next year — checked Dec 3 2026.
 
@@ -65,7 +65,7 @@ Real users and payments → price up · Products stay unused → price down.
 
 ## Demand: how much people want PIEVERSE
 
-Demand reads **low** (1/5), #92 of 109 coins we track — that is how much people want PIEVERSE now and how much buying could still come.
+Demand reads **low** (1/5), #91 of 109 coins we track — that is how much people want PIEVERSE now and how much buying could still come.
 
 The members-only part of PIEVERSE's demand section is not included.
 
@@ -95,9 +95,9 @@ In our count, about 60M new PIEVERSE reaches the market over the next 90 days (c
 
 About 275M PIEVERSE is in circulation (checked Dec 3 2026). Over the next 90 days that changes +21.84%, and over a year +87.35%.
 
-### Does PIEVERSE have more new supply than POL, KAS or INJ?
+### Does PIEVERSE have more new supply than POL, KAS or JUP?
 
-Over the next 90 days (checked Dec 3 2026): PIEVERSE +21.84%, POL −0.31%, KAS +0.49%, INJ +0.78%. PIEVERSE has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): PIEVERSE +21.84%, POL −0.31%, KAS +0.49%, JUP −0.01%. PIEVERSE has the most new supply of these 4 coins.
 
 ## Next steps for PIEVERSE
 

@@ -8,11 +8,11 @@ published:     true
 ---
 # Cosmos Hub (ATOM) Tokenomics: +3.13% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/atom (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/atom (checked Dec 11 2026)*
 
 As of Dec 3 2026, new Cosmos Hub supply runs at **+3.13%** over 90 days and **+13.30%** over 12 months.
 
-- **Long-run signal:** negative (Dec 7 2026)
+- **Long-run signal:** negative (Dec 11 2026)
 - **Score:** 3.5/10 — supply 1/5, demand 2.5/5
 - **New supply:** +3.13% in 90 days · +13.30% in a year
 - **Demand:** modest (2.5/5)
@@ -64,7 +64,7 @@ Four token-rule votes planned; first one targeted around Dec 14.
 
 Cosmos Hub pays stakers in new ATOM every block and burns almost none, so supply grows about 3% every 90 days. A vote planned for mid-December would cut the real yearly rate from about 12.5% back to 10%.
 
-New ATOM: +3.13% in 90 days, +13.30% in a year. Supply score 1/5, "very heavy" (place 22 of 100).
+New ATOM: +3.13% in 90 days, +13.30% in a year. Supply score 1/5, "very heavy" (place 21 of 100).
 
 ## Demand today
 
@@ -80,7 +80,7 @@ Cosmos Hub (ATOM) is inflationary right now: its supply changes +3.13% over the 
 
 ### What is the ATOM inflation rate in 2026?
 
-About +13.30% a year: that is how much Cosmos Hub (ATOM) supply changes over the next 12 months, with +3.13% in the next 90 days (checked Dec 3 2026). That puts ATOM #22 of 100 coins we track for new supply (#1 = the most new supply).
+About +13.30% a year: that is how much Cosmos Hub (ATOM) supply changes over the next 12 months, with +3.13% in the next 90 days (checked Dec 3 2026). That puts ATOM #21 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ATOM token unlock?
 

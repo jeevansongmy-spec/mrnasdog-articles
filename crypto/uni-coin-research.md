@@ -8,7 +8,7 @@ published:     true
 ---
 # Uniswap (UNI) Supply & Demand: −0.50% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/uni · checked Dec 10 2026*
+*Live page: https://mrnasdog.com/research/uni · checked Dec 11 2026*
 
 Uniswap (UNI) supply changes **−0.50%** over the next 90 days and **−2.01%** over a year (checked Dec 10 2026).
 

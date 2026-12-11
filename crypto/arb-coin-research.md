@@ -8,11 +8,11 @@ published:     true
 ---
 # Arbitrum (ARB) Tokenomics: +4.59% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/arb (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/arb (checked Dec 11 2026)*
 
 As of Dec 2 2026, new Arbitrum supply runs at **+4.59%** over 90 days and **+6.23%** over 12 months.
 
-- **Signal:** negative (Dec 7 2026)
+- **Signal:** negative (Dec 11 2026)
 - **Score:** 4.5/10 — supply 0.5/5, demand 4/5
 - **Supply growth:** +4.59% in 90 days · +6.23% in a year
 - **How much people want it:** strong (4/5)
@@ -45,7 +45,7 @@ Robinhood Chain grows → price up · Robinhood Chain fades → price down. Toda
 | Sep 30 2026 | $1.01B |
 | Oct 31 2026 | $1.09B |
 | Nov 30 2026 | $1B |
-| Dec 7 2026 | $0.922B |
+| Dec 11 2026 | $0.927B |
 
 *Checked Dec 2 2026*
 
@@ -76,7 +76,7 @@ Arbitrum (ARB) is inflationary right now: its supply changes +4.59% over the nex
 
 ### What is the ARB inflation rate in 2026?
 
-About +6.23% a year: that is how much Arbitrum (ARB) supply changes over the next 12 months, with +4.59% in the next 90 days (checked Dec 2 2026). That puts ARB #18 of 100 coins we track for new supply (#1 = the most new supply).
+About +6.23% a year: that is how much Arbitrum (ARB) supply changes over the next 12 months, with +4.59% in the next 90 days (checked Dec 2 2026). That puts ARB #17 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ARB token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 321M new ARB reaches the market over the next 90 days (check
 
 About 7B ARB is in circulation (checked Dec 2 2026). Over the next 90 days that changes +4.59%, and over a year +6.23%.
 
-### Does ARB have more new supply than NIGHT, JUP or KCS?
+### Does ARB have more new supply than NIGHT, KCS or GT?
 
-Over the next 90 days (checked Dec 2 2026): ARB +4.59%, NIGHT 0.00%, JUP −0.01%, KCS 0.00%. ARB has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): ARB +4.59%, NIGHT 0.00%, KCS 0.00%, GT −1.97%. ARB has the most new supply of these 4 coins.
 
 ## Next steps for ARB
 

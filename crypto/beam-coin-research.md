@@ -8,14 +8,14 @@ published:     true
 ---
 # Is BEAM Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/beam, updated Dec 10 2026*
+*From https://mrnasdog.com/research/beam, updated Dec 11 2026*
 
 How much new BEAM is coming? **0.00%** in the next 90 days, **−0.87%** in the next year — checked Dec 10 2026.
 
 - **Signal today:** mixed for Beam
-- **MrNasDog score:** 6/10 — supply 4.5/5, demand 1.5/5
+- **MrNasDog score:** 5/10 — supply 4.5/5, demand 0.5/5
 - **New coins:** 0.00% in 90 days · −0.87% in a year
-- **Demand:** very weak (1.5/5)
+- **Demand:** very low (0.5/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## BEAM supply: questions people ask
@@ -56,7 +56,7 @@ Beam adds 0.00% new supply in the next 90 days and −0.87% over a year — supp
 
 ## How strong is Beam demand?
 
-Demand reads **very weak** (1.5/5), #77 of 109 coins we track — that is how much people want BEAM now and how much buying could still come.
+Demand reads **very low** (0.5/5), #100 of 109 coins we track — that is how much people want BEAM now and how much buying could still come.
 
 (Members see more BEAM demand detail on the page; it is not repeated here.)
 

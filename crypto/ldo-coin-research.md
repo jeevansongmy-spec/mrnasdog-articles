@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Lido DAO (LDO) Inflationary? +5.08% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/ldo, updated Dec 7 2026*
+*From https://mrnasdog.com/research/ldo, updated Dec 11 2026*
 
 How much new LDO is coming? **+5.08%** in the next 90 days, **+0.73%** in the next year — checked Dec 6 2026.
 
 - **Long-run signal:** negative for Lido DAO
-- **Score:** 2/10 — supply 0.5/5, demand 1.5/5
+- **Score:** 1.5/10 — supply 0.5/5, demand 1/5
 - **New supply:** +5.08% in 90 days · +0.73% in a year
-- **Demand:** very weak (1.5/5)
+- **Demand:** low (1/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Big wallets, votes and dates behind LDO
@@ -33,7 +33,7 @@ Good for the price: More ETH staked. Bad for it: ETH leaves Lido. Right now it p
 | Sep 30 2026 | 9.87 M ETH |
 | Oct 31 2026 | 9.69 M ETH |
 | Nov 30 2026 | 9.69 M ETH |
-| Dec 7 2026 | 9.66 M ETH |
+| Dec 11 2026 | 9.64 M ETH |
 
 *Checked Dec 6 2026*
 
@@ -48,7 +48,7 @@ Staking yield holds up → price up · Staking yield gets cut → price down. To
 | Sep 30 2026 | 2.25% |
 | Oct 31 2026 | 4.16% |
 | Nov 30 2026 | 2.31% |
-| Dec 7 2026 | 3.33% |
+| Dec 11 2026 | 3.03% |
 
 *Checked Dec 6 2026*
 
@@ -60,7 +60,7 @@ Lido DAO adds +5.08% new supply in the next 90 days and +0.73% over a year — s
 
 ## Demand: how much people want LDO
 
-Demand reads **very weak** (1.5/5), #78 of 109 coins we track — that is how much people want LDO now and how much buying could still come.
+Demand reads **low** (1/5), #91 of 109 coins we track — that is how much people want LDO now and how much buying could still come.
 
 (Members see more LDO demand detail on the page; it is not repeated here.)
 
@@ -72,7 +72,7 @@ Lido DAO (LDO) is inflationary right now: its supply changes +5.08% over the nex
 
 ### What is the LDO inflation rate in 2026?
 
-About +0.73% a year: that is how much Lido DAO (LDO) supply changes over the next 12 months, with +5.08% in the next 90 days (checked Dec 6 2026). That puts LDO #16 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.73% a year: that is how much Lido DAO (LDO) supply changes over the next 12 months, with +5.08% in the next 90 days (checked Dec 6 2026). That puts LDO #15 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LDO token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 48.9M new LDO reaches the market over the next 90 days (chec
 
 About 823M LDO is in circulation (checked Dec 6 2026). Over the next 90 days that changes +5.08%, and over a year +0.73%.
 
-### Does LDO have more new supply than PENDLE, OP or FLOKI?
+### Does LDO have more new supply than BONK, GRT or CFX?
 
-Over the next 90 days (checked Dec 6 2026): LDO +5.08%, PENDLE +2.66%, OP +0.35%, FLOKI −0.03%. LDO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 6 2026): LDO +5.08%, BONK 0.00%, GRT +1.09%, CFX +0.43%. LDO has the most new supply of these 4 coins.
 
 ## Next steps for LDO
 

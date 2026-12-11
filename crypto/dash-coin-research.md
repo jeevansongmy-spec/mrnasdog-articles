@@ -8,7 +8,7 @@ published:     true
 ---
 # DASH Supply & Demand: +0.67% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/dash · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/dash · checked Dec 11 2026*
 
 DASH supply changes **+0.67%** over the next 90 days and **+2.67%** over a year (checked Dec 4 2026).
 
@@ -22,7 +22,7 @@ DASH supply changes **+0.67%** over the next 90 days and **+2.67%** over a year 
 
 Dash pays miners, masternodes and a voted treasury in new coins, about 77K DASH in 90 days. Holders moving coins into Dash Platform, led by one 43,998 DASH move on Nov 22 2026, kept net supply growth to 0.33%.
 
-Over the next 90 days DASH supply changes +0.67%; across a full year, +2.67%. That puts supply at 2.5/5 (moderate) (place 53 of 100).
+Over the next 90 days DASH supply changes +0.67%; across a full year, +2.67%. That puts supply at 2.5/5 (moderate) (place 51 of 100).
 
 ## DASH demand
 
@@ -80,7 +80,7 @@ As of Dec 4 2026, DASH supply moves +0.67% in 90 days and +2.67% in a year, so D
 
 ### What is the DASH inflation rate in 2026?
 
-DASH supply grows +2.67% over the next 12 months and +0.67% over the next 90 days (checked Dec 4 2026). That puts DASH #53 of 100 coins we track for new supply (#1 = the most new supply).
+DASH supply grows +2.67% over the next 12 months and +0.67% over the next 90 days (checked Dec 4 2026). That puts DASH #51 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next DASH token unlock?
 

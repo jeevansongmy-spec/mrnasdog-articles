@@ -8,7 +8,7 @@ published:     true
 ---
 # Is STABLE Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/stable, updated Dec 7 2026*
+*From https://mrnasdog.com/research/stable, updated Dec 11 2026*
 
 How much new STABLE is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 4 2026.
 
@@ -26,7 +26,7 @@ STABLE is flat, neither inflationary nor deflationary right now: its supply chan
 
 ### What is the STABLE inflation rate in 2026?
 
-About 0.00% a year: that is how much STABLE supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 4 2026). That puts STABLE #87 of 100 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much STABLE supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 4 2026). That puts STABLE #86 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next STABLE token unlock?
 
@@ -52,7 +52,7 @@ Over the next 90 days (checked Dec 4 2026): STABLE 0.00%, ZRO +17.30%, ETHFI 0.0
 
 Stable made all 100B STABLE at launch and mints no more. 18B circulate; the other 82B stay locked until Dec 8 2027, then release in steps through 2029.
 
-Stable adds 0.00% new supply in the next 90 days and 0.00% over a year — supply scores 4.5/5 (flat) (place 87 of 100).
+Stable adds 0.00% new supply in the next 90 days and 0.00% over a year — supply scores 4.5/5 (flat) (place 86 of 100).
 
 ## Who wants Stable right now
 

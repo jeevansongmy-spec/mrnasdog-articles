@@ -8,7 +8,7 @@ published:     true
 ---
 # PENDLE Inflation Rate: +2.66% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pendle — numbers checked Dec 7 2026*
+*Source: https://mrnasdog.com/research/pendle — numbers checked Dec 11 2026*
 
 **+2.66%** in 90 days, **+10.16%** in a year: that is how fast PENDLE supply changes as of Dec 6 2026.
 
@@ -39,7 +39,7 @@ Good for the price: More money parked. Bad for it: Money keeps leaving. Right no
 | Sep 30 2026 | $1.26B |
 | Oct 31 2026 | $1.02B |
 | Nov 30 2026 | $0.777B |
-| Dec 7 2026 | $0.714B |
+| Dec 11 2026 | $0.593B |
 
 *Checked Dec 6 2026*
 
@@ -90,9 +90,9 @@ In our count, about 4.64M new PENDLE reaches the market over the next 90 days (c
 
 PENDLE has about 174M coins in circulation as of Dec 6 2026; the next 90 days change that by +2.66% (+10.16% over a year).
 
-### Does PENDLE have more new supply than CFX, LDO or OP?
+### Does PENDLE have more new supply than VIRTUAL, BONK or LDO?
 
-Over the next 90 days (checked Dec 6 2026): PENDLE +2.66%, CFX +0.43%, LDO +5.08%, OP +0.35%. PENDLE sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 6 2026): PENDLE +2.66%, VIRTUAL +0.04%, BONK 0.00%, LDO +5.08%. PENDLE sits in the middle of these 4 coins.
 
 ## Go deeper on Pendle
 

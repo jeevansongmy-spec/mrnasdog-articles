@@ -8,7 +8,7 @@ published:     true
 ---
 # OKB Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/okb — numbers checked Dec 9 2026*
+*Source: https://mrnasdog.com/research/okb — numbers checked Dec 11 2026*
 
 **0.00%** in 90 days, **0.00%** in a year: that is how fast OKB supply changes as of Dec 9 2026.
 
@@ -26,7 +26,7 @@ As of Dec 9 2026, OKB supply moves 0.00% in 90 days and 0.00% in a year, so OKB 
 
 ### What is the OKB inflation rate in 2026?
 
-OKB supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 9 2026). That puts OKB #82 of 99 coins we track for new supply (#1 = the most new supply).
+OKB supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 9 2026). That puts OKB #83 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next OKB token unlock?
 
@@ -44,19 +44,19 @@ Almost no new OKB reaches the market over the next 90 days (checked Dec 9 2026).
 
 OKB has about 21M coins in circulation as of Dec 9 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does OKB have more new supply than QNT, M or AAVE?
+### Does OKB have more new supply than QNT, AAVE or PEPE?
 
-Over the next 90 days (checked Dec 9 2026): OKB 0.00%, QNT 0.00%, M +1.45%, AAVE +0.12%. OKB sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 9 2026): OKB 0.00%, QNT 0.00%, AAVE +0.12%, PEPE 0.00%. OKB sits in the middle of these 4 coins.
 
 ## OKB supply
 
 OKB is locked at 21M. Nothing was minted and nothing was burned from Sep 10 to Dec 9 2026, so supply is flat; the old buyback ended in 2025 and X Layer keeps the gas it collects.
 
-Expect 0.00% more OKB in 90 days (0.00% over the year). On supply alone OKB gets 4.5/5 — flat, #82 of 99 for new supply.
+Expect 0.00% more OKB in 90 days (0.00% over the year). On supply alone OKB gets 4.5/5 — flat, #83 of 100 for new supply.
 
 ## Demand today
 
-How much do people want OKB? **moderate** — 3 out of 5, #32 of 108.
+How much do people want OKB? **moderate** — 3 out of 5, #32 of 109.
 
 A deeper OKB demand breakdown is on the page for members.
 

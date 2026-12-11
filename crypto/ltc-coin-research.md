@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Litecoin (LTC) Inflationary? +0.41% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/ltc, updated Dec 9 2026*
+*From https://mrnasdog.com/research/ltc, updated Dec 11 2026*
 
 How much new LTC is coming? **+0.41%** in the next 90 days, **+1.37%** in the next year — checked Dec 9 2026.
 
@@ -56,11 +56,11 @@ Good for the price: Keeps or buys LTC. Bad for it: Sells LTC. Today: the price-d
 
 Litecoin pays miners 6.25 new LTC a block under an 84M cap. Supply grew 0.41% in 90 days, all of it mining, with nothing burned or bought back; the next halving is around Jul 30 2027.
 
-Litecoin adds +0.41% new supply in the next 90 days and +1.37% over a year — supply scores 3/5 (light), #58 of 99 for new supply.
+Litecoin adds +0.41% new supply in the next 90 days and +1.37% over a year — supply scores 3/5 (light), #58 of 100 for new supply.
 
 ## Demand: how much people want LTC
 
-Demand reads **strong** (4/5), #9 of 108 coins we track — that is how much people want LTC now and how much buying could still come.
+Demand reads **strong** (4/5), #9 of 109 coins we track — that is how much people want LTC now and how much buying could still come.
 
 (Members see more LTC demand detail on the page; it is not repeated here.)
 
@@ -72,7 +72,7 @@ Litecoin (LTC) is inflationary right now: its supply changes +0.41% over the nex
 
 ### What is the LTC inflation rate in 2026?
 
-About +1.37% a year: that is how much Litecoin (LTC) supply changes over the next 12 months, with +0.41% in the next 90 days (checked Dec 9 2026). That puts LTC #58 of 99 coins we track for new supply (#1 = the most new supply).
+About +1.37% a year: that is how much Litecoin (LTC) supply changes over the next 12 months, with +0.41% in the next 90 days (checked Dec 9 2026). That puts LTC #58 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LTC token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 322K new LTC reaches the market over the next 90 days (check
 
 About 77.9M LTC is in circulation (checked Dec 9 2026). Over the next 90 days that changes +0.41%, and over a year +1.37%.
 
-### Does LTC have more new supply than CC, GRAM or SUI?
+### Does LTC have more new supply than CC, AVAX or SUI?
 
-Over the next 90 days (checked Dec 9 2026): LTC +0.41%, CC +1.52%, GRAM +4.23%, SUI +1.45%. LTC has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 9 2026): LTC +0.41%, CC +1.52%, AVAX +0.93%, SUI +1.43%. LTC has the least new supply of these 4 coins.
 
 ## Read more on LTC
 

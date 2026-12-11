@@ -8,7 +8,7 @@ published:     true
 ---
 # Flare (FLR) Inflation Rate: +0.96% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/flr — numbers checked Dec 7 2026*
+*Source: https://mrnasdog.com/research/flr — numbers checked Dec 11 2026*
 
 **+0.96%** in 90 days, **+3.88%** in a year: that is how fast Flare (FLR) supply changes as of Dec 5 2026.
 
@@ -26,7 +26,7 @@ As of Dec 5 2026, Flare (FLR) supply moves +0.96% in 90 days and +3.88% in a yea
 
 ### What is the FLR inflation rate in 2026?
 
-Flare (FLR) supply grows +3.88% over the next 12 months and +0.96% over the next 90 days (checked Dec 5 2026). That puts FLR #45 of 100 coins we track for new supply (#1 = the most new supply).
+Flare (FLR) supply grows +3.88% over the next 12 months and +0.96% over the next 90 days (checked Dec 5 2026). That puts FLR #44 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FLR token unlock?
 
@@ -52,7 +52,7 @@ Over the next 90 days (checked Dec 5 2026): FLR +0.96%, APT +2.01%, PYTH 0.00%, 
 
 Flare pays 3% a year in new FLR and unlocks rFLR rewards from a 16.99B pool; burns take back under a tenth. Supply up about 0.96% in 90 days.
 
-Expect +0.96% more FLR in 90 days (+3.88% over the year). On supply alone Flare gets 2/5 — growing, #45 of 100 for new supply.
+Expect +0.96% more FLR in 90 days (+3.88% over the year). On supply alone Flare gets 2/5 — growing, #44 of 100 for new supply.
 
 ## Demand today
 
@@ -75,7 +75,7 @@ More XRP comes in → price up · XRP leaves Flare → price down. Now: ▼ down
 | Sep 30 2026 | 144 M FXRP |
 | Oct 31 2026 | 144 M FXRP |
 | Nov 30 2026 | 145 M FXRP |
-| Dec 7 2026 | 133 M FXRP |
+| Dec 11 2026 | 131 M FXRP |
 
 *Checked Dec 5 2026*
 

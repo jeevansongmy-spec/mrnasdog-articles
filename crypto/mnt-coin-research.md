@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Mantle (MNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/mnt, updated Dec 7 2026*
+*From https://mrnasdog.com/research/mnt, updated Dec 11 2026*
 
 How much new MNT is coming? **0.00%** in the next 90 days, **+1.33%** in the next year — checked Dec 1 2026.
 
@@ -45,7 +45,7 @@ Good for the price: More dollars on Mantle. Bad for it: Dollars leave Mantle.
 | Sep 30 2026 | $549M |
 | Oct 31 2026 | $546M |
 | Nov 30 2026 | $499M |
-| Dec 7 2026 | $504M |
+| Dec 11 2026 | $500M |
 
 *Checked Dec 1 2026*
 
@@ -53,11 +53,11 @@ Good for the price: More dollars on Mantle. Bad for it: Dollars leave Mantle.
 
 Mantle's MNT has a fixed 6.22B supply. Nothing new is minted; the treasury, holding about 2.91B MNT, lets coins out now and then — 10M on Nov 10 2026.
 
-Mantle adds 0.00% new supply in the next 90 days and +1.33% over a year — supply scores 4.5/5 (flat) (place 81 of 100).
+Mantle adds 0.00% new supply in the next 90 days and +1.33% over a year — supply scores 4.5/5 (flat) (place 80 of 100).
 
 ## How strong is Mantle demand?
 
-Demand reads **low** (1/5), #92 of 109 coins we track — that is how much people want MNT now and how much buying could still come.
+Demand reads **low** (1/5), #91 of 109 coins we track — that is how much people want MNT now and how much buying could still come.
 
 Extra Mantle demand detail for members stays on the live page.
 
@@ -69,7 +69,7 @@ Mantle (MNT) is flat, neither inflationary nor deflationary right now: its suppl
 
 ### What is the MNT inflation rate in 2026?
 
-About +1.33% a year: that is how much Mantle (MNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 1 2026). That puts MNT #81 of 100 coins we track for new supply (#1 = the most new supply).
+About +1.33% a year: that is how much Mantle (MNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 1 2026). That puts MNT #80 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next MNT token unlock?
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Aerodrome (AERO) Tokenomics: +5.68% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aero (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/aero (checked Dec 11 2026)*
 
 As of Dec 4 2026, new Aerodrome supply runs at **+5.68%** over 90 days and **+22.72%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 7 2026)
-- **Score:** 4.5/10 — supply 0.5/5, demand 4/5
+- **Long-run signal:** mixed (Dec 11 2026)
+- **Score:** 4/10 — supply 0.5/5, demand 3.5/5
 - **New supply:** +5.68% in 90 days · +22.72% in a year
-- **Demand:** strong (4/5)
+- **Demand:** strong (3.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## The things that move Aerodrome
@@ -60,11 +60,11 @@ Aero pools handled about 62% of all Base trading in November
 
 Aero pays its liquidity providers in new AERO and sends all trading fees to stakers. Free supply grew 3.47% in 90 days as rewards and the Velodrome swap outran new stakes.
 
-New AERO: +5.68% in 90 days, +22.72% in a year. Supply score 0.5/5, "flooding" (place 14 of 100).
+New AERO: +5.68% in 90 days, +22.72% in a year. Supply score 0.5/5, "flooding" (place 13 of 100).
 
 ## How strong is Aerodrome demand?
 
-Aerodrome demand: 4/5 (**strong**), place #9 among 109 coins — interest today plus the buying that could come later.
+Aerodrome demand: 3.5/5 (**strong**), place #19 among 109 coins — interest today plus the buying that could come later.
 
 A deeper AERO demand breakdown is on the page for members.
 
@@ -76,7 +76,7 @@ Aerodrome (AERO) is inflationary right now: its supply changes +5.68% over the n
 
 ### What is the AERO inflation rate in 2026?
 
-About +22.72% a year: that is how much Aerodrome (AERO) supply changes over the next 12 months, with +5.68% in the next 90 days (checked Dec 4 2026). That puts AERO #14 of 100 coins we track for new supply (#1 = the most new supply).
+About +22.72% a year: that is how much Aerodrome (AERO) supply changes over the next 12 months, with +5.68% in the next 90 days (checked Dec 4 2026). That puts AERO #13 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next AERO token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 91.7M new AERO reaches the market over the next 90 days (che
 
 About 1B AERO is in circulation (checked Dec 4 2026). Over the next 90 days that changes +5.68%, and over a year +22.72%.
 
-### Does AERO have more new supply than RAY, VET or APT?
+### Does AERO have more new supply than FIL, VET or RAY?
 
-Over the next 90 days (checked Dec 4 2026): AERO +5.68%, RAY +0.16%, VET 0.00%, APT +2.01%. AERO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 4 2026): AERO +5.68%, FIL +2.72%, VET 0.00%, RAY +0.14%. AERO has the most new supply of these 4 coins.
 
 ## More on Aerodrome
 

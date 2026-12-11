@@ -8,12 +8,12 @@ published:     true
 ---
 # Starknet (STRK) Supply & Demand: +8.63% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/strk · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/strk · checked Dec 11 2026*
 
 Starknet (STRK) supply changes **+8.63%** over the next 90 days and **+18.97%** over a year (checked Dec 5 2026).
 
 - **Signal today:** negative (by the law of supply and demand)
-- **MrNasDog score:** 3.5/10 — supply 0.5/5, demand 3/5
+- **MrNasDog score:** 3/10 — supply 0/5, demand 3/5
 - **New coins:** +8.63% in 90 days · +18.97% in a year
 - **Demand:** moderate (3/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
@@ -26,7 +26,7 @@ As of Dec 5 2026, Starknet (STRK) supply moves +8.63% in 90 days and +18.97% in 
 
 ### What is the STRK inflation rate in 2026?
 
-Starknet (STRK) supply grows +18.97% over the next 12 months and +8.63% over the next 90 days (checked Dec 5 2026). That puts STRK #11 of 100 coins we track for new supply (#1 = the most new supply).
+Starknet (STRK) supply grows +18.97% over the next 12 months and +8.63% over the next 90 days (checked Dec 5 2026). That puts STRK #10 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next STRK token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 5 2026): STRK +8.63%, DASH +0.67%, WLFI −1.
 
 Starknet's STRK grows from four monthly sources: team and investor unlocks, Foundation releases, StarkWare releases and new coins for stakers. Supply rose 9.08% in 90 days with nothing burned, and about 8.63% more is due next.
 
-Over the next 90 days STRK supply changes +8.63%; across a full year, +18.97%. That puts supply at 0.5/5 (flooding) (place 11 of 100).
+Over the next 90 days STRK supply changes +8.63%; across a full year, +18.97%. That puts supply at 0/5 (extreme) (place 10 of 100).
 
 ## How strong is Starknet demand?
 
-People's appetite for Starknet is **moderate**: 3/5, ranked #34 of 109.
+People's appetite for Starknet is **moderate**: 3/5, ranked #32 of 109.
 
 (Members see more STRK demand detail on the page; it is not repeated here.)
 

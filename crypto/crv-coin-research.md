@@ -8,25 +8,25 @@ published:     true
 ---
 # Is Curve DAO (CRV) Inflationary? +1.96% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/crv, updated Dec 7 2026*
+*From https://mrnasdog.com/research/crv, updated Dec 11 2026*
 
 How much new CRV is coming? **+1.96%** in the next 90 days, **+6.67%** in the next year — checked Dec 5 2026.
 
 - **Signal today:** negative for Curve DAO
-- **MrNasDog score:** 3/10 — supply 1.5/5, demand 1.5/5
+- **MrNasDog score:** 3.5/10 — supply 1.5/5, demand 2/5
 - **New coins:** +1.96% in 90 days · +6.67% in a year
-- **Demand:** very weak (1.5/5)
+- **Demand:** weak (2/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## New CRV hitting the market
 
 Curve pays about 266K new CRV a day to its pool users, and coins from ended veCRV locks and old early-user claims add more. With no buyback or burn, supply rose 2.38% in 90 days, and about 1.96% is expected next.
 
-Curve DAO adds +1.96% new supply in the next 90 days and +6.67% over a year — supply scores 1.5/5 (heavy), #34 of 100 for new supply.
+Curve DAO adds +1.96% new supply in the next 90 days and +6.67% over a year — supply scores 1.5/5 (heavy), #33 of 100 for new supply.
 
 ## How strong is Curve DAO demand?
 
-Demand reads **very weak** (1.5/5), #78 of 109 coins we track — that is how much people want CRV now and how much buying could still come.
+Demand reads **weak** (2/5), #65 of 109 coins we track — that is how much people want CRV now and how much buying could still come.
 
 (Members see more CRV demand detail on the page; it is not repeated here.)
 
@@ -60,7 +60,7 @@ Good for the price: More crvUSD borrowed. Bad for it: crvUSD shrinks. Right now 
 | Sep 30 2026 | 250 M crvUSD |
 | Oct 31 2026 | 224 M crvUSD |
 | Nov 30 2026 | 196 M crvUSD |
-| Dec 7 2026 | 190 M crvUSD |
+| Dec 11 2026 | 185 M crvUSD |
 
 *Checked Dec 5 2026*
 
@@ -72,7 +72,7 @@ Curve DAO (CRV) is inflationary right now: its supply changes +1.96% over the ne
 
 ### What is the CRV inflation rate in 2026?
 
-About +6.67% a year: that is how much Curve DAO (CRV) supply changes over the next 12 months, with +1.96% in the next 90 days (checked Dec 5 2026). That puts CRV #34 of 100 coins we track for new supply (#1 = the most new supply).
+About +6.67% a year: that is how much Curve DAO (CRV) supply changes over the next 12 months, with +1.96% in the next 90 days (checked Dec 5 2026). That puts CRV #33 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next CRV token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 33.8M new CRV reaches the market over the next 90 days (chec
 
 About 1.59B CRV is in circulation (checked Dec 5 2026). Over the next 90 days that changes +1.96%, and over a year +6.67%.
 
-### Does CRV have more new supply than PENGU, BONK or SEI?
+### Does CRV have more new supply than GNO, MON or BEAM?
 
-Over the next 90 days (checked Dec 5 2026): CRV +1.96%, PENGU +2.18%, BONK 0.00%, SEI +4.97%. CRV sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 5 2026): CRV +1.96%, GNO 0.00%, MON +11.55%, BEAM 0.00%. CRV sits in the middle of these 4 coins.
 
 ## More on Curve DAO
 

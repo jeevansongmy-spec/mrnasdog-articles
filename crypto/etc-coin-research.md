@@ -8,7 +8,7 @@ published:     true
 ---
 # Ethereum Classic (ETC) Supply & Demand: +0.59% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/etc · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/etc · checked Dec 11 2026*
 
 Ethereum Classic (ETC) supply changes **+0.59%** over the next 90 days and **+2.41%** over a year (checked Dec 2 2026).
 
@@ -22,7 +22,7 @@ Ethereum Classic (ETC) supply changes **+0.59%** over the next 90 days and **+2.
 
 Ethereum Classic pays miners 1.6384 new ETC a block, 944,514 ETC in 90 days, with nothing burned or bought back: supply up 0.59%, the same next.
 
-Over the next 90 days ETC supply changes +0.59%; across a full year, +2.41%. That puts supply at 2.5/5 (moderate), #56 of 100 for new supply.
+Over the next 90 days ETC supply changes +0.59%; across a full year, +2.41%. That puts supply at 2.5/5 (moderate), #53 of 100 for new supply.
 
 ## How strong is Ethereum Classic demand?
 
@@ -60,7 +60,7 @@ More mining power → price up · Miners leave → price down. Today: the price-
 | Sep 30 2026 | 182 TH/s |
 | Oct 31 2026 | 198 TH/s |
 | Nov 30 2026 | 181 TH/s |
-| Dec 7 2026 | 162 TH/s |
+| Dec 11 2026 | 170 TH/s |
 
 *Checked Dec 2 2026*
 
@@ -90,7 +90,7 @@ As of Dec 2 2026, Ethereum Classic (ETC) supply moves +0.59% in 90 days and +2.4
 
 ### What is the ETC inflation rate in 2026?
 
-Ethereum Classic (ETC) supply grows +2.41% over the next 12 months and +0.59% over the next 90 days (checked Dec 2 2026). That puts ETC #56 of 100 coins we track for new supply (#1 = the most new supply).
+Ethereum Classic (ETC) supply grows +2.41% over the next 12 months and +0.59% over the next 90 days (checked Dec 2 2026). That puts ETC #53 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ETC token unlock?
 

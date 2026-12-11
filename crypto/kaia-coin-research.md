@@ -8,7 +8,7 @@ published:     true
 ---
 # KAIA Inflation Rate: +1.04% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 8 2026*
+*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 11 2026*
 
 **+1.04%** in 90 days, **+4.21%** in a year: that is how fast KAIA supply changes as of Dec 8 2026.
 
@@ -22,11 +22,11 @@ published:     true
 
 Kaia mints 9.6 KAIA every block, about 74.6M every 90 days, and monthly burns of unearned rewards take back only about a tenth. Supply grows about 1% a quarter.
 
-Expect +1.04% more KAIA in 90 days (+4.21% over the year). On supply alone Kaia gets 2/5 — growing (place 43 of 99).
+Expect +1.04% more KAIA in 90 days (+4.21% over the year). On supply alone Kaia gets 2/5 — growing (place 43 of 100).
 
 ## Demand: how much people want KAIA
 
-How much do people want KAIA? **minimal** — 0 out of 5, #107 of 108.
+How much do people want KAIA? **minimal** — 0 out of 5, #108 of 109.
 
 Extra Kaia demand detail for members stays on the live page.
 
@@ -45,7 +45,7 @@ More dollar coins on Kaia → price up · Dollar coins leave → price down. Tod
 | Sep 30 2026 | $242M |
 | Oct 31 2026 | $201M |
 | Nov 30 2026 | $196M |
-| Dec 9 2026 | $156M |
+| Dec 11 2026 | $156M |
 
 *Checked Dec 8 2026*
 
@@ -93,7 +93,7 @@ As of Dec 8 2026, KAIA supply moves +1.04% in 90 days and +4.21% in a year, so K
 
 ### What is the KAIA inflation rate in 2026?
 
-KAIA supply grows +4.21% over the next 12 months and +1.04% over the next 90 days (checked Dec 8 2026). That puts KAIA #43 of 99 coins we track for new supply (#1 = the most new supply).
+KAIA supply grows +4.21% over the next 12 months and +1.04% over the next 90 days (checked Dec 8 2026). That puts KAIA #43 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KAIA token unlock?
 

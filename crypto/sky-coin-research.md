@@ -8,14 +8,14 @@ published:     true
 ---
 # Is SKY Inflationary? −0.57% Supply in 90 Days
 
-*From https://mrnasdog.com/research/sky, updated Dec 7 2026*
+*From https://mrnasdog.com/research/sky, updated Dec 11 2026*
 
 How much new SKY is coming? **−0.57%** in the next 90 days, **−2.31%** in the next year — checked Dec 2 2026.
 
 - **Long-run signal:** positive for Sky
-- **Score:** 8.5/10 — supply 5/5, demand 3.5/5
+- **Score:** 8/10 — supply 5/5, demand 3/5
 - **New supply:** −0.57% in 90 days · −2.31% in a year
-- **Demand:** strong (3.5/5)
+- **Demand:** moderate (3/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Big wallets, votes and dates behind SKY
@@ -33,7 +33,7 @@ More USDS in use → price up · USDS shrinks → price down. Right now it point
 | Nov 22 2026 | — | $4.36B |
 | Nov 30 2026 | $3.11B | — |
 | Dec 2 2026 | — | $4.32B |
-| Dec 7 2026 | $3.97B | — |
+| Dec 11 2026 | $4.05B | — |
 
 *Checked Dec 2 2026*
 
@@ -60,7 +60,7 @@ Sky adds −0.57% new supply in the next 90 days and −2.31% over a year — su
 
 ## SKY demand
 
-Demand reads **strong** (3.5/5), #21 of 109 coins we track — that is how much people want SKY now and how much buying could still come.
+Demand reads **moderate** (3/5), #32 of 109 coins we track — that is how much people want SKY now and how much buying could still come.
 
 (Members see more SKY demand detail on the page; it is not repeated here.)
 
@@ -72,7 +72,7 @@ SKY is deflationary right now: its supply changes −0.57% over the next 90 days
 
 ### What is the SKY inflation rate in 2026?
 
-About −2.31% a year: that is how much SKY supply changes over the next 12 months, with −0.57% in the next 90 days (checked Dec 2 2026).
+About −2.31% a year: that is how much SKY supply changes over the next 12 months, with −0.57% in the next 90 days (checked Dec 2 2026). That puts SKY #100 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SKY token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 105M new SKY reaches the market over the next 90 days (check
 
 About 23.3B SKY is in circulation (checked Dec 2 2026). Over the next 90 days that changes −0.57%, and over a year −2.31%.
 
-### Does SKY have more new supply than ASTER, VVV or DOT?
+### Does SKY have more new supply than M, VVV or DOT?
 
-Over the next 90 days (checked Dec 2 2026): SKY −0.57%, ASTER +0.26%, VVV +2.80%, DOT +0.80%. SKY has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): SKY −0.57%, M +1.44%, VVV +2.80%, DOT +0.80%. SKY has the least new supply of these 4 coins.
 
 ## More on Sky
 

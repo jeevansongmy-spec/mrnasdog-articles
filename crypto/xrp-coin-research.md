@@ -8,7 +8,7 @@ published:     true
 ---
 # XRP Supply & Demand: +1.42% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/xrp · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/xrp · checked Dec 11 2026*
 
 XRP supply changes **+1.42%** over the next 90 days and **+5.67%** over a year (checked Dec 7 2026).
 
@@ -33,9 +33,9 @@ Besides supply and demand, we track 3 price drivers for XRP: 0 ▲ and 2 ▼ rig
 | Sep 30 2026 | 31.7 B XRP |
 | Oct 31 2026 | 31.4 B XRP |
 | Nov 30 2026 | 31.1 B XRP |
-| Dec 8 2026 | 30.8 B XRP |
+| Dec 11 2026 | 30.8 B XRP |
 
-*Checked Dec 8 2026*
+*Checked Dec 11 2026*
 
 ### ▼ US crypto law
 
@@ -74,11 +74,11 @@ ETFs hold more → price up · ETFs hold less → price down. Today: the price-d
 
 XRP mints nothing, but Ripple keeps about 300M XRP from each monthly 1B escrow opening and pays it out: 923.31M XRP in 90 days, supply up 1.45%, with 30.8B XRP still in escrow.
 
-Over the next 90 days XRP supply changes +1.42%; across a full year, +5.67%. That puts supply at 1.5/5 (heavy) (place 38 of 99).
+Over the next 90 days XRP supply changes +1.42%; across a full year, +5.67%. That puts supply at 1.5/5 (heavy) (place 38 of 100).
 
 ## How strong is XRP demand?
 
-People's appetite for XRP is **strong**: 4/5, ranked #9 of 108.
+People's appetite for XRP is **strong**: 4/5, ranked #9 of 109.
 
 (Members see more XRP demand detail on the page; it is not repeated here.)
 
@@ -90,7 +90,7 @@ As of Dec 7 2026, XRP supply moves +1.42% in 90 days and +5.67% in a year, so XR
 
 ### What is the XRP inflation rate in 2026?
 
-XRP supply grows +5.67% over the next 12 months and +1.42% over the next 90 days (checked Dec 7 2026). That puts XRP #38 of 99 coins we track for new supply (#1 = the most new supply).
+XRP supply grows +5.67% over the next 12 months and +1.42% over the next 90 days (checked Dec 7 2026). That puts XRP #38 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XRP token unlock?
 
@@ -110,7 +110,7 @@ XRP has about 63.5B coins in circulation as of Dec 7 2026; the next 90 days chan
 
 ### Does XRP have more new supply than BNB, SOL or TRX?
 
-Over the next 90 days (checked Dec 7 2026): XRP +1.42%, BNB −1.27%, SOL +1.25%, TRX +0.14%. XRP has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 7 2026): XRP +1.42%, BNB −1.27%, SOL +1.24%, TRX +0.14%. XRP has the most new supply of these 4 coins.
 
 ## Go deeper on XRP
 

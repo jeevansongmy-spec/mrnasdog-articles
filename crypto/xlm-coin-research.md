@@ -8,11 +8,11 @@ published:     true
 ---
 # Stellar (XLM) Tokenomics: +2.06% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/xlm (checked Dec 9 2026)*
+*Originally published at https://mrnasdog.com/research/xlm (checked Dec 11 2026)*
 
 As of Dec 9 2026, new Stellar supply runs at **+2.06%** over 90 days and **+8.37%** over 12 months.
 
-- **Signal today:** negative (Dec 9 2026)
+- **Signal today:** negative (Dec 11 2026)
 - **MrNasDog score:** 3/10 — supply 1.5/5, demand 1.5/5
 - **New coins:** +2.06% in 90 days · +8.37% in a year
 - **Demand:** very weak (1.5/5)
@@ -26,7 +26,7 @@ New XLM: +2.06% in 90 days, +8.37% in a year. Supply score 1.5/5, "heavy".
 
 ## Demand today
 
-Stellar demand: 1.5/5 (**very weak**), place #77 among 108 coins — interest today plus the buying that could come later.
+Stellar demand: 1.5/5 (**very weak**), place #78 among 109 coins — interest today plus the buying that could come later.
 
 The members-only part of XLM's demand section is not included.
 
@@ -76,7 +76,7 @@ Stellar (XLM) is inflationary right now: its supply changes +2.06% over the next
 
 ### What is the XLM inflation rate in 2026?
 
-About +8.37% a year: that is how much Stellar (XLM) supply changes over the next 12 months, with +2.06% in the next 90 days (checked Dec 9 2026). That puts XLM #31 of 99 coins we track for new supply (#1 = the most new supply).
+About +8.37% a year: that is how much Stellar (XLM) supply changes over the next 12 months, with +2.06% in the next 90 days (checked Dec 9 2026). That puts XLM #31 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XLM token unlock?
 

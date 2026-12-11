@@ -8,11 +8,11 @@ published:     true
 ---
 # ASI Alliance (FET) Tokenomics: +5.50% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/fet (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/fet (checked Dec 11 2026)*
 
 As of Dec 6 2026, new ASI Alliance supply runs at **+5.50%** over 90 days and **+5.50%** over 12 months.
 
-- **Signal today:** negative (Dec 7 2026)
+- **Signal today:** negative (Dec 11 2026)
 - **MrNasDog score:** 2.5/10 — supply 0.5/5, demand 2/5
 - **New coins:** +5.50% in 90 days · +5.50% in a year
 - **Demand:** weak (2/5)
@@ -22,7 +22,7 @@ As of Dec 6 2026, new ASI Alliance supply runs at **+5.50%** over 90 days and **
 
 FET supply grew about 7.29% in 90 days as team-run wallets sent 168.40M FET to the market, mostly through the bridge to Binance. Nothing was burned or bought back, and up to 127.05M more can follow.
 
-New FET: +5.50% in 90 days, +5.50% in a year. Supply score 0.5/5, "flooding", #15 of 100 for new supply.
+New FET: +5.50% in 90 days, +5.50% in a year. Supply score 0.5/5, "flooding", #14 of 100 for new supply.
 
 ## How strong is ASI Alliance demand?
 
@@ -76,7 +76,7 @@ ASI Alliance (FET) is inflationary right now: its supply changes +5.50% over the
 
 ### What is the FET inflation rate in 2026?
 
-About +5.50% a year: that is how much ASI Alliance (FET) supply changes over the next 12 months, with +5.50% in the next 90 days (checked Dec 6 2026). That puts FET #15 of 100 coins we track for new supply (#1 = the most new supply).
+About +5.50% a year: that is how much ASI Alliance (FET) supply changes over the next 12 months, with +5.50% in the next 90 days (checked Dec 6 2026). That puts FET #14 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FET token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 127M new FET reaches the market over the next 90 days (check
 
 About 2.31B FET is in circulation (checked Dec 6 2026). Over the next 90 days that changes +5.50%, and over a year +5.50%.
 
-### Does FET have more new supply than KITE, TRUMP or PENGU?
+### Does FET have more new supply than KITE, TRUMP or LUNC?
 
-Over the next 90 days (checked Dec 6 2026): FET +5.50%, KITE +17.56%, TRUMP +10.88%, PENGU +2.18%. FET sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 6 2026): FET +5.50%, KITE +17.56%, TRUMP +10.88%, LUNC −0.21%. FET sits in the middle of these 4 coins.
 
 ## Where to read the rest of FET
 

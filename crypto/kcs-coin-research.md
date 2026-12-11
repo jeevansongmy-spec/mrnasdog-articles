@@ -8,11 +8,11 @@ published:     true
 ---
 # KuCoin Token (KCS) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/kcs (checked Dec 7 2026)*
+*Originally published at https://mrnasdog.com/research/kcs (checked Dec 11 2026)*
 
 As of Dec 3 2026, new KuCoin Token supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 7 2026)
+- **Long-run signal:** mixed (Dec 11 2026)
 - **Score:** 4.5/10 — supply 4.5/5, demand 0/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
 - **Demand:** minimal (0/5)
@@ -60,7 +60,7 @@ Users bring BTC in → price up · Users pull BTC out → price down. Now: ▲ u
 
 KuCoin's exchange token. No new KCS is made, KuCoin has burned none since Dec 31 2025, and a 47.5M KCS lock wallet has not moved since 2022, so supply is flat.
 
-New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 80 of 100).
+New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 79 of 100).
 
 ## KCS demand
 
@@ -76,7 +76,7 @@ KuCoin Token (KCS) is flat, neither inflationary nor deflationary right now: its
 
 ### What is the KCS inflation rate in 2026?
 
-About 0.00% a year: that is how much KuCoin Token (KCS) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 3 2026). That puts KCS #80 of 100 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much KuCoin Token (KCS) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 3 2026). That puts KCS #79 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KCS token unlock?
 
@@ -94,9 +94,9 @@ Almost no new KCS reaches the market over the next 90 days (checked Dec 3 2026).
 
 About 140M KCS is in circulation (checked Dec 3 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does KCS have more new supply than JUP, GT or RENDER?
+### Does KCS have more new supply than ARB, GT or POL?
 
-Over the next 90 days (checked Dec 3 2026): KCS 0.00%, JUP −0.01%, GT −1.97%, RENDER +0.08%. KCS sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 3 2026): KCS 0.00%, ARB +4.59%, GT −1.97%, POL −0.31%. KCS sits in the middle of these 4 coins.
 
 ## Go deeper on KuCoin Token
 

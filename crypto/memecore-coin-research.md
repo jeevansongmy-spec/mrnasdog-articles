@@ -8,7 +8,7 @@ published:     true
 ---
 # Is MemeCore (M) Inflationary? +1.44% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/memecore, updated Dec 10 2026*
+*From https://mrnasdog.com/research/memecore, updated Dec 11 2026*
 
 How much new M is coming? **+1.44%** in the next 90 days, **+5.86%** in the next year — checked Dec 10 2026.
 
@@ -26,7 +26,7 @@ MemeCore adds +1.44% new supply in the next 90 days and +5.86% over a year — s
 
 ## Demand today
 
-Demand reads **low** (1/5), #92 of 109 coins we track — that is how much people want M now and how much buying could still come.
+Demand reads **low** (1/5), #91 of 109 coins we track — that is how much people want M now and how much buying could still come.
 
 The members-only part of M's demand section is not included.
 

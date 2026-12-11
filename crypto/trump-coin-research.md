@@ -8,7 +8,7 @@ published:     true
 ---
 # Official Trump (TRUMP) Inflation Rate: +10.88% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/trump — numbers checked Dec 7 2026*
+*Source: https://mrnasdog.com/research/trump — numbers checked Dec 11 2026*
 
 **+10.88%** in 90 days, **+43.54%** in a year: that is how fast Official Trump (TRUMP) supply changes as of Dec 5 2026.
 
@@ -44,9 +44,9 @@ In our count, about 32M new TRUMP reaches the market over the next 90 days (chec
 
 Official Trump (TRUMP) has about 294M coins in circulation as of Dec 5 2026; the next 90 days change that by +10.88% (+43.54% over a year).
 
-### Does TRUMP have more new supply than FET, PENGU or CRV?
+### Does TRUMP have more new supply than FET, LUNC or XTZ?
 
-Over the next 90 days (checked Dec 5 2026): TRUMP +10.88%, FET +5.50%, PENGU +2.18%, CRV +1.96%. TRUMP has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 5 2026): TRUMP +10.88%, FET +5.50%, LUNC −0.21%, XTZ +0.70%. TRUMP has the most new supply of these 4 coins.
 
 ## Supply — new TRUMP in the next 90 days
 

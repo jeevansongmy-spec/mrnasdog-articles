@@ -8,7 +8,7 @@ published:     true
 ---
 # SUN Supply & Demand: −0.05% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/sun · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/sun · checked Dec 11 2026*
 
 SUN supply changes **−0.05%** over the next 90 days and **−0.20%** over a year (checked Dec 7 2026).
 
@@ -26,7 +26,7 @@ As of Dec 7 2026, SUN supply moves −0.05% in 90 days and −0.20% in a year, s
 
 ### What is the SUN inflation rate in 2026?
 
-SUN supply shrinks −0.20% over the next 12 months and −0.05% over the next 90 days (checked Dec 7 2026). That puts SUN #94 of 99 coins we track for new supply (#1 = the most new supply).
+SUN supply shrinks −0.20% over the next 12 months and −0.05% over the next 90 days (checked Dec 7 2026). That puts SUN #95 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SUN token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 7 2026): SUN −0.05%, FF +16.25%, SPX 0.00%,
 
 SUN.io's token on TRON. Supply is fixed at 19.90B, and a fee buyback burns a few million SUN each quarter, so supply drifts down about 0.04% per 90 days.
 
-Over the next 90 days SUN supply changes −0.05%; across a full year, −0.20%. That puts supply at 4.5/5 (shrinking), #94 of 99 for new supply.
+Over the next 90 days SUN supply changes −0.05%; across a full year, −0.20%. That puts supply at 4.5/5 (shrinking), #95 of 100 for new supply.
 
 ## Demand today
 
-People's appetite for SUN is **weak**: 2/5, ranked #65 of 108.
+People's appetite for SUN is **weak**: 2/5, ranked #65 of 109.
 
 Members get the rest of the SUN demand read on mrnasdog.com.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Chainlink (LINK) Supply & Demand: +1.47% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/link · checked Dec 9 2026*
+*Live page: https://mrnasdog.com/research/link · checked Dec 11 2026*
 
 Chainlink (LINK) supply changes **+1.47%** over the next 90 days and **+9.13%** over a year (checked Dec 9 2026).
 
@@ -22,11 +22,11 @@ Chainlink (LINK) supply changes **+1.47%** over the next 90 days and **+9.13%** 
 
 Chainlink's 1B LINK is fixed and never burned, but team wallets still hold 233.15M LINK and let out about 7% of all LINK a year: +2.45% in 90 days, about +1.47% next.
 
-Over the next 90 days LINK supply changes +1.47%; across a full year, +9.13%. That puts supply at 1.5/5 (heavy) (place 35 of 99).
+Over the next 90 days LINK supply changes +1.47%; across a full year, +9.13%. That puts supply at 1.5/5 (heavy) (place 35 of 100).
 
 ## Demand: how much people want LINK
 
-People's appetite for Chainlink is **very strong**: 4.5/5, ranked #5 of 108.
+People's appetite for Chainlink is **very strong**: 4.5/5, ranked #5 of 109.
 
 Members get the rest of the Chainlink demand read on mrnasdog.com.
 
@@ -75,7 +75,7 @@ As of Dec 9 2026, Chainlink (LINK) supply moves +1.47% in 90 days and +9.13% in 
 
 ### What is the LINK inflation rate in 2026?
 
-Chainlink (LINK) supply grows +9.13% over the next 12 months and +1.47% over the next 90 days (checked Dec 9 2026). That puts LINK #35 of 99 coins we track for new supply (#1 = the most new supply).
+Chainlink (LINK) supply grows +9.13% over the next 12 months and +1.47% over the next 90 days (checked Dec 9 2026). That puts LINK #35 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LINK token unlock?
 

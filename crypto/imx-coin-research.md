@@ -8,12 +8,12 @@ published:     true
 ---
 # Immutable (IMX) Supply & Demand: +2.12% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/imx · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/imx · checked Dec 11 2026*
 
 Immutable (IMX) supply changes **+2.12%** over the next 90 days and **+8.61%** over a year (checked Dec 2 2026).
 
 - **Long-run signal:** negative (by the law of supply and demand)
-- **Score:** 3.5/10 — supply 1.5/5, demand 2/5
+- **Score:** 3/10 — supply 1/5, demand 2/5
 - **New supply:** +2.12% in 90 days · +8.61% in a year
 - **Demand:** weak (2/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
@@ -22,7 +22,7 @@ Immutable (IMX) supply changes **+2.12%** over the next 90 days and **+8.61%** o
 
 Immutable's gaming coin hit its 2B cap long ago, but two team treasuries still hold about 1.10B IMX and pay it out without a calendar.
 
-Over the next 90 days IMX supply changes +2.12%; across a full year, +8.61%. That puts supply at 1.5/5 (heavy).
+Over the next 90 days IMX supply changes +2.12%; across a full year, +8.61%. That puts supply at 1/5 (very heavy).
 
 ## Demand today
 
@@ -62,7 +62,7 @@ Good for the price: More games, more use. Bad for it: Games leave the chain.
 | Oct 22 2026 | 49.9 K txs |
 | Oct 31 2026 | 40.9 K txs |
 | Nov 30 2026 | 41.9 K txs |
-| Dec 7 2026 | 52.2 K txs |
+| Dec 11 2026 | 44.8 K txs |
 
 *Checked Dec 2 2026*
 
@@ -74,7 +74,7 @@ As of Dec 2 2026, Immutable (IMX) supply moves +2.12% in 90 days and +8.61% in a
 
 ### What is the IMX inflation rate in 2026?
 
-Immutable (IMX) supply grows +8.61% over the next 12 months and +2.12% over the next 90 days (checked Dec 2 2026). That puts IMX #31 of 100 coins we track for new supply (#1 = the most new supply).
+Immutable (IMX) supply grows +8.61% over the next 12 months and +2.12% over the next 90 days (checked Dec 2 2026). That puts IMX #29 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next IMX token unlock?
 
@@ -92,9 +92,9 @@ In our count, about 19.2M new IMX reaches the market over the next 90 days (chec
 
 Immutable (IMX) has about 904M coins in circulation as of Dec 2 2026; the next 90 days change that by +2.12% (+8.61% over a year).
 
-### Does IMX have more new supply than XPL, SYRUP or PONS?
+### Does IMX have more new supply than JTO, PONS or SYRUP?
 
-Over the next 90 days (checked Dec 2 2026): IMX +2.12%, XPL +13.70%, SYRUP +0.81%, PONS −4.58%. IMX sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): IMX +2.12%, JTO −0.02%, PONS −4.58%, SYRUP +0.57%. IMX has the most new supply of these 4 coins.
 
 ## Go deeper on Immutable
 

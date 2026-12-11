@@ -8,7 +8,7 @@ published:     true
 ---
 # Celestia (TIA) Supply & Demand: +2.29% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/tia · checked Dec 7 2026*
+*Live page: https://mrnasdog.com/research/tia · checked Dec 11 2026*
 
 Celestia (TIA) supply changes **+2.29%** over the next 90 days and **+8.61%** over a year (checked Dec 5 2026).
 
@@ -26,7 +26,7 @@ As of Dec 5 2026, Celestia (TIA) supply moves +2.29% in 90 days and +8.61% in a 
 
 ### What is the TIA inflation rate in 2026?
 
-Celestia (TIA) supply grows +8.61% over the next 12 months and +2.29% over the next 90 days (checked Dec 5 2026). That puts TIA #28 of 100 coins we track for new supply (#1 = the most new supply).
+Celestia (TIA) supply grows +8.61% over the next 12 months and +2.29% over the next 90 days (checked Dec 5 2026). That puts TIA #27 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next TIA token unlock?
 
@@ -44,9 +44,9 @@ In our count, about 22.8M new TIA reaches the market over the next 90 days (chec
 
 Celestia (TIA) has about 997M coins in circulation as of Dec 5 2026; the next 90 days change that by +2.29% (+8.61% over a year).
 
-### Does TIA have more new supply than SPX, GNO or KITE?
+### Does TIA have more new supply than SPX, KITE or FET?
 
-Over the next 90 days (checked Dec 5 2026): TIA +2.29%, SPX 0.00%, GNO 0.00%, KITE +17.56%. TIA sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 5 2026): TIA +2.29%, SPX 0.00%, KITE +17.56%, FET +5.50%. TIA sits in the middle of these 4 coins.
 
 ## Supply: how much new TIA is coming
 

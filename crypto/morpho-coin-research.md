@@ -8,7 +8,7 @@ published:     true
 ---
 # Is MORPHO Inflationary? +5.97% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/morpho, updated Dec 7 2026*
+*From https://mrnasdog.com/research/morpho, updated Dec 11 2026*
 
 How much new MORPHO is coming? **+5.97%** in the next 90 days, **+23.74%** in the next year — checked Dec 2 2026.
 
@@ -22,7 +22,7 @@ How much new MORPHO is coming? **+5.97%** in the next 90 days, **+23.74%** in th
 
 MORPHO mints nothing new, but founder and backer unlocks plus Morpho Association payouts put about 42.14M MORPHO on the market every 90 days, +5.97%, with no buyback or burn.
 
-Morpho adds +5.97% new supply in the next 90 days and +23.74% over a year — supply scores 0.5/5 (flooding), #13 of 100 for new supply.
+Morpho adds +5.97% new supply in the next 90 days and +23.74% over a year — supply scores 0.5/5 (flooding), #12 of 100 for new supply.
 
 ## MORPHO demand
 
@@ -45,7 +45,7 @@ More Coinbase loans → price up · Coinbase pulls back → price down. Now: ▼
 | Sep 30 2026 | $1,496M |
 | Oct 31 2026 | $1,616M |
 | Nov 30 2026 | $1,414M |
-| Dec 7 2026 | $982M |
+| Dec 11 2026 | $981M |
 
 *Checked Dec 2 2026*
 
@@ -76,7 +76,7 @@ MORPHO is inflationary right now: its supply changes +5.97% over the next 90 day
 
 ### What is the MORPHO inflation rate in 2026?
 
-About +23.74% a year: that is how much MORPHO supply changes over the next 12 months, with +5.97% in the next 90 days (checked Dec 2 2026). That puts MORPHO #13 of 100 coins we track for new supply (#1 = the most new supply).
+About +23.74% a year: that is how much MORPHO supply changes over the next 12 months, with +5.97% in the next 90 days (checked Dec 2 2026). That puts MORPHO #12 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next MORPHO token unlock?
 

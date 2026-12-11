@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Algorand (ALGO) Inflationary? +0.34% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/algo, updated Dec 7 2026*
+*From https://mrnasdog.com/research/algo, updated Dec 11 2026*
 
 How much new ALGO is coming? **+0.34%** in the next 90 days, **+1.31%** in the next year — checked Dec 3 2026.
 
@@ -26,7 +26,7 @@ Algorand (ALGO) is inflationary right now: its supply changes +0.34% over the ne
 
 ### What is the ALGO inflation rate in 2026?
 
-About +1.31% a year: that is how much Algorand (ALGO) supply changes over the next 12 months, with +0.34% in the next 90 days (checked Dec 3 2026). That puts ALGO #62 of 100 coins we track for new supply (#1 = the most new supply).
+About +1.31% a year: that is how much Algorand (ALGO) supply changes over the next 12 months, with +0.34% in the next 90 days (checked Dec 3 2026). That puts ALGO #60 of 100 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ALGO token unlock?
 
@@ -52,7 +52,7 @@ Over the next 90 days (checked Dec 3 2026): ALGO +0.34%, WLD +3.12%, ETC +0.59%,
 
 Algorand mints nothing; ALGO supply grows only as the Foundation pays stakers and spends from its 915M reserve. That added about 46M ALGO in 90 days, +0.50%, with about +0.34% expected next as September's one-off payments drop out.
 
-Algorand adds +0.34% new supply in the next 90 days and +1.31% over a year — supply scores 3/5 (light), #62 of 100 for new supply.
+Algorand adds +0.34% new supply in the next 90 days and +1.31% over a year — supply scores 3/5 (light), #60 of 100 for new supply.
 
 ## How strong is Algorand demand?
 
