@@ -1,20 +1,20 @@
 ---
-title:         "Pump.fun (PUMP) Inflation Rate: −0.65% Supply in 90 Days"
+title:         "Pump.fun (PUMP) Inflation Rate: −5.60% Supply in 90 Days"
 description:   "Pump.fun has 2 price drivers. Right now: 1 up, 1 down."
 canonical_url: "https://mrnasdog.com/research/pump"
 content_type:  "coin_hub"
 tags:          ["crypto", "pump", "pumpfun", "should-i-buy"]
 published:     true
 ---
-# Pump.fun (PUMP) Inflation Rate: −0.65% Supply in 90 Days
+# Pump.fun (PUMP) Inflation Rate: −5.60% Supply in 90 Days
 
 *Source: https://mrnasdog.com/research/pump — numbers checked Dec 11 2026*
 
-**−0.65%** in 90 days, **+13.13%** in a year: that is how fast Pump.fun (PUMP) supply changes as of Dec 1 2026.
+**−5.60%** in 90 days, **−1.86%** in a year: that is how fast Pump.fun (PUMP) supply changes as of Dec 11 2026.
 
 - **Signal:** positive — PUMP, read by supply and demand
 - **Score:** 10/10 — supply 5/5, demand 5/5
-- **Supply growth:** −0.65% in 90 days · +13.13% in a year
+- **Supply growth:** −5.60% in 90 days · −1.86% in a year
 - **How much people want it:** exceptional (5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
@@ -24,18 +24,18 @@ Pump.fun has 2 price drivers. Right now: 1 up, 1 down.
 
 ### ▲ Launchpad share
 
-pump.fun took about 82% of launchpad fees in Nov.
+pump.fun kept about 79% of launchpad fees so far in Dec.
 
 ▲ Price up if: pump.fun keeps the lead. ▼ Price down if: Rivals take launches. Now: ▲ up side.
 
 | Date | pump.fun share |
 |---|---|
-| Aug 31 2026 | 87.2% |
 | Sep 30 2026 | 46.9% |
 | Oct 31 2026 | 75% |
 | Nov 30 2026 | 81.5% |
+| Dec 10 2026 | 79.1% |
 
-*Checked Dec 1 2026*
+*Checked Dec 11 2026*
 
 ### ▼ RICO lawsuit
 
@@ -51,17 +51,17 @@ Case dismissed → price up · Pump.fun loses case → price down. Today: the pr
 | Aug 31 2026 | RICO claims survive |
 | Oct 15 2026 | Pump.fun files answer |
 
-*Checked Dec 1 2026*
+*Checked Dec 11 2026*
 
 ## PUMP supply
 
-Pump.fun burns PUMP with half its revenue every day, but team and investor coins still reach the market faster for now: +1.31% in 90 days, about -0.65% next as the burn catches up.
+Pump.fun burns half its revenue in PUMP every day and no new PUMP can be made, so supply fell about 4.82% in 90 days and should keep falling.
 
-Expect −0.65% more PUMP in 90 days (+13.13% over the year). On supply alone Pump.fun gets 5/5 — shrinking.
+Expect −5.60% more PUMP in 90 days (−1.86% over the year). On supply alone Pump.fun gets 5/5 — shrinking.
 
 ## Demand today
 
-How much do people want PUMP? **exceptional** — 5 out of 5, #1 of 109.
+How much do people want PUMP? **exceptional** — 5 out of 5, #1 of 110.
 
 (Members see more PUMP demand detail on the page; it is not repeated here.)
 
@@ -69,31 +69,31 @@ How much do people want PUMP? **exceptional** — 5 out of 5, #1 of 109.
 
 ### Is Pump.fun (PUMP) inflationary or deflationary?
 
-As of Dec 1 2026, Pump.fun (PUMP) supply moves −0.65% in 90 days and +13.13% in a year, so PUMP is deflationary. Burns or buybacks take out more PUMP than is created.
+As of Dec 11 2026, Pump.fun (PUMP) supply moves −5.60% in 90 days and −1.86% in a year, so PUMP is deflationary. Burns or buybacks take out more PUMP than is created.
 
 ### What is the PUMP inflation rate in 2026?
 
-Pump.fun (PUMP) supply grows +13.13% over the next 12 months and −0.65% over the next 90 days (checked Dec 1 2026).
+Pump.fun (PUMP) supply shrinks −1.86% over the next 12 months and −5.60% over the next 90 days (checked Dec 11 2026).
 
 ### When is the next PUMP token unlock?
 
-No dated Pump.fun (PUMP) unlock is scheduled in the next 90 days (checked Dec 1 2026). New PUMP still arrives: about 21.2B PUMP in 90 days.
+No dated Pump.fun (PUMP) unlock is scheduled in the next 90 days (checked Dec 11 2026). New PUMP still arrives: about 9.53B PUMP in 90 days.
 
 ### Does Pump.fun burn or buy back PUMP?
 
-Yes. In our count, about 23.5B PUMP is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 1 2026). How it works: Half of Pump.fun's revenue buys PUMP every day and burns it: 16.59B burned in 90 days ($69.57M), about 23.47B next at today's price. The plan runs to Apr 28 2027, and no new PUMP can ever be made.
+Yes. In our count, about 29.1B PUMP is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 11 2026). How it works: Half of Pump.fun's revenue buys PUMP and burns it: 16.84B PUMP for about $67.58M in 90 days, about 29.12B next at today's price. The dollars are shrinking (about $15.0M in the last 30 days) and the pledge runs to about Apr 28 2027.
 
 ### Where does new PUMP supply come from?
 
-In our count, about 21.2B new PUMP reaches the market over the next 90 days (checked Dec 1 2026). How it works: 21.18B PUMP reached the market from team and investor wallets in 90 days. Pump.fun's main vesting wallet sent 74.0B to its payout wallets in September, but insider wallets that are not counted kept 54.69B of it. The main vesting wallet still holds 229.26B with no public dates.
+In our count, about 9.53B new PUMP reaches the market over the next 90 days (checked Dec 11 2026). How it works: No new PUMP can be made. Team and investor pay added close to nothing in 90 days: 54.0B left the main vesting wallet on Sep 13 2026 but went into personal vesting wallets that are not counted. About 9.53B of monthly pay should reach counted wallets next.
 
 ### How much PUMP is in circulation?
 
-Pump.fun (PUMP) has about 351B coins in circulation as of Dec 1 2026; the next 90 days change that by −0.65% (+13.13% over a year).
+Pump.fun (PUMP) has about 350B coins in circulation as of Dec 11 2026; the next 90 days change that by −5.60% (−1.86% over a year).
 
-### Does PUMP have more new supply than BGB, WLD or ALGO?
+### Does PUMP have more new supply than ARB, MNT or WLD?
 
-Over the next 90 days (checked Dec 1 2026): PUMP −0.65%, BGB 0.00%, WLD +3.12%, ALGO +0.34%. PUMP has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 11 2026): PUMP −5.60%, ARB +4.59%, MNT 0.00%, WLD +3.20%. PUMP has the least new supply of these 4 coins.
 
 ## Go deeper on Pump.fun
 

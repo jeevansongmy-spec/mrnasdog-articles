@@ -1,6 +1,6 @@
 ---
 title:         "MNT Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "Mantle MNT inflation, Dec 2026: no new MNT minted, one 10M MNT treasury release on Nov 10, no buyback or burn, supply +0.29% in 90 days, 0% scheduled next."
+description:   "Mantle mints no new MNT, burns none and runs no buyback. A 10M MNT treasury release on Nov 10 2026 lifted supply 0.29% in 90 days; 2.91B MNT still wait."
 canonical_url: "https://mrnasdog.com/research/mnt/inflation"
 tags:          ["crypto", "mnt", "mantle", "layer-2"]
 published:     true
@@ -12,59 +12,68 @@ published:     true
 
 # MNT Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-MNT supply is roughly steady. Mantle minted no new MNT between Sep 2 and Dec 1 2026; the only real change was a **10M MNT** release from the treasury on Nov 10 2026, partly offset by **291K MNT** sent back on Oct 1 2026, so circulating supply rose a net **+0.29%** in 90 days, with **0%** scheduled for the next 90. Total supply is fixed at **6.22B MNT** unless the owner raises a mint limit that sits at zero today, and other supply trackers read **+0.27%** for the same 90 days.
+MNT supply is **roughly steady**. Mantle makes no new MNT, burns none and runs no buyback, and of the **6.22B MNT** that exist, **3.31B** circulate. From Sep 12 to Dec 11 2026 the treasury let **10M MNT** out and took **291,000 MNT** back, so the circulating supply rose **+0.29%**, the same as the market count, and nothing is scheduled for the next 90 days.
 
 ## The verdict, in one paragraph
 
-In the 90 days to Dec 1 2026, circulating MNT grew from about **3.302B** to **3.312B MNT**, a net **+0.29%**. Nothing new was created: the whole change is **10M MNT** leaving a treasury wallet on Nov 10 2026, partly offset by **291K MNT** that went back into a treasury wallet on Oct 1 2026. For the next 90 days nothing is on the calendar, so the forecast is **0%**. Other supply trackers show **+0.27%**, only **0.02 percentage points** away, so the coin page carries no warning note. The label that fits MNT today is **fixed supply with a large treasury overhang**: the coin cannot inflate by itself, but the Mantle Treasury still holds close to half of all MNT and lets some out from time to time.
+Over the last 90 days the circulating supply of MNT grew by a net **+0.29%**, and the market count of circulating MNT grew by the same **+0.29%**, a gap of less than one hundredth of a point. The coin page carries no warning note. The label is **mixed flows, supply roughly steady**: all of the change came from one treasury decision on Nov 10 2026, not from any steady flow, and for the 90 days to Mar 11 2027 we expect **0%** because no release, unlock or mint is on any calendar. The real question for MNT holders is not a schedule. It is when the Mantle treasury next decides to spend.
 
 ## Sell pressure: where new MNT comes from
 
-**Protocol inflation is zero.** MNT lives as a token on Ethereum, and its total supply read **6,219,316,794.89 MNT** on both Sep 2 and Dec 1 2026. The MNT contract does have a mint button, but it only works within a yearly limit that the owner sets, and that limit is zero today. A test mint of a single coin was refused by the contract itself. The owner could raise the limit to at most **2% a year**, about **124M MNT**, and that change would show on-chain before any coin is made.
+**Protocol inflation: 0.** No MNT was minted. The total stood at **6,219,316,795 MNT** on Sep 12 2026 and on Dec 11 2026. The MNT token contract does have a mint switch: the signer group that owns the contract, a wallet that needs 6 of its 14 keys, could allow up to **2%** of supply a year, about **124M MNT**. Today that limit is set to zero, so any attempt to mint fails, and no proposal to raise it has been posted.
 
-**Vesting unlocks are zero.** Every MNT came from the 1:1 swap of the old BitDAO token, BIT, in 2023. No team or investor batch is locked on a timer, so no unlock date can surprise MNT holders.
+**Vesting unlocks: 0.** MNT has no vesting. Every MNT came from the one-for-one swap of the old BIT token in 2023, so there is no team or investor batch waiting for a date.
 
-**Treasury releases added 10M MNT.** On Nov 10 2026 one of the Mantle Treasury wallets sent its whole balance, **10M MNT**, to a wallet linked to the Mantle team. That wallet is not on the treasury list, so from Nov 10 those coins count as circulating. Mantle Treasury releases come without a timetable: the two before this one were on Mar 3 2026 and Apr 28 2026. Because there is no schedule, the next 90 days show none.
+**Foundation and unscheduled unlocks: 10M MNT.** On Nov 10 2026 one of the Mantle treasury wallets sent **10,000,000 MNT** to a team spending wallet. Coins in the treasury are not counted as circulating, so the moment they reached the spending wallet they joined the circulating supply. The day after, on Nov 11 2026, MNT holders passed the core budget for July 2026 to June 2027, which allows up to **150M MNT** of spending. That number is a ceiling, not a plan: the core team itself wrote that real spending will likely sit well below it.
 
-**Long-term locked or bankruptcy coins are zero.** No court case, failed lender or long lock is holding MNT for a later payout.
+**Long-term locked or bankruptcy: 0.** No court, failed lender or exchange estate holds MNT for a later payout.
 
 ## Buy pressure: where new MNT goes
 
-**The buyback is zero.** Mantle has no buyback. A holder group opened a talk on the Mantle forum on Sep 18 2026 about using revenue to buy back MNT, and the same group asked again on Nov 19 2026 while the tokenized-stock partner vote was open, but no buyback plan has gone to a vote.
+**Programmatic buyback: 0.** Mantle has no buyback. On Sep 18 2026 a holder group posted a plan to spend part of the network's income on buying and burning MNT. The post asked for discussion only, and no vote followed.
 
-**The fee burn is zero.** People pay gas on Mantle in MNT, but those fees collect in the network's fee wallets instead of being destroyed. The supply did not shrink by a single coin in the 90 days.
+**Protocol fee burn: 0.** Gas on the Mantle network is paid in MNT, but none of it is destroyed. The fees build up in network wallets and are paid out to a team wallet that already counts as circulating, so they take nothing out of the supply.
 
-**Foundation buying is zero.** The Mantle Treasury also holds BTC, ETH and dollars, but it did not buy any MNT on the market between Sep 2 and Dec 1 2026.
+**Foundation buy: 0.** The treasury did not buy MNT on the market in the window, and no plan to do so is public.
 
-**New long-term locks are zero.** Staked MNT and MNT used as gas both still count as circulating, so no new lock took coins away.
+**New long-term lock: 0.** Nothing new was locked away. MNT that people stake or lend in apps still counts as circulating.
 
-**Coins returned to the treasury: 291K MNT.** On Oct 1 2026 a team wallet sent **291,000 MNT** back into a Mantle Treasury wallet on the Mantle network, which now holds **5.29M MNT**. That took the coins out of circulation again. It was a one-off, so the next 90 days show none.
+**Coins returned to the treasury: 291,000 MNT.** On Oct 1 2026 a treasury signer moved **291,000 MNT** from a personal working wallet back into a treasury wallet on the Mantle network, which took those coins out of the circulating count. It was a single transfer, so the next 90 days book nothing for it.
 
 ## Foundation and overhang
 
-The Mantle Treasury is the one thing that can move MNT supply. On Dec 1 2026 its eleven listed wallets held **2.91B MNT**, close to half of all MNT, and one main wallet on Ethereum holds **2.90B** of that. The main wallet did not move at all in the 90 days. Spending is set by Mantle token votes: on Nov 11 2026 voters passed MIP-35, which allows the team to spend up to **150M MNT** and 40M dollars between Jul 2026 and Jun 2027. The team spent about **39.6M MNT** in the year before, well under that year's limit.
+The Mantle treasury is the whole story of MNT supply. It holds **2.91B MNT** outside the circulating count, close to half of all MNT. Almost all of it, **2.90B MNT**, sits in one main treasury wallet on Ethereum that has not sent a single MNT anywhere since Oct 2024. Two smaller treasury wallets on the Mantle network hold **5.29M MNT** and **2.00M MNT**.
 
-Part of the team's MNT already counts as circulating, so spending it adds nothing new. On Dec 1 2026 at least **64M MNT** sat in four team wallets: **34.4M** in the wallet that received the Nov 10 release, **11.1M** in the Core Budget wallet, **11.7M** in another team wallet, and **6.4M** in the payout wallet the Core Budget wallet pays into. Only a new move out of the treasury list would raise circulating supply again.
+Releases come in lumps and without a timetable. In the past year the treasury let out **25M MNT** on Mar 3 2026, **24.35M MNT** on Apr 28 2026 and **10M MNT** on Nov 10 2026, about **59.35M MNT** in total. Team wallets that already count as circulating, such as the core budget wallet and the spending wallet that received the November coins, hold about **96.59M MNT** more. When those coins are spent, the circulating count does not move, but someone outside the team ends up holding them.
 
 ## How MNT compares to other Ethereum Layer 2 chains
 
-Arbitrum still releases about **92.65M ARB** to its team and investors every month until early 2027, so ARB supply grows on a fixed timetable. MNT has no timetable at all: its growth comes only from treasury decisions, which makes a quiet quarter likely but leaves a far larger pile, 2.91B MNT, in one place. Optimism voted in January 2026 to spend half of its chain revenue on monthly OP buybacks for a one-year trial; Mantle has discussed the same idea since September 2026 but has nothing approved. Compared with both, MNT has the calmest schedule and the weakest built-in buyer.
+Most Ethereum Layer 2 tokens still release coins on a fixed calendar. Arbitrum unlocks **92.65M ARB** for its team and investors every month until early 2027, so ARB supply climbs in steps that anyone can mark on a calendar. Optimism also pays out from its own reserves, and in 2026 started using half of its network income to buy OP back for a twelve-month trial.
+
+MNT sits at the other end. MNT has no vesting calendar left, no mint switched on and no buyback, so the only thing that moves MNT supply is a treasury decision. That makes the next 90 days quieter on paper than for ARB, but less predictable: the MNT treasury is far larger than what circulates in a typical year, and holders learn about a release only after the coins move. MNT also takes nothing back from usage, while Optimism at least turns part of its income into buying.
 
 ## What to watch in the next 90 days
 
-**Any outflow from the main treasury wallet.** The 2.90B MNT wallet has not moved since Aug 2025. A transfer out of it, or out of any other treasury wallet, would count as new circulating supply.
+**Treasury wallets.** The Nov 10 2026 release came from a smaller treasury wallet that is now empty. A transfer out of the main **2.90B MNT** wallet, which has been still since Oct 2024, would be the biggest supply signal MNT can give.
 
-**Spending under MIP-35, passed Nov 11 2026.** The team may spend up to 150M MNT by Jun 30 2027. A top-up of the Core Budget wallet from the treasury would be the first sign of a bigger draw.
+**The budget year.** The budget passed on Nov 11 2026 runs to Jun 30 2027 with a ceiling of **150M MNT**. Past releases landed in March, April and November, so a draw in the new year would fit the pattern even though nothing is announced.
 
-**The buyback talk opened Sep 18 2026.** If it becomes a formal proposal, MNT would gain its first built-in buyer.
+**A buyback vote.** The Sep 18 2026 buyback idea has not gone to a vote. If a real proposal appears, it would be the first time Mantle turns network income into MNT demand.
 
-**Tokenized stocks after MIP-36, passed Nov 26 2026.** Voters named Halo Prime, the issuer of mStocks, a partner. More trading on Mantle means more MNT spent as gas, but the fees still are not burned.
+**The mint limit.** The limit is zero today. Any proposal to raise it toward the **2%** a year the contract allows would add a new source of supply.
 
-**The mint limit, zero on Dec 1 2026.** Any change to it would be the first step toward new MNT.
+**The signer upgrade.** On Dec 3 2026 Mantle set out a four-step plan to make the keys that control its contracts safe from future quantum computers. It changes who can sign, not how much MNT exists.
 
 ## Summary
 
-MNT circulating supply rose **+0.29%** between Sep 2 and Dec 1 2026, entirely from a 10M MNT treasury release on Nov 10 2026, less 291K MNT sent back on Oct 1 2026. No MNT was minted, nothing vests, and the fee burn and buyback are both zero. The Mantle Treasury still holds **2.91B MNT**, close to half of all MNT, and voters allowed the team to spend up to 150M MNT by Jun 2027. With no release scheduled, the next 90 days read **0%**, but a single treasury transfer could change that quickly.
+MNT supply rose **+0.29%** over the 90 days to Dec 11 2026, matching the market count, and the coin page carries no warning note.
 
+All of that came from one Mantle treasury release of **10M MNT** on Nov 10 2026, less the **291,000 MNT** that went back into the treasury on Oct 1 2026.
 
-*MrNasDog Pressure Framework analysis of MNT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 1 2026.*
+MNT has no minting, no vesting, no fee burn and no buyback, so for the 90 days to Mar 11 2027 we expect **0%** change unless the treasury decides to spend.
+
+The Mantle treasury still holds **2.91B MNT** outside the circulating count, and that pile, not any schedule, is what MNT holders should watch.
+
+---
+
+*MrNasDog Pressure Framework analysis of MNT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 11 2026.*
