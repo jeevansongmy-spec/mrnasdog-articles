@@ -12,64 +12,62 @@ published:     true
 
 # WLFI Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking
 
-The WLFI float is shrinking. Between Sep 2 and Dec 1 2026, World Liberty Financial moved **4.99B WLFI** of loan collateral back into its treasury, burned **100M WLFI** from its new buyback and took in **18.2M WLFI** more, while early buyers claimed only **4.28M WLFI** from vesting. Net, circulating WLFI fell **19.14%** (other trackers show **−16.06%**), and the buyback points to about **−1.19%** over the next 90 days. WLFI has a fixed cap of 100B and no new coins are ever paid out; the big risk is the **46.11B WLFI** still locked until May 2028.
+WLFI is shrinking. Its supply was capped at 100B from the start, no new WLFI is ever made, and between Sep 13 and Dec 12 2026 the circulating count fell by about **19.14%**: World Liberty took **4.99B WLFI** of loan collateral back into its treasury and its buyback burned **100M WLFI**, while early buyers claimed only **4.07M WLFI**. The next 90 days point to another fall of about **2.71%** if the buyback keeps spending at its November pace, and the market-data count shows a **15.94%** fall over the same window.
 
 ## The verdict, in one paragraph
 
-Circulating WLFI fell **19.14%** in the 90 days to Dec 1 2026, from the coins that left the market measured against today's **26.67B WLFI** float. Other trackers show **−16.06%** for the same drop, because they measure it against the **31.78B WLFI** that circulated on Sep 2 2026. The gap of **3.08 points** is about where the drop is measured from, not about a missing flow, and the WLFI coin page carries a warning note that says so. For the next 90 days, World Liberty Financial's buyback points to a further **−1.19%**. Label: a fixed-cap governance token whose float shrank in a one-off treasury move, with a small buyback burn behind it.
+Over the 90 days to Dec 12 2026, **4.07M WLFI** came into circulation and **5.11B WLFI** left it, so supply fell about **19.14%**. Almost all of that drop is one event: on Dec 1 2026 World Liberty Financial paid off the loans it had taken against its own coins and moved the **4.99B WLFI** it had pledged back into its treasury, which does not count as circulating. The market-data count shows a **15.94%** fall over the same days. Both see the same coins leave, and the two figures sit **3.19 points** apart, so the coin page carries a warning note. For the next 90 days the verdict is still a shrinking supply, about **2.71%**, but that number rests almost entirely on the company buyback, which has no budget and has bought nothing since Nov 27 2026.
 
 ## Sell pressure: where new WLFI comes from
 
-Protocol inflation is **0**. All 100B WLFI were created when World Liberty Financial launched, and nothing pays out new WLFI to anyone. Burns have since cut the total to **96.62B WLFI**. One small fix on Oct 16 2026 burned 15,766 WLFI in one wallet and re-created the same amount in another in the same transaction, so the WLFI total did not change.
+**Protocol inflation is zero.** World Liberty Financial created all 100B WLFI at the start and has no way to make more. After burns, **96.62B WLFI** are left, and the only change to the total in these 90 days was the 100M burned on Nov 20 2026.
 
-Vesting unlocks added **4.28M WLFI**. WLFI started trading on Sep 1 2025, when early buyers could claim 20% of their presale coins, and some are still claiming that share a year later. That trickle is the only new WLFI that reached the market between Sep 2 and Dec 1 2026. The other 80% of the presale, about 17.04B WLFI, and 40.7B WLFI of founder, team and partner coins sit behind a two-year cliff that World Liberty Financial's holders approved in May 2026, so the first of them can only move in May 2028.
+**Vesting unlocks added 4.07M WLFI.** When an early buyer from the token sale signs in to an old sale wallet for the first time, the unlock contract takes in that wallet's whole allocation and hands straight back the first 20%, the part that was freed when trading began in September 2025. From Sep 13 to Dec 12 2026 the contract paid out **4.07M WLFI** this way, and about the same should follow in the next 90 days. Every other coin in the contract, **46.11B WLFI** today, waits for a single cliff on May 6 2028.
 
-Foundation and unscheduled unlocks are **0**. The World Liberty Financial treasury sent no WLFI out in the window. A team operations wallet did send 631M WLFI to exchanges, but those coins were already counted as circulating, so the sales moved coins around without adding any.
+**Foundation and unscheduled unlocks are zero.** The main treasury sent no WLFI out in the window. An operations wallet did pay out **456.13M WLFI**, part of it to an exchange, but that wallet already counts as circulating, so those payments moved coins that were already in the count.
 
-Long-term locked or bankruptcy is **0**. No bankrupt firm holds WLFI. Justin Sun's WLFI is frozen, and his April 2026 lawsuit against World Liberty Financial in a California court has not produced any order to release it.
+**Long-term locked coins are zero.** Justin Sun's roughly **4B WLFI** have been frozen since September 2025, and no court has ordered them freed.
 
 ## Buy pressure: where new WLFI goes
 
-The fee-funded buyback is **0**. A 2025 WLFI vote sends the fees from World Liberty Financial's own trading pools to buy WLFI and burn it, but no burn from it showed up on any chain in the window.
+**The 2025 trading-fee buyback burned nothing.** A vote in September 2025 sent the treasury's trading-pool fees to buy and burn WLFI, but no burn from that plan happened between Sep 13 and Dec 12 2026.
 
-The protocol fee burn is **0**. WLFI has no fee burn. On Sep 7 2026 an insider burned **20M WLFI** as the 10% entry price for moving into the new vesting plan, but those coins were locked and never counted as circulating, so the burn took nothing out of the market.
+**There is no fee burn.** Using WLFI, the lending app or the USD1 dollar coin destroys no WLFI by itself.
 
-The foundation buy took out **100M WLFI**. World Liberty Financial began a WLFI buyback on Nov 6 2026, paid for with income from the reserves behind its USD1 stablecoin. By Nov 27 its buyback wallet had bought **218.26M WLFI** for about **$9.47M**, and it burned **100M WLFI** on Nov 20 2026. The other **118.26M WLFI** still sit in the buyback wallet and count as circulating until they are burned. At the same pace and today's much lower WLFI price, the buyback would burn about **322.52M WLFI** over the next 90 days. World Liberty Financial has set no budget for it and says it can stop at any time, so this is the row most likely to change.
+**The company buyback burned 100M WLFI.** World Liberty announced a buyback on Nov 6 2026, paid from its USD1 income after costs, with no set size and the right to stop at any time. Its buyback wallet bought **218.26M WLFI** between Nov 11 and Nov 27 2026 for about **$9.82M**, and burned **100M WLFI** on Nov 20. The 100M burned cost about **$4.71M**. With WLFI now near **$0.0065**, the same money would buy and burn about **725.89M WLFI** in the next 90 days, which is where the projected fall comes from. The other **118.26M WLFI** already bought still sit in the buyback wallet and count as circulating until they are burned.
 
-New long-term locks are **0**. WLFI staking, live since Oct 1 2026, asks holders to lock WLFI for 180 days and pays rewards in USD1, not in new WLFI. Staked WLFI still counts as circulating, so it removes nothing.
+**Staking locks take nothing out of the count.** Since the staking program opened on Oct 1 2026, holders have locked **484.04M WLFI** for 180 days each. Rewards are paid in USD1, and staked coins still count as circulating.
 
-Loan collateral returned to the treasury took out **4.99B WLFI**, the biggest move of the quarter. In April 2026 World Liberty Financial pledged about 5B WLFI on the lending app Dolomite to borrow about $75M. When WLFI fell by more than half over the Nov 28 2026 weekend, the company sold ETH and other coins, repaid the loan and on Dec 1 2026 pulled **4.99B WLFI** back into its treasury, saying it sold no WLFI and will not pledge WLFI again. While pledged, those coins counted as circulating and a forced sale could have dumped them; back in the treasury, they no longer count. It happened once, so it adds nothing to the next 90 days.
+**Loan collateral back in the treasury removed 4.99B WLFI.** World Liberty had pledged its own WLFI to borrow dollar coins on a lending market. When WLFI crashed in late November, that loan became the center of the story. On Dec 1 2026 the company repaid the debt and moved the **4.99B WLFI** back to its treasury. It says it sold none of them and will not pledge WLFI again, so this does not repeat in the next 90 days.
 
-A treasury top-up took out **18.2M WLFI**. On Nov 24 2026 a wallet gathered 18.2M WLFI from exchange wallets and sent it to the World Liberty Financial treasury. There is no plan behind it, so it adds nothing to the next 90 days either.
+**Coins sent to the treasury removed 18.2M WLFI.** On Nov 24 2026 a wallet gathered **18.2M WLFI** from trading wallets and sent it into the treasury. Nothing shows this happening again.
 
 ## Foundation and overhang
 
-Almost three quarters of all WLFI sits outside the market, and every block of it is under the team's or the vesting contract's control. The vesting contract holds **46.11B WLFI**: the locked 80% of the presale and the founder, team and partner coins, none of which can move before the May 2028 cliff. The main World Liberty Financial treasury wallet holds **17.63B WLFI**, up from 12.62B once the loan coins came home on Dec 1 2026. Two locked wallets hold another **1.80B WLFI** between them, and neither moved in the window.
+The real weight over WLFI is what sits outside the count. The unlock contract holds **46.11B WLFI**: the 80% still locked for early buyers from the token sale and the coins of founders, team members, advisers and partners who accepted the May 2026 vesting plan. Early buyers who accepted get nothing until May 6 2028 and then a straight line over two years; insiders who accepted burned 10% of their coins, then wait for the same cliff and a three-year line. Holders who did not accept stay locked with no date.
 
-A team operations wallet with **7.17B WLFI** already counts as circulating, so its sales to exchanges do not add new supply, but they do add selling. The buyback wallet's **118.26M WLFI** also counts as circulating until it is burned. If the treasury, the vesting contract or the two locked wallets send WLFI to the market, that outflow enters the WLFI foundation and unscheduled unlocks row at the next check.
+The main treasury holds **17.63B WLFI** after the Dec 1 return, and it sent nothing out in these 90 days. The operations wallet holds **7.17B WLFI** and already counts as circulating, but its steady payouts, **456.13M WLFI** in 90 days, are coins that can reach the market at any time. The buyback wallet holds **118.26M WLFI** bought but not burned. Justin Sun's frozen **4B WLFI** are the last large block whose fate is open.
 
 ## How WLFI compares to other DeFi governance tokens
 
-WLFI belongs to the group of DeFi governance tokens with a fixed cap and no emissions, where supply risk comes from locked team and investor coins rather than from new coins paid to stakers or validators. Inflationary Layer 1 coins add supply every block; WLFI adds none, so its float only grows when a lock opens or the treasury lets coins go. The flip side is size: with about **72%** of WLFI outside the market, a single treasury decision can move the float by double digits, as the Dec 1 2026 loan unwind showed in the other direction.
+Most DeFi vote tokens grow their supply through fixed unlocks for investors and teams, often every month, or through rewards paid to users. WLFI works differently. It has no rewards in its own coin, because staking pays in USD1, and it has no monthly unlocks: the whole locked supply waits for one cliff in May 2028. That makes the next year quiet on the supply side and the year after very loud.
 
-On buybacks, WLFI sits at the loose end of the range. Hyperliquid's HYPE is bought every day by a fund fed straight from trading fees, so the buying follows a fixed rule. Other DeFi projects let holders vote a yearly buyback budget. The World Liberty Financial buyback has neither a rule nor a budget: it is paid from USD1 reserve income at the company's choice, and only part of what it bought has been burned so far. That makes the WLFI buy side real but discretionary.
-
-On unlocks, WLFI sits at the long end of the DeFi range. Many DeFi governance tokens release team coins monthly from launch; WLFI pushed every locked presale, founder and team coin behind one cliff in May 2028, which keeps the next 18 months quiet and stacks the risk into a single later date.
+Its buyback is also unusual. Programs at many DeFi apps follow a rule, such as a share of fees each week. The WLFI buyback has no rule, no size and no schedule; it ran hard for three weeks in November 2026 and then stopped. And very few tokens see about a sixth of their circulating count leave in one day because a company took back coins it had pledged for its own loans. WLFI's supply story is about choices made by World Liberty Financial far more than about any code.
 
 ## What to watch in the next 90 days
 
-First, the **118.26M WLFI** already bought back and still sitting in the buyback wallet: once it is burned, it leaves the WLFI float, and a stop to the buyback after the Nov 28 2026 crash would cut the expected **322.52M WLFI** next-quarter burn to zero.
+**The buyback wallet.** Nothing has been bought since Nov 27 2026, and **118.26M WLFI** wait to be burned. A new burn would confirm the program; a long silence would mean the projected fall of about **2.71%** does not arrive.
 
-Second, the WLFI community idea posted on Nov 13 2026 to let early supporters unlock up to 20% of their locked coins early in exchange for a burn. It is only a temperature check today, but as a formal vote it could release up to about 3.4B WLFI over six months.
+**Dec 18 2026.** Four House Democrats asked the bank and futures regulators to look into the late-November crash and to hold back final approval of World Liberty's trust bank charter, and asked for answers by this date.
 
-Third, the World Liberty Financial treasury. It now holds **17.63B WLFI** and has promised not to pledge WLFI as loan collateral again; any outflow from it would enter the sell side at once.
+**Justin Sun's case.** After the Dec 10 2026 federal hearing, Sun says he has refiled in California state court. Any order touching his frozen **4B WLFI** would change the overhang.
 
-Fourth, the new Congress that sits from Jan 3 2027, where analysts expect Democrats to investigate World Liberty Financial after the token crash, and Justin Sun's lawsuit over his frozen WLFI. Neither changes WLFI supply on its own, but a court order to release frozen coins would.
+**The early-unlock idea.** A forum proposal from Nov 13 2026 would let early buyers free up to 20% of their locked coins early in exchange for burning part of them. It is a discussion, not a vote; if it reaches a vote, it would add a new unlock row.
 
-Fifth, World Liberty Financial has promised at least one governance vote every quarter, so a WLFI vote is due by Mar 31 2027; the first 180-day staking locks from Oct 1 2026 also end around Mar 30 2027, just after this window.
+**The operations wallet.** It pays out on a regular rhythm, about **456.13M WLFI** in the last 90 days. A larger payout would add selling into a thin market, even though it adds no new coins to the count.
 
 ## Summary
 
-WLFI supply is shrinking: circulating WLFI fell **19.14%** in the 90 days to Dec 1 2026, mostly because World Liberty Financial pulled **4.99B WLFI** of loan collateral back into its treasury, with a **100M WLFI** buyback burn on top. WLFI has a fixed cap of 100B and pays out no new coins, so only **4.28M WLFI** of vesting claims came onto the market. Over the next 90 days the buyback points to about **−1.19%**, but it has no budget and can stop at any time. The main risk for WLFI holders is the **46.11B WLFI** in the vesting contract, which starts to open in May 2028.
+WLFI never mints new coins, and between Sep 13 and Dec 12 2026 its circulating count fell about **19.14%**. Most of the drop came on Dec 1 2026, when World Liberty Financial moved **4.99B WLFI** of loan collateral back into its treasury; its buyback also burned **100M WLFI**. Only **4.07M WLFI** entered circulation, from early buyers claiming their first 20%, and the next 90 days point to a fall of about **2.71%** if the buyback keeps spending. The big risk is not now but May 6 2028, when the first of **46.11B** locked WLFI can start to move.
 
-*MrNasDog Pressure Framework analysis of WLFI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 1 2026.*
+*Checked Dec 12 2026.*

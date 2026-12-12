@@ -8,7 +8,7 @@ published:     true
 ---
 # Venice Token (VVV) Supply & Demand: +2.80% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/vvv · checked Dec 11 2026*
+*Live page: https://mrnasdog.com/research/vvv · checked Dec 12 2026*
 
 Venice Token (VVV) supply changes **+2.80%** over the next 90 days and **+6.25%** over a year (checked Dec 2 2026).
 
@@ -58,11 +58,11 @@ Good for the price: Growth reaches token. Bad for it: Equity keeps growth.
 
 Venice's AI app pays for growing VVV burns, but staking pay and team unlocks still add far more: supply +3.27% in 90 days.
 
-Over the next 90 days VVV supply changes +2.80%; across a full year, +6.25%. That puts supply at 1/5 (very heavy), #23 of 100 for new supply.
+Over the next 90 days VVV supply changes +2.80%; across a full year, +6.25%. That puts supply at 1/5 (very heavy), #23 of 101 for new supply.
 
 ## Who wants Venice Token right now
 
-People's appetite for Venice Token is **strong**: 4/5, ranked #9 of 109.
+People's appetite for Venice Token is **strong**: 4/5, ranked #9 of 110.
 
 The members-only part of VVV's demand section is not included.
 
@@ -74,7 +74,7 @@ As of Dec 2 2026, Venice Token (VVV) supply moves +2.80% in 90 days and +6.25% i
 
 ### What is the VVV inflation rate in 2026?
 
-Venice Token (VVV) supply grows +6.25% over the next 12 months and +2.80% over the next 90 days (checked Dec 2 2026). That puts VVV #23 of 100 coins we track for new supply (#1 = the most new supply).
+Venice Token (VVV) supply grows +6.25% over the next 12 months and +2.80% over the next 90 days (checked Dec 2 2026). That puts VVV #23 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VVV token unlock?
 
@@ -92,9 +92,9 @@ In our count, about 1.51M new VVV reaches the market over the next 90 days (chec
 
 Venice Token (VVV) has about 49.4M coins in circulation as of Dec 2 2026; the next 90 days change that by +2.80% (+6.25% over a year).
 
-### Does VVV have more new supply than SKY, DOT or ICP?
+### Does VVV have more new supply than SKY, JST or ICP?
 
-Over the next 90 days (checked Dec 2 2026): VVV +2.80%, SKY −0.57%, DOT +0.80%, ICP +0.56%. VVV has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 2 2026): VVV +2.80%, SKY −0.57%, JST −1.21%, ICP +0.56%. VVV has the most new supply of these 4 coins.
 
 ## More on Venice Token
 

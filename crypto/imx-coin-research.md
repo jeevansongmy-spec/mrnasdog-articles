@@ -8,7 +8,7 @@ published:     true
 ---
 # Immutable (IMX) Supply & Demand: +2.12% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/imx · checked Dec 11 2026*
+*Live page: https://mrnasdog.com/research/imx · checked Dec 12 2026*
 
 Immutable (IMX) supply changes **+2.12%** over the next 90 days and **+8.61%** over a year (checked Dec 2 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days IMX supply changes +2.12%; across a full year, +8.61%. Tha
 
 ## Demand today
 
-People's appetite for Immutable is **weak**: 2/5, ranked #65 of 109.
+People's appetite for Immutable is **weak**: 2/5, ranked #65 of 110.
 
 A deeper IMX demand breakdown is on the page for members.
 
@@ -62,7 +62,7 @@ Good for the price: More games, more use. Bad for it: Games leave the chain.
 | Oct 22 2026 | 49.9 K txs |
 | Oct 31 2026 | 40.9 K txs |
 | Nov 30 2026 | 41.9 K txs |
-| Dec 11 2026 | 44.8 K txs |
+| Dec 12 2026 | 51.3 K txs |
 
 *Checked Dec 2 2026*
 
@@ -74,7 +74,7 @@ As of Dec 2 2026, Immutable (IMX) supply moves +2.12% in 90 days and +8.61% in a
 
 ### What is the IMX inflation rate in 2026?
 
-Immutable (IMX) supply grows +8.61% over the next 12 months and +2.12% over the next 90 days (checked Dec 2 2026). That puts IMX #29 of 100 coins we track for new supply (#1 = the most new supply).
+Immutable (IMX) supply grows +8.61% over the next 12 months and +2.12% over the next 90 days (checked Dec 2 2026). That puts IMX #29 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next IMX token unlock?
 

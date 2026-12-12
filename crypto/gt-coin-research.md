@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Gate (GT) Inflationary? −1.97% Supply in 90 Days
 
-*From https://mrnasdog.com/research/gt, updated Dec 11 2026*
+*From https://mrnasdog.com/research/gt, updated Dec 12 2026*
 
 How much new GT is coming? **−1.97%** in the next 90 days, **−7.87%** in the next year — checked Dec 2 2026.
 
@@ -22,11 +22,11 @@ How much new GT is coming? **−1.97%** in the next 90 days, **−7.87%** in the
 
 Gate burns about 2M GT every quarter while Gate Chain mints only about 103K GT for its nodes, so GT supply shrinks close to 2% every 90 days.
 
-Gate adds −1.97% new supply in the next 90 days and −7.87% over a year — supply scores 5/5 (shrinking) (place 107 of 100).
+Gate adds −1.97% new supply in the next 90 days and −7.87% over a year — supply scores 5/5 (shrinking) (place 107 of 101).
 
 ## Demand: how much people want GT
 
-Demand reads **very weak** (1.5/5), #78 of 109 coins we track — that is how much people want GT now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #78 of 110 coins we track — that is how much people want GT now and how much buying could still come.
 
 The members-only part of GT's demand section is not included.
 
@@ -45,7 +45,7 @@ Gate's reserves fell in the last 30 days, then steadied.
 | Sep 30 2026 | $7.51B |
 | Oct 31 2026 | $6.02B |
 | Nov 30 2026 | $5.27B |
-| Dec 11 2026 | $4.75B |
+| Dec 12 2026 | $5.01B |
 
 *Checked Dec 2 2026*
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is LayerZero (ZRO) Inflationary? +17.30% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/zro, updated Dec 11 2026*
+*From https://mrnasdog.com/research/zro, updated Dec 12 2026*
 
 How much new ZRO is coming? **+17.30%** in the next 90 days, **+34.18%** in the next year — checked Dec 2 2026.
 
@@ -65,7 +65,7 @@ LayerZero adds +17.30% new supply in the next 90 days and +34.18% over a year �
 
 ## Demand today
 
-Demand reads **strong** (3.5/5), #19 of 109 coins we track — that is how much people want ZRO now and how much buying could still come.
+Demand reads **strong** (3.5/5), #19 of 110 coins we track — that is how much people want ZRO now and how much buying could still come.
 
 The members-only part of ZRO's demand section is not included.
 
@@ -77,7 +77,7 @@ LayerZero (ZRO) is inflationary right now: its supply changes +17.30% over the n
 
 ### What is the ZRO inflation rate in 2026?
 
-About +34.18% a year: that is how much LayerZero (ZRO) supply changes over the next 12 months, with +17.30% in the next 90 days (checked Dec 2 2026). That puts ZRO #4 of 100 coins we track for new supply (#1 = the most new supply).
+About +34.18% a year: that is how much LayerZero (ZRO) supply changes over the next 12 months, with +17.30% in the next 90 days (checked Dec 2 2026). That puts ZRO #4 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ZRO token unlock?
 
