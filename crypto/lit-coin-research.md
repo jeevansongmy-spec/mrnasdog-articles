@@ -1,6 +1,6 @@
 ---
 title:         "Is Lighter (LIT) Inflationary? +16.67% New Supply in 90 Days"
-description:   "How much new LIT is coming? +16.67% in the next 90 days, +66.67% in the next year — checked Dec 3 2026."
+description:   "How much new LIT is coming? +16.67% in the next 90 days, +66.67% in the next year — checked Dec 13 2026."
 canonical_url: "https://mrnasdog.com/research/lit"
 content_type:  "coin_hub"
 tags:          ["crypto", "lit", "lighter", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # Is Lighter (LIT) Inflationary? +16.67% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/lit, updated Dec 11 2026*
+*From https://mrnasdog.com/research/lit, updated Dec 13 2026*
 
-How much new LIT is coming? **+16.67%** in the next 90 days, **+66.67%** in the next year — checked Dec 3 2026.
+How much new LIT is coming? **+16.67%** in the next 90 days, **+66.67%** in the next year — checked Dec 13 2026.
 
 - **Signal:** negative for Lighter
 - **Score:** 3.5/10 — supply 0/5, demand 3.5/5
@@ -22,41 +22,41 @@ How much new LIT is coming? **+16.67%** in the next 90 days, **+66.67%** in the 
 
 ### Is Lighter (LIT) inflationary or deflationary?
 
-Lighter (LIT) is inflationary right now: its supply changes +16.67% over the next 90 days and +66.67% over the next year (checked Dec 3 2026). More LIT is added than removed.
+Lighter (LIT) is inflationary right now: its supply changes +16.67% over the next 90 days and +66.67% over the next year (checked Dec 13 2026). More LIT is added than removed.
 
 ### What is the LIT inflation rate in 2026?
 
-About +66.67% a year: that is how much Lighter (LIT) supply changes over the next 12 months, with +16.67% in the next 90 days (checked Dec 3 2026). That puts LIT #5 of 100 coins we track for new supply (#1 = the most new supply).
+About +66.67% a year: that is how much Lighter (LIT) supply changes over the next 12 months, with +16.67% in the next 90 days (checked Dec 13 2026). That puts LIT #4 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LIT token unlock?
 
-The next Lighter (LIT) unlock we track is on Dec 27 2026: about 13.9M LIT, 5.56% of the LIT in circulation (Team + investor unlock starts (monthly)). Checked Dec 3 2026.
+The next Lighter (LIT) unlock we track is on Dec 30 2026: about 13.9M LIT, 5.56% of the LIT in circulation (First monthly unlock · Team + investors). Checked Dec 13 2026.
 
 ### Does Lighter burn or buy back LIT?
 
-Not in a way that removes LIT today: nothing takes LIT off the market over the next 90 days (checked Dec 3 2026). Fees bought 3.14M LIT in 90 days, but the coins are paid back out to stakers and partners, and the Oct 9 2026 burn came from a reserve that never circulated.
+Not in a way that removes LIT today: nothing takes LIT off the market over the next 90 days (checked Dec 13 2026). Fees bought 4.83M LIT in 90 days, but the coins are paid back out to stakers and partners, and the Oct 9 2026 burn used reserve coins that never circulated.
 
 ### Where does new LIT supply come from?
 
-In our count, about 41.7M new LIT reaches the market over the next 90 days (checked Dec 3 2026). How it works: No new LIT reached the market in the last 90 days. From late December 2026 about 13.89M team and investor LIT unlock every month: 41.67M in the next 90 days.
+In our count, about 41.7M new LIT reaches the market over the next 90 days (checked Dec 13 2026). How it works: No new LIT reached the market from Sep 14 to Dec 13 2026. From Dec 30 2026 about 13.89M team and investor LIT unlock every month: 41.67M in the next 90 days.
 
 ### How much LIT is in circulation?
 
-About 250M LIT is in circulation (checked Dec 3 2026). Over the next 90 days that changes +16.67%, and over a year +66.67%.
+About 250M LIT is in circulation (checked Dec 13 2026). Over the next 90 days that changes +16.67%, and over a year +66.67%.
 
-### Does LIT have more new supply than INJ, ATOM or PI?
+### Does LIT have more new supply than ATOM, NEXO or XDC?
 
-Over the next 90 days (checked Dec 3 2026): LIT +16.67%, INJ +0.78%, ATOM +3.13%, PI +3.58%. LIT has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 13 2026): LIT +16.67%, ATOM +2.45%, NEXO 0.00%, XDC +4.30%. LIT has the most new supply of these 4 coins.
 
 ## Where new Lighter comes from
 
-Lighter's LIT: 250M of 1B circulate. Flat for 90 days, then about 13.89M team and investor LIT unlock every month from late December 2026.
+Lighter's LIT: 250M of 1B circulate. Supply was flat for 90 days; from Dec 30 2026 about 13.89M team and investor LIT unlock every month.
 
-Lighter adds +16.67% new supply in the next 90 days and +66.67% over a year — supply scores 0/5 (extreme), #5 of 100 for new supply.
+Lighter adds +16.67% new supply in the next 90 days and +66.67% over a year — supply scores 0/5 (extreme), #4 of 101 for new supply.
 
 ## How strong is Lighter demand?
 
-Demand reads **strong** (3.5/5), #19 of 109 coins we track — that is how much people want LIT now and how much buying could still come.
+Demand reads **strong** (3.5/5), #18 of 110 coins we track — that is how much people want LIT now and how much buying could still come.
 
 A deeper LIT demand breakdown is on the page for members.
 
@@ -75,9 +75,9 @@ Down about two-thirds since Dec 2025; dropped after Nov 16 key leak.
 | Sep 30 2026 | $656M |
 | Oct 31 2026 | $582M |
 | Nov 30 2026 | $505M |
-| Dec 11 2026 | $482M |
+| Dec 14 2026 | $493M |
 
-*Checked Dec 3 2026*
+*Checked Dec 13 2026*
 
 ### ▼ Robinhood deposits
 
@@ -90,13 +90,13 @@ Good for the price: Robinhood users add money. Bad for it: Robinhood users pull 
 | Sep 30 2026 | $107M |
 | Oct 31 2026 | $112M |
 | Nov 30 2026 | $97M |
-| Dec 11 2026 | $86.7M |
+| Dec 14 2026 | $85.1M |
 
-*Checked Dec 3 2026*
+*Checked Dec 13 2026*
 
 ### ▼ Regulated access
 
-Promised CFTC filing not seen by Nov 30 2026; US still closed.
+Robinhood US perps went live via Bitstamp; no Lighter CFTC filing.
 
 Lighter gets US license → price up · US stays closed → price down. Now: ▼ down side.
 
@@ -107,11 +107,11 @@ Lighter gets US license → price up · US stays closed → price down. Now: ▼
 | Sep 29 2026 | US perps go to Bitstamp |
 | Oct 20 2026 | 21Shares LIT ETP (Xetra) |
 | Oct 21 2026 | Plans Nov CFTC filing |
-| Nov 9 2026 | Swiss bank Sygnum lists |
 | Nov 16 2026 | Rival Backpack licensed |
-| Nov 30 2026 | No filing seen by Nov 30 |
+| Dec 8 2026 | Robinhood US perps live |
+| Dec 13 2026 | No CFTC filing by Dec 13 |
 
-*Checked Dec 3 2026*
+*Checked Dec 13 2026*
 
 ## Next steps for LIT
 

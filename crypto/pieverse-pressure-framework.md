@@ -1,63 +1,73 @@
 ---
 title:         "PIEVERSE Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "PIEVERSE supply is growing: 10M coins paid out by team wallets in 90 days (+3.64%), and team and investor unlocks could add about 60M (+21.84%). No burn."
+description:   "PIEVERSE supply is growing: 10M coins left team wallets in 90 days, +3.64%, and team and investor unlocks from Dec 14 2026 could add +21.84% next. No burn."
 canonical_url: "https://mrnasdog.com/research/pieverse/inflation"
 tags:          ["crypto", "pieverse", "tokenomics", "vesting"]
 published:     true
 ---
-Originally published at [PIEVERSE Inflation Analysis · December 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/pieverse/inflation).
-
-# PIEVERSE Inflation Analysis · December 2026 · Supply growing · projected to keep growing
+*Originally published at [https://mrnasdog.com/research/pieverse/inflation](https://mrnasdog.com/research/pieverse/inflation)*
 
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the PIEVERSE coin page, with demand and price drivers: [mrnasdog.com/research/pieverse](https://mrnasdog.com/research/pieverse)
 
-PIEVERSE supply is growing, and the pace is about to pick up. Pieverse has a fixed supply of **1B** and pays no new coins to anyone, so every new PIEVERSE on the market comes out of wallets the team already holds: an ecosystem wallet released **10M PIEVERSE** between Sep 4 and Dec 3 2026, or **+3.64%** of the **274.75M** counted as circulating, and with the team and investor lock over, about **60M** more (**+21.84%**) is due in the next 90 days. Nothing on the buy side takes coins back, while other trackers still show about **+0.09%**.
+# PIEVERSE Inflation Analysis · December 2026 · Supply growing · projected to keep growing
+
+PIEVERSE supply is growing, and the next 90 days could bring about six times more new coins than the last 90. Between Sep 14 and Dec 13 2026 only **10M PIEVERSE** left the team's wallets and nothing was bought back or burned, so supply rose **+3.64%**; with team and investor unlocks starting on Dec 14 2026, about **60M PIEVERSE** could arrive next, or **+21.84%**. Pieverse has a hard cap of 1B coins, all made before launch, and other trackers still show supply flat at **−0.05%** because their count has not moved since June 2026.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days PIEVERSE supply grew **+3.64%**, and the next 90 days point to **+21.84%**. Other trackers show only **+0.09%**, a gap of **3.55 points**, because the circulating figure they use has stood at 274.75M PIEVERSE since mid-June 2026 while the team's wallets kept paying out. That gap does not close, so the PIEVERSE coin page carries a warning note next to its supply number. The label for Pieverse today is simple: **a fixed-supply token whose float grows through team and investor unlocks**.
+Over the 90 days to Dec 13 2026 the PIEVERSE supply that counts as circulating rose by a net **+3.64%**, from 10M coins leaving the team's wallets on top of a base of **274.75M**. Other trackers show **−0.05%** for the same stretch, a gap of **3.69** percentage points, so the coin page carries a warning note: the public circulating figure for Pieverse has been stuck at 274.75M since Jun 19 2026 while real coins kept moving. The next 90 days look much heavier, at **+21.84%**, because the 12-month lock on team and investor coins ended on Nov 14 2026. The plain label for PIEVERSE today: **a young capped token in its unlock years**, where every new coin comes out of insider wallets and nothing takes coins back.
 
 ## Sell pressure: where new PIEVERSE comes from
 
-Protocol inflation is **0**. Pieverse never mints new PIEVERSE as a reward. The token runs on Ethereum and BNB Chain at the same address, and coins moved between the two chains are destroyed on one side and recreated on the other, so the two chains together held exactly 1B PIEVERSE on both Sep 4 and Dec 3 2026.
+**Protocol inflation is zero.** Pieverse never creates new PIEVERSE. All 1B coins were made in October 2025, 900M of them on Ethereum and the rest on BNB Chain. Coins that move between the two chains are destroyed on one side and made again on the other, and the combined total stayed at exactly 1B from Sep 14 to Dec 13 2026.
 
-Vesting unlocks are the whole story. In the last 90 days an ecosystem wallet run by the Pieverse team paid out 5M PIEVERSE on Sep 18 2026 and another 5M on Oct 20 2026, **10M PIEVERSE** in all. That wallet has paid out in lots of about 5M most months since April 2026, but skipped November. The bigger change is the calendar. The one-year lock on team and investor PIEVERSE ended on Nov 14 2026, and from then on about 8.33M a month opens for the team and about 8.33M a month for investors. Three of those monthly unlocks fall in the next 90 days, on Dec 14 2026, Jan 14 2027 and Feb 14 2027, for **50M PIEVERSE**. Add about 10M more from the ecosystem wallets and the next 90 days hold about **60M PIEVERSE** of vesting unlocks.
+**Vesting unlocks are the whole story.** The published PIEVERSE calendar opened about 67M coins between Sep 14 and Dec 13 2026 for the community, the ecosystem fund, the foundation and the first team and investor month. Only **10M PIEVERSE** actually left the wallets that hold those shares, in two 5M payments on Sep 18 and Oct 20 2026, and both receiving wallets still hold their coins. For the next 90 days we count about **60M**: three monthly team and investor tranches of about **16.67M** each on Dec 14 2026, Jan 14 2027 and Feb 14 2027, which is 50M, plus about 10M of community payments at the pace of the last few months. Team coins vest over 24 months and investor coins over 18 months, so this monthly unlock runs well into 2028.
 
-Foundation and unscheduled unlocks book **0** because the foundation's PIEVERSE has not moved at all, and the first team and investor batch, opened on Nov 14 2026, was still sitting in its wallets on Dec 3 2026. Those coins are listed under overhang below. Long-term locked or bankruptcy supply is also **0**: no court case, estate or failed company holds PIEVERSE.
+**Foundation and unscheduled unlocks book zero.** The Pieverse foundation share sits in one 100M wallet that has not sent a single coin since its lock ended in May 2026. A 166M wallet made at launch has never moved either. Because neither paid anything out in the 90 days, this row books nothing, but both stay on the watch list below.
+
+**Long-term locks and bankruptcy payouts book zero.** No court case, failed company or long lock holds PIEVERSE for a later payout.
 
 ## Buy pressure: where new PIEVERSE goes
 
-Programmatic buyback is **0**. Pieverse has no rule that spends product income on buying PIEVERSE, and no buyback has been announced.
+**There is no buyback.** Pieverse has not announced any plan to use its income to buy PIEVERSE back, and no wallet bought coins for the project in the 90 days.
 
-Protocol fee burn is **0**. Using Pieverse's AI agents or moving PIEVERSE destroys nothing. The burn address on Ethereum holds no PIEVERSE, the one on BNB Chain holds only dust, and the total across both chains did not fall.
+**There is no burn.** The dead wallets on Ethereum and BNB Chain hold only dust, and the total supply did not fall by a single coin across the window.
 
-Foundation buy is **0**: neither the team nor the foundation has bought PIEVERSE back. New long-term lock is also **0**. Staked PIEVERSE still counts as circulating, and the staking pool on Ethereum in fact shrank from about 10.72M to 0.32M PIEVERSE between Sep 4 and Dec 3 2026, which leaves the count where it was.
+**The foundation does not buy.** The foundation and team wallets only send PIEVERSE out; none of them took coins back from the market.
+
+**Staking takes nothing out of the count.** PIEVERSE staking opened on Aug 25 2026 with 90, 180 and 365-day terms that pay points rather than coins. The staking pool held about **10.87M PIEVERSE** on Sep 14 and about **0.46M** on Dec 13 2026, as the first 90-day terms ended and stakers took their coins back. Staked PIEVERSE still counts as circulating, so neither the rise nor the fall of the pool changes supply.
 
 ## Foundation and overhang
 
-The Pieverse team still holds about **723.65M PIEVERSE** in its own wallets, far more than the 274.75M counted as circulating. The largest is a **166M** community reserve that has not moved since it was filled on Oct 31 2025. Four wallets hold **450M** for the team, the investors and the foundation, with balances of 150M, 150M, 100M and 50M; none has sent out a single PIEVERSE, even though the foundation's share began opening on paper in May 2026 and the team and investor share on Nov 14 2026.
+About **724M PIEVERSE**, close to three quarters of all coins, waits in ten wallets the team set up at launch. Five have never moved: one with **166M**, two with **150M** each, one with **100M** that matches the foundation share, and one with **50M**. Their sizes line up with the team, investor and foundation shares in the published plan. The other five are community and ecosystem wallets that pay out from time to time and now hold 30M, 27.5M, 20M, 20M and 10.15M.
 
-The ecosystem wallets that pay out the monthly lots hold **30M**, **27.5M**, **20M** and **20M**, and an operations wallet holds **6.15M** on Ethereum plus **4M** on BNB Chain. Every one of these PIEVERSE balances is read straight from the chain at each rebuild. If any of them falls between rebuilds, the outflow is added to the sell side at the next rebuild.
+These Pieverse wallets are read again at every rebuild. If any of their balances falls between two rebuilds, the coins that left enter the vesting or foundation row at the next one. The size of this overhang is the main fact about PIEVERSE supply: what circulates today is only about a quarter of what will circulate once the plan runs out in November 2028.
 
-## How PIEVERSE compares to other unlock-driven AI tokens
+## How PIEVERSE compares to other AI agent tokens
 
-PIEVERSE belongs to the large group of young tokens that launched with a small float and a long unlock calendar. At launch on Nov 14 2025 only about 175M of the 1B PIEVERSE counted as circulating; the rest sits with the team, the investors, the foundation and the community pools and opens month by month until November 2028. Tokens like this grow their supply through vesting, not through mining or staking rewards, so the supply line is set by a calendar the team controls, not by how much the product is used.
+Many AI agent tokens launched with a fixed supply and only a small slice trading on day one, and PIEVERSE follows that pattern closely. What sets the supply apart is the order of events: Pieverse has been trading for just over a year, so the insider cliffs are only now arriving. A token that launched two or three years earlier has already absorbed most of its team and investor coins, while PIEVERSE still has about 72% of its supply outside the market.
 
-That puts PIEVERSE in a different place from chains that pay validators in new coins, where supply grows a little every day, and from tokens that spend fees on buybacks or burns, where usage pulls coins back off the market. PIEVERSE has neither of those. Its supply moves in steps on the 14th of each month, and nothing on the buy side offsets them. The other feature that sets PIEVERSE apart is the size of the wallets it has yet to release: the team holds more than twice the circulating amount, so each monthly unlock is large next to the float.
+Pieverse also has no brake. Exchange tokens such as BNB destroy coins on a schedule, and some agent launchpads spend part of their fees buying their own token back. PIEVERSE has neither, so every unlocked coin simply adds to supply. Compared with a capped mining coin like Bitcoin, where new coins arrive at a steady, falling pace, PIEVERSE arrives in monthly lumps that depend on what insiders decide to move.
+
+The one point in Pieverse's favour is that its wallets have released far less than the calendar allows. The foundation wallet has paid nothing since May 2026 and the community wallets have slowed to about 5M a month, so the real flow so far has run well below the published unlock plan.
 
 ## What to watch in the next 90 days
 
-**Dec 14 2026**: the first monthly team and investor unlock after the lock ended, about 16.67M PIEVERSE; watch whether the team and investor wallets send coins out this time, since the Nov 14 2026 batch never left.
+**Dec 14 2026:** the first team and investor tranche since the lock ended, about 16.67M PIEVERSE. Whether the two 150M wallets and the 50M wallet actually send coins out will show if the next 90 days follow the calendar or stay as quiet as November.
 
-**Jan 14 2027** and **Feb 14 2027**: two more unlocks of about 16.67M PIEVERSE each, on the same schedule.
+**Jan 14 2027 and Feb 14 2027:** the next two monthly tranches of the same size, which together with Dec 14 make up most of the 60M PIEVERSE booked for the next 90 days.
 
-**Mid-December 2026 onward**: whether the ecosystem wallets go back to their 5M monthly lots after skipping November, and whether the 100M foundation wallet makes its first move.
+**The 100M foundation wallet and the 166M wallet:** neither has ever moved. A first payment from either one would add to the next rebuild's count.
 
-**Any time**: a new circulating figure from the project, which would make other trackers catch up with the coins already released and remove the warning note on the coin page.
+**The public circulating figure:** it has read 274.75M since Jun 19 2026. If it is brought up to date, the other trackers will catch up with the coins that already left the team's wallets.
+
+**Feb 21 2027:** the first 180-day staking terms end. This moves coins inside the circulating supply only, so it does not change the PIEVERSE count.
 
 ## Summary
 
-PIEVERSE is a fixed-supply token of 1B with no mining, no burn and no buyback, so its supply only grows when the Pieverse team releases coins from its own wallets. Between Sep 4 and Dec 3 2026 those releases came to 10M PIEVERSE, or +3.64%, and with the team and investor lock over, about 60M PIEVERSE, or +21.84%, is due in the next 90 days. The key risk is size: the team still holds about 723.65M PIEVERSE, more than twice the circulating amount, and monthly unlocks continue until November 2028.
+PIEVERSE supply rose **+3.64%** in the 90 days to Dec 13 2026, as **10M PIEVERSE** left the team's wallets and nothing was bought back or burned. Pieverse has a hard cap of 1B coins and makes no new ones, but about **724M** still sit in ten team-controlled wallets and unlock on a calendar that runs to November 2028. The key risk for holders is the team and investor unlock that starts on Dec 14 2026, about **16.67M** a month, which could lift supply by about **+21.84%** in the next 90 days. So far the wallets have released far less than the plan allows, and that gap is the number to watch.
 
-*MrNasDog Pressure Framework analysis of PIEVERSE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 3 2026.*
+---
+
+*MrNasDog Pressure Framework analysis of PIEVERSE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 13 2026.*

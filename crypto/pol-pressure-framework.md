@@ -1,6 +1,6 @@
 ---
 title:         "POL Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "POL supply fell 0.45% in 90 days: 52.41M POL minted vs a 100M POL base-fee burn on Sep 23 2026. The next burn opens Dec 22 2026 with 85.93M POL ready."
+description:   "POL supply fell 0.45% in 90 days: 52.44M POL minted, 100M POL of saved base fees burned on Sep 23 2026. The next burn opens Dec 22 2026 with 85.93M POL."
 canonical_url: "https://mrnasdog.com/research/pol/inflation"
 tags:          ["crypto", "pol", "polygon", "layer2"]
 published:     true
@@ -10,60 +10,64 @@ published:     true
 <!-- main-page -->
 The Polygon coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/pol](https://mrnasdog.com/research/pol). Below: supply, line by line.
 
-POL supply is shrinking a little, even though Polygon mints new POL every day. From Sep 4 to Dec 3 2026 the mint added **52.41M POL**, while one batch of saved-up base fees burned **100M POL** on Sep 23 2026, so supply fell a net **−0.45%** in 90 days. POL has no supply cap and no vesting, and other trackers show a close **−0.40%**.
+POL supply went down over the last 90 days, even though new coins are minted every day. Between Sep 14 and Dec 13 2026 Polygon minted **52.44M POL**, and a single burn of saved base fees on Sep 23 2026 destroyed **100M POL**, so supply fell a net **0.45%**. POL has no hard cap and no vesting; other trackers put the same 90 days at **−0.43%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 3 2026, POL supply went down by **47.59M POL**, or **−0.45%** of the **10.66B POL** in circulation. Other trackers put the same stretch at **−0.40%**, a gap of about **0.05 points**, so the coin page carries no warning note. For the next 90 days we expect about **−0.31%**, because the next fee burn is smaller than the first one. Both numbers sit inside half a percent, so the label is **Mixed flows · supply roughly steady**: a steady 2% yearly mint on one side, a large burn every 90 days on the other, and the burn has been winning.
+Over 90 days POL supply fell by **0.45%**, and we expect it to fall about **0.31%** over the next 90 days. Other trackers show **−0.43%** for the same stretch, a difference of only **0.02** points, so the coin page carries no warning note. Both numbers sit inside the narrow band we call steady, so the label is mixed flows with supply roughly steady, leaning slightly down. The story is simple: a mint that never stops, against a burn that comes in big batches. When a batch lands inside the 90 days, POL shrinks. In a quarter with no batch, POL would grow by about half a percent.
 
 ## Sell pressure: where new POL comes from
 
-**Protocol inflation, 52.41M POL.** Polygon mints POL once a day at a pace of about 2% of supply a year. Between Sep 4 and Dec 3 2026 that came to 90 mints of roughly **582K POL** each. Each mint is split in two equal halves: one half goes to the staking contract that pays validators and delegators, the other to the Community Treasury. The pace has not changed in the window, and no vote to cut it has passed, so the next 90 days should bring about the same **52.41M POL**.
+**Protocol inflation** is the only source of new POL. Polygon mints about 2% of the supply each year, in one batch a day. From Sep 14 to Dec 13 2026 that added **52.44M POL**, close to **583K POL** a day. Half goes to the pool that pays stakers and half goes to the Community Treasury. Because the rate is a share of a growing supply, each day's batch creeps up a little each month. A community proposal to end the 2% mint has been on the Polygon forum since 2025, but it has never gone to a vote, so we expect the same pace in the next 90 days.
 
-**Vesting unlocks, zero.** POL took over from MATIC one for one, and MATIC had no locked batches left by then. Every POL in existence is already free to move, so no unlock calendar applies.
+**Vesting unlocks** add nothing. POL replaced MATIC one for one, and every POL that exists today is already unlocked. No team or investor batch is waiting on a calendar.
 
-**Foundation and unscheduled unlocks, zero.** The Community Treasury spent and moved a lot of POL in the window, but all of it was already counted as circulating, so the moves add no new POL. The details sit in the overhang section below.
+**Foundation and unscheduled unlocks** add nothing either. The Community Treasury moved large amounts this quarter, but those coins already count as circulating, so moving them creates no new POL. We cover them in the overhang section below.
 
-**Long-term locked or bankruptcy, zero.** About **70.49M POL** has been frozen in five addresses linked to the Polymarket and Binance hacks. A network upgrade set for Dec 10 2026 sends it to recovery wallets. Those coins were never removed from the count, so handing them back changes nothing.
+**Long-term locked or bankruptcy** coins add nothing. About **70.49M POL** taken in the October 2026 Binance and Polymarket hacks is frozen in five addresses. A network upgrade moves those coins to recovery wallets, but they were always part of the count, so their return does not change the supply.
 
 ## Buy pressure: where new POL goes
 
-**Programmatic buyback, zero.** No contract or company buys POL on the network's behalf. A proposal to use fiat payment revenue to buy POL for stakers has been on the table since April 2026, but it is not running.
+**Programmatic buyback** is zero. No contract and no treasury buys POL on the open market.
 
-**Protocol fee burn, 100M POL.** When people pay the base fee on Polygon, that POL is not destroyed at once. It is collected in one contract, and once every 90 days anyone can call it to burn up to **100M POL** of what has piled up. The first batch went on Sep 23 2026 and destroyed exactly **100,000,000 POL**. The next one opens on **Dec 22 2026** with **85.93M POL** already waiting, which is the figure we use for the next 90 days.
+**Protocol fee burn** is the big one. Every transaction on Polygon pays a base fee in POL. Those fees are not destroyed on the spot; they are saved in one collection wallet, and once every 90 days anyone can trigger a burn of it. The first burn sent **100M POL** to a dead address on Sep 23 2026, about one in every hundred POL. The next burn opens on **Dec 22 2026**, and the wallet already holds **85.93M POL**, so that is what we count for the next 90 days. More fees keep arriving, so the real batch may end up a little bigger.
 
-**Foundation buy, zero.** Neither the Polygon Foundation nor Polygon Labs buys POL in the market; the treasury only stakes and spends POL it already holds.
+**Foundation buy** is zero. A two-month staking boost from Oct 1 to Dec 1 2026 paid stakers about **27.3M POL** of saved tips, but those coins were already circulating, so it is a payout, not a purchase.
 
-**New long-term lock, zero.** Staked POL still counts as circulating, so staking more takes nothing out. The two-month reward boost that ran from Oct 1 to Dec 1 2026 paid stakers about **27.3M POL** of saved-up tips, coins that already existed.
+**New long-term lock** is zero. Staked POL still counts as circulating, so even the large treasury stake made in October takes nothing out of the count.
 
 ## Foundation and overhang
 
-The Community Treasury held **88.80M POL** on Sep 4 2026 and only **6.42M POL** on Dec 3 2026, even though half of every mint flows into it. On Oct 14 2026 it sent **100.7M POL** to a treasury multisig, which staked all of it within about 20 minutes, and on Nov 10 2026 it sent that multisig another **7.88M POL**, still unspent. Staked treasury POL can be unstaked and sold later, so it is worth watching, but it is not new supply.
+The Polygon Community Treasury held **9.34M POL** on Dec 13 2026, down from **91.70M POL** on Sep 14. It receives half of every day's mint, about **292K POL** a day, so its balance refills quickly. In October and November 2026 it sent **108.58M POL** to a new team-run wallet. That wallet staked **100.70M POL** with validators on Oct 14 2026 and still holds **7.88M POL** that could move at any time.
 
-Two more piles belong to the burn. The fee collector holds **85.93M POL** that can only go to the burn. A separate fee wallet, run by a multisig, holds **16.51M POL** and grows by roughly **0.37M POL** a day; part of it pays back gas for AI-agent payment apps and the rest is passed to the collector when its signers choose. We count only what has reached the collector.
+The fee collection wallet holds **85.93M POL** that can only go one way, into the next burn. A second wallet, which receives base fees first and passes most of them on, held about **19.96M POL**. A small share of it pays back gas for AI agent payments until Dec 31 2026. None of these balances adds new POL; the only question is when the treasury sells or spends, and that moves coins that are already on the market.
 
-## How POL compares to other proof-of-stake chains
+## How POL compares to other proof-of-stake scaling chains
 
-Most proof-of-stake chains pay stakers with fresh coins and burn some of the fees, and Polygon fits that pattern. Ethereum, for example, burns its base fee in every single block, so its burn is small and steady. Polygon does the opposite: it saves the base fee and burns it in big batches, which makes its supply chart look like a slow climb with a sharp drop every 90 days.
+Most tokens of networks built to scale Ethereum grow through scheduled unlocks of team and investor coins and have no burn at all. POL is different on both sides: it has no unlocks left, but it does have a small permanent mint, and it destroys its own fees, which most of them do not.
 
-The other difference is where the new coins go. Many chains pay all new coins to stakers; Polygon gives half to a treasury that the Polygon Foundation steers. That makes the treasury's choices, such as the 100.7M POL it staked in October, a big part of the POL story even when they do not change the supply count.
+Ethereum burns its base fee in every block, so the burn there is smooth. POL saves its base fees and burns them in one batch every 90 days, so its supply line looks like a slow climb followed by a sharp step down. A 90-day window that contains a batch shows shrinking supply; a window without one shows growth of about half a percent. That is why a single quarter can look much better or much worse than the long-run trend.
+
+Over a full year the balance depends on network use. The mint adds roughly **213M POL** a year at today's pace. Four burns the size of the one waiting now would remove more than that, but if fee income drops, the mint wins and POL turns inflationary again.
 
 ## What to watch in the next 90 days
 
-**Dec 10 2026, the Salvador upgrade.** The upgrade lets anyone sweep the **70.49M POL** in the five hacked addresses to fixed recovery wallets for Polymarket and Binance. It moves coins that are already counted, so supply does not change, but a sale by either company would reach the market.
+**Dec 14 2026 — the Salvador upgrade.** Polygon plans to move about **70.49M POL** from five frozen hacker addresses to recovery wallets. The coins were already counted, so supply does not change, but a large amount of POL becomes free to move again.
 
-**Dec 22 2026, the second burn.** From this day anyone can burn the collector's **85.93M POL**. If someone does it soon and the fee wallet tops the collector up first, the batch could reach the **100M POL** cap; if nobody calls it, the burn slips.
+**Dec 22 2026 — the second fee burn.** The collection wallet opens for its next burn with **85.93M POL** inside. If nobody triggers it, our next-90-day figure turns from a fall of about **0.31%** into a rise of about half a percent.
 
-**Dec 31 2026, gas rebates end.** The program that hands part of the base fee back to AI-agent payment apps runs to the end of 2026. When it stops, more of the fees should flow to the burn.
+**Dec 31 2026 — the gas rebate program ends.** After that date every base fee should flow to the burn wallet, with none set aside for rebates.
 
-**Treasury moves.** With the treasury down to **6.42M POL** in its own wallet, any unstaking of the **100.7M POL** it staked would be the first sign that treasury POL is heading to market.
+**The 2% mint debate.** Holders keep asking Polygon to cut or end the yearly mint. Any vote would change the sell side for years; so far none is scheduled.
+
+**Treasury moves.** The **7.88M POL** liquid in the new team wallet and the treasury's refills each day are the coins most likely to reach the market.
 
 ## Summary
 
-Polygon mints about **52.41M POL** every 90 days through a 2% yearly mint split between stakers and the treasury.
+POL supply fell **0.45%** over the 90 days to Dec 13 2026, because one burn of **100M POL** outweighed **52.44M POL** of new coins.
 
-A single burn of saved-up base fees on Sep 23 2026 destroyed **100M POL**, so POL supply fell **0.45%** over the 90 days to Dec 3 2026.
+Polygon mints about 2% a year with no cap, and nothing is left to vest, so the mint is the only source of new POL.
 
-The next burn opens on Dec 22 2026 with **85.93M POL** waiting, which points to a further fall of about **0.31%** in the next 90 days.
+Base fees are saved and burned in one batch every 90 days, and the next batch of **85.93M POL** opens on Dec 22 2026, which points to another fall of about **0.31%** in the next 90 days.
 
-POL has no cap, no vesting and no buyback, so the burn is the only thing working against the mint.
+Whether POL keeps shrinking depends on fee income staying high enough for each burn to beat a quarter of minting.

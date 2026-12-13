@@ -1,6 +1,6 @@
 ---
 title:         "XDC Inflation Analysis · December 2026 · Mixed last 90D · projected to grow"
-description:   "XDC Network pays masternodes 17.69M new XDC per 90 days and burns nothing, +0.09% net. A yearly 841.18M XDC release due near Feb 5 2027 lifts it to +4.31%."
+description:   "XDC paid node owners 17.34M new XDC in 90 days and burned nothing, +0.09% net. A yearly 841.18M XDC release near Feb 5 2027 lifts the next 90 to +4.30%."
 canonical_url: "https://mrnasdog.com/research/xdc/inflation"
 tags:          ["crypto", "xdc", "xdcnetwork", "layer1"]
 published:     true
@@ -13,60 +13,52 @@ published:     true
 
 # XDC Inflation Analysis · December 2026 · Mixed last 90D · projected to grow
 
-XDC supply barely moved in the last 90 days but is set to jump in the next 90. From Sep 4 to Dec 3 2026 the XDC Network created **17.69M XDC** to pay its masternodes and burned nothing, a net **+0.09%**; the yearly founders and ecosystem release of about **841.18M XDC**, expected around Feb 5 2027, lifts the next 90 days to **+4.31%**. XDC has no supply cap, and other supply trackers show **+0.01%** for the same 90 days.
+XDC supply barely moved over the last 90 days, but a large step is coming. From Sep 14 to Dec 13 2026 the XDC Network created **17.34M XDC** for its masternode owners and burned nothing, a net rise of **+0.09%**. The next 90 days also hold the yearly founders and ecosystem release of about **841.18M XDC**, due near Feb 5 2027, which lifts the projection to **+4.30%**. XDC has no supply cap.
 
 ## The verdict, in one paragraph
 
-In the 90 days to Dec 3 2026, XDC’s circulating supply of **19.95B XDC** grew by a net **+0.09%**, all of it from masternode pay. Other supply trackers put the same 90 days at **+0.01%**, a gap of **0.08 percentage points**, and the coin page carries no warning note. The next 90 days look very different: the February release alone adds about 4.2% of the circulating supply, so the reading for Dec 3 2026 to Mar 3 2027 is **+4.31%**. The label that fits XDC today is **quiet chain with a yearly release step**: a thin, steady reward stream for most of the year, then one large block of founder and ecosystem coins each winter.
+Over the 90 days to Dec 13 2026 XDC supply grew by **+0.09%**, all of it from node rewards. Other trackers put the same window at **−0.02%**, a difference of **0.11 points**, small enough that the coin page carries no warning note. The quiet stretch will not last: once the yearly release lands, the next 90 days come to about **858.52M** new XDC in the count, or **+4.30%**. Our label for XDC today is mixed last 90 days, projected to grow.
 
 ## Sell pressure: where new XDC comes from
 
-**Protocol inflation: 17.69M XDC.** Every time XDC Network completes an epoch of 900 consensus rounds, about every 37 minutes, it creates **5,000 new XDC** and shares it among the masternodes that signed blocks, with 90% going to the node owners and 10% to a foundation wallet. Between Sep 4 and Dec 3 2026 there were **3,537 epochs**, which adds up to 17,685,000 XDC. The reward does not halve over time, and no change to it is live on the main network, so the next 90 days should bring about the same amount.
+**Protocol inflation.** The XDC Network is run by **108** masternodes. At the end of every epoch, which lasts about 37 minutes, the chain creates **5,000 XDC**: nine tenths go to the owners of the nodes that signed blocks and one tenth goes to the network foundation. There were **3,468** epochs between Sep 14 and Dec 13 2026, which makes **17.34M XDC**. The software running the network today pays the same 5,000 per epoch and no change has a date, so the next 90 days should add the same 17.34M.
 
-**Vesting unlocks: 0 in the last 90 days, about 841.18M XDC in the next 90.** XDC releases a block of coins once a year, made up of about **441.18M XDC** for the founders and team and **400M XDC** for ecosystem development. The last one came on Feb 5 2026, and the next is expected around Feb 5 2027, which falls inside the next 90-day window and is counted there in full.
+**Vesting unlocks.** Once a year a block of founder and ecosystem coins joins the circulating count. The founders' share is **441.18M XDC** a year and the ecosystem share is **400M XDC**, so **841.18M** in all. The last release landed on Feb 5 2026 and none fell inside the last 90 days. The next one is due near Feb 5 2027 (one tracker lists Jan 1 2027); either date sits inside the next 90 days, so the whole amount is counted there.
 
-**Foundation and unscheduled unlocks: 0.** The foundation moved large amounts in the window, but none of it added coins to the market count. The biggest launch wallet sent 1B XDC to three new team wallets on Oct 29 2026, and those wallets have not spent any of it. A payout wallet sent 340M XDC toward the foundation’s spending wallet, but those coins were already counted as circulating.
+**Foundation and unscheduled unlocks.** Nothing extra reached the market. On Oct 29 2026 the main founders wallet sent **1.00B XDC** to three new team wallets, but those wallets have not moved a single coin since, so they add nothing yet. A payout wallet sent **330M XDC** to the team's spending wallets in the window; those coins were already part of the circulating count.
 
-**Long-term locked or bankruptcy: 0.** No court case, bankrupt company or long lock is holding XDC for a later payout.
+**Long-term locked or bankruptcy.** Zero. No court case, failed lender or frozen estate holds XDC for a later payout.
 
 ## Buy pressure: where new XDC goes
 
-**Programmatic buyback: 0.** XDC Network has no buyback, and no contract or treasury buys XDC back from the market.
+**Programmatic buyback.** Zero. No contract or treasury buys XDC back from the market.
 
-**Protocol fee burn: 0.** Since the January 2026 fee upgrade, every transaction pays a base fee, but the whole fee, base fee included, still goes to the masternode owner who made the block, so no XDC is destroyed. A change that would burn the base fee was only proposed on Dec 2 2026 and has no main-network date. Fees are tiny on XDC: even if the base fee were burned, it would remove only about 34K XDC per 90 days.
+**Protocol fee burn.** Zero. The whole transaction fee, base fee included, is paid to the owner of the masternode that made the block, about **22K XDC** over 90 days. A switch that would burn the base fee was added to the network code on Dec 5 2026, but nobody has set a date to turn it on, and at today's fee level it would remove very little.
 
-**Foundation buy: 0.** The foundation spends XDC to grow the network and has announced no plan to buy any back.
+**Foundation buy.** Zero. The foundation and the team spend or sell XDC; no buying plan has been announced.
 
-**New long-term lock: 0.** The masternode staking contract grew from **3.53B** to **3.82B XDC** in the window as more node runners joined, but staked XDC still counts as circulating, so a bigger stake takes nothing out of the count.
+**New long-term lock.** Zero. Coins staked behind masternodes rose by about **123.6M** to **3.82B XDC**, but staked XDC still counts as circulating and can be withdrawn, so it takes nothing out of the count.
 
 ## Foundation and overhang
 
-About half of all XDC sits outside the market in a few launch wallets. The largest held **12.45B XDC** on Dec 3 2026, down from 13.45B XDC at the start of the window after it moved 1B XDC out on Oct 29 2026. Two more launch wallets hold **3.61B XDC** and **1.23B XDC**; neither has sent anything since 2022. The three wallets that received the Oct 29 2026 transfer hold **450M**, **450M** and **100M XDC**, all unspent.
+Only about half of the **38.07B XDC** that exist count as circulating, and the team holds most of the rest. The main founders wallet holds **12.45B XDC**, down from 13.45B at the start of the window. Two launch reserves hold **3.61B** and **1.23B XDC** and have not moved in years. The three wallets filled on Oct 29 2026 hold **450M**, **450M** and **100M XDC**. Together that is about **18.28B XDC**, nearly as much as everything already in circulation. The yearly release is drawn from these wallets, and any sale from them beyond that release would be new supply on top of what this page counts.
 
-Inside the market, a payout wallet that has fed the foundation’s spending wallet in lots of 20M to 50M XDC every one to three weeks held **485.6M XDC** on Dec 3 2026, down from 825.6M XDC on Sep 4 2026. Any of these coins that reach the market would add to sell pressure.
+## How XDC compares to other proof-of-stake Layer 1 chains
 
-## How XDC compares to other masternode proof-of-stake Layer 1 chains
+XDC's node reward is flat: a fixed **5,000 XDC** per epoch, not a percentage of supply, so as supply grows the yearly rate slowly falls. Ethereum pays validators according to how much is staked and burns part of every fee, so its net can go either way. XDC has no burn at all today, which leaves nothing to offset new coins.
 
-XDC pays its validators a fixed amount per epoch rather than a percentage of the stake. Ethereum pays validators in new coins that grow with the square root of the stake and burns part of every fee, so heavy use can cancel out its issuance. XDC burns nothing, but its fixed reward is so small, about 0.09% of the circulating supply per 90 days, that the missing burn matters little.
-
-The real swing factor for XDC is the launch reserve, not the reward. Chains that hold a large share of supply in foundation or company wallets, as XRP does with its escrow or Hedera with its treasury, look quiet on the reward line while a release schedule decides how much new supply reaches the market. XDC sits in that group: its yearly February release is about 48 times the 90-day masternode reward.
-
-XDC also has no supply cap. The masternode reward keeps adding coins every year, and the yearly release keeps moving launch coins into the market, so XDC is neither a fixed-supply coin nor one with a burn that can shrink supply.
+The bigger difference is the team's share. Chains such as Algorand and Hedera also started with most coins held by a foundation and release them over many years, and XRP sends coins out of escrow every month. XDC releases in one large yearly step instead, so its supply looks almost flat for eleven months and then jumps. Anyone reading XDC's supply should look at the yearly release first and the node reward second.
 
 ## What to watch in the next 90 days
 
-**Feb 5 2027:** the yearly founders and ecosystem release of about 841.18M XDC is expected around this date; one tracker lists it for Jan 1 2027, and either date falls inside the next 90 days.
+**Jan 1 2027 to Feb 5 2027.** The yearly release of about **841.18M XDC** is due in this stretch, near Feb 5 2027 on the date it landed last year. Watch the circulating count and the founders wallet; a larger or earlier release would raise the projection.
 
-**XDC 3.0 main-network date:** the new reward model, which pays each masternode, protector and observer node in proportion to the blocks it signs, has run on the test network since Oct 30 2026; no main-network date has been set, and its arrival would change the 5,000 XDC per epoch reward.
+**The three Oct 29 2026 wallets.** They hold **1.00B XDC** between them. The first coin sent from them to an exchange or a buyer would add new supply that is not in this page's numbers.
 
-**Base-fee burn proposal (Dec 2 2026):** a code change that would burn the base fee as its own upgrade is open but not scheduled; even if it goes live, it removes only about 34K XDC per 90 days at today’s use.
+**The new reward model.** A reward model that pays each node by its tier has been running on the XDC test network since late Oct 2026. It has no date on the main network yet; if one is set, the 5,000 per epoch could change.
 
-**The 1B XDC moved on Oct 29 2026:** the three new team wallets holding it have not spent any coins yet; a first outflow from them would be the first sign of where the coins are headed.
-
-**Foundation wallet change (proposed Nov 27 2026):** a planned switch of the address that receives the foundation’s 10% of each reward changes who holds the coins, not how many are created.
+**The base-fee burn switch.** Added to the code on Dec 5 2026 but not scheduled. Even if it is turned on, fees today are small, so the burn would barely touch supply.
 
 ## Summary
 
-XDC supply grew **+0.09%** from Sep 4 to Dec 3 2026, entirely from the **5,000 XDC** the network creates for its masternodes at the end of every epoch, with no burn and no buyback. The next 90 days look much heavier at **+4.31%**, because the yearly release of about 841.18M XDC to founders and ecosystem development is due around Feb 5 2027. About half of all XDC still sits in a few launch wallets, and 1B XDC moved to new team wallets on Oct 29 2026 without being spent. XDC has no supply cap, so the reward stream and the yearly release will keep adding coins until the project changes its rules.
-
-*MrNasdog Pressure Framework analysis of XDC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 3 2026.*
+XDC supply rose **+0.09%** from Sep 14 to Dec 13 2026, from **17.34M** new coins paid to masternode owners, and nothing was burned or bought back. The yearly founders and ecosystem release of about **841.18M XDC**, due near Feb 5 2027, takes the next 90 days to about **+4.30%**. The team still holds about **18.28B XDC** outside the circulating count, which is the real long-term weight on supply. XDC has no cap, and the fee burn that could offset new coins is written but switched off.

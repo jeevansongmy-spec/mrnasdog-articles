@@ -1,6 +1,6 @@
 ---
 title:         "PONS Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking"
-description:   "PONS is deflationary: no new coins, and the Pons fee buyback burned 39.26M PONS in 90 days, a 5.88% fall in supply. The burn has slowed as fees dropped."
+description:   "PONS is deflationary: no new coins, and the Pons fee buyback burned 24.77M PONS in 90 days, a 3.72% fall in supply, though it now burns far less a day."
 canonical_url: "https://mrnasdog.com/research/pons/inflation"
 tags:          ["crypto", "pons", "launchpad", "tokenburn"]
 published:     true
@@ -12,58 +12,58 @@ The Pons coin page has the score, the price drivers and every question answered 
 
 # PONS Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking
 
-PONS is **deflationary**: all 1 billion coins were made on launch day, nothing new can be minted, and a buyback paid for by launchpad fees keeps sending PONS to a burn address. From Sep 3 to Dec 2 2026 no new PONS appeared, while **39.26M PONS** were burned, so the supply that can trade fell by **5.88%**. For the next 90 days we expect about **30.59M PONS** more to be burned, a fall of about **4.58%**, and that number now depends on whether people come back to launch and trade tokens on Pons.
+PONS is deflationary: no new PONS can ever be made, and a buyback paid for by Pons launchpad fees burns PONS around the clock. From Sep 14 to Dec 13 2026 the buyback burned **24.77M PONS**, so the circulating supply of **666.47M** fell by about **3.72%**. We expect a smaller fall of about **2.92%** in the next 90 days, because launchpad fees, the fuel for the buyback, have dropped a long way since September.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days the PONS supply shrank by **5.88%**, and other public trackers show about **6.20%** for nearly the same window, a difference of about 0.31 points that comes from their window holding one more busy September day. The coin page carries no warning note. The label is simple: supply shrinking, and projected to keep shrinking. What has changed is the speed. In September the buyback was burning more than 800,000 PONS a day; in the last two weeks it burned about 150,000 a day, because the fees that pay for it have fallen sharply since the September launch craze on Robinhood Chain.
+Over the 90 days to Dec 13 2026, PONS supply fell by **3.72%**: nothing was added, and **24,771,423 PONS** went to the burn address. The market supply figure showed a bigger fall of about **6.36%** for the same 90 days. That figure stood still near 712M from Sep 8 to Sep 17 2026 and then dropped by about 25M PONS in a single day on Sep 18, while the burn address shows the burning went on every day. On Sep 14 2026 the true circulating supply was about **691.27M PONS**, so the real fall is the smaller one, and the coin page carries no warning note. Our label: **supply shrinking, projected to keep shrinking**, at a slower pace.
 
 ## Sell pressure: where new PONS comes from
 
-**Protocol inflation is zero.** All 1,000,000,000 PONS were created in one go on Jul 13 2026, and the PONS token has no function that could make more. Its code also cannot be replaced, so this will not change later.
+Protocol inflation is **0**. Pons created all 1,000M PONS in one go on Jul 13 2026, and the token contract has no way to make more. The contract cannot be replaced with new code either, so this will not change later.
 
-**Vesting unlocks are zero.** PONS was a fair launch. Early buyers bought from the same public pool as everyone else, and there is no team, investor or advisor allocation waiting on a calendar.
+Vesting unlocks are **0**. PONS had no team share, no investor round and no locked allocation. Every coin went straight into one trading pool on launch day, and buyers took it from there.
 
-**Foundation and unscheduled unlocks are zero.** The Pons team holds only small amounts of PONS, and all of it is already part of the trading supply, so even if the team sold, the count of PONS in the market would not grow.
+Foundation and unscheduled unlocks are **0**. The Pons team wallets held no PONS on Dec 13 2026, and anything outside the burn address already counts as circulating, so no hidden pile can add new coins.
 
-**Long-term locks and bankruptcy payouts are zero.** No court case or locked reserve is holding PONS back. The PONS sitting in the main trading pool is locked there for good, but it can be bought and sold like any other coin, so it already counts.
+Long-term locked or bankruptcy supply is **0**. No court case or failed company holds PONS for a later payout.
 
 ## Buy pressure: where new PONS goes
 
-**The programmatic buyback took out 39.26M PONS.** Pons keeps 30% of the 1% trading fee on its launches, plus launch fees. Of what Pons keeps, 80% buys PONS in its main trading pool and every coin bought is sent to a burn address that nobody holds a key to; the other 20% goes to the team treasury in ETH. From Sep 3 to Dec 2 2026 that buyback burned **39,258,577 PONS**. The pace fell month after month: about 220 ETH a day went into the buyback in September, about 41 ETH a day in October, and only about 9 ETH a day in November. For the next 90 days we expect about **30.58M PONS** if the pace since the buyback settings changed on Oct 4 2026 holds. If fees stay at their November level, the real number will be well under that, closer to 11.5M.
+The programmatic buyback removed **24,767,710 PONS** in the window. Pons sends 80% of the fees it earns to a buyback contract, which buys PONS in its trading pool every 15 minutes and sends it to the burn address. The other 20% goes to the Pons treasury in ETH. Over these 90 days the buyback spent about **3,980 ETH**.
 
-**The protocol fee burn is zero.** The PONS token has no burn of its own, and the trading fee is paid in ETH, so the buyback above is the only route out of the market.
+The pace tells the real story. In mid-September the buyback spent about **175 ETH a day**; by December it was spending **under 6 ETH a day**, because far fewer people are launching and trading tokens on Pons. Since Oct 4 2026 the buyback spends each period's fees over the next period instead of draining a backlog at full speed. At that pace and today's price, about **19.43M PONS** should burn in the next 90 days. If fees stay at December's level, the burn will come in lower than that.
 
-**Foundation buying is zero.** The treasury keeps its 20% share in ETH and holds no PONS.
-
-**New long-term locks are zero.** There is no PONS staking or lock-up program.
-
-**Holder burns added 6,345 PONS.** A few holders send small amounts to the burn address themselves, mostly one wallet in thousands of tiny transfers. It is too small to move the result.
+The protocol fee burn is **0**: trading PONS does not burn anything by itself. The Foundation buy is **0**: the treasury holds about 1,065 ETH and has not said it will buy PONS. A new long-term lock is **0**, since PONS has no staking. Holders also burned **3,712 PONS** by hand in thousands of tiny transfers, and the same small amount is expected again.
 
 ## Foundation and overhang
 
-PONS has no real overhang. The Pons team's main multisig holds about **385K PONS**, the wallet that runs the buyback holds about **320K PONS**, and the fee wallet holds about **10K PONS**. Together that is about 0.1% of the supply, and all of it already trades. The treasury that receives the 20% share keeps it in ETH. The bigger risk sits elsewhere: the contract that runs the buyback is owned by one wallet that can change the treasury share or replace the contract's code, and the 80% share is a team policy, not a rule fixed in code. It was last changed on Oct 16 2026.
+Pons Labs runs the launchpad, and its wallets hold no PONS. On Dec 13 2026 the contract owner wallet, the team's two multisig wallets, the fee intake and the buyback contract all held **0 PONS**. The treasury keeps its share of fees in ETH, about **1,065 ETH**. One wallet that was active in launch week still holds about **1.80M PONS**, but nothing ties it to the team, and it already counts as circulating.
+
+The real risk sits on the buy side. The buyback contract is owned by a single wallet that can change the 20% treasury share or replace the contract's code, so the burn depends on Pons choosing to keep it running.
 
 ## How PONS compares to other launchpad tokens
 
-Most launchpad tokens either have no buyback, or buy their coin back and keep it in a wallet that could sell again. Raydium's RAY, for example, sends a slice of swap fees into a buyback wallet that holds the coins. PONS is stricter: every coin the buyback gets is burned right away, and the supply was fixed and fully issued on day one, with no team share to unlock. That makes PONS one of the cleanest supply stories among launchpad tokens. The weak point is the same one every launchpad token shares: the buyback only runs as fast as people launch and trade new tokens, and on Pons that activity has cooled a lot since September.
+PONS works like other launchpad tokens that use platform fees to buy back their own coin, but it differs in two ways. First, PONS has no supply waiting to unlock: many launchpad tokens still have team and investor coins vesting each month, and those new coins work against the buyback. PONS has only the buy side.
+
+Second, PONS burns what it buys instead of holding it in a treasury, so every buy shrinks the count for good. The weak point is the same for the whole group: the burn is only as big as launchpad trading. When new token launches fade, the buyback fades with them, and PONS is seeing that now.
 
 ## What to watch in the next 90 days
 
-**Pons v3, live since Nov 25 2026.** New tokens now open straight into their own locked pool, with no bonding curve. If v3 brings launches and trading back, fees rise and the buyback burns faster.
+**Buyback spend per day.** Under 6 ETH a day in the week to Dec 13 2026. A climb back toward tens of ETH a day would mean launchpad trading is recovering.
 
-**The buyback pace in December 2026.** In the last two weeks of November the buyback spent about 9 ETH a day. A clear step up or down from there is the best early sign of where the next 90 days land.
+**The Robinhood Crypto listing.** PONS began trading in the Robinhood app on Dec 10 2026. More trading of PONS itself does not burn coins, but more users on Robinhood Chain could bring launches back to Pons.
 
-**Any change to the buyback contract.** It was last changed on Oct 16 2026. A new version could change the 80/20 split, and Pons says the split is not fixed in code yet.
+**Changes to the buyback contract.** Its single-wallet owner can change the treasury share or the code. Any change would show on-chain first.
 
-**Mar 2 2027, the end of the next 90 days.** By then we expect about 30.59M more PONS to be burned if the pace since October holds, and closer to 11.5M if November's pace holds.
+**Pons v3 launches.** New tokens now launch on Pons v3 without a bonding curve, and Pons keeps 30% of their trading fee. How much these launches trade, and how much of their fee reaches the buyback, will decide the size of the burn.
 
 ## Summary
 
-PONS has a fixed supply of 1 billion coins, all made on Jul 13 2026, with no minting and no vesting.
+PONS supply can only go down: no new coins are made, and no team or investor share is waiting to unlock.
 
-From Sep 3 to Dec 2 2026 the Pons fee buyback burned 39.26M PONS, and the supply that can trade fell 5.88%.
+In the 90 days to Dec 13 2026 the Pons fee buyback burned **24.77M PONS**, about **3.72%** of supply.
 
-The burn has slowed sharply since September because launchpad fees fell, so the next 90 days should take out less, about 30.59M PONS on the pace since October and less if fees stay low.
+The buyback now spends a small fraction of what it did in September, so the next 90 days should burn less, about **19.43M PONS** or **2.92%** of supply.
 
-The team holds only about 0.1% of the supply, so the main thing to watch is Pons activity, not unlocks.
+The burn depends on launchpad fees and on Pons keeping its buyback contract as it is.

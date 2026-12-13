@@ -1,6 +1,6 @@
 ---
 title: "KAS Inflation Analysis · December 2026 · Supply was growing · trend cooling"
-description: "Kaspa miners earned 160.49M new KAS in 90 days and nothing was burned, so supply rose +0.58%. The reward drops every month: about +0.49% next. Cap 28.70B."
+description: "Kaspa miners earned 157.83M new KAS in 90 days and nothing was burned, so supply rose +0.57%. The reward falls every month: about +0.48% next. Cap 28.70B."
 canonical_url: "https://mrnasdog.com/research/kas/inflation"
 tags: ["crypto", "kas", "kaspa", "proof-of-work"]
 published: true
@@ -12,60 +12,62 @@ The Kaspa coin page has the score, the price drivers and every question answered
 
 # KAS Inflation Analysis · December 2026 · Supply was growing · trend cooling
 
-KAS supply is still growing, but more slowly every month. From Sep 4 to Dec 3 2026 Kaspa miners earned **160.49M KAS** in new coins and nothing was burned or bought back, so supply rose a net **+0.58%** in 90 days. The block reward steps down every month toward a hard cap of **28.70B KAS**, so the next 90 days should add about **+0.49%**; other supply trackers show **+0.64%** for nearly the same 90 days.
+Kaspa's supply is still growing, but more slowly every month. Miners are the only source of new KAS, and their reward is cut by about **5.6%** each month on the way to a hard cap of **28.70B KAS**. From Sep 14 to Dec 13 2026 miners received **157.83M KAS**, nothing was burned, and supply rose **+0.57%**, close to the **+0.58%** that market data shows. The next 90 days should bring about **133.05M KAS**, or **+0.48%**.
 
 ## The verdict, in one paragraph
 
-In the 90 days to Dec 3 2026, Kaspa's circulating supply grew by **160.49M KAS**, a net **+0.58%** on a circulating supply of **27.84B KAS**. For the next 90 days we expect **135.29M KAS**, or **+0.49%**, because three more monthly reward cuts land inside that window. Other supply trackers show **+0.64%** for the 90 days to Dec 2 2026, a gap of only **0.06 percentage points**: their window starts one day earlier, when the reward was a little higher. The coin page carries no warning note. The label that fits KAS today is **mildly inflationary and cooling**: one steady, shrinking stream of new coins to miners, and nothing on the other side.
+Kaspa's supply was growing over the last 90 days and the trend is cooling. Net new supply came to **+0.57%** of the **27.86B KAS** in circulation, all of it paid to miners. Market data shows **+0.58%** for the same window, a gap of only **0.02** points, so the coin page carries no warning note. Three more monthly reward cuts fall inside the next 90 days, which brings the forward figure down to about **+0.48%**. The label we give KAS today: a mined coin late in its emission, with supply growth that falls a little every month and no buyer built into the protocol.
 
 ## Sell pressure: where new KAS comes from
 
-**Protocol inflation is 160.49M KAS.** Kaspa is a proof-of-work blockDAG that makes ten blocks a second, and each block pays its miner new KAS. The reward follows a fixed table: it falls by about **5.6%** once a month, so it halves every twelve months instead of every four years. In the window the reward stepped down on Oct 5 2026 and again on Nov 4 2026, to **1.9445 KAS** per block, which is about **1.68M KAS a day**. Miners sell part of that pay to cover power and machines, which is the steady sell pressure KAS holders feel.
+**Protocol inflation: 157.83M KAS.** Kaspa pays a fixed reward to the miners of every block, about ten blocks a second, and the reward follows a table written into the node software. Each month, roughly every 30.4 days, the reward drops by about 5.6%, which halves it once a year without a sudden cliff. Between Sep 14 and Dec 13 2026 the reward stepped down three times, on Oct 5, Nov 4 and Dec 5 2026, and miners received **157,830,875 KAS** in total. Today a block pays **1.8354 KAS**, which works out to about **1.59M KAS** a day. On Jan 4 2027 it falls to 1.7324 KAS, then to 1.6352 KAS on Feb 3 2027 and 1.5434 KAS on Mar 6 2027, so the next 90 days add about **133.05M KAS**.
 
-**Vesting unlocks are zero.** Kaspa launched in November 2021 with no presale, no premine and no share for a team or investors. Every KAS in existence was mined, so there is no locked batch waiting to open.
+**Vesting unlocks: zero.** Kaspa launched in November 2021 with no presale, no investor allocation and no team share. Every coin in existence was mined, so there is no locked batch waiting to open.
 
-**Foundation and unscheduled unlocks are zero.** Kaspa has no company treasury that can release coins. The community wallets that do exist sent nothing out between Sep 4 and Dec 3 2026, and their KAS already counts as circulating, so a future sale would move coins without adding new ones.
+**Foundation and unscheduled unlocks: zero.** Kaspa has no foundation treasury. The community donation funds that pay developers did not shrink in the window, and their coins already count as circulating.
 
-**Long-term locked or bankruptcy supply is zero.** No court case or failed firm is holding KAS for a later payout.
+**Long-term locked or bankruptcy: zero.** No court case or failed lender is holding KAS for a later payout. The emptying of the largest wallet on Dec 12 2026 moved coins that were already circulating, so it adds no new supply.
 
 ## Buy pressure: where new KAS goes
 
-**There is no programmatic buyback.** No contract, team or treasury buys KAS on the network's behalf.
+**Programmatic buyback: zero.** No company, fund or contract buys KAS on the network's behalf.
 
-**There is no protocol fee burn.** Every transaction fee on Kaspa goes to the miner who includes it, so heavy use of the network does not shrink supply. Some people did send about **5,118 KAS** to a public burn address in the window, but those coins still count in the supply on-chain, so we book nothing for them.
+**Protocol fee burn: zero.** Kaspa has no burn rule. Every transaction fee goes to the miner who includes it. People did send about **5,100 KAS** to the public burn address in the window, but those coins still sit in the chain's own coin count, so they are not booked as removed.
 
-**There is no foundation buying.** The largest known KAS holder grew from **1.52B** to **1.58B KAS** in the window, but that was buying coins already on the market, so it changes who holds KAS, not how many exist.
+**Foundation buy: zero.** There is no foundation or treasury that buys KAS, and no plan for one has been announced.
 
-**There is no new long-term lock.** Kaspa is proof of work, so there is no staking that takes coins out of circulation. KAS moved into lending apps and bridges built on Kaspa still counts as circulating.
+**New long-term lock: zero.** Kaspa is mined, not staked, so there is no staking contract that takes coins off the market. The Toccata upgrade of June 2026 added smart-contract tools to the base layer, but it did not touch the reward table or create a lock.
 
 ## Foundation and overhang
 
-Kaspa has no foundation token pile in the usual sense. The closest thing is a set of community-funded wallets run by elected volunteers. The **DAGKnight Fund** holds **70.25M KAS**, the **Rust Fund** holds **46.16M KAS**, the **Dev Fund** holds **1.19M KAS** and the **Mining Dev Fund** holds **220K KAS**. Together that is about **117.8M KAS**, roughly 0.4% of supply.
+Kaspa has no team wallet in the usual sense. The balances that a group controls are community funds raised from donations. The **DAGKnight Fund** holds **70.25M KAS** for work on the next consensus upgrade. The **Rust Fund** holds **46.16M KAS** from the drive that paid for the current node software. The **Kaspa Dev Fund**, run by four elected treasurers who need two signatures to spend, holds **1.19M KAS**, and the **Mining Dev Fund** holds **0.22M KAS**. None of the four fell between Sep 14 and Dec 13 2026.
 
-None of these wallets fell between Sep 4 and Dec 3 2026; the Dev Fund and the Mining Dev Fund only took in small donations. Spending from the Dev Fund follows public community votes. If any of these balances starts to drop, that would be the first sign of new selling from Kaspa's own builders, and we will show it on the coin page at the next check.
+The biggest single balance was not a fund at all. A wallet with about **1.52B KAS**, roughly 5% of supply and with no known owner, was emptied on Dec 12 2026, a day after Ledger shipped a fix for a signing flaw in its Kaspa app. A recovery service says it moved the coins into its custody and that owners can claim them back. Kaspa said on Dec 13 2026 that the flaw had not been independently confirmed. Whatever happens next, these coins were always counted as circulating; if they are sold, that is selling of existing KAS, not new supply.
 
-## How KAS compares to other proof-of-work Layer 1 chains
+## How KAS compares to other proof-of-work chains
 
-Bitcoin and Litecoin also pay miners in new coins and also have a hard cap, but they cut the reward in half in one jump every four years. That makes their supply growth fall off a cliff on a single day and then stay flat for years. Kaspa spreads the same idea over twelve small monthly steps, so its issuance falls a little every month and never lurches.
+Bitcoin and Kaspa both cap their supply and pay miners from a fixed schedule, but they cut the reward in very different ways. Bitcoin pays **3.125 BTC** per block until its next halving, expected in 2028, and then drops the reward by half in a single day. Kaspa spreads the same halving over twelve small monthly steps, so its supply growth slides down smoothly instead of falling off a cliff. Kaspa is also further from its start: about **97%** of the **28.70B KAS** cap is already mined, with about **846M KAS** left.
 
-Monero is the opposite case: it keeps a small tail reward forever, so it never reaches a cap. Kaspa stops near **28.70B KAS**, and about **97%** of that is already mined. None of these chains burns fees, so for all of them the only real question is how fast new coins reach miners, and for Kaspa that pace is now shrinking faster than for any of the others.
+Like Bitcoin, Kaspa burns no fees and has no buyback, so nothing on the buy side offsets the miners' reward. Proof-of-stake chains such as Ethereum pay validators in new coins and burn part of each fee; Kaspa has neither the stake nor the burn. Its supply growth is set by the reward table alone, which makes it one of the easiest coins to forecast: about **423M KAS** over the next year and about **794M KAS** over the next four.
 
 ## What to watch in the next 90 days
 
-**Dec 5 2026: reward cut to 1.8354 KAS.** Daily new supply drops from about 1.68M to about 1.59M KAS, roughly **94.3K KAS a day** less.
+**Jan 4 2027:** the block reward falls from 1.8354 to 1.7324 KAS, about **89,000** fewer new KAS a day.
 
-**Jan 4 2027: reward cut to 1.7324 KAS.** Another step down, about **89.0K KAS a day** less.
+**Jan 11 2027:** Zealous Swap, a token exchange built on Kaspa, plans to shut its trading site. It changes no supply figure, but it shows how thin the on-chain app market still is.
 
-**Feb 3 2027: reward cut to 1.6352 KAS.** The third cut in the window, about **84.0K KAS a day** less. All three cuts are already inside our **+0.49%** for the next 90 days.
+**Feb 3 2027:** the reward steps down again, to 1.6352 KAS, about **84,000** fewer new KAS a day.
 
-**The DAGKnight upgrade.** Kaspa's next big consensus change still has no mainnet date. Faster blocks would not change KAS per day, because the reward is set per second and divided across the blocks.
+**Mar 6 2027:** the third step in this window takes the reward to 1.5434 KAS, about **79,000** fewer new KAS a day.
 
-**The community funds.** The DAGKnight Fund and the Rust Fund together hold about 116M KAS. Any outflow from them would show up on the coin page at the next check.
+**The 1.52B KAS in custody:** whether these coins go back to their owners or reach exchanges. Mining power is also worth watching: it fell to its lowest level since April 2024 in early December 2026, though a weaker network changes neither the reward table nor the supply count.
 
 ## Summary
 
-From Sep 4 to Dec 3 2026 Kaspa miners earned **160.49M KAS** in new coins, and nothing was burned or bought back. That made KAS supply grow a net **+0.58%** in 90 days, close to the **+0.64%** other trackers show. The reward drops about 5.6% every month, so the next 90 days should add only about **+0.49%**. Kaspa has no vesting, no team allocation and no treasury sales, and about 97% of its 28.70B cap is already mined, so the KAS sell pressure is small and keeps shrinking.
+Kaspa added **157.83M KAS** to supply between Sep 14 and Dec 13 2026, all of it paid to miners, for a net rise of **+0.57%**.
 
----
+Nothing on the network burns, buys or locks KAS, and with no presale or team share there are no unlocks either.
 
-*MrNasDog Pressure Framework analysis of KAS, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 3 2026.*
+The reward falls about 5.6% every month, so the next 90 days should add about **133.05M KAS**, or **+0.48%**, toward a cap of 28.70B KAS that is already 97% mined.
+
+The emptied 1.52B KAS wallet is the one large balance to watch, but it was always circulating and adds no new coins.
