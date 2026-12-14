@@ -1,6 +1,6 @@
 ---
-title:         "AERO Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "AERO supply in 90 days: 61.15M reward AERO and 52.18M from the Velodrome swap vs 80.61M newly staked and a 407.8K burn. Net +3.47%, next 90 days +5.68%."
+title:         "AERO Inflation Analysis · December 2026 · Inflationary · free supply rising fast"
+description:   "AERO in 90 days: 79.74M of pool rewards and 107.18M from the Velodrome swap vs 133.36M newly staked and 2.59M bought back. Net +5.28%, next 90 days +9.01%."
 canonical_url: "https://mrnasdog.com/research/aero/inflation"
 tags:          ["crypto", "aero", "aerodrome", "base"]
 published:     true
@@ -10,66 +10,58 @@ published:     true
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the AERO coin page, with demand and price drivers: [mrnasdog.com/research/aero](https://mrnasdog.com/research/aero)
 
-# AERO Inflation Analysis · December 2026 · Supply growing · projected to keep growing
-
-AERO is inflationary: between Sep 5 and Dec 4 2026 the free supply grew about **+3.47%**, and the next 90 days point to about **+5.68%**. New AERO comes from rewards for the people who fill Aero's trading pools (**61.15M**) and from the Velodrome swap after the Oct 22 2026 merger (**52.18M**), while holders locked **80.61M** AERO into stakes and the Foundation burned **407.82K**. There is no hard cap, only a ceiling of 20% new supply a year, and other trackers that still follow the old AERO token show **−79.0%**, a swap effect, not a shrinking supply.
+**TL;DR.** **AERO** is inflationary right now. Aero pays the people who fill its trading pools in newly made AERO, and the October merger with Velodrome handed out a large batch of fresh coins on top. Between Sep 15 and Dec 14 2026 about **186.92M** AERO reached holders, while buybacks and new stakes took **135.95M** out of free hands, so the freely traded supply grew about **+5.28%**. The next 90 days look heavier, near **+9.01%**, because the merger stakes are done, and the old AERO listing shows a misleading **−83%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Sep 5 to Dec 4 2026, AERO's free supply rose by a net **+3.47%**: about **115.81M** AERO reached wallets and about **81.02M** left the market, measured against roughly **1.00B** AERO free to trade. Trackers that still follow the old AERO token read **−79.0%** for the same 90 days, a difference of **82.44** points. That gap comes from the token swap: when holders trade old AERO for new AERO one for one, the old token's count shrinks while the coins themselves keep trading. Because the gap is that large, the coin page carries a warning note that explains it. For the next 90 days we expect about **91.66M** new AERO against **34.78M** going into stakes, or about **+5.68%**. In one line: AERO is an exchange coin that is inflationary by design, with staking as its only large brake.
+Aero adds coins much faster than it takes them back. Reward pay alone runs at about **79.74M** AERO every 90 days, against **965.25M** AERO that trade freely today, and the only steady buyer, the Aero Foundation's Momentum Fund, bought **2.59M** in the same window. Over the last 90 days the free supply grew about **+5.28%**; for the next 90 days we expect about **+9.01%**. The old AERO listing shows a fall of **−83%**, a gap of about **88 points**, because holders left it for the new AERO launched on Oct 22 2026; no coins were destroyed. The coin page carries a warning note for that reason. Our label: **inflationary, and fast**.
 
 ## Sell pressure: where new AERO comes from
 
-**Rewards.** Aero pays the people who supply its trading pools in new AERO. Until the Oct 22 2026 upgrade, the old token minted about 4.8M AERO a week on a fixed weekly schedule. Since the upgrade, new AERO is minted only when a reward is actually claimed, each pool's reward is capped by the fees it is expected to earn, and every claim mints another 5% for the Aero Foundation. Across the window, rewards put **61.15M** new AERO into wallets, and another 2.91M from the old weekly schedule went straight into locked stakes. Claims are speeding up as the new system settles in: 27.45M AERO were minted in the last 30 days alone, so the next 90 days point to about **82.35M**.
+**Pool rewards** are the main source. Since the launch on Oct 22 2026, Aero makes new AERO only when a liquidity provider claims a reward, and each pool can earn rewards only up to a multiple of the revenue it brings in. For every 100 AERO claimed, 5 more go to the Aero Foundation. In the 53 days after launch that came to **46.96M** AERO, or about **79.74M** per 90 days, and recent weeks ran between 6.2M and 7.6M. Pay is set in dollars, so when the AERO price falls, more coins go out for the same pay. A hard ceiling stops yearly growth at 20%.
 
-**Vesting.** Nothing vests. AERO launched without venture backers or a token sale, and the merger created no team or investor allocation with a release calendar, so there is no unlock date to wait for.
+**The Velodrome swap** is the second source, and it is a one-time event. At the merger each VELO became 0.044 AERO, 117M AERO in total. Between Oct 22 and Dec 14 2026 Velodrome holders took **107.18M** of it. About **9.82M** is still unclaimed, with no deadline, so up to that much can arrive in the next 90 days.
 
-**Foundation and unscheduled releases.** Foundation and team wallets hold about 41.8M liquid AERO, but all of it already counts as free to trade, so spending it adds no new AERO. The wallets are named in the overhang section below.
-
-**Long-term locked or bankruptcy.** No court case or bankrupt firm holds AERO for a later payout, so this row is zero.
-
-**The Velodrome swap.** The merger set aside 117M new AERO for Velodrome holders, who swap each VELO for 0.044 AERO. Since Oct 22 2026, 106.69M of it has been handed out: **52.18M** to wallets, which is new to the AERO market, and 54.50M straight into stakes, which never reaches it. Exchange swaps finished in early November and 10.31M is left with no deadline. At the pace of the last two weeks, only about **1.88M** more reaches wallets in the next 90 days.
-
-**Stakes ending.** When a stake runs out, its AERO returns to the owner. Since the upgrade **2.48M** AERO came back this way, nearly all of it after Nov 4 2026, which points to about **7.43M** over the next 90 days.
+**Vesting** adds nothing: Aero sold no tokens to investors and set aside no team allocation, so there is no unlock calendar. **Foundation releases** also add nothing this time: its wallets took in more AERO than they paid out, and its 5% share of rewards is already inside the reward figure. There is no court case or failed company holding AERO back.
 
 ## Buy pressure: where new AERO goes
 
-**Buyback.** The Foundation's Momentum Fund buys AERO on the market when prices are weak. It bought and burned **407.82K** AERO in two lots, 174,601 AERO on Oct 28 2026 and 233,215 AERO on Oct 30 2026. Its November buys were kept rather than burned and sit in a Foundation wallet, and the fund buys on no schedule, so nothing is counted for the next 90 days.
+**New stakes** did most of the work in the last 90 days. Staked AERO, called sAERO, cannot be sold until its term ends, and holders staked **133.36M** more AERO. Much of that was Velodrome holders bringing their staked VELO across, which cancels part of the swap above, and holders staking ahead of the October upgrade. In the last 30 days new stakes did not clearly outrun what came across from Velodrome, so we count no new stakes for the next 90 days.
 
-**Fee burn.** Aero burns no fees: all trading fees go to the people who stake AERO. A burn of 10M AERO on Nov 20 2026 only removed coins that had been minted to the same Foundation wallet the day before, so it never touched the market and counts as zero.
+**The Momentum Fund** is the only buyer. It uses its own revenue to buy AERO when the price looks cheap, then stakes what it buys. Between Sep 15 and Dec 14 2026 it bought **2.59M** AERO in eight lots, the largest 734K in the week of Dec 10, and it has burned **1.26M** of its staked coins since late October. At that pace it soaks up only about 3% of the new reward coins.
 
-**Foundation buy.** Apart from the burned lots, the Foundation's November 2026 purchases stayed in its own wallet, which still counts as free to trade, so this row is zero.
-
-**New long-term lock.** Staked AERO, called sAERO, is locked for 6 months to 4 years, or kept staked with no end date, and earns all of Aero's trading fees. Between Sep 5 and Dec 4 2026 holders locked **80.61M** more free AERO into stakes, much of it around the upgrade. About 1.09B AERO, half of all AERO, is now staked. In the last 30 days new stakes ran at 11.59M, which points to about **34.78M** for the next 90 days, well short of the new coins.
+**Trading fees are not burned.** Aero pays all pool revenue to AERO stakers, which rewards holding, but no fee is destroyed. There is no separate Foundation purchase plan either.
 
 ## Foundation and overhang
 
-The Aero Foundation and the teams behind it hold their AERO in a handful of known wallets, all liquid and all already counted as free to trade. On Dec 4 2026 an incentives wallet held **28.94M** AERO, the old team wallet **4.06M** plus 29 stakes, a fund wallet **2.33M** new and 0.54M old AERO plus 28 stakes, a grants wallet **2.03M**, the Foundation's 5% reward share **2.11M** (meant to be staked with no end date), and the old Velodrome Foundation **0.28M**. The Momentum Fund's own wallet holds no liquid AERO. Two reserves are not team money: 243.04M AERO waits to be swapped by old AERO holders, one for one, and 10.31M waits for Velodrome holders.
+The biggest overhang is the **upgrade pot**: about **234.41M** new AERO still waits for old Aerodrome holders to upgrade, of which about **33.42M** belongs to old stakes. Those holders already own the same coin in its old form, so an upgrade does not add to the supply, but it does make more coins easy to trade on the new listing. The Velodrome pot holds the other **9.82M**.
 
-If any of these balances falls, the outflow is looked at again at the next check, and it enters the sell side only if it brings AERO to the market that was not already free to trade.
+The **Aero Foundation** holds about **40.25M** liquid AERO across its wallets, led by an incentives wallet with **28.94M** that paid out only 0.35M in the window and nothing since Nov 14 2026. It also holds staked positions through its Momentum Fund; their size is not published. On Nov 20 2026 that multisig was paid **10M** new AERO and burned a 10M staked position the same day, so the two cancel out. About **6.07M** old AERO also sits stuck in retired reward contracts. None of these is scheduled for release, so none is booked.
 
-## How AERO compares to other exchange tokens
+## How AERO compares to other DEX tokens
 
-Most exchange tokens fall into two camps. Some have a fixed or nearly fixed supply and use part of their fees to buy back and burn coins. Others, like PancakeSwap's CAKE, mint rewards for liquidity but burn part of the trading fees to offset them. AERO is a third kind: it mints new coins to pay liquidity, burns almost nothing, and instead sends every dollar of trading fees to the people who lock AERO. The supply grows, and the reward for holding is a cash flow for stakers rather than a shrinking coin count.
+Most exchange tokens pay their liquidity in new coins, but they differ in what comes back. Uniswap's UNI mints no pool rewards and has begun using fees to buy and burn its token, so its supply leans the other way. Curve's CRV pays providers on a fixed schedule that shrinks each year and asks holders to lock for up to four years, much like the old Aerodrome design. PancakeSwap's CAKE pays rewards too, but burns enough each week to offset them.
 
-The Oct 22 2026 upgrade changed how that growth is controlled. The old Aerodrome token minted a weekly amount set by a fixed schedule and a holder vote. The new AERO mints only what pool rewards actually claim, caps each pool by the fees it is expected to earn, and stops at a ceiling of 20% new supply a year. In practice that means AERO's inflation now tracks trading activity: busy pools mint more, quiet pools mint less. Staking is the counterweight, and today about half of all AERO is locked.
+Aero sits closer to Curve than to Uniswap or PancakeSwap: rewards are paid in new coins, holders stake for long periods, and fees go to stakers instead of a burn. The new part is that rewards follow each pool's revenue and a dollar budget, not a fixed schedule, so the number of new coins rises when the price falls. That makes AERO's inflation depend on its price as much as on its rules.
 
 ## What to watch in the next 90 days
 
-**The reward pace.** Weekly minting rose from about 2.89M AERO in the first week after launch to about 7.86M in the week ending Dec 4 2026. If it keeps rising, the next 90 days will run above our 82.35M figure.
+**The weekly reward count, every Thursday from Dec 17 2026.** Weeks of 7M or more keep the yearly pace near 18%; a drop toward 4M would cut the next 90-day figure by about half.
 
-**The Foundation's 5% share.** 2.11M AERO sits in the Foundation's reward-share wallet waiting to be staked. If it is staked, it leaves the market; if it moves to other wallets, we will look at it again.
+**The Velodrome pot, through Mar 14 2027.** If the last **9.82M** is claimed as fast as the past month, it will be gone well before March; staked claims would add nothing to free supply.
 
-**Momentum Fund buys.** The fund burned its October 2026 buys and kept its November buys. Whether it burns or holds the next lot decides whether the buyback row grows.
+**The Momentum Fund's next buys.** It bought on Dec 9 and Dec 10 2026 and staked the coins instead of burning them. Larger or more frequent buys would be the clearest sign the gap is closing.
 
-**The last swaps.** 243.04M old AERO and 10.31M Velodrome AERO are still waiting in the swap reserves, with no deadline. Old AERO swaps change nothing; Velodrome swaps add new AERO to the market.
-
-**Stakes coming due.** Stakes that end return AERO to wallets. Returns were 2.48M since the upgrade; a steady rise would weaken staking as the brake on new supply.
+**The old Aerodrome app.** Aero says old front ends may shut down later, with no date set. A date would likely speed up upgrades from the **234.41M** pot, which moves coins onto the new listing without adding new ones.
 
 ## Summary
 
-AERO's free supply grew about **+3.47%** between Sep 5 and Dec 4 2026 and points to about **+5.68%** over the next 90 days. New AERO is minted to pay the people who supply Aero's trading pools, and the Velodrome swap added a one-time 52.18M, while staking absorbed 80.61M and burns were small. The main risk is that rewards keep speeding up faster than holders lock coins away. There is no hard cap, only a ceiling of 20% new supply a year, and trackers that still follow the old AERO token show a fall that comes from the swap, not from fewer coins.
+AERO's free supply grew about **+5.28%** between Sep 15 and Dec 14 2026, driven by about **79.74M** of reward coins and **107.18M** paid to Velodrome holders in the merger.
 
----
+New stakes of **133.36M** and Momentum Fund buys of **2.59M** took back about three quarters of that, much of it a one-time merger effect, and Aero burns no trading fees.
 
-*MrNasdog Pressure Framework analysis of AERO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 4 2026.*
+For the next 90 days we expect about **+9.01%**, almost all of it reward pay, with the last **9.82M** of the Velodrome swap on top.
+
+The old AERO listing's fall of **−83%** comes from holders moving to the new token on Oct 22 2026, not from coins being destroyed, and the coin page carries a warning note for it.
+
+*Checked Dec 14 2026. Data and explanation only, not financial advice.*

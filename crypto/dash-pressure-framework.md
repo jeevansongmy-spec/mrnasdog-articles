@@ -1,6 +1,6 @@
 ---
 title:         "DASH Inflation Analysis · December 2026 · Mixed last 90D · projected to grow"
-description:   "DASH supply rose +0.33% in 90 days: 58.3K DASH of block pay, 18.9K from the treasury and 59.4K out of Dash Platform against 94.5K moved in. Cap 18.92M."
+description:   "DASH supply rose +0.32% in 90 days: 58.3K DASH of block pay, 18.9K from the treasury and 56.4K out of Dash Platform against 92.8K moved in. Cap 18.92M."
 canonical_url: "https://mrnasdog.com/research/dash/inflation"
 tags:          ["crypto", "dash", "masternode", "proofofwork"]
 published:     true
@@ -10,68 +10,66 @@ published:     true
 <!-- main-page -->
 The Dash coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/dash](https://mrnasdog.com/research/dash). Below: supply, line by line.
 
-# DASH Inflation Analysis · December 2026 · Mixed last 90D · projected to grow
-
-DASH supply grew slowly over the last 90 days and is set to grow faster in the next 90. Between Sep 5 and Dec 4 2026 Dash created **77,210 DASH** of block pay and treasury payouts and **59,366 DASH** came back out of Dash Platform, while holders moved **94,548 DASH** into Dash Platform, leaving supply up a net **+0.33%**. Dash has a fixed, shrinking block pay with a ceiling near **18.92M DASH**, and other trackers put the same 90 days at **+0.40%**.
+Dash added about **0.32%** to its circulating supply between Sep 15 and Dec 14 2026, and the next 90 days point to about **0.66%**. Every block pays miners and masternodes in new DASH and a voted treasury can mint up to a fifth of each block reward, which brought **133,584 DASH** onto the main chain, counting **56,376 DASH** that came back from Dash Platform; against that, people moved **92,819 DASH** onto Dash Platform, nearly half of it in one transfer. The supply is capped near **18.92M DASH**, and our inflation monitor reads **+0.31%** for the same 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 4 2026, DASH supply rose a net **+0.33%**, from about 12.83M to 12.87M coins. Other trackers show **+0.40%** for the same stretch, a difference of **0.08 points**, so the coin page carries no warning note. For the next 90 days we expect **+0.67%**, because the single 43,998 DASH move into Dash Platform on Nov 22 2026 was a one-off and is not booked again. The short label: a steady payments chain with slow, voted inflation and no burn.
+From Sep 15 to Dec 14 2026 the DASH that counts as circulating grew by a net **40,765 DASH**, or **+0.32%** of the **12.87M** on the main chain. Our inflation monitor, which follows that same circulating count day by day, reads **+0.31%**. The two differ by less than **0.01 points**, so the coin page carries no warning note. The last 90 days look gentle only because a single holder moved **43,998 DASH** onto Dash Platform on Nov 22 2026. Leave that one-off out and the next 90 days come to about **+0.66%**. Our label: a mined coin with steady new supply, softened this quarter by one large move onto its app layer.
 
 ## Sell pressure: where new DASH comes from
 
-Block pay is the main source. Every Dash block gives about 0.41 DASH to the miner and about 0.77 DASH to one masternode, and from Sep 5 to Dec 4 2026 the chain produced 49,343 blocks, which added **58,297 DASH**. The block pay drops by one fourteenth roughly once a year; the last cut came in Aug 2026 and the next is not due until about Sep 2027, so the next 90 days should add the same amount.
+Protocol inflation is the largest steady source. Each Dash block makes about **2.05 DASH**; miners get a quarter of the paid part, masternodes three quarters, and a fifth of the whole block reward is held back for the treasury. Part of the masternode share is paid on Dash Platform instead of the main chain. The **49,341** blocks between Sep 15 and Dec 14 2026 paid **58,295 DASH** to wallets on the main chain. The reward shrinks by one fourteenth roughly once a year; the last cut came in Aug 2026 and the next is not due until about Sep 2027, so the next 90 days should pay the same.
 
-Nothing vests. Dash launched in Jan 2014 with no presale and no team share, so no locked batch of coins is waiting to open.
+There are no vesting unlocks. Dash launched in Jan 2014 with no sale, no team share and no locked batches, so every coin in existence was earned by miners, masternodes or treasury projects.
 
-No Foundation stockpile is waiting to be sold. Dash Core Group, the team that builds the software, is paid month by month from the treasury, and its payout address was nearly empty on Dec 4 2026, so its coins show up in the treasury payouts rather than as a separate release.
+Foundation and unscheduled unlocks add nothing. Dash Core Group, the main development team, has no stock of coins waiting to unlock; it is paid month by month from the treasury, and those payments are counted with the treasury payouts below.
 
-No bankrupt firm or court holds DASH for a later payout, and the 1,000 DASH that each masternode must hold stays in its owner's wallet and already counts as circulating.
+Nothing is held back in a bankruptcy or a court case, so no locked coins are waiting for a later payout.
 
-The treasury is the second source. A fifth of every block's pay is set aside, masternode owners vote once a month on proposals, and coins are created only for the proposals that pass. The payouts on Sep 21, Oct 21 and Nov 20 2026 created **18,913 DASH** in total, and Dash Core Group received 4,832 DASH each time. We expect about the same in the next 90 days, with payouts due around Dec 20 2026, Jan 19 2027 and Feb 18 2027, each capped at 6,828 DASH.
+Treasury payouts are the second source. The treasury only makes coins for projects that masternodes vote to fund, once a month, and never more than **6,828 DASH** a time. The payouts on Sep 20, Oct 19 and Nov 18 2026 made **18,913 DASH**, including **4,832 DASH** each time for Dash Core Group. About **1,572 DASH** of room went unused and was never made.
 
-Dash Platform is the third. Part of the masternode pay, about 0.46 DASH a block or 22,812 DASH in 90 days, is paid into Dash Platform, the app layer, where it does not count as circulating. It comes back when masternode owners and app users withdraw it, and **59,366 DASH** came back in 2,729 withdrawals between Sep 5 and Dec 4 2026. We expect about the same in the next 90 days.
+Withdrawals from Dash Platform are the third source. Dash Platform keeps its own balance of DASH, fed by the masternode pay it receives and by coins users move in. When node operators and users bring coins back to the main chain, those coins count as circulating again: **56,376 DASH** came back between Sep 15 and Dec 14 2026, and this flow runs every day.
 
 ## Buy pressure: where new DASH goes
 
-Dash has no buyback: no contract or treasury buys DASH on the network's behalf.
+There is no programmatic buyback. No contract or treasury buys DASH back. A proposal filed in Nov 2026 to burn **500 DASH** a month from the treasury was far short of the votes it needed on Dec 14 2026.
 
-Dash has no fee burn either. Fees go to the miner and the masternode together with the block pay. The only coins destroyed are the 1 DASH fee paid to file each treasury proposal, a few dozen DASH a quarter, too small to count. A treasury request to burn 500 DASH a month for three months was 379 votes short of passing on Dec 4 2026.
+There is no fee burn either. Transaction fees go to the miner. The only coins destroyed are the **1 DASH** fee paid to file a treasury proposal, well under **100 DASH** in 90 days, too small to count.
 
-Dash Core Group does not buy DASH back; it sells what the treasury pays it to cover its costs.
+There is no foundation buy. Dash Core Group sells what the treasury pays it to cover salaries and costs.
 
-Masternode collateral is not a long-term lock, because the 1,000 DASH stays spendable in the owner's wallet. The v24 upgrade, released in Nov 2026, lets several people share one masternode, but that moves coins between owners and takes none off the market.
+No new long-term lock takes coins out. Running a masternode takes **1,000 DASH** as collateral, or **4,000 DASH** for the larger evonodes, but those coins stay in ordinary wallets and still count as circulating. The upgrade that went live on Dec 14 2026 lets 2 to 8 people share one masternode, which changes who can run one, not how many coins circulate.
 
-The buy side is money moving into Dash Platform. Between Sep 5 and Dec 4 2026 holders made 1,505 deposits worth **94,548 DASH**, and those coins stopped counting as circulating. Almost half of it came in one transaction on Nov 22 2026, when one holder moved 43,998 DASH from 11 wallets. The owner is not public and nothing says it will happen again, so the next 90 days count only the usual deposits, about **50,550 DASH**.
+Moves onto Dash Platform are the one real outflow. Coins moved from the main chain onto Dash Platform leave the circulating count until someone brings them back. Between Sep 15 and Dec 14 2026 people moved in **92,819 DASH**. The biggest single move was **43,998 DASH** on Nov 22 2026, sent from eleven wallets by an owner who has not said who they are. Without a plan or a repeat, that one-off is left out of the next 90 days, which leaves about **48,821 DASH** of routine moves in.
 
 ## Foundation and overhang
 
-Dash has no team-controlled stockpile. Dash Core Group lives on the monthly treasury vote, and its four-month operations budget, 4,832 DASH a month from Aug to Nov 2026, has now been fully paid. On Dec 4 2026 only 632 DASH had passed for the Dec 20 payout, and Dash Core Group had not yet filed a new request, so the size of the next payouts depends on votes that close around Dec 16 2026.
+Dash has no foundation treasury sitting on unlocked coins. Dash Core Group receives its treasury pay at a single payout address and passes it on: that address had received **233,406 DASH** over its life and held almost nothing on Dec 14 2026. Its latest request, for **4,832 DASH** a month from December 2026 to March 2027, had **262** yes votes and none against on Dec 14 2026, still **54** short.
 
-The one large pool outside the market is Dash Platform itself, which held **88,321 DASH** on Dec 4 2026, about half of it from the Nov 22 move. It belongs to masternode owners, app users and that one holder, not to the team. If those coins are withdrawn faster than the 59,366 DASH of the last 90 days, the extra will show up in the Dash Platform withdrawals line at the next check.
+The largest pool outside the circulating count is the Dash Platform balance, **96,613 DASH** on Dec 13 2026, up from **37,359 DASH** on Sep 14 2026. It belongs to many users and node operators, not to the team, including the **43,998 DASH** moved in on Nov 22 2026. If Dash Core Group ever builds up a stock of DASH and then spends it, that would count as new selling; coins leaving Dash Platform already count as withdrawals.
 
 ## How DASH compares to other proof-of-work payment coins
 
-Like Bitcoin and Litecoin, Dash is mined and has a ceiling, but its block pay shrinks a little every year instead of halving every four years. Bitcoin and Litecoin cut their pay in sharp steps, while Dash trims it by one fourteenth each year, so its inflation slides down smoothly rather than in jumps.
+Bitcoin, Litecoin and Bitcoin Cash halve their block reward every four years and pay all of it to miners. Dash cuts its reward by one fourteenth every year or so instead, a smoother slope toward the same kind of hard cap, and it splits each block between miners, masternodes and a treasury. That treasury is the big difference: up to a fifth of new supply depends on a monthly vote, and coins nobody votes for are never made, so Dash's real issuance can fall short of its schedule in a way Bitcoin's cannot.
 
-The bigger difference is who gets paid. On Bitcoin all new coins go to miners. On Dash only a fifth does: three fifths go to masternodes and a fifth to a treasury that holders vote on each month. That makes part of Dash's inflation a choice. If voters fund fewer proposals, fewer coins are made, and the final supply lands somewhere between about 17.74M and 18.92M DASH.
+Against privacy coins, Dash sits between Zcash and Monero. Zcash also has a hard cap and a development fund paid from block rewards, while Monero has no cap and a small permanent tail reward. Dash adds something neither has: a second layer, Dash Platform, that holds its own balance of DASH. Coins moving in and out of that layer swing the circulating count by tens of thousands of DASH in a quarter, more than the treasury does.
 
-Unlike Ethereum or BNB, Dash has no fee burn and no buyback, so nothing built into the chain takes coins away. The only thing that shrank the count this quarter was holders choosing to move coins into Dash Platform.
+None of these coins burns fees or buys itself back. For all of them the 90-day change is mostly mining pay, which is why their supply only ever rises slowly.
 
 ## What to watch in the next 90 days
 
-**Dec 16 2026**: voting closes for the Dec 20 payout. With only 632 DASH passed so far, a new Dash Core Group request, or the lack of one, decides whether that payout is near 600 DASH or near the 6,828 DASH cap.
+The next treasury payout is on Dec 20 2026, capped at **6,828 DASH**; whether Dash Core Group's **4,832 DASH** request passes decides most of its size.
 
-**Dec 20 2026**: the next treasury payout, followed by one around **Jan 19 2027** and one around **Feb 18 2027**.
+Two more treasury payouts follow around Jan 19 and Feb 18 2027, with the same cap each.
 
-The v24 upgrade: it could switch on from Nov 29 2026, when the chain passed the first block allowed. It brings shared masternodes and new ways to move coins in and out of Dash Platform; nothing in its release notes changes the block pay.
+The v24 upgrade went live on Dec 14 2026; it lets 2 to 8 people share one masternode's collateral and leaves the block reward unchanged, so watch whether more masternodes appear, not more coins.
 
-Dash Platform withdrawals: 88,321 DASH sits there now. A large withdrawal, especially of the 43,998 DASH moved in on Nov 22 2026, would add coins back to the market.
+Watch the Dash Platform balance: if the holder of the **43,998 DASH** moved in on Nov 22 2026 takes it back out, the circulating count jumps by that much in a day.
+
+The next yearly reward cut is not due until about Sep 2027, outside this window.
 
 ## Summary
 
-DASH supply rose **+0.33%** in the 90 days to Dec 4 2026, and we expect about **+0.67%** in the next 90 days. New DASH comes from block pay to miners and masternodes, from a treasury that holders vote on each month, and from coins withdrawn out of Dash Platform. Dash has no fee burn and no buyback, so the only thing that takes coins off the market is holders moving them into Dash Platform, led this quarter by one 43,998 DASH move on Nov 22 2026. The block pay shrinks by one fourteenth each year toward a ceiling near 18.92M DASH, and the main thing to watch is how much the treasury votes to pay out each month.
+Dash's circulating supply grew **+0.32%** between Sep 15 and Dec 14 2026 and is set to grow about **+0.66%** in the next 90 days. New DASH comes from block pay to miners and masternodes, about **58,295 DASH** a quarter, and from a voted treasury that made **18,913 DASH**. Nothing burns or buys DASH back; the only offset is coins people move onto Dash Platform, and one unexplained **43,998 DASH** move did most of that this quarter. The supply is capped near **18.92M DASH**, with the reward shrinking by one fourteenth about once a year.
 
----
-
-*MrNasDog Pressure Framework analysis of DASH, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 4 2026.*
+*MrNasdog Pressure Framework analysis of DASH, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 14 2026.*

@@ -1,6 +1,6 @@
 ---
 title:         "STABLE Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "STABLE supply is flat: no new coins in 90 days and one 25,000.5 STABLE burn. 18B circulate; 82B stay locked until Dec 8 2027, then release through 2029."
+description:   "STABLE supply held flat over 90 days: no new coins, no unlocks and one 25,000.5 STABLE burn. 18B circulate; 82B stay locked until at least Dec 8 2027."
 canonical_url: "https://mrnasdog.com/research/stable/inflation"
 tags:          ["crypto", "stable", "layer1", "tokenomics"]
 published:     true
@@ -12,58 +12,62 @@ Looking for the buy-or-sell answer? It is on the STABLE coin page, with demand a
 
 # STABLE Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-STABLE supply was **flat** between Sep 5 and Dec 4 2026: no new STABLE was minted or unlocked, and one cancelled governance proposal burned **25,000.5 STABLE**, a change of about **−0.0001%**. Stable made all **100B** STABLE once, at its Dec 8 2025 launch, and its chain blocks any new STABLE from being minted, so the only way supply grows is through unlocks, and the **82B** locked coins release nothing before **Dec 8 2027**. Other trackers show **−30.90%** for the same 90 days because of a change in how they count Foundation coins, not because any STABLE left the market.
+**STABLE** supply barely moved: between Sep 15 and Dec 14 2026 no new STABLE was made and none was unlocked, while one cancelled governance vote burned **25,000.5 STABLE**, a net change of **−0.0001%**. Stable created all **100B STABLE** at launch, pays its validators in USDT rather than new coins, and keeps **82B** under one lock that releases nothing before **Dec 8 2027**. Other trackers show **−31.63%** for the same 90 days because their count was reset after a change to the lock, so the coin page carries a warning note.
 
 ## The verdict, in one paragraph
 
-On-chain, STABLE's net change over the 90 days to Dec 4 2026 is **−0.0001%**, which shows as **0.00%**, and the next 90 days project **0.00%** too. Other trackers read **−30.90%**, a gap of **30.90 points**, so the STABLE coin page carries a warning note. The gap comes from one dated event: their supply figure kept adding the old monthly Foundation releases, from **26.05B** STABLE on Sep 5 2026 to **27.34B** on Oct 19 2026, then dropped **9.34B** on Oct 20 2026 when it switched to the Universal Lock. Those Foundation coins never left the locked wallets. The label for STABLE today is simple: a fixed-supply staking coin with a long lock and nothing new reaching the market.
+Over the 90 days to Dec 14 2026, STABLE's supply changed by **−0.0001%**: zero STABLE of sell pressure against a **25,000.5 STABLE** burn, on a circulating base of **18.00B STABLE**. The next 90 days, to Mar 14 2027, project at **0.00%**, because no locked STABLE can be released before Dec 8 2027 and nothing else adds or removes coins on a schedule. Other trackers read the same 90 days at **−31.63%**, a gap of **31.63 points**. Their figure started from a count that kept adding old monthly Foundation releases, from **26.33B STABLE** on Sep 15 2026 to **27.33B** on Oct 19 2026, and then dropped **9.33B** in one day on Oct 20 2026 when it switched to the new lock. Those Foundation coins never left their locked wallets, so the drop is a change in how coins were counted, not coins leaving the market. The gap is large, and the STABLE coin page carries a warning note until it clears, around Jan 18 2027. The label for STABLE today is a **fixed-supply token in a long lock**.
 
 ## Sell pressure: where new STABLE comes from
 
-**Protocol inflation is zero.** Stable created all 100B STABLE at once when the network launched on Dec 8 2025. The chain has no reward that mints STABLE: validators and the people who stake with them are paid from gas fees, and those fees are paid in USDT0. The Stable chain also blocks any contract from minting the STABLE governance coin, so total STABLE supply can only fall, never rise.
+**Protocol inflation is 0 STABLE.** Stable issued its whole supply of **100B STABLE** in a single event on Dec 8 2025, and the whitepaper says no further issuance is possible. The chain runs no minting module. Validators and the people who stake with them earn a share of network fees, and those fees are paid in USDT, so securing Stable creates no new STABLE.
 
-**Vesting unlocks are zero.** Since Oct 5 2026, the team's 25B STABLE, the investors' and advisers' 25B STABLE and the Foundation's locked 32B STABLE all sit under one Stable Universal Lock of **82B STABLE**. Nothing leaves that lock before Dec 8 2027. Then seven release steps begin, each paid out a little every day: **4.1B STABLE** from Dec 8 2027, 4.1B from Mar 8 2028, 8.2B from Jun 8 2028, 12.3B from Sep 8 2028, 12.3B from Dec 8 2028, 16.4B from Mar 8 2029 and 24.6B from Jun 8 2029, with the last coins out by Dec 8 2029. A step can be pushed back three months at a time, up to nine months, if the 30-day average STABLE price is under $0.025 the day before it starts. Some unlock trackers still list the old monthly release of about 889M STABLE on the 8th of each month, including Dec 8 2026, but the Universal Lock replaced that plan, so none of it falls inside the next 90 days.
+**Vesting unlocks are 0 STABLE.** Since Oct 5 2026 every locked STABLE follows one schedule, the Universal Lock. It covers **82B STABLE**: 25B for the team, 25B for investors and advisors, and 32B for the Stable Foundation. The first release starts on **Dec 8 2027** with 4.1B STABLE, dripped out day by day over 180 days. Some trackers and news posts still show monthly STABLE unlocks of 888.89M on Nov 8 and Dec 8 2026. Those dates come from the plan Stable used before the lock, and no such STABLE moved on either day.
 
-**Foundation and unscheduled unlocks are zero.** No STABLE moved from a locked wallet into the market between Sep 5 and Dec 4 2026. The Stable Foundation's day-one wallet did send 22.7M STABLE toward an exchange on Dec 4 2026, but those coins were already counted as circulating, so the move adds nothing new.
+**Foundation and unscheduled unlocks are 0 STABLE.** The Stable Foundation's locked reserve moved between wallets on Nov 2 and Nov 29 2026, but each time from one locked wallet to another, so no coin reached the market. The Foundation's day-one wallet did send out 22.7M STABLE on Dec 4 2026, the day Upbit listed the coin, but that wallet's coins were already counted as circulating, so the move adds nothing new.
 
-**Long-term locked or bankruptcy supply is zero.** No court case, failed lender or seized wallet holds STABLE waiting to be paid out.
+**Long-term locked or bankruptcy supply is 0 STABLE.** No court case or failed company is holding STABLE for a later payout.
 
 ## Buy pressure: where new STABLE goes
 
-**There is no buyback.** Stable does not buy STABLE on the market, and its whitepaper says the project does not commit to buying STABLE or defending its price, even below $0.025.
+**Programmatic buyback is 0 STABLE.** Stable runs no buyback. Network fees are collected in USDT and shared with stakers, so busy days on the chain do not turn into STABLE buying.
 
-**There is no fee burn.** Every transaction on Stable pays its fee in USDT0, and stakers can receive a share of those fees. No part of a fee is paid or destroyed in STABLE, so more payments on the Stable chain do not take any STABLE out of supply.
+**Protocol fee burn is 0 STABLE.** Because gas is paid in USDT, a transfer, a swap or a payment on Stable burns no STABLE. This is the biggest difference from chains whose own coin pays for gas.
 
-**There is no Foundation buy.** No public report shows the Stable Foundation buying STABLE in the window.
+**Foundation buy is 0 STABLE.** The Stable Foundation has announced no plan to buy STABLE on the market.
 
-**The new long-term lock removes nothing from the market.** On Oct 5 2026 the Universal Lock put back under lock the Foundation coins that the old monthly plan had marked as free. Those coins had never left the Foundation's locked wallets, so locking them again took nothing off the market. On Nov 29 2026 the Foundation's **20.98B STABLE** reserve moved into a new wallet, which is also outside the circulating count.
+**New long-term lock is 0 STABLE.** The Oct 5 2026 change put back under lock the Foundation coins the old plan had counted as released. Those coins had never left the locked wallets, which still hold the whole 32B Foundation share, so the change took nothing out of circulation.
 
-**One cancelled-proposal burn: 25,000.5 STABLE.** On Stable, when a governance proposal is cancelled, half of its deposit is destroyed. Proposal 10 was cancelled on Nov 23 2026, and its **25,000.5 STABLE** half was burned. It is the only STABLE ever destroyed, which is why total supply now reads 99,999,974,999.5 instead of 100B. Burns like this happen only when a proposal is cancelled or vetoed; none is pending, so the next 90 days book none.
+**The cancelled-proposal burn is 25,000.5 STABLE.** Anyone who opens a governance proposal on Stable puts down a deposit of about 50,000 STABLE, and if the proposal is cancelled, half of that deposit is destroyed. Proposal 10 was cancelled on Nov 23 2026, and **25,000.5 STABLE** were burned. It is the only change to the STABLE total since launch, which now stands at 99,999,974,999.5 STABLE. No cancellation is planned for the next 90 days, so this row books 0 going forward.
 
 ## Foundation and overhang
 
-Five holdings sit outside the circulating count, all under the Universal Lock: a **25B STABLE** team wallet, a **25B STABLE** investor and adviser wallet, the Stable Foundation's **20.98B STABLE** reserve wallet, **11.0B STABLE** staked with Stable's 11 validators as the Foundation's validator allocation, and **20.5M STABLE** left in the Foundation's old reserve wallet. Together they make up the full 82B locked pool, and none of them sent STABLE to the market between Sep 5 and Dec 4 2026.
+Four groups of STABLE sit with the Stable Foundation or under the Universal Lock. The Foundation's day-one wallet holds **7.52B STABLE**; it is already part of the circulating supply and can be spent at any time, so it is the one large holding that could reach the market before 2027 is out. The Foundation's locked reserve holds **20.98B STABLE** after the Nov 29 2026 move, plus 20.5M in an older wallet. A further **11.0B STABLE** is staked by the 11 active validators, 1.0B each, out of the same locked Foundation share. The team's 25B share is locked on the same terms. Every locked group shares one release date: no coin before Dec 8 2027, then seven releases that finish by Dec 8 2029.
 
-Inside the circulating count, the Stable Foundation's day-one wallet holds **7.52B STABLE** from the 8% that was free from launch. The Foundation can spend it at any time without a schedule, but those coins are already part of the 18.00B circulating STABLE, so a sale moves ownership without adding supply. We read every one of these wallets again at each rebuild. If a locked wallet's balance falls between rebuilds, that outflow enters the Foundation row at the next rebuild.
+We re-read these wallets at every rebuild. If a locked wallet's balance falls between checks and the coins land outside the locked group, that outflow enters the Foundation row as new STABLE at the next check.
 
 ## How STABLE compares to other stablecoin payment chains
 
-STABLE belongs to a new group of Layer 1 chains built for stablecoin payments, where users pay gas in a dollar token rather than in the chain's own coin. On those chains the native coin is mostly a staking and voting coin. That shapes STABLE's supply in two ways. First, STABLE has a fixed 100B cap and no staking emissions, unlike most proof-of-stake Layer 1 coins, which pay validators in brand-new coins every block and grow their supply each year. Second, because fees are paid in USDT0, STABLE has no fee burn, unlike chains that burn part of every fee in their own coin and can shrink supply when they are busy.
+STABLE belongs to a small group of chains built around moving dollar stablecoins, and the closest ones are Plasma and Tron. All three host USDT in size, but they treat their own coin very differently. On Tron, every transaction burns TRX for energy and bandwidth, and block producers earn newly made TRX, so TRX supply moves every day in both directions. Plasma pays for security with planned XPL validator rewards and burns base fees the way Ethereum does, so XPL has a built-in issuance and a built-in sink.
 
-The real supply question for STABLE is therefore the lock, not inflation. With only **18.00%** of STABLE circulating, STABLE is closer to young venture-backed tokens with a big unlock overhang than to mature Layer 1 coins. The difference is timing: the Universal Lock pushes the first release of team, investor and Foundation STABLE out to Dec 8 2027 and spreads it over two years, where many young tokens face monthly unlocks from their first year. Stable adds a price check that can delay each step when the 30-day average is below $0.025, but it does not promise any buying to support the price.
+STABLE has neither. Stable charges gas in USDT, so usage never burns STABLE, and it pays validators from those USDT fees, so security never mints STABLE. That makes STABLE one of the few Layer 1 coins whose supply does not respond to how busy its chain is. What decides STABLE supply instead is a calendar: 82B STABLE unlock between Dec 8 2027 and Dec 8 2029, and a price rule can push each release back by three months, up to nine, if STABLE trades below **$0.025** on the day before. STABLE traded near $0.012 on Dec 14 2026, well under that line.
+
+The trade-off is plain. A fixed supply with no burn means STABLE holders carry no inflation today, but they also get no built-in buying when the network grows. The big supply event for STABLE is still ahead: 82B locked coins against 18.00B in circulation today.
 
 ## What to watch in the next 90 days
 
-**Dec 8 2026, the old unlock date.** Some trackers still list an 889M STABLE release on this day. Under the Universal Lock nothing should move; a transfer out of a locked wallet would enter the Foundation row at the next rebuild.
+**Dec 15 2026:** voting ends on proposal 13, a USDT-funded savings campaign. If voters veto it, its 50,000 STABLE deposit is burned, a one-off removal of the same kind as Nov 23 2026.
 
-**Foundation day-one wallet sales.** After the Dec 4 2026 Upbit listing, the 7.52B STABLE day-one wallet started sending coins toward exchanges. More sales would not change STABLE supply, but they add coins that buyers have to absorb.
+**Jan 8, Feb 8 and Mar 8 2027:** some trackers still list 888.89M STABLE monthly releases on these dates from the old plan. Under the Universal Lock nothing should move, and any coins that do leave a locked wallet would enter the Foundation row.
 
-**Governance burns.** Stable passed its v1.11.0 upgrade on Dec 2 2026. Another cancelled or vetoed proposal would burn part of its deposit, a small amount next to the 18.00B STABLE in circulation.
+**Around Jan 18 2027:** the 90-day reading on other trackers should fall back to near zero once their window no longer reaches back before the Oct 20 2026 recount, and the warning note on the coin page can then go.
 
-**Around Jan 18 2027, the tracker gap closes.** Once the 90-day comparison no longer reaches back before Oct 20 2026, other trackers should read STABLE's 90-day change close to 0.00% again, and the warning note on the coin page can go.
+**The Foundation's 7.52B STABLE day-one wallet:** it sent 22.7M STABLE out on the Upbit listing day, Dec 4 2026. Larger sends from this wallet are the main way STABLE already in circulation could reach the market in the next 90 days.
 
 ## Summary
 
-STABLE supply was flat from Sep 5 to Dec 4 2026: no STABLE was minted or unlocked, and a cancelled governance proposal burned **25,000.5 STABLE** on Nov 23 2026, a change of about **−0.0001%**. Stable's 100B STABLE were all made at launch, validators are paid in USDT0 fees, and no STABLE is burned from fees, so the STABLE supply story is the Universal Lock on the other **82B**. The main risk is the first release step of **4.1B STABLE** from Dec 8 2027, followed by larger steps through 2029, plus any sales from the Foundation's 7.52B STABLE day-one wallet before then. Other trackers show −30.90% only because they stopped counting relocked Foundation coins on Oct 20 2026; no STABLE left the market.
+STABLE supply held flat over the 90 days to Dec 14 2026, at **−0.0001%**, and projects at **0.00%** for the next 90 days. Stable made all 100B STABLE at launch, pays validators in USDT and burns no STABLE from fees, so the only change was a **25,000.5 STABLE** governance burn on Nov 23 2026. The main risk is the Universal Lock: **82B STABLE**, more than four times the 18.00B in circulation, are set to release between Dec 8 2027 and Dec 8 2029, with a price rule that can only delay each release, not cancel it. Until then, the only large unlocked holding is the Stable Foundation's 7.52B STABLE day-one wallet.
 
-*MrNasdog Pressure Framework analysis of STABLE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 4 2026.*
+---
+
+*MrNasDog Pressure Framework analysis of STABLE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 14 2026.*

@@ -1,6 +1,6 @@
 ---
 title: "ETHFI Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description: "ETHFI supply held flat for 90 days: no mint, no burn, 998.54M coins. Monthly team parts and a weekly buyback move only coins that already circulate today."
+description: "ETHFI supply held at 0.00% in 90 days: a fixed 998.54M supply, core-team unlocks of 8.95M a month and a weekly buyback all stay inside the counted supply."
 canonical_url: "https://mrnasdog.com/research/ethfi/inflation"
 tags: ["crypto", "ethfi", "etherfi", "defi"]
 published: true
@@ -12,66 +12,54 @@ Originally published at [ETHFI Inflation Analysis · December 2026 · Mixed flow
 <!-- main-page -->
 **Main page:** the full ETHFI coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/ethfi](https://mrnasdog.com/research/ethfi)
 
-ETHFI supply did not change in the 90 days from Sep 5 to Dec 4 2026: **0.00%**, and the same for the next 90 days. The token has a hard cap of **1B**, no way to make more, and **998.54M** left after an old burn. New sell pressure booked: **0**. Buy pressure booked: **0**. Other trackers show **+3.42%**, and the coin page carries a warning note that explains why.
+ETHFI supply held steady over the 90 days from Sep 15 to Dec 14 2026: **0.00%** net, and the same **0.00%** is expected for the next 90 days. The ETHFI token has a fixed supply of **998,535,999 ETHFI** and no way to make more, and every ETHFI already counts as circulating, so neither the core team's monthly unlocks of about **8.95M ETHFI** nor the weekly buyback of **4.07M ETHFI** changes the count. Market data shows **+3.41%** for the same window, a gap of **3.41 points** that comes from a one-day change in how the circulating figure is counted, not from new coins.
 
 ## The verdict, in one paragraph
 
-ETHFI is the governance token of ether.fi, the app that started as an ETH staking service and now runs a crypto card, savings vaults and loans. Its count of coins held perfectly still: **998,535,999 ETHFI** on Sep 5 2026 and the same number on Dec 4 2026. Nothing was made, nothing was burned, and every ETHFI already counts as circulating, so the net change is **0.00%** for the last 90 days and **0.00%** for the next 90. Other trackers show **+3.42%** instead. That gap is **3.42 points**, and it comes from the supply figure those trackers use: it sat near **965.4M** from Aug 27 to Oct 22 2026, then jumped **33.3M** on Oct 23 2026 when it began counting every ETHFI as circulating. No coin was created that day. The coin page carries a warning note for this, and our label is mixed flows, supply roughly steady.
-
-A flat count does not mean nothing moves. Team tokens still unlock every month, and the project buys ETHFI back every week. Both happen inside the coins that are already counted, so neither changes the number. The sections below walk through each one.
+The ether.fi ledger shows **0 ETHFI** of new supply and **0 ETHFI** removed between Sep 15 and Dec 14 2026, a net change of **0.00%**, with the next 90 days also at **0.00%**. The market-data reading for the same 90 days is **+3.41%**, so the gap is **3.41 percentage points**, and the ETHFI coin page carries a warning note. That gap is not new ETHFI: on-chain supply read **998,535,999 ETHFI** at both ends of the window, while the circulating figure in market data sat near **965.4M** until Oct 22 2026 and jumped **33.26M** on Oct 23 2026 to the full on-chain total. The label for ETHFI right now: a fixed-supply governance token whose whole supply is already counted, so supply is flat by structure.
 
 ## Sell pressure: where new ETHFI comes from
 
-Protocol inflation is zero. All **1B ETHFI** were created once, when the token launched in Mar 2024, and the token has no way to make more. About **1.46M** were later burned on Aug 8 2025, which is why **998.54M** exist today.
+Protocol inflation is **0 ETHFI**. All 1B ETHFI were made when ether.fi launched the token in March 2024, and the ETHFI contract has no function that can make more. Burns in August and September 2025 took **1.46M ETHFI** out, and the supply has stayed at 998,535,999 ETHFI since Sep 19 2025.
 
-Vesting unlocks book zero, but they are the row to read closely. The core team holds about 21.5% of all ETHFI on a three-year plan: nothing for the first year, then monthly parts of about **8.95M ETHFI** on the 15th. Sep 15, Oct 15 and Nov 15 2026 released about **26.84M**. Dec 15 2026, Jan 15 and Feb 15 2027 release about **26.84M** more, and the plan ends around Mar 15 2027. Market data already counts all of these coins as circulating, so the parts add nothing to the count. They are still coins that team members can sell, and that is real selling pressure on the market even though the supply number does not move.
+Vesting unlocks are **0 ETHFI** in the ledger, even though a schedule is still running. The ether.fi core team's share of 21.47% unlocks in monthly parts of about **8.95M ETHFI** on the 15th, until Mar 15 2027, with about **35.83M ETHFI** still to go. Two parts fell inside the window, on Oct 15 and Nov 15 2026, and three fall in the next 90 days. The team's distribution wallet had already sent out its last ETHFI by Jul 28 2026, and every ETHFI already counts as circulating, so these unlocks move coins that are already in the count. The investors' share finished vesting in early 2026.
 
-Foundation and unscheduled unlocks book zero. The DAO treasury and the Foundation moved large amounts in the window, but every wallet involved already counts as circulating, so the moves add nothing new. The details are in the overhang section below.
-
-Long-term locked or bankruptcy books zero. No court case or bankrupt firm holds ETHFI for a later payout.
+Foundation and unscheduled unlocks are **0 ETHFI**. The ether.fi treasury did move coins: its main wallet sent **20M ETHFI** to a rewards wallet on Oct 4 2026, and a second treasury wallet sent out 1M ETHFI on Oct 2 and again on Dec 3 2026. These wallets sit inside the circulating count, so their moves add no new ETHFI. Long-term locked or bankruptcy supply is also **0 ETHFI**: no court case or failed company holds ETHFI for a later payout.
 
 ## Buy pressure: where new ETHFI goes
 
-The programmatic buyback books zero, even though it is real buying. In a DAO vote that closed on Sep 3 2026, holders agreed that part of ether.fi's revenue from the card, swaps and staking would buy ETHFI on the market every week. From Sep 5 to Dec 4 2026 the buyback wallet bought **3.53M ETHFI**. It then passed every one of those coins on, to be paid as cashback to card users or kept by the Foundation. None were burned, so the coins stay in circulation and the count does not fall.
+The programmatic buyback books **0 ETHFI**, but it is very much alive. Since an ether.fi DAO vote on Sep 3 2026, part of ether.fi's revenue from its card, swaps and staking buys ETHFI on the market every week. From Sep 15 to Dec 14 2026 the buyback wallet bought **4.07M ETHFI**, and it bought about **542K ETHFI** more in the week from Dec 7 2026. Almost all of it was sent across a bridge to pay ETHFI cashback to card users, so the bought coins stay in the market and the buyback removes none of them from supply.
 
-The fee burn books zero. ether.fi does not burn ETHFI from its fees. Anyone can burn their own ETHFI, but no burn happened in the window; the last one was **1.46M ETHFI** on Aug 8 2025.
-
-Foundation buying books zero. In Nov 2025 holders approved a plan to spend up to **$50M** on ETHFI if the price stayed under $3. The money was never set aside, and the CEO has said the plan stalled when the market fell. Any coins the Foundation does buy would sit in wallets that already count as circulating.
-
-New long-term locks book zero. About **106.49M ETHFI** sits in the staking vault, down from **110.80M** on Sep 5 2026. Stakers can leave at any time, so staked ETHFI still counts as circulating and removes nothing.
+The protocol fee burn is **0 ETHFI**. ether.fi has no fee burn; the 1.46M ETHFI burned so far went in one-off burns, the last on Sep 19 2025. Foundation buying is **0 ETHFI**: a $50M treasury buyback approved in November 2025 showed no separate buying in the window. New long-term locks are **0 ETHFI**: about **106.03M ETHFI** sits in the ETHFI staking vault, down from 111.17M on Sep 15 2026, and staked ETHFI still counts as circulating.
 
 ## Foundation and overhang
 
-The DAO treasury is the biggest holder. Its main wallet held **173.2M ETHFI** on Sep 5 2026 and **153.2M** on Dec 4 2026, after it sent **20M** on Oct 4 2026 to a new rewards wallet. That rewards wallet backs the plan to pay every user reward in ETHFI, and it now holds **11.5M**.
+The largest ETHFI overhang is the DAO treasury wallet, holding **153.20M ETHFI** on Dec 14 2026, down from 173.20M on Sep 15 2026 after the Oct 4 move. The rewards wallet that received that 20M now holds **11.50M ETHFI** after paying out 8.5M. A second treasury wallet holds **11.88M ETHFI** and has been sending out about 1M ETHFI every month or two. Two smaller treasury wallets hold about **0.68M ETHFI**, and the foundation's operating and payout wallets hold about **5.1M ETHFI**. The buyback wallet itself held only about 34K ETHFI at the end of the window, because it passes coins on within days. The last part of the core team's schedule, about **35.83M ETHFI**, sits with team holders rather than in any lock on-chain.
 
-A second treasury wallet holds **11.88M ETHFI**, after sending out **1M** on Oct 2 and **1M** on Dec 3 2026. A third holds about **685K**, unchanged. The Foundation's operating wallet holds about **2.40M**, and the wallet that pays out rewards holds about **3.50M**. The buyback wallet holds nothing at the end of the window, because it passes on what it buys.
+Each of these wallets is read on-chain at every rebuild of this page. If the treasury's balance falls between rebuilds, the outflow is booked at the next rebuild, and because all ETHFI already counts as circulating, the bigger risk from these wallets is selling into the market rather than new supply in the count.
 
-On top of these, the core team still has about **35.8M ETHFI** to receive in its last four monthly parts, up to about Mar 15 2027. All of these coins already count as circulating. If any of the treasury wallets starts to send coins to exchanges, it will show up at the next check.
+## How ETHFI compares to other DeFi governance tokens
 
-## How ETHFI compares to other DeFi tokens
+ETHFI belongs to the fixed-supply group of DeFi governance tokens. Like Lido's LDO, ETHFI was fully made at launch with a 1B cap, has no ongoing issuance, and keeps a large DAO treasury that is the main source of future selling. Unlike tokens that pay validators or liquidity providers in new coins, ETHFI cannot grow its supply at all, so the ETHFI supply question is about who sells, not about how many coins get printed.
 
-Many DeFi governance tokens follow the same shape as ETHFI: a fixed supply made at launch, a long team and investor lock, and later a buyback paid for by protocol revenue. The difference is what happens to the coins that are bought. Some protocols burn them, which shrinks the supply. Others keep them in a treasury or hand them to stakers, which leaves the count flat.
+On the buy side, ETHFI sits closer to Aave than to burn-based tokens. Aave buys AAVE with protocol revenue and keeps it in its own treasury, and ether.fi buys ETHFI with revenue and pays it out as cashback, so in both cases the bought coins stay in the market. A token that burns what it buys back, or that destroys part of every fee, shrinks its supply over time; ETHFI stopped its one-off burns in September 2025 and does not burn any fee.
 
-ether.fi sits in the second group, with a twist: most of what it buys goes back out as cashback to people who spend with its card. That makes the buyback a way to pay for users as much as a way to support the token. Compared with tokens that still print new coins for stakers or farmers, ETHFI has no new supply at all. Compared with tokens that burn what they buy, it has no shrinking supply either.
+The real difference for ETHFI is the cashback loop. Every ETHFI the buyback takes off the market is handed back to card users within days, so the net effect on the market depends on whether those users hold or sell, and that does not show up as a change in supply at all.
 
 ## What to watch in the next 90 days
 
-**Dec 15 2026, Jan 15 and Feb 15 2027:** the next three monthly team parts, about 8.95M ETHFI each. They do not change the count, but watch whether they move to exchanges.
+**Dec 15 2026:** the next core-team part of about 8.95M ETHFI unlocks; it adds nothing to the count, but it is the date to watch for team selling.
 
-**Every week:** the revenue buyback. If its size grows or the share kept by the Foundation goes up, more ETHFI stays off the market. If ether.fi ever starts burning what it buys, the count would fall for the first time since Aug 2025.
+**Jan 15 and Feb 15 2027:** two more core-team parts of about 8.95M ETHFI each, with the final part due on Mar 15 2027, just after this window.
 
-**The rewards wallet:** it holds 11.5M ETHFI from the 20M sent on Oct 4 2026. How fast it pays out shows how much of the user cashback is covered by buying versus by the treasury.
+**Around Jan 21 2027:** the Oct 23 2026 jump in the circulating figure drops out of the 90-day market-data window, and the warning note on the ETHFI coin page should clear.
 
-**Around Jan 21 2027:** the gap with other trackers should close, once their 90-day look-back passes the Oct 23 2026 jump.
+**Every week:** the size of the ETHFI buyback, and whether the bought coins start staying in the treasury instead of going out as cashback; a change there would turn the buyback into real buy pressure.
+
+**The DAO treasury:** any large move out of the 153.20M ETHFI treasury wallet, or a new DAO vote that spends or burns treasury ETHFI.
 
 ## Summary
 
-ETHFI supply stayed at **998,535,999** coins from Sep 5 to Dec 4 2026, a change of **0.00%**, and the next 90 days look the same.
+ETHFI supply was flat at **0.00%** over the 90 days to Dec 14 2026 and is expected to stay at **0.00%** for the next 90 days, because the ETHFI supply is fixed at 998,535,999 and all of it already counts as circulating. The core team's monthly ETHFI unlocks of about 8.95M and the weekly ether.fi buyback of 4.07M ETHFI over the window both move coins inside the market rather than in or out of it. The main risk for ETHFI holders is selling from the 153.20M ETHFI DAO treasury and from team wallets, not new supply. The market-data reading of +3.41% reflects a one-day change on Oct 23 2026 in how ETHFI's circulating supply is counted, and the ETHFI cap of 1B can never be exceeded.
 
-The token cannot make new coins, and no ETHFI was burned in the window.
-
-The core team still receives about **26.84M ETHFI** every three months until about Mar 2027, and the weekly buyback bought **3.53M**, but both move coins that already count as circulating.
-
-Other trackers show **+3.42%** because their supply figure jumped on Oct 23 2026, not because any ETHFI was created.
-
-*MrNasdog Pressure Framework analysis of ETHFI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 4 2026.*
+*MrNasDog Pressure Framework analysis of ETHFI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 14 2026.*

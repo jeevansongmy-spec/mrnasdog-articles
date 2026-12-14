@@ -1,6 +1,6 @@
 ---
 title:         "APT Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "Is APT inflationary? 27.16M APT of unlocks and 4.74M of staking pay vs a 449K gas burn: +3.53% in 90 days, and about +2.01% next as unlocks get smaller."
+description:   "Is APT inflationary? 20.40M APT of unlocks and 4.72M of staking pay vs a 449.51K gas burn: +2.76% in 90 days, and about +2.00% next as unlocks shrink."
 canonical_url: "https://mrnasdog.com/research/apt/inflation"
 tags:          ["crypto", "apt", "aptos", "layer1"]
 published:     true
@@ -10,62 +10,62 @@ published:     true
 <!-- main-page -->
 ➜ Start with the Aptos coin page for the short answer (should you buy APT?) and its price drivers: [mrnasdog.com/research/apt](https://mrnasdog.com/research/apt)
 
-# APT Inflation Analysis · December 2026 · Supply growing · projected to keep growing
-
-APT supply is growing, and it will keep growing, only more slowly. From Sep 5 to Dec 4 2026 about **31.90M APT** joined the coins in circulation, from monthly unlocks and staking pay, while the gas burn destroyed about **448.78K APT**. That leaves supply up a net **+3.53%** in 90 days, with about **+2.01%** expected in the next 90 days now that the team and early-backer unlocks are over. Other trackers show about **+3.62%**, so the two readings agree. Aptos has a hard cap of **2.1B APT**, far above today's total.
+**TL;DR** — APT supply is growing. Between Sep 15 and Dec 14 2026 about **25.11M APT** reached the market, **20.40M** from monthly unlocks and **4.72M** as staking pay, while gas fees burned **449.51K APT**, for a net rise of **+2.76%**. The last team and early-backer unlock went out on Oct 11 2026, so the next 90 days look lighter at about **+2.00%**; the on-chain monitor read **+2.85%** for the same stretch.
 
 ## The verdict, in one paragraph
 
-Aptos is inflationary. In the 90 days to Dec 4 2026 the sell side added **31.90M APT** and the buy side removed **448.78K APT**, a net gain of **+3.53%** on about **889.96M APT** in circulation. Other trackers put the same 90 days at **+3.62%**, a gap of **0.08** points, so the coin page carries no warning note. The label is simple: supply growing, and projected to keep growing, at about **+2.01%** over the next 90 days. The big change of the quarter is that the last unlocks for the core team and early backers came on Oct 11 2026. Each month from here brings **4.54M APT** instead of 11.31M, so the pace of new supply roughly halves.
+APT added about **24.66M** coins to the market in the 90 days to Dec 14 2026, which is **+2.76%** on a circulating supply of **894.96M APT**. The on-chain monitor printed **+2.85%** over the same days, a gap of **0.10** of a point, so the coin page carries no warning note. The label is simple: supply growing, and projected to keep growing, only more slowly. Unlocks did four fifths of the work. Staking pay did most of the rest, and the gas burn, even after Aptos raised fees tenfold in March 2026, took back less than one coin in fifty of what came in.
 
 ## Sell pressure: where new APT comes from
 
-**Protocol inflation, about 4.74M APT.** Aptos pays the people who stake APT with brand-new coins at the end of every epoch, a round of about two hours. The pay rate is **2.6%** a year on the **726M to 752M APT** staked over the window, which came to about **4.74M APT** from Sep 5 to Dec 4 2026, close to 52,600 a day. The rate was halved from 5.19% by a governance vote in March 2026 and has sat at its floor since, so the next 90 days should bring about the same amount.
+**Staking pay.** Aptos makes new APT every two hours and pays it to everyone who stakes. The yearly rate has sat at its **2.6%** floor since a vote in March 2026 halved it from 5.19%. From Sep 15 to Dec 14 2026 that pay came to **4.72M APT**. The amount follows the stake, which rose to about **768M APT** in early November and has since fallen to **720M**, so the pay per day is now a little lower than the window average.
 
-**Vesting unlocks, about 27.16M APT.** Three monthly unlocks fell inside the window. On Sep 11 and Oct 11 2026, **11.31M APT** opened each time, the final payments to the core team and the early backers, who had been paid monthly since their one-year wait ended in October 2023. On Nov 11 2026 only the community and Foundation share opened, **4.54M APT**. That smaller amount repeats every month until October 2032, so the next 90 days hold about **13.63M APT**, on Dec 11 2026, Jan 11 2027 and Feb 11 2027.
+**Monthly unlocks.** Three unlocks landed in the window. On Oct 11 2026 **11.31M APT** opened, the final payment that still included the team and early backers, whose four years of monthly unlocks are now over. On Nov 11 and Dec 11 2026 the Community and Foundation pools released **4.54M APT** each. Together that is **20.40M APT**, the single largest source of new coins on Aptos.
 
-**Foundation and unscheduled unlocks, zero.** The Aptos Foundation manages the locked community and Foundation coins, but none of them came out early in the window. Every coin that opened matched the monthly calendar already counted above.
+**Foundation and surprise releases.** Nothing was released outside the monthly calendar, so this line books zero. The Foundation pays grants from coins it already holds, and those coins already count as circulating.
 
-**Long-term locked or bankruptcy, zero.** No court case or failed company is holding APT for a later payout, so nothing on this line can reach the market.
+**Locked or bankruptcy coins.** No court case or failed company is holding APT for a later payout, so this line is zero too.
 
 ## Buy pressure: where new APT goes
 
-**Programmatic buyback, zero.** Aptos has no buyback running. In its 2026 token plan the Foundation said it is looking at one, paid for from cash on hand and future income, but it has named no wallet, no size and no start date.
+**Gas burn.** Every fee on Aptos is paid in APT and destroyed. In the window users burned about **551K APT**; a small share, about **102K**, is made again every two hours as a payback to the validators who build blocks. What left the supply for good was **449.51K APT**. The tenfold fee rise of March 2026 helps, yet the burn is still less than a tenth of staking pay alone.
 
-**Protocol fee burn, about 448.78K APT.** Every gas fee on Aptos is burned the moment it is paid, and a small slice is handed back to the block makers at the end of each epoch. After that payback, about **448.78K APT** was destroyed from Sep 5 to Dec 4 2026, close to 5,000 a day. Gas prices were raised tenfold in 2026, which is why the burn is this large for a chain with fees of a fraction of a cent. Even so, the burn takes back less than a tenth of what staking pays out.
+**Buyback.** Zero. In February 2026 the Foundation said it is studying a buyback paid from its own cash or future income, but as of Dec 14 2026 there is no wallet, no size and no start date.
 
-**Foundation buy, zero.** The Foundation bought no APT in the window. BitGo took a position in APT on Nov 10 2026, but those were coins already in circulation, so the count of coins did not change.
+**Foundation buying.** Zero. The Foundation did not buy APT in the window. BitGo said on Nov 10 2026 that it took an APT position for its own books without giving a size; those were coins already on the market.
 
-**New long-term lock, zero.** The Foundation pledged in 2026 to keep **210M APT** staked for good and never sell it. Those coins already count as circulating, and staked APT stays circulating, so the pledge does not lower the count. Nothing new was locked away in the window.
+**New long-term lock.** Zero. Staked APT still counts as circulating, so a bigger stake removes nothing. The Foundation has pledged to stake **210M APT** forever and never sell them, but no wallet has been published and the market count still includes those coins.
 
 ## Foundation and overhang
 
-The one large block of coins still waiting is the locked community and Foundation pool, about **322.58M APT** on Dec 4 2026, managed by the Aptos Foundation. It opens at **4.54M APT** a month, 3.21M for the community and 1.33M for the Foundation, with the last payment due in October 2032. If it ever opens faster than that calendar, the extra would show up as new sell pressure.
+The Aptos Foundation looks after the two pools that are still locked: the Community pool and its own Foundation pool. Together they held **318.04M APT** on Dec 14 2026, about a third of everything already circulating. They open on a fixed calendar, close to **4.54M APT** on the 11th of each month, which at today's pace runs until about 2032.
 
-The Foundation's **210M APT** staking pledge is the other name to know. It is not waiting to unlock; those coins are already counted as circulating. The pledge matters because the Foundation has promised not to sell them, which keeps a large holder off the market while it lives on the staking pay those coins earn.
+The Foundation's **210M APT** stake-forever pledge is the other number holders watch. It is a promise, not yet a visible lock, and the coins sit inside the circulating count. If the pledge is kept, those coins never reach the market; if it is not, nothing in the count changes either, because they are already in it.
 
 ## How APT compares to other proof-of-stake Layer 1 chains
 
-Aptos sits between the two common designs. Like Ethereum, it pays stakers with new coins and burns fees, but on Ethereum the fee burn can cancel much of the new supply on busy days, while on Aptos the burn is a small fraction of the staking pay. Like Solana, it has a pay rate that was meant to fall over time; Aptos has already reached its floor of 2.6% a year, so its pay cannot shrink further without a new vote.
+Aptos now looks like a chain past its launch phase but not yet free of it. The team and early-backer unlocks ended in October 2026, which most young proof-of-stake chains still have ahead of them, and the staking rate was cut to a **2.6%** floor, low for the group. What keeps APT supply growing is the slow monthly release of the Community and Foundation pools, about **13.63M APT** every 90 days for years.
 
-The bigger difference is the unlock calendar. Sui, the other large chain built on the Move language, pays stakers from a fund minted at launch and also releases locked coins every month. Aptos now has both a fixed cap of 2.1B APT and a monthly unlock that has just dropped by about 60%. For APT, unlocks still add about three times more new coins than staking pay, so the calendar, not the pay rate, decides most of the supply story until 2032.
+Sui, the closest Move-language rival, has a fixed total, and pays stakers from a pool minted at launch, so its new coins also come from scheduled releases rather than fresh minting. Solana mints new SOL on a falling yearly schedule and burns part of each fee. Ethereum has no unlocks at all and burns a larger share of its fees. Against all three, Aptos stands out for how small its burn is next to its releases: even with fees ten times higher than a year ago, users destroy well under one APT for every ten paid to stakers.
 
 ## What to watch in the next 90 days
 
-**Dec 11 2026:** the next monthly unlock of **4.54M APT**, the second at the new, smaller size. It is already counted in the next-90-day figure.
+**Jan 11, Feb 11 and Mar 11 2027.** Three Community and Foundation unlocks of about **4.54M APT** each, **13.63M** in all. These are already booked in the next 90 days.
 
-**Jan 11 2027 and Feb 11 2027:** two more unlocks of **4.54M APT** each. Together the three unlocks bring about **13.63M APT**, half of the 27.16M in the last 90 days.
+**The post-quantum account vote.** Aptos Labs plans to put quantum-safe accounts to a one-week vote and wants them live on mainnet by the end of December 2026. The vote changes security, not supply.
 
-**The buyback the Foundation is studying:** if it names a wallet and starts buying before March 2027, that buying would count on the buy side for the first time. Until then it stays at zero.
+**The stake level.** Staking pay follows the amount staked. The stake fell from about 768M to **720M APT** between November and Dec 14 2026; if it keeps falling, the next 90 days of staking pay come in under the **4.72M** booked here.
 
-**AIP-137, post-quantum signatures:** the proposal cleared review around Dec 4 2026 and now waits for an on-chain vote. It changes how accounts sign, not how many APT exist, so it has no effect on supply.
+**A buyback or a visible 210M lock.** Either would be the first real buy-side line on Aptos besides the burn. Neither had a date on Dec 14 2026.
 
 ## Summary
 
-APT supply grew **+3.53%** from Sep 5 to Dec 4 2026, mostly from three monthly unlocks worth **27.16M APT** and **4.74M APT** of staking pay.
+APT supply grew about **2.76%** in the 90 days to Dec 14 2026, driven by **20.40M APT** of monthly unlocks and **4.72M APT** of staking pay.
 
-The gas burn destroyed about **448.78K APT**, and there is no buyback yet.
+The gas burn removed **449.51K APT**, too little to change the direction even after the tenfold fee rise of March 2026.
 
-With the last team and early-backer unlocks paid on Oct 11 2026, the next 90 days should add about **+2.01%**, from **4.54M APT** monthly unlocks and steady staking pay.
+With the team and early-backer unlocks finished on Oct 11 2026, the next 90 days should add about **2.00%**, mostly from three Community and Foundation unlocks of 4.54M APT each.
 
-The Aptos Foundation still manages about **322.58M APT** of locked coins that open monthly until October 2032, and other trackers agree with this reading within a tenth of a point.
+About **318.04M APT** stays locked in the two Foundation-run pools and will keep reaching the market each month until about 2032.
+
+*Checked Dec 14 2026. Data + explanation only. Not financial advice.*

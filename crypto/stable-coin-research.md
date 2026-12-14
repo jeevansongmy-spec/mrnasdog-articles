@@ -1,6 +1,6 @@
 ---
 title:         "Is STABLE Inflationary? 0.00% Supply in 90 Days"
-description:   "How much new STABLE is coming? 0.00% in the next 90 days, 0.00% in the next year — checked Dec 4 2026."
+description:   "How much new STABLE is coming? 0.00% in the next 90 days, +0.76% in the next year — checked Dec 14 2026."
 canonical_url: "https://mrnasdog.com/research/stable"
 content_type:  "coin_hub"
 tags:          ["crypto", "stable", "stable", "should-i-buy"]
@@ -8,13 +8,13 @@ published:     true
 ---
 # Is STABLE Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/stable, updated Dec 11 2026*
+*From https://mrnasdog.com/research/stable, updated Dec 14 2026*
 
-How much new STABLE is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 4 2026.
+How much new STABLE is coming? **0.00%** in the next 90 days, **+0.76%** in the next year — checked Dec 14 2026.
 
 - **Signal:** mixed for Stable
 - **Score:** 5/10 — supply 4.5/5, demand 0.5/5
-- **Supply growth:** 0.00% in 90 days · 0.00% in a year
+- **Supply growth:** 0.00% in 90 days · +0.76% in a year
 - **How much people want it:** very low (0.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
@@ -22,41 +22,41 @@ How much new STABLE is coming? **0.00%** in the next 90 days, **0.00%** in the n
 
 ### Is STABLE inflationary or deflationary?
 
-STABLE is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and 0.00% over the next year (checked Dec 4 2026). New STABLE and removed STABLE about cancel out.
+STABLE is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and +0.76% over the next year (checked Dec 14 2026). New STABLE and removed STABLE about cancel out.
 
 ### What is the STABLE inflation rate in 2026?
 
-About 0.00% a year: that is how much STABLE supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 4 2026). That puts STABLE #86 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.76% a year: that is how much STABLE supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 14 2026). That puts STABLE #87 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next STABLE token unlock?
 
-No dated STABLE unlock is scheduled in the next 90 days (checked Dec 4 2026).
+No dated STABLE unlock is scheduled in the next 90 days (checked Dec 14 2026).
 
 ### Is any STABLE burned or bought back?
 
-Not in a way that removes STABLE today: nothing takes STABLE off the market over the next 90 days (checked Dec 4 2026). One cancelled governance proposal burned 25,000.5 STABLE on Nov 23 2026. There is no buyback and no fee burn, because fees on Stable are paid in USDT0.
+Not in a way that removes STABLE today: nothing takes STABLE off the market over the next 90 days (checked Dec 14 2026). A cancelled governance proposal burned 25,000.5 STABLE on Nov 23 2026. Gas is paid in USDT, so normal use burns no STABLE, and there is no buyback.
 
 ### Where does new STABLE supply come from?
 
-Almost no new STABLE reaches the market over the next 90 days (checked Dec 4 2026). Nothing new: no STABLE was minted or unlocked in the last 90 days, and the 82B locked team, investor and Foundation coins release nothing before Dec 8 2027.
+Almost no new STABLE reaches the market over the next 90 days (checked Dec 14 2026). No STABLE was made or unlocked in 90 days. All 100B were created at launch, and the 82B under the Universal Lock release nothing before Dec 8 2027.
 
 ### How much STABLE is in circulation?
 
-About 18B STABLE is in circulation (checked Dec 4 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
+About 18B STABLE is in circulation (checked Dec 14 2026). Over the next 90 days that changes 0.00%, and over a year +0.76%.
 
-### Does STABLE have more new supply than ZRO, ETHFI or STX?
+### Does STABLE have more new supply than TIA, KITE or FET?
 
-Over the next 90 days (checked Dec 4 2026): STABLE 0.00%, ZRO +17.30%, ETHFI 0.00%, STX +1.26%. STABLE sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 14 2026): STABLE 0.00%, TIA +2.29%, KITE +17.56%, FET +5.50%. STABLE has the least new supply of these 4 coins.
 
 ## New STABLE hitting the market
 
-Stable made all 100B STABLE at launch and mints no more. 18B circulate; the other 82B stay locked until Dec 8 2027, then release in steps through 2029.
+Stable made all 100B STABLE at launch and pays validators in USDT, so no new STABLE came out in 90 days. 82B stay under one lock until at least Dec 8 2027; a cancelled vote burned 25,000.5 STABLE.
 
-Stable adds 0.00% new supply in the next 90 days and 0.00% over a year — supply scores 4.5/5 (flat) (place 86 of 100).
+Stable adds 0.00% new supply in the next 90 days and +0.76% over a year — supply scores 4.5/5 (flat) (place 87 of 101).
 
 ## Who wants Stable right now
 
-Demand reads **very low** (0.5/5), #100 of 109 coins we track — that is how much people want STABLE now and how much buying could still come.
+Demand reads **very low** (0.5/5), #102 of 110 coins we track — that is how much people want STABLE now and how much buying could still come.
 
 A deeper STABLE demand breakdown is on the page for members.
 
@@ -72,25 +72,25 @@ Good for the price: More dollars on Stable. Bad for it: Dollars leave Stable. No
 
 | Date | Stablecoins on Stable |
 |---|---|
-| Nov 14 2026 | $31.1M |
 | Nov 24 2026 | $46.7M |
 | Nov 30 2026 | $45.9M |
 | Dec 4 2026 | $53.2M |
+| Dec 14 2026 | $63.7M |
 
-*Checked Dec 4 2026*
+*Checked Dec 14 2026*
 
 ### ▼ Rival chains
 
-Stable still near 1%; Arc leads, Tempo passed Plasma.
+Stable under 2%; Arc holds half, Plasma keeps shrinking.
 
 Stable gains share → price up · Rivals take the dollars → price down. Right now it points down.
 
 | When | Who holds what |
 |---|---|
 | Mar 2026 | Stable 1.6% · Plasma 98.4% |
-| Dec 2026 | Stable 1.3% · Plasma 26.2% · Arc 45.7% · Tempo 26.8% |
+| Dec 2026 | Stable 1.6% · Plasma 21.5% · Arc 49.3% · Tempo 27.6% |
 
-*Checked Dec 4 2026*
+*Checked Dec 14 2026*
 
 ## Read more on STABLE
 
