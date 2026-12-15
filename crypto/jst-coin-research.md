@@ -8,7 +8,7 @@ published:     true
 ---
 # Is JUST (JST) Inflationary? −1.21% Supply in 90 Days
 
-*From https://mrnasdog.com/research/jst, updated Dec 11 2026*
+*From https://mrnasdog.com/research/jst, updated Dec 15 2026*
 
 How much new JST is coming? **−1.21%** in the next 90 days, **−4.85%** in the next year — checked Dec 11 2026.
 
@@ -33,7 +33,7 @@ More money deposited → price up · Deposits leave → price down. Now: ▼ dow
 | Sep 30 2026 | $3.87B |
 | Oct 31 2026 | $3.59B |
 | Nov 30 2026 | $2.88B |
-| Dec 12 2026 | $2.48B |
+| Dec 15 2026 | $2.5B |
 
 *Checked Dec 11 2026*
 
@@ -60,11 +60,11 @@ Sanctions ruling disputed Dec 10; Sun refiled WLFI suit in state court.
 
 JST makes no new coins, and JUST spends its income on buying JST and burning it every quarter, so the supply only goes down.
 
-JUST adds −1.21% new supply in the next 90 days and −4.85% over a year — supply scores 5/5 (shrinking) (place 105 of 101).
+JUST adds −1.21% new supply in the next 90 days and −4.85% over a year — supply scores 5/5 (shrinking) (place 104 of 101).
 
 ## Demand: how much people want JST
 
-Demand reads **modest** (2.5/5), #47 of 110 coins we track — that is how much people want JST now and how much buying could still come.
+Demand reads **modest** (2.5/5), #48 of 110 coins we track — that is how much people want JST now and how much buying could still come.
 
 A deeper JST demand breakdown is on the page for members.
 
@@ -94,9 +94,9 @@ Almost no new JST reaches the market over the next 90 days (checked Dec 11 2026)
 
 About 8.02B JST is in circulation (checked Dec 11 2026). Over the next 90 days that changes −1.21%, and over a year −4.85%.
 
-### Does JST have more new supply than VVV, ICP or MORPHO?
+### Does JST have more new supply than M, VVV or ONDO?
 
-Over the next 90 days (checked Dec 11 2026): JST −1.21%, VVV +2.80%, ICP +0.56%, MORPHO +5.97%. JST has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 11 2026): JST −1.21%, M +1.44%, VVV +2.45%, ONDO +35.12%. JST has the least new supply of these 4 coins.
 
 ## More on JUST
 

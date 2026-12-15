@@ -8,14 +8,14 @@ published:     true
 ---
 # PONS Inflation Rate: −2.92% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pons — numbers checked Dec 13 2026*
+*Source: https://mrnasdog.com/research/pons — numbers checked Dec 15 2026*
 
 **−2.92%** in 90 days, **−11.67%** in a year: that is how fast PONS supply changes as of Dec 13 2026.
 
 - **Signal:** positive — PONS, read by supply and demand
-- **Score:** 9/10 — supply 5/5, demand 4/5
+- **Score:** 9.5/10 — supply 5/5, demand 4.5/5
 - **Supply growth:** −2.92% in 90 days · −11.67% in a year
-- **How much people want it:** strong (4/5)
+- **How much people want it:** very strong (4.5/5)
 - **Price drivers:** 2 ▲ price up · 1 ▼ price down
 
 ## PONS supply
@@ -26,7 +26,7 @@ Expect −2.92% more PONS in 90 days (−11.67% over the year). On supply alone 
 
 ## Demand today
 
-How much do people want PONS? **strong** — 4 out of 5, #9 of 110.
+How much do people want PONS? **very strong** — 4.5 out of 5, #5 of 110.
 
 A deeper PONS demand breakdown is on the page for members.
 
@@ -60,7 +60,7 @@ Chain meme trading kept cooling in the last 30 days; PONS follows.
 | Sep 30 2026 | $56B |
 | Oct 31 2026 | $27.8B |
 | Nov 30 2026 | $17.3B |
-| Dec 14 2026 | $14.5B |
+| Dec 15 2026 | $14.1B |
 
 *Checked Dec 13 2026*
 

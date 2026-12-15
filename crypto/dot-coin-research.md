@@ -8,11 +8,11 @@ published:     true
 ---
 # Polkadot (DOT) Tokenomics: +0.80% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/dot (checked Dec 11 2026)*
+*Originally published at https://mrnasdog.com/research/dot (checked Dec 15 2026)*
 
 As of Dec 11 2026, new Polkadot supply runs at **+0.80%** over 90 days and **+3.26%** over 12 months.
 
-- **Signal today:** negative (Dec 11 2026)
+- **Signal today:** negative (Dec 15 2026)
 - **MrNasDog score:** 5/10 — supply 2/5, demand 3/5
 - **New coins:** +0.80% in 90 days · +3.26% in a year
 - **Demand:** moderate (3/5)
@@ -26,7 +26,7 @@ New DOT: +0.80% in 90 days, +3.26% in a year. Supply score 2/5, "growing", #47 o
 
 ## Demand: how much people want DOT
 
-Polkadot demand: 3/5 (**moderate**), place #32 among 110 coins — interest today plus the buying that could come later.
+Polkadot demand: 3/5 (**moderate**), place #31 among 110 coins — interest today plus the buying that could come later.
 
 The members-only part of DOT's demand section is not included.
 
@@ -45,7 +45,7 @@ Good for the price: ETF holds more DOT. Bad for it: ETF holders sell. Today: the
 | Oct 12 2026 | 10.2 M DOT |
 | Oct 31 2026 | 10.1 M DOT |
 | Nov 30 2026 | 10 M DOT |
-| Dec 12 2026 | 10 M DOT |
+| Dec 15 2026 | 10 M DOT |
 
 *Checked Dec 11 2026*
 
@@ -90,9 +90,9 @@ In our count, about 13.8M new DOT reaches the market over the next 90 days (chec
 
 About 1.72B DOT is in circulation (checked Dec 11 2026). Over the next 90 days that changes +0.80%, and over a year +3.26%.
 
-### Does DOT have more new supply than ASTER, ALGO or ETC?
+### Does DOT have more new supply than SKY, MORPHO or BGB?
 
-Over the next 90 days (checked Dec 11 2026): DOT +0.80%, ASTER +0.18%, ALGO +0.34%, ETC +0.59%. DOT has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 11 2026): DOT +0.80%, SKY −0.79%, MORPHO +6.38%, BGB 0.00%. DOT sits in the middle of these 4 coins.
 
 ## More on Polkadot
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Quant (QNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/qnt, updated Dec 11 2026*
+*From https://mrnasdog.com/research/qnt, updated Dec 15 2026*
 
 How much new QNT is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 10 2026.
 
@@ -26,7 +26,7 @@ Quant adds 0.00% new supply in the next 90 days and 0.00% over a year — supply
 
 ## How strong is Quant demand?
 
-Demand reads **modest** (2.5/5), #47 of 109 coins we track — that is how much people want QNT now and how much buying could still come.
+Demand reads **modest** (2.5/5), #48 of 110 coins we track — that is how much people want QNT now and how much buying could still come.
 
 The members-only part of QNT's demand section is not included.
 
@@ -45,7 +45,7 @@ Good for the price: Coins stay put. Bad for it: Coins leave wallets. Today: the 
 | Oct 31 2026 | 600 K QNT | 600 K QNT |
 | Nov 29 2026 | 600 K QNT | — |
 | Nov 30 2026 | 600 K QNT | 600 K QNT |
-| Dec 11 2026 | 600 K QNT | 600 K QNT |
+| Dec 15 2026 | 600 K QNT | 600 K QNT |
 
 *Checked Dec 10 2026*
 
@@ -76,7 +76,7 @@ Quant (QNT) is flat, neither inflationary nor deflationary right now: its supply
 
 ### What is the QNT inflation rate in 2026?
 
-About 0.00% a year: that is how much Quant (QNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 10 2026). That puts QNT #89 of 100 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much Quant (QNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 10 2026). That puts QNT #90 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next QNT token unlock?
 
@@ -94,9 +94,9 @@ Almost no new QNT reaches the market over the next 90 days (checked Dec 10 2026)
 
 About 14.6M QNT is in circulation (checked Dec 10 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does QNT have more new supply than TAO, OKB or AAVE?
+### Does QNT have more new supply than TAO, OKB or PEPE?
 
-Over the next 90 days (checked Dec 10 2026): QNT 0.00%, TAO +2.67%, OKB 0.00%, AAVE +0.12%. QNT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 10 2026): QNT 0.00%, TAO +2.67%, OKB 0.00%, PEPE 0.00%. QNT sits in the middle of these 4 coins.
 
 ## Read more on QNT
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Is STABLE Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/stable, updated Dec 14 2026*
+*From https://mrnasdog.com/research/stable, updated Dec 15 2026*
 
 How much new STABLE is coming? **0.00%** in the next 90 days, **+0.76%** in the next year — checked Dec 14 2026.
 
 - **Signal:** mixed for Stable
-- **Score:** 5/10 — supply 4.5/5, demand 0.5/5
+- **Score:** 4.5/10 — supply 4.5/5, demand 0/5
 - **Supply growth:** 0.00% in 90 days · +0.76% in a year
-- **How much people want it:** very low (0.5/5)
+- **How much people want it:** minimal (0/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## STABLE tokenomics: questions and answers
@@ -56,7 +56,7 @@ Stable adds 0.00% new supply in the next 90 days and +0.76% over a year — supp
 
 ## Who wants Stable right now
 
-Demand reads **very low** (0.5/5), #102 of 110 coins we track — that is how much people want STABLE now and how much buying could still come.
+Demand reads **minimal** (0/5), #108 of 110 coins we track — that is how much people want STABLE now and how much buying could still come.
 
 A deeper STABLE demand breakdown is on the page for members.
 

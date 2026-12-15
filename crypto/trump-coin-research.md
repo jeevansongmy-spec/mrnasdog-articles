@@ -8,14 +8,14 @@ published:     true
 ---
 # Official Trump (TRUMP) Inflation Rate: +10.88% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/trump — numbers checked Dec 11 2026*
+*Source: https://mrnasdog.com/research/trump — numbers checked Dec 15 2026*
 
 **+10.88%** in 90 days, **+43.54%** in a year: that is how fast Official Trump (TRUMP) supply changes as of Dec 5 2026.
 
 - **Signal today:** negative — TRUMP, read by supply and demand
-- **MrNasDog score:** 2.5/10 — supply 0/5, demand 2.5/5
+- **MrNasDog score:** 2/10 — supply 0/5, demand 2/5
 - **New coins:** +10.88% in 90 days · +43.54% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** weak (2/5)
 - **Drivers:** 0 ▲ price up · 3 ▼ price down
 
 ## Official Trump (TRUMP) supply: questions people ask
@@ -56,7 +56,7 @@ Expect +10.88% more TRUMP in 90 days (+43.54% over the year). On supply alone Of
 
 ## Who wants Official Trump right now
 
-How much do people want TRUMP? **modest** — 2.5 out of 5, #47 of 109.
+How much do people want TRUMP? **weak** — 2 out of 5, #62 of 110.
 
 (Members see more TRUMP demand detail on the page; it is not repeated here.)
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Sei Network (SEI) Tokenomics: +4.97% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/sei (checked Dec 11 2026)*
+*Originally published at https://mrnasdog.com/research/sei (checked Dec 15 2026)*
 
 As of Dec 5 2026, new Sei Network supply runs at **+4.97%** over 90 days and **+16.27%** over 12 months.
 
-- **Long-run signal:** negative (Dec 11 2026)
-- **Score:** 2/10 — supply 0.5/5, demand 1.5/5
+- **Long-run signal:** negative (Dec 15 2026)
+- **Score:** 1.5/10 — supply 0.5/5, demand 1/5
 - **New supply:** +4.97% in 90 days · +16.27% in a year
-- **Demand:** very weak (1.5/5)
+- **Demand:** low (1/5)
 - **Price drivers:** 1 ▲ price up · 2 ▼ price down
 
 ## Is SEI inflationary? Questions about Sei Network supply
@@ -26,7 +26,7 @@ Sei Network (SEI) is inflationary right now: its supply changes +4.97% over the 
 
 ### What is the SEI inflation rate in 2026?
 
-About +16.27% a year: that is how much Sei Network (SEI) supply changes over the next 12 months, with +4.97% in the next 90 days (checked Dec 5 2026). That puts SEI #16 of 100 coins we track for new supply (#1 = the most new supply).
+About +16.27% a year: that is how much Sei Network (SEI) supply changes over the next 12 months, with +4.97% in the next 90 days (checked Dec 5 2026). That puts SEI #16 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SEI token unlock?
 
@@ -56,7 +56,7 @@ New SEI: +4.97% in 90 days, +16.27% in a year. Supply score 0.5/5, "flooding".
 
 ## Demand: how much people want SEI
 
-Sei Network demand: 1.5/5 (**very weak**), place #78 among 109 coins — interest today plus the buying that could come later.
+Sei Network demand: 1/5 (**low**), place #92 among 110 coins — interest today plus the buying that could come later.
 
 The members-only part of SEI's demand section is not included.
 
@@ -112,7 +112,7 @@ Dollars on Sei are down about 60% since Dec 31 2025.
 | Sep 30 2026 | $48M |
 | Oct 31 2026 | $34.6M |
 | Nov 30 2026 | $39.6M |
-| Dec 11 2026 | $38.3M |
+| Dec 15 2026 | $37.1M |
 
 *Checked Dec 5 2026*
 

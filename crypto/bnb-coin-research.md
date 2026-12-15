@@ -8,7 +8,7 @@ published:     true
 ---
 # BNB Supply & Demand: −1.27% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/bnb · checked Dec 11 2026*
+*Live page: https://mrnasdog.com/research/bnb · checked Dec 15 2026*
 
 BNB supply changes **−1.27%** over the next 90 days and **−5.53%** over a year (checked Dec 5 2026).
 
@@ -22,7 +22,7 @@ BNB supply changes **−1.27%** over the next 90 days and **−5.53%** over a ye
 
 Nothing is minted, and two burns, a quarterly Auto-Burn and a fee burn, cut the BNB supply by about 1.26% every 90 days.
 
-Over the next 90 days BNB supply changes −1.27%; across a full year, −5.53%. That puts supply at 5/5 (shrinking) (place 106 of 100).
+Over the next 90 days BNB supply changes −1.27%; across a full year, −5.53%. That puts supply at 5/5 (shrinking) (place 105 of 101).
 
 ## BNB price drivers
 
@@ -64,7 +64,7 @@ They hold more → price up · They sell → price down. Right now it points up.
 
 ## Demand: how much people want BNB
 
-People's appetite for BNB is **strong**: 3.5/5, ranked #19 of 109.
+People's appetite for BNB is **strong**: 3.5/5, ranked #20 of 110.
 
 The members-only part of BNB's demand section is not included.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # ether.fi (ETHFI) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ethfi · checked Dec 14 2026*
+*Live page: https://mrnasdog.com/research/ethfi · checked Dec 15 2026*
 
 ether.fi (ETHFI) supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 14 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days ETHFI supply changes 0.00%; across a full year, 0.00%. Tha
 
 ## Demand today
 
-People's appetite for ether.fi is **moderate**: 3/5, ranked #32 of 110.
+People's appetite for ether.fi is **moderate**: 3/5, ranked #31 of 110.
 
 Extra ether.fi demand detail for members stays on the live page.
 

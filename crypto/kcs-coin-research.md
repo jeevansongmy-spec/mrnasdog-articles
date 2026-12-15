@@ -8,14 +8,14 @@ published:     true
 ---
 # KuCoin Token (KCS) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/kcs (checked Dec 13 2026)*
+*Originally published at https://mrnasdog.com/research/kcs (checked Dec 15 2026)*
 
 As of Dec 13 2026, new KuCoin Token supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 13 2026)
-- **Score:** 4.5/10 — supply 4.5/5, demand 0/5
+- **Long-run signal:** mixed (Dec 15 2026)
+- **Score:** 5/10 — supply 4.5/5, demand 0.5/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** minimal (0/5)
+- **Demand:** very low (0.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Big wallets, votes and dates behind KCS
@@ -64,7 +64,7 @@ New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 80
 
 ## KCS demand
 
-KuCoin Token demand: 0/5 (**minimal**), place #109 among 110 coins — interest today plus the buying that could come later.
+KuCoin Token demand: 0.5/5 (**very low**), place #99 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the KuCoin Token demand read on mrnasdog.com.
 
@@ -94,9 +94,9 @@ Almost no new KCS reaches the market over the next 90 days (checked Dec 13 2026)
 
 About 140M KCS is in circulation (checked Dec 13 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does KCS have more new supply than INJ, ATOM or LIT?
+### Does KCS have more new supply than RENDER, ATOM or LIT?
 
-Over the next 90 days (checked Dec 13 2026): KCS 0.00%, INJ +0.78%, ATOM +2.45%, LIT +16.67%. KCS has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 13 2026): KCS 0.00%, RENDER +0.06%, ATOM +2.45%, LIT +16.67%. KCS has the least new supply of these 4 coins.
 
 ## Go deeper on KuCoin Token
 

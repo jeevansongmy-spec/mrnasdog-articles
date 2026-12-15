@@ -8,7 +8,7 @@ published:     true
 ---
 # Pump.fun (PUMP) Inflation Rate: −5.60% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pump — numbers checked Dec 11 2026*
+*Source: https://mrnasdog.com/research/pump — numbers checked Dec 15 2026*
 
 **−5.60%** in 90 days, **−1.86%** in a year: that is how fast Pump.fun (PUMP) supply changes as of Dec 11 2026.
 
@@ -91,9 +91,9 @@ In our count, about 9.53B new PUMP reaches the market over the next 90 days (che
 
 Pump.fun (PUMP) has about 350B coins in circulation as of Dec 11 2026; the next 90 days change that by −5.60% (−1.86% over a year).
 
-### Does PUMP have more new supply than ARB, MNT or WLD?
+### Does PUMP have more new supply than ICP, MNT or WLD?
 
-Over the next 90 days (checked Dec 11 2026): PUMP −5.60%, ARB +4.59%, MNT 0.00%, WLD +3.20%. PUMP has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 11 2026): PUMP −5.60%, ICP +0.56%, MNT 0.00%, WLD +3.20%. PUMP has the least new supply of these 4 coins.
 
 ## Go deeper on Pump.fun
 

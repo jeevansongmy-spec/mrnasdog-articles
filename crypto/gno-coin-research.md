@@ -8,7 +8,7 @@ published:     true
 ---
 # Gnosis (GNO) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/gno · checked Dec 11 2026*
+*Live page: https://mrnasdog.com/research/gno · checked Dec 15 2026*
 
 Gnosis (GNO) supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 7 2026).
 
@@ -26,7 +26,7 @@ As of Dec 7 2026, Gnosis (GNO) supply moves 0.00% in 90 days and 0.00% in a year
 
 ### What is the GNO inflation rate in 2026?
 
-Gnosis (GNO) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 7 2026). That puts GNO #78 of 100 coins we track for new supply (#1 = the most new supply).
+Gnosis (GNO) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 7 2026). That puts GNO #79 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next GNO token unlock?
 
@@ -44,9 +44,9 @@ Almost no new GNO reaches the market over the next 90 days (checked Dec 7 2026).
 
 Gnosis (GNO) has about 2.64M coins in circulation as of Dec 7 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does GNO have more new supply than PENGU, CRV or MON?
+### Does GNO have more new supply than PENGU, CAP or CRV?
 
-Over the next 90 days (checked Dec 7 2026): GNO 0.00%, PENGU +2.18%, CRV +1.96%, MON +11.55%. GNO has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 7 2026): GNO 0.00%, PENGU +2.18%, CAP 0.00%, CRV +1.96%. GNO sits in the middle of these 4 coins.
 
 ## Supply — new GNO in the next 90 days
 
@@ -56,7 +56,7 @@ Over the next 90 days GNO supply changes 0.00%; across a full year, 0.00%. That 
 
 ## GNO demand
 
-People's appetite for Gnosis is **very low**: 0.5/5, ranked #100 of 109.
+People's appetite for Gnosis is **very low**: 0.5/5, ranked #99 of 110.
 
 Extra Gnosis demand detail for members stays on the live page.
 
@@ -75,7 +75,7 @@ Good for the price: Backing per GNO grows. Bad for it: Backing shrinks. Right no
 | Sep 30 2026 | 118 USD | — |
 | Oct 31 2026 | 105 USD | 123 USD |
 | Nov 30 2026 | 86.2 USD | 105 USD |
-| Dec 11 2026 | 73.1 USD | 90.7 USD |
+| Dec 15 2026 | 71.3 USD | 89.6 USD |
 
 *Checked Dec 7 2026*
 

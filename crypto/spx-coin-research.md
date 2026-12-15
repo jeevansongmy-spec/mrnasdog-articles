@@ -8,7 +8,7 @@ published:     true
 ---
 # Is SPX6900 (SPX) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/spx, updated Dec 11 2026*
+*From https://mrnasdog.com/research/spx, updated Dec 15 2026*
 
 How much new SPX is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 6 2026.
 
@@ -57,7 +57,7 @@ SPX6900 adds 0.00% new supply in the next 90 days and 0.00% over a year — supp
 
 ## Demand: how much people want SPX
 
-Demand reads **modest** (2.5/5), #47 of 109 coins we track — that is how much people want SPX now and how much buying could still come.
+Demand reads **modest** (2.5/5), #48 of 110 coins we track — that is how much people want SPX now and how much buying could still come.
 
 (Members see more SPX demand detail on the page; it is not repeated here.)
 
@@ -87,9 +87,9 @@ Almost no new SPX reaches the market over the next 90 days (checked Dec 6 2026).
 
 About 931M SPX is in circulation (checked Dec 6 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does SPX have more new supply than SUN, TIA or KITE?
+### Does SPX have more new supply than SUN, TIA or STABLE?
 
-Over the next 90 days (checked Dec 6 2026): SPX 0.00%, SUN −0.05%, TIA +2.29%, KITE +17.56%. SPX sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 6 2026): SPX 0.00%, SUN −0.05%, TIA +2.29%, STABLE 0.00%. SPX sits in the middle of these 4 coins.
 
 ## Where to read the rest of SPX
 

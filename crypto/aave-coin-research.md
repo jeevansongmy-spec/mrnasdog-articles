@@ -8,14 +8,14 @@ published:     true
 ---
 # Is AAVE Inflationary? +0.12% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/aave, updated Dec 11 2026*
+*From https://mrnasdog.com/research/aave, updated Dec 15 2026*
 
 How much new AAVE is coming? **+0.12%** in the next 90 days, **+0.46%** in the next year — checked Dec 11 2026.
 
 - **Signal:** mixed for Aave
-- **Score:** 7.5/10 — supply 3.5/5, demand 4/5
+- **Score:** 8/10 — supply 3.5/5, demand 4.5/5
 - **Supply growth:** +0.12% in 90 days · +0.46% in a year
-- **How much people want it:** strong (4/5)
+- **How much people want it:** very strong (4.5/5)
 - **Price drivers:** 1 ▲ price up · 2 ▼ price down
 
 ## Big wallets, votes and dates behind AAVE
@@ -33,7 +33,7 @@ Deposits fell sharply from Dec 4 2026; lowest since Jun 30.
 | Sep 30 2026 | $19.1B |
 | Oct 31 2026 | $16B |
 | Nov 30 2026 | $16.7B |
-| Dec 12 2026 | $13.6B |
+| Dec 15 2026 | $13.6B |
 
 *Checked Dec 11 2026*
 
@@ -81,7 +81,7 @@ Aave adds +0.12% new supply in the next 90 days and +0.46% over a year — suppl
 
 ## Demand today
 
-Demand reads **strong** (4/5), #9 of 110 coins we track — that is how much people want AAVE now and how much buying could still come.
+Demand reads **very strong** (4.5/5), #5 of 110 coins we track — that is how much people want AAVE now and how much buying could still come.
 
 Members get the rest of the Aave demand read on mrnasdog.com.
 
@@ -111,9 +111,9 @@ In our count, about 18.3K new AAVE reaches the market over the next 90 days (che
 
 About 15.4M AAVE is in circulation (checked Dec 11 2026). Over the next 90 days that changes +0.12%, and over a year +0.46%.
 
-### Does AAVE have more new supply than PEPE, ENA or M?
+### Does AAVE have more new supply than PEPE, PIEVERSE or ENA?
 
-Over the next 90 days (checked Dec 11 2026): AAVE +0.12%, PEPE 0.00%, ENA +2.07%, M +1.44%. AAVE sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 11 2026): AAVE +0.12%, PEPE 0.00%, PIEVERSE +21.84%, ENA +2.07%. AAVE sits in the middle of these 4 coins.
 
 ## Read more on AAVE
 

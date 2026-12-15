@@ -8,7 +8,7 @@ published:     true
 ---
 # Is MemeCore (M) Inflationary? +1.44% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/memecore, updated Dec 11 2026*
+*From https://mrnasdog.com/research/memecore, updated Dec 15 2026*
 
 How much new M is coming? **+1.44%** in the next 90 days, **+5.86%** in the next year — checked Dec 10 2026.
 
@@ -22,11 +22,11 @@ How much new M is coming? **+1.44%** in the next 90 days, **+5.86%** in the next
 
 MemeCore mints 30 new M every block, about 1.5% more supply every 90 days, while 3.14B M waits in seven team wallets that release in rare large blocks.
 
-MemeCore adds +1.44% new supply in the next 90 days and +5.86% over a year — supply scores 1.5/5 (heavy) (place 36 of 100).
+MemeCore adds +1.44% new supply in the next 90 days and +5.86% over a year — supply scores 1.5/5 (heavy) (place 36 of 101).
 
 ## Demand today
 
-Demand reads **low** (1/5), #91 of 109 coins we track — that is how much people want M now and how much buying could still come.
+Demand reads **low** (1/5), #92 of 110 coins we track — that is how much people want M now and how much buying could still come.
 
 The members-only part of M's demand section is not included.
 
@@ -69,7 +69,7 @@ MemeCore (M) is inflationary right now: its supply changes +1.44% over the next 
 
 ### What is the M inflation rate in 2026?
 
-About +5.86% a year: that is how much MemeCore (M) supply changes over the next 12 months, with +1.44% in the next 90 days (checked Dec 10 2026). That puts M #36 of 100 coins we track for new supply (#1 = the most new supply).
+About +5.86% a year: that is how much MemeCore (M) supply changes over the next 12 months, with +1.44% in the next 90 days (checked Dec 10 2026). That puts M #36 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next M token unlock?
 
@@ -87,9 +87,9 @@ In our count, about 33.3M new M reaches the market over the next 90 days (checke
 
 About 2.31B M is in circulation (checked Dec 10 2026). Over the next 90 days that changes +1.44%, and over a year +5.86%.
 
-### Does M have more new supply than ASTER, SKY or VVV?
+### Does M have more new supply than ENA, JST or VVV?
 
-Over the next 90 days (checked Dec 10 2026): M +1.44%, ASTER +0.26%, SKY −0.57%, VVV +2.80%. M sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 10 2026): M +1.44%, ENA +2.07%, JST −1.21%, VVV +2.45%. M sits in the middle of these 4 coins.
 
 ## Where to read the rest of M
 

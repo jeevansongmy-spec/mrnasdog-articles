@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Stacks (STX) Inflationary? +1.24% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/stx, updated Dec 14 2026*
+*From https://mrnasdog.com/research/stx, updated Dec 15 2026*
 
 How much new STX is coming? **+1.24%** in the next 90 days, **+5.47%** in the next year — checked Dec 14 2026.
 
 - **Long-run signal:** mixed for Stacks
-- **Score:** 4.5/10 — supply 2/5, demand 2.5/5
+- **Score:** 4/10 — supply 2/5, demand 2/5
 - **New supply:** +1.24% in 90 days · +5.47% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** weak (2/5)
 - **Price drivers:** 2 ▲ price up · 1 ▼ price down
 
 ## New STX hitting the market
@@ -26,7 +26,7 @@ Stacks adds +1.24% new supply in the next 90 days and +5.47% over a year — sup
 
 ## Demand: how much people want STX
 
-Demand reads **modest** (2.5/5), #47 of 110 coins we track — that is how much people want STX now and how much buying could still come.
+Demand reads **weak** (2/5), #62 of 110 coins we track — that is how much people want STX now and how much buying could still come.
 
 The members-only part of STX's demand section is not included.
 

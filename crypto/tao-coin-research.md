@@ -8,7 +8,7 @@ published:     true
 ---
 # Bittensor (TAO) Inflation Rate: +2.67% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/tao — numbers checked Dec 11 2026*
+*Source: https://mrnasdog.com/research/tao — numbers checked Dec 15 2026*
 
 **+2.67%** in 90 days, **+10.82%** in a year: that is how fast Bittensor (TAO) supply changes as of Dec 10 2026.
 
@@ -26,7 +26,7 @@ As of Dec 10 2026, Bittensor (TAO) supply moves +2.67% in 90 days and +10.82% in
 
 ### What is the TAO inflation rate in 2026?
 
-Bittensor (TAO) supply grows +10.82% over the next 12 months and +2.67% over the next 90 days (checked Dec 10 2026). That puts TAO #25 of 100 coins we track for new supply (#1 = the most new supply).
+Bittensor (TAO) supply grows +10.82% over the next 12 months and +2.67% over the next 90 days (checked Dec 10 2026). That puts TAO #22 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next TAO token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 10 2026): TAO +2.67%, CRO +7.00%, QNT 0.00%, 
 
 Bittensor makes about 3,600 TAO a day under a 21M cap, plus a one-time 172K top-up in September 2026. Little is taken back, so supply grows about 2.67% a quarter.
 
-Expect +2.67% more TAO in 90 days (+10.82% over the year). On supply alone Bittensor gets 1/5 — very heavy, #25 of 100 for new supply.
+Expect +2.67% more TAO in 90 days (+10.82% over the year). On supply alone Bittensor gets 1/5 — very heavy, #22 of 101 for new supply.
 
 ## Demand: how much people want TAO
 
-How much do people want TAO? **exceptional** — 5 out of 5, #1 of 109.
+How much do people want TAO? **exceptional** — 5 out of 5, #1 of 110.
 
 (Members see more TAO demand detail on the page; it is not repeated here.)
 

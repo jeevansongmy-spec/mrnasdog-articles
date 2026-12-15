@@ -8,11 +8,11 @@ published:     true
 ---
 # Filecoin (FIL) Tokenomics: +2.62% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/fil (checked Dec 14 2026)*
+*Originally published at https://mrnasdog.com/research/fil (checked Dec 15 2026)*
 
 As of Dec 14 2026, new Filecoin supply runs at **+2.62%** over 90 days and **+8.68%** over 12 months.
 
-- **Signal:** negative (Dec 14 2026)
+- **Signal:** negative (Dec 15 2026)
 - **Score:** 2.5/10 — supply 1/5, demand 1.5/5
 - **Supply growth:** +2.62% in 90 days · +8.68% in a year
 - **How much people want it:** very weak (1.5/5)
@@ -26,7 +26,7 @@ New FIL: +2.62% in 90 days, +8.68% in a year. Supply score 1/5, "very heavy", #2
 
 ## Demand: how much people want FIL
 
-Filecoin demand: 1.5/5 (**very weak**), place #78 among 110 coins — interest today plus the buying that could come later.
+Filecoin demand: 1.5/5 (**very weak**), place #77 among 110 coins — interest today plus the buying that could come later.
 
 Extra Filecoin demand detail for members stays on the live page.
 

@@ -8,12 +8,12 @@ published:     true
 ---
 # Bitcoin (BTC) Tokenomics: +0.20% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/btc (checked Dec 11 2026)*
+*Originally published at https://mrnasdog.com/research/btc (checked Dec 15 2026)*
 
 As of Dec 6 2026, new Bitcoin supply runs at **+0.20%** over 90 days and **+0.82%** over 12 months.
 
-- **Signal today:** positive (Dec 11 2026)
-- **MrNasDog score:** 8.5/10 — supply 3.5/5, demand 5/5
+- **Signal today:** positive (Dec 15 2026)
+- **MrNasDog score:** 8/10 — supply 3/5, demand 5/5
 - **New coins:** +0.20% in 90 days · +0.82% in a year
 - **Demand:** exceptional (5/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
@@ -28,7 +28,7 @@ since the Apr 2024 halving · next halving about Apr 2028
 
 Bottom zone (day ~900) → price up · Top zone (day ~530) → price down. Now: ▲ up side.
 
-*Checked Dec 10 2026*
+*Checked Dec 14 2026*
 
 ### ▼ Big buyers
 
@@ -58,17 +58,17 @@ Hacker's 18K BTC still parked; House bill would lock US coins.
 | Oct 31 2026 | 34,388 BTC | — |
 | Nov 30 2026 | 34,388 BTC | — |
 
-*Checked Dec 10 2026*
+*Checked Dec 14 2026*
 
 ## New BTC hitting the market
 
 Bitcoin pays miners 3.125 new BTC a block and burns nothing: 40,909 BTC in 90 days, supply up about 0.20%, toward a hard cap of 21M.
 
-New BTC: +0.20% in 90 days, +0.82% in a year. Supply score 3.5/5, "steady".
+New BTC: +0.20% in 90 days, +0.82% in a year. Supply score 3/5, "light".
 
 ## Who wants Bitcoin right now
 
-Bitcoin demand: 5/5 (**exceptional**), place #1 among 109 coins — interest today plus the buying that could come later.
+Bitcoin demand: 5/5 (**exceptional**), place #1 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Bitcoin demand read on mrnasdog.com.
 
@@ -80,7 +80,7 @@ Bitcoin (BTC) is inflationary right now: its supply changes +0.20% over the next
 
 ### What is the BTC inflation rate in 2026?
 
-About +0.82% a year: that is how much Bitcoin (BTC) supply changes over the next 12 months, with +0.20% in the next 90 days (checked Dec 6 2026). That puts BTC #65 of 100 coins we track for new supply (#1 = the most new supply).
+About +0.82% a year: that is how much Bitcoin (BTC) supply changes over the next 12 months, with +0.20% in the next 90 days (checked Dec 6 2026). That puts BTC #64 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next BTC token unlock?
 

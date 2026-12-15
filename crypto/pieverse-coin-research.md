@@ -8,7 +8,7 @@ published:     true
 ---
 # Is PIEVERSE Inflationary? +21.84% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pieverse, updated Dec 13 2026*
+*From https://mrnasdog.com/research/pieverse, updated Dec 15 2026*
 
 How much new PIEVERSE is coming? **+21.84%** in the next 90 days, **+87.35%** in the next year — checked Dec 13 2026.
 
@@ -81,7 +81,7 @@ About +87.35% a year: that is how much PIEVERSE supply changes over the next 12 
 
 ### When is the next PIEVERSE token unlock?
 
-The next PIEVERSE unlock we track is on Dec 14 2026: about 16.7M PIEVERSE, 6.07% of the PIEVERSE in circulation (Monthly unlock (team + investors)). Checked Dec 13 2026.
+The next PIEVERSE unlock we track is on Jan 14 2027: about 16.7M PIEVERSE, 6.07% of the PIEVERSE in circulation (Monthly unlock (team + investors)). Checked Dec 13 2026.
 
 ### Is any PIEVERSE burned or bought back?
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # NEXO Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/nexo · checked Dec 11 2026*
+*Live page: https://mrnasdog.com/research/nexo · checked Dec 15 2026*
 
 NEXO supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 5 2026).
 
 - **Long-run signal:** mixed (by the law of supply and demand)
-- **Score:** 5.5/10 — supply 4.5/5, demand 1/5
+- **Score:** 6/10 — supply 4.5/5, demand 1.5/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** low (1/5)
+- **Demand:** very weak (1.5/5)
 - **Price drivers:** 1 ▲ price up · 0 ▼ price down
 
 ## NEXO price drivers the score does not count
@@ -60,11 +60,11 @@ Nexo answered Bulgaria on jurisdiction Nov 24 2026; no hearing date yet.
 
 Nexo's lending-app token: a fixed 1B NEXO, all made at launch, no vesting left, no burn and no buyback, so supply moved 0.00% in 90 days.
 
-Over the next 90 days NEXO supply changes 0.00%; across a full year, 0.00%. That puts supply at 4.5/5 (flat) (place 81 of 100).
+Over the next 90 days NEXO supply changes 0.00%; across a full year, 0.00%. That puts supply at 4.5/5 (flat) (place 82 of 101).
 
 ## Demand today
 
-People's appetite for Nexo is **low**: 1/5, ranked #91 of 109.
+People's appetite for Nexo is **very weak**: 1.5/5, ranked #77 of 110.
 
 A deeper NEXO demand breakdown is on the page for members.
 
@@ -76,7 +76,7 @@ As of Dec 5 2026, NEXO supply moves 0.00% in 90 days and 0.00% in a year, so NEX
 
 ### What is the NEXO inflation rate in 2026?
 
-NEXO supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 5 2026). That puts NEXO #81 of 100 coins we track for new supply (#1 = the most new supply).
+NEXO supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 5 2026). That puts NEXO #82 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NEXO token unlock?
 
@@ -94,9 +94,9 @@ Almost no new NEXO reaches the market over the next 90 days (checked Dec 5 2026)
 
 NEXO has about 1B coins in circulation as of Dec 5 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does NEXO have more new supply than PI, XDC or BLIFE?
+### Does NEXO have more new supply than LIT, XDC or INJ?
 
-Over the next 90 days (checked Dec 5 2026): NEXO 0.00%, PI +3.58%, XDC +4.31%, BLIFE 0.00%. NEXO sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 5 2026): NEXO 0.00%, LIT +16.67%, XDC +4.30%, INJ +0.76%. NEXO has the least new supply of these 4 coins.
 
 ## Next steps for NEXO
 

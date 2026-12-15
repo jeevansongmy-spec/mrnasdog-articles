@@ -8,7 +8,7 @@ published:     true
 ---
 # Midnight (NIGHT) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/night · checked Dec 13 2026*
+*Live page: https://mrnasdog.com/research/night · checked Dec 15 2026*
 
 Midnight (NIGHT) supply changes **0.00%** over the next 90 days and **+2.02%** over a year (checked Dec 13 2026).
 
@@ -68,7 +68,7 @@ Big promises come true → price up · Hype fades, goals slip → price down. To
 
 ## Who wants Midnight right now
 
-People's appetite for Midnight is **weak**: 2/5, ranked #64 of 110.
+People's appetite for Midnight is **weak**: 2/5, ranked #62 of 110.
 
 Members get the rest of the Midnight demand read on mrnasdog.com.
 
@@ -98,9 +98,9 @@ Almost no new NIGHT reaches the market over the next 90 days (checked Dec 13 202
 
 Midnight (NIGHT) has about 16.6B coins in circulation as of Dec 13 2026; the next 90 days change that by 0.00% (+2.02% over a year).
 
-### Does NIGHT have more new supply than POL, RENDER or INJ?
+### Does NIGHT have more new supply than POL, RENDER or KCS?
 
-Over the next 90 days (checked Dec 13 2026): NIGHT 0.00%, POL −0.31%, RENDER +0.06%, INJ +0.78%. NIGHT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 13 2026): NIGHT 0.00%, POL −0.31%, RENDER +0.06%, KCS 0.00%. NIGHT sits in the middle of these 4 coins.
 
 ## Where to read the rest of NIGHT
 

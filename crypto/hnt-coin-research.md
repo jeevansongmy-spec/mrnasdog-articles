@@ -8,14 +8,14 @@ published:     true
 ---
 # Helium (HNT) Supply & Demand: +9.00% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/hnt · checked Dec 11 2026*
+*Live page: https://mrnasdog.com/research/hnt · checked Dec 15 2026*
 
 Helium (HNT) supply changes **+9.00%** over the next 90 days and **+34.83%** over a year (checked Dec 4 2026).
 
 - **Long-run signal:** negative (by the law of supply and demand)
-- **Score:** 0.5/10 — supply 0/5, demand 0.5/5
+- **Score:** 0/10 — supply 0/5, demand 0/5
 - **New supply:** +9.00% in 90 days · +34.83% in a year
-- **Demand:** very low (0.5/5)
+- **Demand:** minimal (0/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## HNT supply
@@ -62,7 +62,7 @@ Good for the price: Plan wins carriers. Bad for it: Plan stalls.
 
 ## How strong is Helium demand?
 
-People's appetite for Helium is **very low**: 0.5/5, ranked #100 of 109.
+People's appetite for Helium is **minimal**: 0/5, ranked #108 of 110.
 
 Extra Helium demand detail for members stays on the live page.
 
@@ -74,7 +74,7 @@ As of Dec 4 2026, Helium (HNT) supply moves +9.00% in 90 days and +34.83% in a y
 
 ### What is the HNT inflation rate in 2026?
 
-Helium (HNT) supply grows +34.83% over the next 12 months and +9.00% over the next 90 days (checked Dec 4 2026). That puts HNT #9 of 100 coins we track for new supply (#1 = the most new supply).
+Helium (HNT) supply grows +34.83% over the next 12 months and +9.00% over the next 90 days (checked Dec 4 2026). That puts HNT #10 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next HNT token unlock?
 
@@ -92,9 +92,9 @@ In our count, about 19.7M new HNT reaches the market over the next 90 days (chec
 
 Helium (HNT) has about 206M coins in circulation as of Dec 4 2026; the next 90 days change that by +9.00% (+34.83% over a year).
 
-### Does HNT have more new supply than FORM or SYRUP?
+### Does HNT have more new supply than FORM or IMX?
 
-Over the next 90 days (checked Dec 4 2026): HNT +9.00%, FORM +0.01%, SYRUP +0.57%. HNT has the most new supply of these 3 coins.
+Over the next 90 days (checked Dec 4 2026): HNT +9.00%, FORM +0.01%, IMX +2.04%. HNT has the most new supply of these 3 coins.
 
 ## Next steps for HNT
 

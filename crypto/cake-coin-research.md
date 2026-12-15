@@ -8,7 +8,7 @@ published:     true
 ---
 # PancakeSwap (CAKE) Supply & Demand: −1.16% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/cake · checked Dec 14 2026*
+*Live page: https://mrnasdog.com/research/cake · checked Dec 15 2026*
 
 PancakeSwap (CAKE) supply changes **−1.16%** over the next 90 days and **−4.66%** over a year (checked Dec 14 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days CAKE supply changes −1.16%; across a full year, −4.66%
 
 ## Demand today
 
-People's appetite for PancakeSwap is **moderate**: 3/5, ranked #32 of 110.
+People's appetite for PancakeSwap is **moderate**: 3/5, ranked #31 of 110.
 
 A deeper CAKE demand breakdown is on the page for members.
 

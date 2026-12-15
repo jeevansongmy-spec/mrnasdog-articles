@@ -8,11 +8,11 @@ published:     true
 ---
 # Injective (INJ) Tokenomics: +0.76% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/inj (checked Dec 14 2026)*
+*Originally published at https://mrnasdog.com/research/inj (checked Dec 15 2026)*
 
 As of Dec 14 2026, new Injective supply runs at **+0.76%** over 90 days and **+3.06%** over 12 months.
 
-- **Signal today:** mixed (Dec 14 2026)
+- **Signal today:** mixed (Dec 15 2026)
 - **MrNasDog score:** 6/10 — supply 2.5/5, demand 3.5/5
 - **New coins:** +0.76% in 90 days · +3.06% in a year
 - **Demand:** strong (3.5/5)
@@ -64,7 +64,7 @@ New INJ: +0.76% in 90 days, +3.06% in a year. Supply score 2.5/5, "moderate", #4
 
 ## How strong is Injective demand?
 
-Injective demand: 3.5/5 (**strong**), place #18 among 110 coins — interest today plus the buying that could come later.
+Injective demand: 3.5/5 (**strong**), place #20 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Injective demand read on mrnasdog.com.
 

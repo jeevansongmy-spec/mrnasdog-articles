@@ -8,14 +8,14 @@ published:     true
 ---
 # Falcon Finance (FF) Supply & Demand: +16.25% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ff · checked Dec 11 2026*
+*Live page: https://mrnasdog.com/research/ff · checked Dec 15 2026*
 
 Falcon Finance (FF) supply changes **+16.25%** over the next 90 days and **+64.99%** over a year (checked Dec 6 2026).
 
 - **Signal:** negative (by the law of supply and demand)
-- **Score:** 1/10 — supply 0/5, demand 1/5
+- **Score:** 0.5/10 — supply 0/5, demand 0.5/5
 - **Supply growth:** +16.25% in 90 days · +64.99% in a year
-- **How much people want it:** low (1/5)
+- **How much people want it:** very low (0.5/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Supply: how much new FF is coming
@@ -26,7 +26,7 @@ Over the next 90 days FF supply changes +16.25%; across a full year, +64.99%. Th
 
 ## Demand: how much people want FF
 
-People's appetite for Falcon Finance is **low**: 1/5, ranked #91 of 109.
+People's appetite for Falcon Finance is **very low**: 0.5/5, ranked #99 of 110.
 
 Members get the rest of the Falcon Finance demand read on mrnasdog.com.
 
@@ -45,7 +45,7 @@ Good for the price: More USDf minted. Bad for it: USDf shrinks. Now: ▼ down si
 | Oct 31 2026 | $1,679M |
 | Nov 30 2026 | $1,555M |
 | Dec 4 2026 | $1,555M |
-| Dec 11 2026 | $1,306M |
+| Dec 15 2026 | $1,418M |
 
 *Checked Dec 6 2026*
 
@@ -72,7 +72,7 @@ As of Dec 6 2026, Falcon Finance (FF) supply moves +16.25% in 90 days and +64.99
 
 ### What is the FF inflation rate in 2026?
 
-Falcon Finance (FF) supply grows +64.99% over the next 12 months and +16.25% over the next 90 days (checked Dec 6 2026). That puts FF #6 of 100 coins we track for new supply (#1 = the most new supply).
+Falcon Finance (FF) supply grows +64.99% over the next 12 months and +16.25% over the next 90 days (checked Dec 6 2026). That puts FF #5 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FF token unlock?
 

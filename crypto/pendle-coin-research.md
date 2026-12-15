@@ -8,21 +8,21 @@ published:     true
 ---
 # PENDLE Inflation Rate: +2.66% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pendle — numbers checked Dec 11 2026*
+*Source: https://mrnasdog.com/research/pendle — numbers checked Dec 15 2026*
 
 **+2.66%** in 90 days, **+10.16%** in a year: that is how fast PENDLE supply changes as of Dec 6 2026.
 
 - **Signal today:** negative — PENDLE, read by supply and demand
-- **MrNasDog score:** 3.5/10 — supply 1/5, demand 2.5/5
+- **MrNasDog score:** 3/10 — supply 1/5, demand 2/5
 - **New coins:** +2.66% in 90 days · +10.16% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** weak (2/5)
 - **Drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## PENDLE supply
 
 Pendle is a market for fixing or trading future yield. It mints nothing new, yet PENDLE in circulation rose 1.01% in 90 days as treasury wallets paid out coins and old locks ended.
 
-Expect +2.66% more PENDLE in 90 days (+10.16% over the year). On supply alone Pendle gets 1/5 — very heavy (place 26 of 100).
+Expect +2.66% more PENDLE in 90 days (+10.16% over the year). On supply alone Pendle gets 1/5 — very heavy (place 23 of 101).
 
 ## PENDLE price drivers the score does not count
 
@@ -39,7 +39,7 @@ Good for the price: More money parked. Bad for it: Money keeps leaving. Right no
 | Sep 30 2026 | $1.26B |
 | Oct 31 2026 | $1.02B |
 | Nov 30 2026 | $0.777B |
-| Dec 11 2026 | $0.593B |
+| Dec 15 2026 | $0.522B |
 
 *Checked Dec 6 2026*
 
@@ -60,7 +60,7 @@ Ethena share stuck near 5%; new USDe credit market launched Dec 3
 
 ## Who wants Pendle right now
 
-How much do people want PENDLE? **modest** — 2.5 out of 5, #47 of 109.
+How much do people want PENDLE? **weak** — 2 out of 5, #62 of 110.
 
 Extra Pendle demand detail for members stays on the live page.
 
@@ -72,7 +72,7 @@ As of Dec 6 2026, PENDLE supply moves +2.66% in 90 days and +10.16% in a year, s
 
 ### What is the PENDLE inflation rate in 2026?
 
-PENDLE supply grows +10.16% over the next 12 months and +2.66% over the next 90 days (checked Dec 6 2026). That puts PENDLE #26 of 100 coins we track for new supply (#1 = the most new supply).
+PENDLE supply grows +10.16% over the next 12 months and +2.66% over the next 90 days (checked Dec 6 2026). That puts PENDLE #23 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next PENDLE token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 4.64M new PENDLE reaches the market over the next 90 days (c
 
 PENDLE has about 174M coins in circulation as of Dec 6 2026; the next 90 days change that by +2.66% (+10.16% over a year).
 
-### Does PENDLE have more new supply than VIRTUAL, BONK or LDO?
+### Does PENDLE have more new supply than VIRTUAL, WLFI or BONK?
 
-Over the next 90 days (checked Dec 6 2026): PENDLE +2.66%, VIRTUAL +0.04%, BONK 0.00%, LDO +5.08%. PENDLE sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 6 2026): PENDLE +2.66%, VIRTUAL +0.04%, WLFI −2.71%, BONK 0.00%. PENDLE has the most new supply of these 4 coins.
 
 ## Go deeper on Pendle
 

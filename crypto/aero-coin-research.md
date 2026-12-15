@@ -8,11 +8,11 @@ published:     true
 ---
 # Aerodrome (AERO) Tokenomics: +9.01% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aero (checked Dec 14 2026)*
+*Originally published at https://mrnasdog.com/research/aero (checked Dec 15 2026)*
 
 As of Dec 14 2026, new Aerodrome supply runs at **+9.01%** over 90 days and **+33.43%** over 12 months.
 
-- **Long-run signal:** negative (Dec 14 2026)
+- **Long-run signal:** negative (Dec 15 2026)
 - **Score:** 3.5/10 — supply 0/5, demand 3.5/5
 - **New supply:** +9.01% in 90 days · +33.43% in a year
 - **Demand:** strong (3.5/5)
@@ -64,7 +64,7 @@ New AERO: +9.01% in 90 days, +33.43% in a year. Supply score 0/5, "extreme" (pla
 
 ## How strong is Aerodrome demand?
 
-Aerodrome demand: 3.5/5 (**strong**), place #18 among 110 coins — interest today plus the buying that could come later.
+Aerodrome demand: 3.5/5 (**strong**), place #20 among 110 coins — interest today plus the buying that could come later.
 
 A deeper AERO demand breakdown is on the page for members.
 

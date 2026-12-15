@@ -8,7 +8,7 @@ published:     true
 ---
 # CAP Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/cap — numbers checked Dec 11 2026*
+*Source: https://mrnasdog.com/research/cap — numbers checked Dec 15 2026*
 
 **0.00%** in 90 days, **+98.27%** in a year: that is how fast CAP supply changes as of Dec 11 2026.
 
@@ -26,7 +26,7 @@ Expect 0.00% more CAP in 90 days (+98.27% over the year). On supply alone Cap ge
 
 ## CAP demand
 
-How much do people want CAP? **very weak** — 1.5 out of 5, #78 of 110.
+How much do people want CAP? **very weak** — 1.5 out of 5, #77 of 110.
 
 (Members see more CAP demand detail on the page; it is not repeated here.)
 
@@ -45,7 +45,7 @@ More dollars deposited → price up · Dollars keep leaving → price down. Righ
 | Sep 30 2026 | $87.1M |
 | Oct 31 2026 | $64.7M |
 | Nov 30 2026 | $53.8M |
-| Dec 12 2026 | $49.8M |
+| Dec 15 2026 | $53.1M |
 
 *Checked Dec 11 2026*
 

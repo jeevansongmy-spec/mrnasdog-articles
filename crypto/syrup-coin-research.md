@@ -8,11 +8,11 @@ published:     true
 ---
 # Maple Finance (SYRUP) Tokenomics: +0.57% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/syrup (checked Dec 11 2026)*
+*Originally published at https://mrnasdog.com/research/syrup (checked Dec 15 2026)*
 
 As of Dec 7 2026, new Maple Finance supply runs at **+0.57%** over 90 days and **+2.29%** over 12 months.
 
-- **Signal today:** mixed (Dec 11 2026)
+- **Signal today:** mixed (Dec 15 2026)
 - **MrNasDog score:** 5.5/10 — supply 2.5/5, demand 3/5
 - **New coins:** +0.57% in 90 days · +2.29% in a year
 - **Demand:** moderate (3/5)
@@ -22,11 +22,11 @@ As of Dec 7 2026, new Maple Finance supply runs at **+0.57%** over 90 days and *
 
 Maple Finance's token. Printing ended in Oct 2026 at 1.27B SYRUP, but the treasury still pays out about 2M SYRUP a month, so circulating supply grows about 0.57% per 90 days.
 
-New SYRUP: +0.57% in 90 days, +2.29% in a year. Supply score 2.5/5, "moderate" (place 54 of 100).
+New SYRUP: +0.57% in 90 days, +2.29% in a year. Supply score 2.5/5, "moderate" (place 54 of 101).
 
 ## Who wants Maple Finance right now
 
-Maple Finance demand: 3/5 (**moderate**), place #32 among 109 coins — interest today plus the buying that could come later.
+Maple Finance demand: 3/5 (**moderate**), place #31 among 110 coins — interest today plus the buying that could come later.
 
 The members-only part of SYRUP's demand section is not included.
 
@@ -76,7 +76,7 @@ Maple Finance (SYRUP) is inflationary right now: its supply changes +0.57% over 
 
 ### What is the SYRUP inflation rate in 2026?
 
-About +2.29% a year: that is how much Maple Finance (SYRUP) supply changes over the next 12 months, with +0.57% in the next 90 days (checked Dec 7 2026). That puts SYRUP #54 of 100 coins we track for new supply (#1 = the most new supply).
+About +2.29% a year: that is how much Maple Finance (SYRUP) supply changes over the next 12 months, with +0.57% in the next 90 days (checked Dec 7 2026). That puts SYRUP #54 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SYRUP token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 6.68M new SYRUP reaches the market over the next 90 days (ch
 
 About 1.17B SYRUP is in circulation (checked Dec 7 2026). Over the next 90 days that changes +0.57%, and over a year +2.29%.
 
-### Does SYRUP have more new supply than PONS, FORM or HNT?
+### Does SYRUP have more new supply than JTO, IMX or FORM?
 
-Over the next 90 days (checked Dec 7 2026): SYRUP +0.57%, PONS −4.58%, FORM +0.01%, HNT +9.00%. SYRUP sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 7 2026): SYRUP +0.57%, JTO −0.02%, IMX +2.04%, FORM +0.01%. SYRUP sits in the middle of these 4 coins.
 
 ## Read more on SYRUP
 

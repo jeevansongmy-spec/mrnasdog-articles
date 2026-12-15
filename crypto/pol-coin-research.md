@@ -8,11 +8,11 @@ published:     true
 ---
 # Polygon (POL) Tokenomics: −0.31% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/pol (checked Dec 13 2026)*
+*Originally published at https://mrnasdog.com/research/pol (checked Dec 15 2026)*
 
 As of Dec 13 2026, new Polygon supply runs at **−0.31%** over 90 days and **+0.09%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 13 2026)
+- **Long-run signal:** mixed (Dec 15 2026)
 - **Score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **New supply:** −0.31% in 90 days · +0.09% in a year
 - **Demand:** modest (2.5/5)
@@ -39,7 +39,7 @@ Dollars on Polygon grew about 2.5x since 2024, slipping since May.
 | Sep 30 2026 | $3.42B |
 | Oct 31 2026 | $3.34B |
 | Nov 30 2026 | $3.34B |
-| Dec 14 2026 | $3.18B |
+| Dec 15 2026 | $3.17B |
 
 *Checked Dec 13 2026*
 
@@ -64,7 +64,7 @@ Good for the price: Payments wins lift POL. Bad for it: Value skips POL holders.
 
 ## Demand today
 
-Polygon demand: 2.5/5 (**modest**), place #47 among 110 coins — interest today plus the buying that could come later.
+Polygon demand: 2.5/5 (**modest**), place #48 among 110 coins — interest today plus the buying that could come later.
 
 Extra Polygon demand detail for members stays on the live page.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is XDC Network (XDC) Inflationary? +4.30% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/xdc, updated Dec 13 2026*
+*From https://mrnasdog.com/research/xdc, updated Dec 15 2026*
 
 How much new XDC is coming? **+4.30%** in the next 90 days, **+4.57%** in the next year — checked Dec 13 2026.
 
@@ -64,7 +64,7 @@ Good for the price: More dollars settle on XDC. Bad for it: Dollars leave XDC. T
 | Sep 30 2026 | $57.7M |
 | Oct 31 2026 | $60.4M |
 | Nov 30 2026 | $57.5M |
-| Dec 14 2026 | $59.5M |
+| Dec 15 2026 | $59.3M |
 
 *Checked Dec 13 2026*
 
@@ -94,9 +94,9 @@ In our count, about 859M new XDC reaches the market over the next 90 days (check
 
 About 19.9B XDC is in circulation (checked Dec 13 2026). Over the next 90 days that changes +4.30%, and over a year +4.57%.
 
-### Does XDC have more new supply than NEXO, BLIFE or CAKE?
+### Does XDC have more new supply than NEXO, INJ or BLIFE?
 
-Over the next 90 days (checked Dec 13 2026): XDC +4.30%, NEXO 0.00%, BLIFE 0.00%, CAKE −0.83%. XDC has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 13 2026): XDC +4.30%, NEXO 0.00%, INJ +0.76%, BLIFE 0.00%. XDC has the most new supply of these 4 coins.
 
 ## More on XDC Network
 
