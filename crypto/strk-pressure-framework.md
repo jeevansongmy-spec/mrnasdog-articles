@@ -1,6 +1,6 @@
 ---
 title:         "STRK Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "STRK supply grew +9.08% in 90 days: 381M STRK from monthly unlocks, 191M from the Foundation, 108M from StarkWare, 39M to stakers. Next: about +8.63%."
+description:   "STRK supply grew +9.03% in 90 days: 381M STRK from monthly unlocks, 208M from the Foundation, 85M from StarkWare, 40M to stakers, and nothing is burned."
 canonical_url: "https://mrnasdog.com/research/strk/inflation"
 tags:          ["crypto", "strk", "starknet", "layer2"]
 published:     true
@@ -12,64 +12,60 @@ Originally published at [STRK Inflation Analysis · December 2026 · Supply grow
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Starknet, see [mrnasdog.com/research/strk](https://mrnasdog.com/research/strk).
 
-STRK supply is **growing fast**, and nothing in the design pulls coins back out. Four sources fed the market from Sep 6 to Dec 5 2026: **381M STRK** of team and investor unlocks, **190.57M** let out by the Starknet Foundation, **107.5M** from StarkWare and **39M** of new coins paid to stakers. There is no burn and no buyback, so the net is **+9.08%** in 90 days, about **+8.63%** in the next 90, against a tracker reading of **+10.04%** that counts the same coins.
+STRK supply is growing fast and will keep growing at the same pace until the lock-up ends in March 2027. Between Sep 16 and Dec 15 2026 about **714.10M STRK** reached the market, **381M** of it from contributor and investor unlocks, while **no STRK** was bought back or burned. That is a net **+9.03%** in 90 days, against **+10.06%** on the market-data count, and the next 90 days look the same.
 
 ## The verdict, in one paragraph
 
-Starknet added **718.07M STRK** to its circulating count in the 90 days to Dec 5 2026, on a float of **7.91B**, and took none back. That is **+9.08%** in one quarter, one of the faster rates among large coins. The next 90 days look much the same at about **+8.63%**, a little lower only because StarkWare's own releases end in January 2027. Our supply tracker shows **+10.04%** for the same period. Both figures count close to the same 720M coins and differ only in the starting point they measure from, so the coin page carries no warning note. The label is plain: **supply growing, and projected to keep growing** until the team and investor calendar ends in March 2027.
+Starknet's circulating supply rose by a net **+9.03%** over the last 90 days, and our forecast for the next 90 days is the same **+9.03%**. The market-data count shows **+10.06%** for nearly the same stretch, a gap of **1.03 points**. Both readings count the same releases, and the coin page carries no warning note. STRK is an **unlock-driven token with no sink**: every new coin needs a buyer, and nothing in the protocol removes coins from the market.
 
 ## Sell pressure: where new STRK comes from
 
-**Staking pay.** People who stake STRK to help run Starknet are paid in brand-new coins. From Sep 6 to Dec 5 2026 the network made **39.0M STRK** for them, in 30 batches of 1.3M, roughly one every three days. The pay grows with the amount staked, and the stake climbed from about **1.54B** to **1.80B STRK** over the window, so the current pace points to about 42M over the next 90 days, a touch above what was paid.
+The first source is the staking mint. Starknet pays stakers in newly minted STRK, and between Sep 16 and Dec 15 2026 the protocol minted **40.30M STRK** in 31 batches of 1.3M, about 448K a day. The pay rate grows with the stake: about **1.78B STRK** is staked now, up from about 1.59B in late September, and there is no supply cap.
 
-**Team and investor unlocks.** Early Starknet contributors and investors receive **127M STRK** on the 15th of every month. Sep 15, Oct 15 and Nov 15 2026 fell inside the window, **381M** in all, and Dec 15 2026, Jan 15 2027 and Feb 15 2027 bring another 381M. This is the biggest single source of new STRK, and it is fixed by date, not by market conditions.
+The second and largest source is the lock-up. Early contributors and investors receive **127M STRK** on the 15th of every month. Three of those releases fell inside the window, on Oct 15, Nov 15 and Dec 15 2026, for a total of **381.00M STRK**. The Nov 15 2026 release split into about 66.61M for contributors and 60.39M for investors.
 
-**Foundation releases.** The Starknet Foundation lets out about **63.5M STRK** a month from five pools: user rebates, its strategic reserve, its treasury, donations and grants. That came to **190.57M** in the window, and the same amount is planned for the next 90 days.
+The third source is the Starknet Foundation. It releases about **69.28M STRK** a month from its grants, rebates, reserves, treasury and donations pools, or about **207.85M STRK** in 90 days. These pools pay builders, users and partners across the network, and the coins count as circulating once they leave the Foundation.
 
-**StarkWare releases.** StarkWare, the company that built Starknet, holds 10.76% of all STRK to pay for running the network. About **35.8M** of it is released each month, which made **107.5M** in the window. Only two releases remain, on Dec 15 2026 and Jan 14 2027, worth about **71.7M**.
-
-**Long-term locks and court cases.** Zero. No bankruptcy estate or frozen holder is waiting to pay out STRK.
+A fifth source sits outside the four standard ones: StarkWare, the company that built Starknet. It holds 1.08B STRK, 10.76% of the first 10B, which unlocks in equal monthly parts of about 28.32M, or about **84.95M STRK** in 90 days. The fourth standard source, long-term locks or a bankruptcy estate, is zero: no such holder keeps STRK outside the circulating supply.
 
 ## Buy pressure: where new STRK goes
 
-**Buyback.** Zero. No contract, fund or vote buys STRK for the network.
+There is no programmatic buyback. No vote or plan to buy back STRK was found in the last 90 days, so the buyback row is zero.
 
-**Fee burn.** Zero. Starknet users pay their fees in STRK, but the fees go to the company that runs the network and none are destroyed. The coin count on Ethereum, where STRK was first created, rose by exactly the new staking coins in the window, which confirms that nothing was burned.
+There is no fee burn either. Since September 2025 every Starknet fee is paid in STRK, but the fees go to the network operator and are not destroyed. Total supply on-chain rose by exactly the staking mint, so nothing was burned in the window.
 
-**Foundation buying.** Zero. The Foundation only hands coins out.
+Neither the Starknet Foundation nor StarkWare buys STRK. On Aug 24 2026 StarkWare said it would hand 25M STRK earned from running the network to ecosystem projects as delegated votes, which moves voting power but buys nothing.
 
-**Long-term locks.** Zero. Staked STRK still counts as circulating and can be withdrawn after a short wait, so the extra **253M STRK** staked during the window did not shrink the count.
+Staking does not lock coins away either. About **1.78B STRK** is staked, roughly 190M more than in late September, but staked STRK still counts as circulating, so the new-lock row is zero. The whole buy side is **0 STRK**.
 
 ## Foundation and overhang
 
-A large share of STRK is still waiting to come out. About **508M STRK** remains locked for early contributors and investors, released at 127M a month until the last batch on Mar 15 2027. StarkWare has about **71.7M** left in its allocation. The Starknet Foundation's five pools still hold roughly **835M** for grants, **433M** in the strategic reserve, **411M** in the treasury, **263M** for user rebates and **101M** for donations, all let out month by month over the coming years.
+A large amount of team-controlled STRK still sits outside the market. Two big reserve wallets on Ethereum that feed the Foundation's payout wallets hold about **1.00B STRK** and **800M STRK**. The second one sent 150M STRK to a payout wallet on Oct 17 2026, and moves like that are counted only when the Foundation's release plan pays them out, so they are already part of the monthly Foundation row.
 
-Altogether about **2.29B STRK** of the **10.2B** made so far still sits outside the circulating count. Once the team and investor calendar ends in March 2027, the monthly flow should drop by about two thirds, leaving the Foundation pools and staking pay as the main sources of new STRK.
+Three locked-grant contracts hold about **260.06M STRK** between them and did not move in the window. And **381M STRK** of the contributor and investor lock-up is still to come, in three releases between January and March 2027.
+
+These balances are checked on-chain at every rebuild. If any of these wallets' balances falls between refreshes, the outflow enters the Foundation and unscheduled unlocks row at the next refresh.
 
 ## How STRK compares to other Ethereum Layer 2 chains
 
-Most large Ethereum Layer 2 tokens grow their supply the same basic way: a fixed starting supply, with team and investor coins released on a monthly calendar. Arbitrum's ARB and Optimism's OP both work like that, and neither burns fees to offset it. STRK follows that pattern and adds a second source on top, because Starknet pays its stakers in newly made coins. That makes STRK one of the few Layer 2 tokens with no upper limit on supply.
+Among Ethereum Layer 2 tokens, STRK is one of the few with its own staking mint. Arbitrum and Optimism tokens add supply mainly through team, investor and treasury unlocks, and they have no burn either, so their float grows on a calendar much like STRK's. STRK adds a second, permanent flow on top: the staking mint, which rises as more STRK is staked and never stops.
 
-The staking pay is modest next to the unlocks, about **39M** a quarter against more than **600M** from calendars, but it does not end. After March 2027 STRK should look more like a slow-growing staking coin than an unlock-heavy Layer 2 token.
+Ether itself works the other way round. Ethereum burns part of every fee, so heavy use takes coins out of the market. STRK uses its fee token for gas too, yet none of those fees are destroyed, so busy days on Starknet do not slow its supply growth.
+
+The clearest difference is the end date. The contributor and investor lock-up, the biggest single source of new STRK, runs out after Mar 15 2027. After that, the steady flows are the Foundation pools, StarkWare's releases and the staking mint, which together would add roughly half as much each quarter as today.
 
 ## What to watch in the next 90 days
 
-**Dec 15 2026:** the next 127M STRK team and investor unlock, together with one of StarkWare's last 35.8M releases. This is the biggest single day for new STRK in December.
+**Jan 15 2027:** the next 127M STRK contributor and investor release, followed by the same amount on **Feb 15 2027**.
 
-**Mid-December 2026:** StarkWare said on Dec 3 2026 that it would publish the first open code for a new quantum-resistant chain the following week, aiming for a launch in the first quarter of 2027 after a public test and a STRK holder vote. StarkWare says STRK stays the token on both chains and no new token is planned; any change to how STRK is made or paid out would show up in that vote.
+**Mar 15 2027:** the last 127M STRK release of the lock-up. After it, the vesting row drops to zero and quarterly supply growth should roughly halve.
 
-**Jan 14 2027 and Jan 15 2027:** StarkWare's final monthly release and the next 127M unlock. After January, StarkWare adds nothing more.
+**Around Jan 18 2027:** the public test network for Starknet's planned quantum-safe base chain, whose code was published on Dec 9 2026. The design moves only STRK and has not said how its miners will be paid; any new STRK reward for them would land in the staking-mint row.
 
-**Feb 15 2027:** the second-to-last 127M unlock, with the Foundation's monthly release alongside it.
-
-**The stake:** staking pay rises when more STRK is staked. With **1.80B** staked on Dec 5 2026, a further jump would lift the new-coin pace above 39M a quarter.
+**Ongoing:** the two reserve wallets holding about 1.00B and 800M STRK, and the amount staked, which sets the size of the staking mint.
 
 ## Summary
 
-STRK supply rose **+9.08%** in the 90 days to Dec 5 2026, from team and investor unlocks, Foundation and StarkWare releases and staking pay.
+STRK supply grew a net **+9.03%** in the 90 days to Dec 15 2026 and is set to grow about the same in the next 90 days. Monthly contributor and investor unlocks of 127M STRK, Foundation and StarkWare releases and a staking mint of about 40M STRK a quarter add new coins, while Starknet has no buyback and no fee burn to take any back. The main risk is that a thin market has to absorb about 714M new STRK each quarter. The lock-up ends with the Mar 15 2027 release, after which new supply should fall to roughly half of today's pace.
 
-Starknet has no burn and no buyback, so every new STRK needs a buyer.
-
-The next 90 days should add about **+8.63%**, with 127M STRK unlocking on Dec 15 2026, Jan 15 2027 and Feb 15 2027.
-
-The pressure should ease after the last team and investor batch on Mar 15 2027, but Foundation releases and staking pay keep the supply growing after that.
+*MrNasdog Pressure Framework analysis of STRK, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 15 2026.*

@@ -1,6 +1,6 @@
 ---
 title:         "BNB Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking"
-description:   "BNB supply fell 1.26% in 90 days: no new coins, a 1.65M BNB Auto-Burn on Oct 19 2026 plus a 6.53K BNB fee burn. The next burn is due in mid-January 2027."
+description:   "BNB supply fell 1.26% in 90 days: no new coins, a 1.65M BNB Auto-Burn on Oct 19 2026 plus a 5.99K BNB fee burn. Next burn, about 1.66M, is due mid-January."
 canonical_url: "https://mrnasdog.com/research/bnb/inflation"
 tags:          ["crypto", "bnb", "binance", "auto-burn"]
 published:     true
@@ -12,60 +12,58 @@ published:     true
 
 # BNB Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking
 
-BNB is a shrinking coin: between Sep 6 and Dec 5 2026 its supply fell by **1.26%**, and the next 90 days point to a fall of about **1.27%**. BNB Chain never mints new BNB, so nothing is added, while two burns take coins away: the 37th quarterly Auto-Burn destroyed **1,646,196 BNB** on Oct 19 2026 and the fee burn about **6,527 BNB** more. The supply started at 200M BNB in 2017 and the burns only stop once it reaches 100M; today about **131.51M** BNB are left.
+**BNB** is a shrinking coin: between Sep 16 and Dec 15 2026 the BNB supply fell by **1.26%**, and the next quarterly Auto-Burn, expected in mid-January 2027, should take out about **1.27%** more. No BNB is ever minted, so two burns did all the work: the Oct 19 2026 Auto-Burn destroyed **1,646,196 BNB** and the gas-fee burn took **5,986 BNB**, against **0** new BNB. The market-wide supply reading for the same 90 days is **−1.24%**, and the burns stop for good only when **100M BNB** are left.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 5 2026, BNB's net supply change was **−1.26%**: zero new coins against about **1.65M BNB** destroyed. Our market supply check measured **−1.26%** over the same stretch, a gap of **0.00 percentage points**, so the coin page carries no warning note. The next 90 days look much the same, at **−1.27%**, because the 38th Auto-Burn of about **1.66M BNB** should land in mid-January 2027. The label that fits BNB is a coin that shrinks on a schedule: a fixed rule burns more than one percent of the supply every quarter, and nothing is printed to refill it.
+Over the 90 days to Dec 15 2026 the BNB supply moved by **−1.26%**: **1.65M BNB** burned out of **131.51M BNB** in circulation, and nothing added. The market-wide supply reading for BNB over the same window is **−1.24%**, a gap of **0.01 percentage points**, so the two readings agree and the coin page carries no warning note. For the next 90 days the 38th Auto-Burn of about **1.66M BNB** plus the fee burn points to about **−1.27%**. The cite-able label for BNB is simple: a coin with zero issuance that is **deflationary by a scheduled quarterly burn**.
 
 ## Sell pressure: where new BNB comes from
 
-Protocol inflation is **0**. BNB Smart Chain has no block reward at all: the validators that build blocks and the people who stake with them are paid from the fees users spend, so running the BNB network does not create a single new BNB.
+Protocol inflation on BNB is **0**. BNB Chain does not pay validators in new coins; validators and the people who stake with them are paid only from the gas fees users spend, so between Sep 16 and Dec 15 2026 not one BNB was minted.
 
-Vesting unlocks are **0**. The founding team's 80M BNB from the 2017 launch opened in five equal parts of 16M, and the last part opened in July 2021. No investor batch, ecosystem fund or other schedule is still waiting to open, so the BNB unlock calendar for the next 90 days is empty.
+Vesting unlocks are **0**. BNB launched in July 2017 with a team share that unlocked a fifth at a time, and the last part unlocked in July 2021. Every BNB that still exists already circulates, so there is no BNB cliff waiting on a calendar.
 
-Foundation and unscheduled unlocks are **0**. The one team wallet that matters is the one that funds the quarterly burn. It held about **5.25M BNB** on Sep 6 2026 and about **3.61M BNB** after it sent the Oct 19 burn; that burn was the only thing it did all quarter. Its coins already count as circulating, so they cannot add new supply to the market.
+Foundation and unscheduled unlocks are **0**. The wallet that pays for the Auto-Burn and the old bridge hub both hold coins that already count as circulating, and in the 90 days the Auto-Burn wallet sent BNB only to the burn address. The section on overhang below names both wallets and their balances.
 
-Long-term locked and bankruptcy coins are **0**. No court estate or failed lender is holding BNB for a later payout. The old bridge contract from the retired Beacon Chain still holds about **25.97M BNB** for people who never moved their coins across. It paid about 3,490 BNB back to such owners in the window, but those coins were part of the BNB supply all along, so the claims add nothing.
+Long-term locked or bankruptcy supply is **0**. No court estate and no long-term lock holds BNB outside the circulating supply, so nothing is waiting to be released.
 
 ## Buy pressure: where new BNB goes
 
-The programmatic buyback is **0**. Nobody buys BNB on the open market to destroy it; the quarterly Auto-Burn below uses coins that already sit in a reserve wallet, at an amount a fixed rule sets.
+The quarterly **Auto-Burn** is the big one. On Oct 19 2026 the 37th Auto-Burn destroyed **1,646,196 BNB**, about **1.25%** of the BNB supply in a single day. The size is set by a fixed rule that counts the blocks in the calendar quarter and the quarter's middle BNB price: a lower price means a bigger burn. BNB traded near **$438** on Dec 15 2026, well below its autumn levels, so the 38th BNB burn for October to December comes to about **1.66M BNB**. The Auto-Burn keeps running until only **100M BNB** are left.
 
-The protocol fee burn removed about **6,527 BNB** in 90 days. One tenth of the fees in every BNB Smart Chain block is sent straight to the burn address, which came to close to 73 BNB a day from Sep 6 to Dec 5 2026. Busy days burn more: in the crash week around Dec 3 2026 the pace rose to near 97 BNB a day. We carry the 90-day pace forward, so the fee burn adds about the same again in the next 90 days.
+The protocol fee burn took **5,986 BNB** in the 90 days. Under BEP-95, one tenth of the gas fees in every BNB Chain block goes straight to the burn address, which works out to about **66 BNB a day**. The burn is tied to activity, not price: during the Dec 3–5 2026 crash the BNB fee burn reached about **408 BNB** in three days, with **216 BNB** on Dec 4 alone.
 
-The foundation buy is **0**. No foundation buys BNB. Listed treasury companies such as BNB Standard Corporation, which reported about 515K BNB, and spot funds that hold BNB buy coins that already circulate, so their purchases move BNB between owners without removing any.
-
-New long-term locks are **0**. Staked BNB still counts as circulating, so staking more does not take BNB out of the count, and no new lock-up was announced.
-
-The quarterly Auto-Burn is the big one. Each quarter a fixed rule sets the size of the burn from the number of blocks BNB Smart Chain produced and the quarter's middle price: more blocks and a lower price mean a bigger burn. The 37th Auto-Burn, for July to September, destroyed **1,646,196 BNB** on Oct 19 2026, worth roughly $1.2 billion at the time. The 38th, for October to December, is due around mid-January 2027. Most of the quarter's prices are already known, so it comes to about **1.66M BNB** and would shrink only if BNB traded above about $594 for the rest of December.
+A programmatic buyback is **0**: nothing is bought on the open market, because the Auto-Burn destroys BNB from a wallet that already holds it. A foundation buy is **0**: no foundation buys BNB for the supply, and companies that keep BNB on their books buy coins that already circulate. A new long-term lock is **0**: staked BNB still counts as circulating, so staking removes nothing from the float.
 
 ## Foundation and overhang
 
-BNB has one team-controlled overhang worth naming: the BNB Auto-Burn funding wallet, which held about **3.61M BNB** on Dec 5 2026. That is enough for about two more quarterly burns at today's size, so a top-up from a larger reserve is likely during 2027. The wallet has only ever sent coins to the burn address, and we read its balance on-chain every day. If the BNB funding wallet's balance ever falls without a matching burn, that outflow enters the foundation row as sell pressure at the next refresh.
+Two large BNB wallets are worth watching, and neither one adds supply. The first is the **Auto-Burn wallet**. It held **5.25M BNB** before the Oct 19 2026 burn and **3.61M BNB** after it, and it sent nothing else during the 90 days. That is enough for about two more quarterly burns, so a top-up is likely during 2027.
 
-The old Beacon Chain bridge contract, with about **25.97M BNB**, is tracked too, but it is not a team wallet: it only releases coins to owners who prove they held them on the retired chain. Exchange wallets, including Binance's own customer wallets, belong to depositors and are left out of the overhang.
+The second is the **old bridge hub** that pays out balances from the retired BNB Beacon Chain. It holds about **25.97M BNB** and paid out about **3.62K BNB** to users who claimed old balances in the window. Because the whole BNB supply counts as circulating, both wallets sit inside the float. We watch both wallets; if the Auto-Burn wallet ever sends BNB anywhere other than the burn address between refreshes, that outflow enters the foundation row at the next refresh.
 
-## How BNB compares to other exchange-token chains
+## How BNB compares to other exchange-backed Layer 1 chains
 
-Most proof-of-stake Layer 1 chains, Ethereum and Solana among them, pay validators in newly minted coins and rely on a fee burn to win part of it back. BNB does the opposite. BNB Chain has no issuance at all, so every BNB burned is a straight cut to the supply rather than a partial offset of new coins. That is why BNB's 90-day change is negative even though its fee burn, about **6,527 BNB**, is small next to the Auto-Burn.
+Most proof-of-stake Layer 1 coins pay validators with new coins. Ethereum mints new ETH every day and burns part of each fee; Solana and Avalanche pay stakers from issuance as well. BNB takes the other road: zero issuance, with validators living on fees alone. That means BNB's supply can only go one way, and the only question is how fast it falls.
 
-Among exchange tokens, BNB's burn is unusual because it does not depend on exchange profit. Older exchange-token models used a share of trading revenue to buy coins on the market and burn them, so a weak quarter meant a weak burn. The BNB Auto-Burn is set by block count and price alone, and it is paid from coins the team already holds. A falling BNB price makes the burn bigger, not smaller, which is the opposite of a profit-linked buyback.
+Among exchange tokens, BNB's burn is the most rule-bound. The BNB Auto-Burn amount comes from a published rule, not from a share of exchange profit decided each quarter, and it is executed on-chain where anyone can check it. Exchange tokens that buy back from profit can shrink or pause the buyback when business slows; the BNB burn instead grows when the BNB price falls.
 
-BNB also has a fixed end point. A capped coin such as Bitcoin stops growing once its cap is mined; BNB keeps shrinking until its supply reaches 100M, about **31.51M** BNB below today, and at roughly 1.65M BNB a quarter that is close to five years away.
+The trade-off is a fixed end point. Once the BNB supply reaches **100M**, the Auto-Burn stops and only the fee burn remains. At about 1.6M–1.9M BNB a quarter, BNB has roughly four to five years of Auto-Burns left.
 
 ## What to watch in the next 90 days
 
-The Jenner hard fork goes live on BNB Smart Chain on Dec 8 2026. It adds a payment lane and a new token standard, but it changes neither the fee burn nor the Auto-Burn, so it should not move the BNB supply numbers.
+**Mid-January 2027:** the 38th BNB Auto-Burn, expected to destroy about **1.66M BNB**. The final size locks on Dec 31 2026, when the October to December quarter closes; BNB prices in the last two weeks of December can still nudge it.
 
-The 38th BNB Auto-Burn is expected around mid-January 2027, after the quarter closes on Dec 31 2026. Its size is already close to fixed at about **1.66M BNB**; a burn far from that, or no burn by the end of January 2027, would change the next-90-day reading.
+**Dec 31 2026:** the end of the quarter also starts the count for the 39th burn, which lands in April 2027, after this window. A lower BNB price through the first quarter of 2027 would make that burn larger.
 
-BNB Chain plans to put its first post-quantum security tools on its test network within four to eight weeks of Dec 3 2026, which points to January 2027. Heavier signatures could mean more gas per transaction, and with it a larger fee burn, once anything reaches the main network.
+**Early 2027:** the public test network of BNB Chain's planned new Layer 1, which will use BNB for gas and staking with no new token. A launch would not mint BNB, but its fee rules will decide whether a second chain starts burning BNB too.
 
-The Auto-Burn funding wallet, at about **3.61M BNB**, drops to roughly 1.95M after the January burn. Watch for a top-up and where it comes from: coins moved in from another team reserve change nothing, but any outflow that is not a burn would be new sell pressure.
+**January 2027:** the post-quantum test network from the BEP-713 roadmap. It changes how wallets sign, not the BNB supply, but it is the next BNB Chain upgrade on the calendar after the Dec 8 2026 Jenner hard fork.
+
+**Every day:** the gas-fee burn. Busy or panicky days burn several times the usual **66 BNB**, so a rush of trading on BNB Chain would speed up the fee burn.
 
 ## Summary
 
-BNB's supply fell **1.26%** in the 90 days to Dec 5 2026 and is set to fall about **1.27%** in the next 90, with no new BNB minted at all. The shrinking comes from two burns: the quarterly Auto-Burn, which destroyed 1,646,196 BNB on Oct 19 2026, and a fee burn that took about 6,527 BNB more. The main thing to watch is the team wallet that funds the burns, with about 3.61M BNB, which must keep sending its coins to the burn address rather than anywhere else. The burns continue until the BNB supply reaches 100M, from about 131.51M today.
+BNB's supply fell **1.26%** in the 90 days to Dec 15 2026 and should fall about **1.27%** in the next 90 days. No BNB is ever minted: validators on BNB Chain are paid from gas fees, and nothing is left to vest. The quarterly Auto-Burn, about **1.65M BNB** each time, and the BEP-95 fee burn of about **66 BNB a day** are the only things that move the BNB supply. The main limit is the **100M BNB** floor, where the Auto-Burn stops for good.
 
-*MrNasDog Pressure Framework analysis of BNB, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 5 2026.*
+*MrNasDog Pressure Framework analysis of BNB, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 15 2026.*

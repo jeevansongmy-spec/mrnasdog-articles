@@ -1,6 +1,6 @@
 ---
 title:         "Pudgy Penguins (PENGU) Tokenomics: +2.18% New Supply in 90 Days"
-description:   "As of Dec 5 2026, new Pudgy Penguins supply runs at +2.18% over 90 days and +8.70% over 12 months."
+description:   "As of Dec 15 2026, new Pudgy Penguins supply runs at +2.18% over 90 days and +8.70% over 12 months."
 canonical_url: "https://mrnasdog.com/research/pengu"
 content_type:  "coin_hub"
 tags:          ["crypto", "pengu", "pudgypenguins", "should-i-buy"]
@@ -10,7 +10,7 @@ published:     true
 
 *Originally published at https://mrnasdog.com/research/pengu (checked Dec 15 2026)*
 
-As of Dec 5 2026, new Pudgy Penguins supply runs at **+2.18%** over 90 days and **+8.70%** over 12 months.
+As of Dec 15 2026, new Pudgy Penguins supply runs at **+2.18%** over 90 days and **+8.70%** over 12 months.
 
 - **Signal today:** negative (Dec 15 2026)
 - **MrNasDog score:** 3/10 — supply 1/5, demand 2/5
@@ -20,7 +20,7 @@ As of Dec 5 2026, new Pudgy Penguins supply runs at **+2.18%** over 90 days and 
 
 ## New PENGU hitting the market
 
-Pudgy Penguins' coin has a fixed supply and no mint, but team wallets pay out about 456M PENGU a month: +2.23% in 90 days, with nothing to absorb it.
+PENGU can never be minted, but Pudgy Penguins team and company payouts added 1.40B PENGU in 90 days, +2.23%, with nothing taking coins back.
 
 New PENGU: +2.18% in 90 days, +8.70% in a year. Supply score 1/5, "meme coin".
 
@@ -36,7 +36,7 @@ A deeper PENGU demand breakdown is on the page for members.
 
 ### • Igloo's decisions
 
-Abstract shuts down Dec 15; a migration tool opened Nov 19.
+Abstract's Dec 15 shutdown deadline passed; next is the CEO's IPO goal.
 
 ▲ Price up if: More focus on PENGU. ▼ Price down if: Projects keep closing.
 
@@ -47,10 +47,10 @@ Abstract shuts down Dec 15; a migration tool opened Nov 19.
 | Aug 23 2026 | CEO 'soon' post: IPO? |
 | Oct 6 2026 | Abstract chain to close |
 | Nov 19 2026 | SBT migration opens |
-| Dec 15 2026 | Abstract shuts down (coming) |
+| Dec 15 2026 | Abstract shuts down |
 | By 2027 | IPO goal (CEO) (coming) |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ### ▲ Toy business
 
@@ -69,37 +69,37 @@ Good for the price: More toys sold. Bad for it: Retail sales fade. Today: the pr
 | Oct 25 2026 | Walmart holiday plush |
 | Nov 19 2026 | Candy in 100+ IT'SUGAR |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ## PENGU tokenomics: questions and answers
 
 ### Is Pudgy Penguins (PENGU) inflationary or deflationary?
 
-Pudgy Penguins (PENGU) is inflationary right now: its supply changes +2.18% over the next 90 days and +8.70% over the next year (checked Dec 5 2026). More PENGU is added than removed.
+Pudgy Penguins (PENGU) is inflationary right now: its supply changes +2.18% over the next 90 days and +8.70% over the next year (checked Dec 15 2026). More PENGU is added than removed.
 
 ### What is the PENGU inflation rate in 2026?
 
-About +8.70% a year: that is how much Pudgy Penguins (PENGU) supply changes over the next 12 months, with +2.18% in the next 90 days (checked Dec 5 2026).
+About +8.70% a year: that is how much Pudgy Penguins (PENGU) supply changes over the next 12 months, with +2.18% in the next 90 days (checked Dec 15 2026).
 
 ### When is the next PENGU token unlock?
 
-No dated Pudgy Penguins (PENGU) unlock is scheduled in the next 90 days (checked Dec 5 2026). New PENGU still arrives: about 1.37B PENGU in 90 days.
+No dated Pudgy Penguins (PENGU) unlock is scheduled in the next 90 days (checked Dec 15 2026). New PENGU still arrives: about 1.37B PENGU in 90 days.
 
 ### Does Pudgy Penguins burn or buy back PENGU?
 
-Not in a way that removes PENGU today: nothing takes PENGU off the market over the next 90 days (checked Dec 5 2026). Nothing takes PENGU off the market: no buyback, no fee burn, no lock-up. About 358M PENGU still sat on Abstract on Dec 5 2026 ahead of that chain's Dec 15 shutdown; moving them back changes no supply.
+Not in a way that removes PENGU today: nothing takes PENGU off the market over the next 90 days (checked Dec 15 2026). No buyback, no fee burn, no staking.
 
 ### Where does new PENGU supply come from?
 
-In our count, about 1.37B new PENGU reaches the market over the next 90 days (checked Dec 5 2026). How it works: No new PENGU can be minted, but team and company wallets paid out 1.40B PENGU from Sep 6 to Dec 5 2026, about 456M a month, and still hold 15.84B. Those monthly payouts are the only new supply.
+In our count, about 1.37B new PENGU reaches the market over the next 90 days (checked Dec 15 2026). How it works: Team and company wallets pay out about 456M PENGU a month; 15.84B still waits.
 
 ### How much PENGU is in circulation?
 
-About 62.9B PENGU is in circulation (checked Dec 5 2026). Over the next 90 days that changes +2.18%, and over a year +8.70%.
+About 62.9B PENGU is in circulation (checked Dec 15 2026). Over the next 90 days that changes +2.18%, and over a year +8.70%.
 
-### Does PENGU have more new supply than XTZ, GNO or CAP?
+### Does PENGU have more new supply than SEI, VIRTUAL or PENDLE?
 
-Over the next 90 days (checked Dec 5 2026): PENGU +2.18%, XTZ +0.70%, GNO 0.00%, CAP 0.00%. PENGU has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): PENGU +2.18%, SEI +5.61%, VIRTUAL +0.04%, PENDLE +2.66%. PENGU sits in the middle of these 4 coins.
 
 ## Next steps for PENGU
 

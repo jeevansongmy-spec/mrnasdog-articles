@@ -1,20 +1,20 @@
 ---
-title:         "Sei Network (SEI) Tokenomics: +4.97% New Supply in 90 Days"
-description:   "As of Dec 5 2026, new Sei Network supply runs at +4.97% over 90 days and +16.27% over 12 months."
+title:         "Sei Network (SEI) Tokenomics: +5.61% New Supply in 90 Days"
+description:   "As of Dec 15 2026, new Sei Network supply runs at +5.61% over 90 days and +15.76% over 12 months."
 canonical_url: "https://mrnasdog.com/research/sei"
 content_type:  "coin_hub"
 tags:          ["crypto", "sei", "seinetwork", "should-i-buy"]
 published:     true
 ---
-# Sei Network (SEI) Tokenomics: +4.97% New Supply in 90 Days
+# Sei Network (SEI) Tokenomics: +5.61% New Supply in 90 Days
 
 *Originally published at https://mrnasdog.com/research/sei (checked Dec 15 2026)*
 
-As of Dec 5 2026, new Sei Network supply runs at **+4.97%** over 90 days and **+16.27%** over 12 months.
+As of Dec 15 2026, new Sei Network supply runs at **+5.61%** over 90 days and **+15.76%** over 12 months.
 
 - **Long-run signal:** negative (Dec 15 2026)
 - **Score:** 1.5/10 — supply 0.5/5, demand 1/5
-- **New supply:** +4.97% in 90 days · +16.27% in a year
+- **New supply:** +5.61% in 90 days · +15.76% in a year
 - **Demand:** low (1/5)
 - **Price drivers:** 1 ▲ price up · 2 ▼ price down
 
@@ -22,37 +22,37 @@ As of Dec 5 2026, new Sei Network supply runs at **+4.97%** over 90 days and **+
 
 ### Is Sei Network (SEI) inflationary or deflationary?
 
-Sei Network (SEI) is inflationary right now: its supply changes +4.97% over the next 90 days and +16.27% over the next year (checked Dec 5 2026). More SEI is added than removed.
+Sei Network (SEI) is inflationary right now: its supply changes +5.61% over the next 90 days and +15.76% over the next year (checked Dec 15 2026). More SEI is added than removed.
 
 ### What is the SEI inflation rate in 2026?
 
-About +16.27% a year: that is how much Sei Network (SEI) supply changes over the next 12 months, with +4.97% in the next 90 days (checked Dec 5 2026). That puts SEI #16 of 101 coins we track for new supply (#1 = the most new supply).
+About +15.76% a year: that is how much Sei Network (SEI) supply changes over the next 12 months, with +5.61% in the next 90 days (checked Dec 15 2026). That puts SEI #14 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SEI token unlock?
 
-The next Sei Network (SEI) unlock we track is on Dec 15 2026: about 98.4M SEI, 1.46% of the SEI in circulation (Team + investor unlock). Checked Dec 5 2026.
+The next Sei Network (SEI) unlock we track is on Jan 15 2027: about 97.8M SEI, 1.45% of the SEI in circulation (Monthly team and investor unlock). Checked Dec 15 2026.
 
 ### Does Sei Network burn or buy back SEI?
 
-Not in a way that removes SEI today: nothing takes SEI off the market over the next 90 days (checked Dec 5 2026). Nothing: Sei burns no fees and runs no buyback.
+Not in a way that removes SEI today: nothing takes SEI off the market over the next 90 days (checked Dec 15 2026). No fee burn and no buyback: Sei pays all fees to validators.
 
 ### Where does new SEI supply come from?
 
-In our count, about 335M new SEI reaches the market over the next 90 days (checked Dec 5 2026). How it works: About 98M SEI from team and investor unlocks every month, plus about 453K new SEI a day paid to stakers.
+In our count, about 377M new SEI reaches the market over the next 90 days (checked Dec 15 2026). How it works: About 97.78M SEI unlocks for the team and investors on the 15th of each month, plus 453K new SEI a day to stakers.
 
 ### How much SEI is in circulation?
 
-About 6.74B SEI is in circulation (checked Dec 5 2026). Over the next 90 days that changes +4.97%, and over a year +16.27%.
+About 6.73B SEI is in circulation (checked Dec 15 2026). Over the next 90 days that changes +5.61%, and over a year +15.76%.
 
-### Does SEI have more new supply than BEAM, VIRTUAL or PENDLE?
+### Does SEI have more new supply than BEAM, PENGU or VIRTUAL?
 
-Over the next 90 days (checked Dec 5 2026): SEI +4.97%, BEAM 0.00%, VIRTUAL +0.04%, PENDLE +2.66%. SEI has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): SEI +5.61%, BEAM 0.00%, PENGU +2.18%, VIRTUAL +0.04%. SEI has the most new supply of these 4 coins.
 
 ## How fast Sei Network supply grows
 
-Sei opens about 98M team and investor SEI on the 15th of every month and pays stakers new coins every day, with no burn and no buyback. Supply rose 4.95% in 90 days.
+Monthly team and investor unlocks add about six SEI for every one paid to stakers, and nothing is burned: supply +4.34% in 90 days, about +5.61% next.
 
-New SEI: +4.97% in 90 days, +16.27% in a year. Supply score 0.5/5, "flooding".
+New SEI: +5.61% in 90 days, +15.76% in a year. Supply score 0.5/5, "flooding".
 
 ## Demand: how much people want SEI
 
@@ -80,7 +80,7 @@ An ETF starts trading → price up · Delayed again → price down. Now: ▼ dow
 | Oct 22 2026 | REX delays to Nov 20 |
 | Nov 25 2026 | REX-Osprey withdraws |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ### ▲ Giga upgrade
 
@@ -99,11 +99,11 @@ v6.8 went live Nov 24; Autobahn mainnet still has no date.
 | No date yet | Autobahn testnet (coming) |
 | No date yet | Autobahn mainnet (coming) |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ### ▼ Dollars on Sei
 
-Dollars on Sei are down about 60% since Dec 31 2025.
+Dollars on Sei are down more than half since Dec 31 2025.
 
 ▲ Price up if: More dollars on Sei. ▼ Price down if: Dollars leave. Today: the price-down case.
 
@@ -112,9 +112,9 @@ Dollars on Sei are down about 60% since Dec 31 2025.
 | Sep 30 2026 | $48M |
 | Oct 31 2026 | $34.6M |
 | Nov 30 2026 | $39.6M |
-| Dec 15 2026 | $37.1M |
+| Dec 16 2026 | $35.7M |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ## Go deeper on Sei Network
 

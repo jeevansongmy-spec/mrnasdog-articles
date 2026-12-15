@@ -1,6 +1,6 @@
 ---
 title:         "BNB Supply & Demand: −1.27% Supply in 90 Days"
-description:   "BNB supply changes −1.27% over the next 90 days and −5.53% over a year (checked Dec 5 2026)."
+description:   "BNB supply changes −1.27% over the next 90 days and −5.44% over a year (checked Dec 15 2026)."
 canonical_url: "https://mrnasdog.com/research/bnb"
 content_type:  "coin_hub"
 tags:          ["crypto", "bnb", "bnb", "should-i-buy"]
@@ -10,19 +10,19 @@ published:     true
 
 *Live page: https://mrnasdog.com/research/bnb · checked Dec 15 2026*
 
-BNB supply changes **−1.27%** over the next 90 days and **−5.53%** over a year (checked Dec 5 2026).
+BNB supply changes **−1.27%** over the next 90 days and **−5.44%** over a year (checked Dec 15 2026).
 
 - **Signal:** positive (by the law of supply and demand)
 - **Score:** 8.5/10 — supply 5/5, demand 3.5/5
-- **Supply growth:** −1.27% in 90 days · −5.53% in a year
+- **Supply growth:** −1.27% in 90 days · −5.44% in a year
 - **How much people want it:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Supply — new BNB in the next 90 days
 
-Nothing is minted, and two burns, a quarterly Auto-Burn and a fee burn, cut the BNB supply by about 1.26% every 90 days.
+BNB is never minted, and a formula-set quarterly burn plus a gas-fee burn cut the supply about 1.26% every 90 days, until 100M BNB are left.
 
-Over the next 90 days BNB supply changes −1.27%; across a full year, −5.53%. That puts supply at 5/5 (shrinking) (place 105 of 101).
+Over the next 90 days BNB supply changes −1.27%; across a full year, −5.44%. That puts supply at 5/5 (shrinking) (place 105 of 101).
 
 ## BNB price drivers
 
@@ -30,7 +30,7 @@ Besides supply and demand, we track 2 price drivers for BNB: 1 ▲ and 1 ▼ rig
 
 ### ▼ CZ and Binance
 
-NYT reports cartel-linked transfers Dec 1; DOJ sanctions probe still open.
+Senate wants Binance records by Jan 4 2027; DOJ probe still open.
 
 ▲ Price up if: Cases close. ▼ Price down if: New probe. Today: the price-down case.
 
@@ -41,11 +41,11 @@ NYT reports cartel-linked transfers Dec 1; DOJ sanctions probe still open.
 | Sep 22 2026 | DOJ Iran probe reported |
 | Oct 9 2026 | DOJ reviews 2023 deal |
 | Oct 29 2026 | $6.3B hot-wallet hack |
-| Nov 12 2026 | All hack losses covered |
 | Dec 1 2026 | NYT: cartel-linked funds |
+| Jan 4 2027 | Senate records due (coming) |
 | May 2027? | US monitor may end (coming) |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ### ▲ Big buyers
 
@@ -60,7 +60,7 @@ They hold more → price up · They sell → price down. Right now it points up.
 | Oct 8 2026 | — | 129,700 BNB |
 | Oct 31 2026 | — | 132,400 BNB |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ## Demand: how much people want BNB
 
@@ -72,31 +72,31 @@ The members-only part of BNB's demand section is not included.
 
 ### Is BNB inflationary or deflationary?
 
-As of Dec 5 2026, BNB supply moves −1.27% in 90 days and −5.53% in a year, so BNB is deflationary. Burns or buybacks take out more BNB than is created.
+As of Dec 15 2026, BNB supply moves −1.27% in 90 days and −5.44% in a year, so BNB is deflationary. Burns or buybacks take out more BNB than is created.
 
 ### What is the BNB inflation rate in 2026?
 
-BNB supply shrinks −5.53% over the next 12 months and −1.27% over the next 90 days (checked Dec 5 2026).
+BNB supply shrinks −5.44% over the next 12 months and −1.27% over the next 90 days (checked Dec 15 2026).
 
 ### When is the next BNB token unlock?
 
-No dated BNB unlock is scheduled in the next 90 days (checked Dec 5 2026).
+No dated BNB unlock is scheduled in the next 90 days (checked Dec 15 2026).
 
 ### Is any BNB burned or bought back?
 
-Yes. In our count, about 1.67M BNB is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 5 2026). How it works: Two burns: the 37th quarterly Auto-Burn destroyed 1,646,196 BNB on Oct 19 2026 and the fee burn about 6,527 BNB in 90 days. The 38th Auto-Burn, about 1.66M BNB, is due mid-January 2027.
+Yes. In our count, about 1.67M BNB is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 15 2026). How it works: Quarterly Auto-Burn (1.65M BNB on Oct 19 2026, ~1.66M expected mid-January 2027) plus a 10% gas-fee burn of about 66 BNB a day.
 
 ### Where does new BNB supply come from?
 
-Almost no new BNB reaches the market over the next 90 days (checked Dec 5 2026). No BNB is ever minted: validators are paid from fees, nothing vests, and every BNB already counts as circulating. The Auto-Burn funding wallet holds 3.61M BNB and has only ever paid the burn address.
+Almost no new BNB reaches the market over the next 90 days (checked Dec 15 2026). No BNB is ever minted and nothing vests; validators are paid from gas fees only.
 
 ### How much BNB is in circulation?
 
-BNB has about 132M coins in circulation as of Dec 5 2026; the next 90 days change that by −1.27% (−5.53% over a year).
+BNB has about 132M coins in circulation as of Dec 15 2026; the next 90 days change that by −1.27% (−5.44% over a year).
 
 ### Does BNB have more new supply than ETH, XRP or SOL?
 
-Over the next 90 days (checked Dec 5 2026): BNB −1.27%, ETH +0.21%, XRP +1.42%, SOL +1.24%. BNB has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): BNB −1.27%, ETH +0.21%, XRP +1.42%, SOL +1.24%. BNB has the least new supply of these 4 coins.
 
 ## Read more on BNB
 

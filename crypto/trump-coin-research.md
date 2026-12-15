@@ -1,20 +1,20 @@
 ---
-title:         "Official Trump (TRUMP) Inflation Rate: +10.88% New Supply in 90 Days"
-description:   "As of Dec 5 2026, Official Trump (TRUMP) supply moves +10.88% in 90 days and +43.54% in a year, so TRUMP is inflationary. New TRUMP outweighs what is burned or bought back."
+title:         "Official Trump (TRUMP) Inflation Rate: +18.19% New Supply in 90 Days"
+description:   "As of Dec 15 2026, Official Trump (TRUMP) supply moves +18.19% in 90 days and +72.76% in a year, so TRUMP is inflationary. New TRUMP outweighs what is burned or bought back."
 canonical_url: "https://mrnasdog.com/research/trump"
 content_type:  "coin_hub"
 tags:          ["crypto", "trump", "officialtrump", "should-i-buy"]
 published:     true
 ---
-# Official Trump (TRUMP) Inflation Rate: +10.88% New Supply in 90 Days
+# Official Trump (TRUMP) Inflation Rate: +18.19% New Supply in 90 Days
 
 *Source: https://mrnasdog.com/research/trump — numbers checked Dec 15 2026*
 
-**+10.88%** in 90 days, **+43.54%** in a year: that is how fast Official Trump (TRUMP) supply changes as of Dec 5 2026.
+**+18.19%** in 90 days, **+72.76%** in a year: that is how fast Official Trump (TRUMP) supply changes as of Dec 15 2026.
 
 - **Signal today:** negative — TRUMP, read by supply and demand
 - **MrNasDog score:** 2/10 — supply 0/5, demand 2/5
-- **New coins:** +10.88% in 90 days · +43.54% in a year
+- **New coins:** +18.19% in 90 days · +72.76% in a year
 - **Demand:** weak (2/5)
 - **Drivers:** 0 ▲ price up · 3 ▼ price down
 
@@ -22,37 +22,37 @@ published:     true
 
 ### Is Official Trump (TRUMP) inflationary or deflationary?
 
-As of Dec 5 2026, Official Trump (TRUMP) supply moves +10.88% in 90 days and +43.54% in a year, so TRUMP is inflationary. New TRUMP outweighs what is burned or bought back.
+As of Dec 15 2026, Official Trump (TRUMP) supply moves +18.19% in 90 days and +72.76% in a year, so TRUMP is inflationary. New TRUMP outweighs what is burned or bought back.
 
 ### What is the TRUMP inflation rate in 2026?
 
-Official Trump (TRUMP) supply grows +43.54% over the next 12 months and +10.88% over the next 90 days (checked Dec 5 2026).
+Official Trump (TRUMP) supply grows +72.76% over the next 12 months and +18.19% over the next 90 days (checked Dec 15 2026).
 
 ### When is the next TRUMP token unlock?
 
-No dated Official Trump (TRUMP) unlock is scheduled in the next 90 days (checked Dec 5 2026). New TRUMP still arrives: about 32M TRUMP in 90 days.
+No dated Official Trump (TRUMP) unlock is scheduled in the next 90 days (checked Dec 15 2026). New TRUMP still arrives: about 60.7M TRUMP in 90 days.
 
 ### Does Official Trump burn or buy back TRUMP?
 
-Not in a way that removes TRUMP today: nothing takes TRUMP off the market over the next 90 days (checked Dec 5 2026). No buyback, no burn and no lock take TRUMP back.
+Not in a way that removes TRUMP today: nothing takes TRUMP off the market over the next 90 days (checked Dec 15 2026). No buyback, no burn, no new lock.
 
 ### Where does new TRUMP supply come from?
 
-In our count, about 32M new TRUMP reaches the market over the next 90 days (checked Dec 5 2026). How it works: 31.99M TRUMP left the team's locked vault in 90 days; 706.13M still inside.
+In our count, about 60.7M new TRUMP reaches the market over the next 90 days (checked Dec 15 2026). How it works: 60.73M TRUMP left the team vault in 90 days (Sep 16 – Dec 15 2026), 40M of it in four pulls since Dec 6; no new coins are paid out.
 
 ### How much TRUMP is in circulation?
 
-Official Trump (TRUMP) has about 294M coins in circulation as of Dec 5 2026; the next 90 days change that by +10.88% (+43.54% over a year).
+Official Trump (TRUMP) has about 334M coins in circulation as of Dec 15 2026; the next 90 days change that by +18.19% (+72.76% over a year).
 
-### Does TRUMP have more new supply than FET, LUNC or XTZ?
+### Does TRUMP have more new supply than FF, SUN or SPX?
 
-Over the next 90 days (checked Dec 5 2026): TRUMP +10.88%, FET +5.50%, LUNC −0.21%, XTZ +0.70%. TRUMP has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): TRUMP +18.19%, FF +16.25%, SUN −0.05%, SPX 0.00%. TRUMP has the most new supply of these 4 coins.
 
 ## Supply — new TRUMP in the next 90 days
 
-The Official Trump meme coin can never pass 1B coins, but its team's vault let out 31.99M TRUMP in 90 days and nothing takes coins back: supply up about 10.88%.
+Official Trump has a fixed 1B supply, but two-thirds still sit in the team vault. It let out 60.73M TRUMP in 90 days and nothing buys them back: supply +18.19%.
 
-Expect +10.88% more TRUMP in 90 days (+43.54% over the year). On supply alone Official Trump gets 0/5 — meme coin.
+Expect +18.19% more TRUMP in 90 days (+72.76% over the year). On supply alone Official Trump gets 0/5 — meme coin.
 
 ## Who wants Official Trump right now
 
@@ -66,7 +66,7 @@ Official Trump has 3 price drivers. Right now: 0 up, 3 down.
 
 ### ▼ Trump's holder events
 
-Only 130 wallets chased 185 gala seats; next snapshot Feb 7 2027.
+Next race: Super Bowl seats, final snapshot Feb 7 2027.
 
 Good for the price: Holders buy for seats. Bad for it: Sell after events. Now: ▼ down side.
 
@@ -79,9 +79,9 @@ Good for the price: Holders buy for seats. Bad for it: Sell after events. Now: �
 | Nov 22 2026 | Gala dinner, top 185 |
 | Nov 22 2026 | Super Bowl race opens |
 | Feb 7 2027 | Super Bowl snapshot (coming) |
-| Feb 12 2027 | Super Bowl trip, top 18 (coming) |
+| Feb 11 2027 | Super Bowl trip, top 18 (coming) |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ### ▼ Insider sale plan
 
@@ -94,11 +94,11 @@ Issuer's planned sales of unlocked coins nearly doubled, to under 9.6%.
 | Feb 2026 | 5% |
 | Jul 2026 | 9.6% |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ### ▼ Washington probes
 
-Senate records were due from Nov 30; final deadline Jan 4 2027.
+Waters now chairs House finance panel; records deadline Jan 4 2027.
 
 No new probes → price up · Probes or bans → price down. Right now it points down.
 
@@ -108,12 +108,12 @@ No new probes → price up · Probes or bans → price down. Right now it points
 | Sep 27 2026 | California memecoin law |
 | Oct 23 2026 | Senators press on gala |
 | Nov 3 2026 | Democrats win Congress |
-| Nov 4 2026 | Dems vow crypto probes |
 | Nov 5 2026 | Senate asks FFF records |
 | Nov 30 2026 | First records due |
+| Dec 10 2026 | Waters chairs House FSC |
 | Jan 4 2027 | Records deadline (coming) |
 
-*Checked Dec 5 2026*
+*Checked Dec 15 2026*
 
 ## More on Official Trump
 
