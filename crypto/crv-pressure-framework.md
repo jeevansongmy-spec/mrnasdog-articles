@@ -1,6 +1,6 @@
 ---
 title: "CRV Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description: "CRV supply grew 2.38% in 90 days: 23.80M new CRV to pool users, 11.09M back from ended locks, 5.57M early-user claims, and no buyback or burn to offset."
+description: "CRV supply grew 2.34% in 90 days: 23.93M new CRV to pool users, 10.58M back from ended locks, 5.57M early-user claims, and no buyback or burn to offset."
 canonical_url: "https://mrnasdog.com/research/crv/inflation"
 tags: ["crypto", "crv", "curve", "defi"]
 published: true
@@ -10,60 +10,56 @@ The Curve DAO coin page has the score, the price drivers and every question answ
 
 Originally published at [CRV Inflation Analysis · December 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/crv/inflation).
 
-CRV supply is growing and should keep growing: between Sep 6 and Dec 5 2026 about **40.45M CRV** reached the market against **2.60M CRV** taken out, a net rise of **+2.38%** in 90 days, and the on-chain supply count shows **+2.42%** for the same stretch. Curve pays new CRV to its pool users every second, and coins also come back from ended veCRV locks and from an old early-user pot. The hard cap is **3.03B CRV**, and the pay rate only falls once a year, next on Aug 12 2027.
+CRV supply is growing: from Sep 17 to Dec 16 2026 about **40.08M CRV** reached the market and only **2.80M CRV** left it, a net rise of **+2.34%** in 90 days, with about **+1.92%** expected in the next 90. Curve pays new CRV to the people who supply its pools at a fixed rate that is cut by about 16% each August, and holders who lock CRV as veCRV take coins out of the market for up to four years. The supply can never pass **3.03B CRV**; on-chain tracking puts the same 90 days at **+2.30%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 5 2026, CRV's circulating supply grew by **+2.38%**. The independent on-chain count of circulating CRV rose **+2.42%** over the same days, a gap of only **0.04** of a percentage point, so the coin page carries no warning note. For the next 90 days we expect about **+1.96%**, a little lower because the one-day rush of early-user claims on Oct 19 2026 is not expected to repeat. CRV is **inflationary by design**: a fixed stream of new coins, with no buyback or burn of any size against it.
+Over the 90 days to Dec 16 2026, CRV's circulating supply grew **+2.34%**, and the next 90 days point to about **+1.92%**. The on-chain supply tracker measured **+2.30%** for the same stretch, a difference of **0.04** percentage points, so the coin page carries no warning note. Three flows add coins: new rewards for pool users, CRV coming back out of ended veCRV locks, and old claims from Curve's first liquidity providers. One flow takes coins away: new locks. The plain label is **inflationary by design, with a shrinking lock**: the new coins are planned, and the brake that used to absorb them, locking, has slowed to a crawl.
 
 ## Sell pressure: where new CRV comes from
 
-The largest source is protocol inflation. Curve's token contract releases CRV at a fixed rate of about **266,197 CRV a day**, and DAO votes split it between pools and lending markets. People who supply money to those pools claim it, and between Sep 6 and Dec 5 2026 they claimed **23.80M CRV**. The rate stays the same until Aug 12 2027, when it drops by about 16%, so the next 90 days release about **23.96M CRV**.
+Pool rewards are the biggest source. Curve releases CRV at a fixed **266,197 CRV a day** to pools chosen by veCRV votes, and from Sep 17 to Dec 16 2026 users claimed about **23.93M CRV**. The rate was last cut on Aug 12 2026 and stays the same until Aug 12 2027, so the next 90 days release about **23.96M CRV**.
 
-Vesting unlocks come from one old pot. In 2020 Curve set aside **151.52M CRV** for people who used it before CRV existed, and that pot finished vesting in Aug 2021, yet some owners never claimed. Between Sep 6 and Dec 5 2026, **5.57M CRV** left it, and **5.29M** of that moved on one day, Oct 19 2026, when a single wallet claimed on behalf of 200 old users. Ordinary claims run near **276K CRV** a quarter, which is what we expect next, and **4.73M CRV** is still unclaimed.
+Vesting unlocks added **5.57M CRV**, all from the pot set aside in 2020 for Curve's earliest liquidity providers. That pot finished vesting in August 2021, but many providers never collected. On Oct 19 2026 a single wallet claimed about **5.29M CRV** on behalf of 200 of them within a few hours, and ordinary claims added about **272K CRV**. About **4.73M CRV** is still unclaimed, and we expect ordinary claims of about **272K CRV** in the next 90 days. The founder, team, investor and employee allocations are fully paid out and hold nothing.
 
-Foundation and unscheduled unlocks were zero. The DAO's community fund held **845,144 CRV** at both ends of the window and paid nothing out; it can only pay by a vote. Grants paid from the Treasury and from grant pots move coins that are already counted as circulating, so they do not add new CRV.
+Foundation and unscheduled unlocks booked zero. The DAO's community fund paid nothing out in the window, and the Treasury and grant escrows that did pay out already count as circulating, so moving their coins adds no new supply.
 
-Long-term locks are the second-largest source. About **841.6M CRV** is locked as veCRV, which gives voting power over where new CRV goes and a share of Curve's fees. A lock can run up to four years; once it ends, the owner can take the coins out. Between Sep 6 and Dec 5 2026, **11.09M CRV** came out, much of it in late September from four large wallets. Another **13.87M CRV** sits in locks that have already ended, **7.73M CRV** more ends by Mar 5 2027, and at the recent pace about **9.60M CRV** should come out in the next 90 days.
+Ended locks returned **10.58M CRV**. A veCRV lock lasts up to four years; when it ends, the owner can withdraw the CRV, and most of the 90 days' withdrawals came from locks that had ended a year earlier. About **14.09M CRV** now sits in ended locks waiting to be collected, and **7.51M CRV** more of locks end in the next 90 days, about **5.44M CRV** of it on Jan 7 2027, most of that in one wallet. At the pace owners collected in the last 90 days, about **9.28M CRV** comes back next.
 
 ## Buy pressure: where new CRV goes
 
-There is no buyback. Curve turns its trading and lending fees into its own stablecoin, crvUSD, each week and pays them to veCRV holders, so the fees never buy CRV on the market.
+Curve has no buyback. The trading and lending fees the DAO collects are paid to veCRV holders in crvUSD, Curve's own dollar, so fees reward lockers but never buy CRV on the market. Curve does not burn CRV with its fees either, and there is no foundation buying.
 
-There is no fee burn either. On Nov 10 2026 an attacker took about **$38,200** of fees from the contract that converts them, and the DAO replaced it on Nov 13 2026 with a new auction contract. That changed how fees are sold, not what they buy.
+New locks are the only real buyer row. Holders locked **2.80M CRV** into veCRV from Sep 17 to Dec 16 2026, about **2.02M CRV** of it through Convex, which locks for its own users and never unlocks. Locked CRV stops counting as circulating. We carry the same **2.80M CRV** into the next 90 days. Another **1.59K CRV** left the market by accident or by choice: about 1,390 CRV sent to the CRV token's own address, where they are stuck, and about 195 CRV burned by holders.
 
-Neither the DAO nor the Curve team buys CRV. Its grants and payments to service providers go out in CRV, which adds sellers rather than buyers.
-
-New long-term locks are the only real buyer. People locked **2.59M CRV** into veCRV between Sep 6 and Dec 5 2026, most of it through Convex, which never unlocks what it takes in. On top, **5,740 CRV** was sent by mistake to the CRV token's own address, where it is stuck for good, and **122 CRV** was destroyed with the burn function. All the buy rows together came to **2.60M CRV**, against **40.45M** of new and returning coins.
+In all about **841.87M CRV** is locked as veCRV. Convex holds about **425.94M**, StakeDAO about **119.15M** and Yearn about **83.40M**, and all three keep extending their locks to the four-year maximum, so that three-quarters of the lock never comes due. The pressure comes from the remaining smaller lockers whose locks run out.
 
 ## Foundation and overhang
 
-The one team-controlled pot that sits outside the circulating count is the DAO's community fund, with **845,144 CRV**, checked on-chain at each rebuild. It pays only by DAO vote, into a grant contract. If its balance falls between two rebuilds, that outflow counts as a Foundation unlock at the next one.
+Two CRV pots sit outside the circulating supply and could be released. The first is the early-provider pot, with **4.73M CRV** still unclaimed; anyone can trigger a claim for any owner, as the Oct 19 2026 sweep showed, so this pot can drain in a day. The second is the DAO's community fund with **845K CRV**; grants from it need a DAO vote and must vest for at least a year.
 
-Other DAO money already counts as circulating. The Treasury held **6.79M CRV** on Dec 5 2026, up from 5.73M on Sep 6. The Swiss Stake development grant of 17.45M CRV, approved in Dec 2025, has **1.92M CRV** left to pay out until about Dec 29 2026, and a grants pot holds 3.75M CRV that has not been touched. These coins can be sold, but none of them would raise the circulating count.
-
-Two pots that belong to holders, not to the team, are also worth knowing: the **4.73M CRV** early users have not claimed yet, and the **13.87M CRV** in veCRV locks that ended but were not withdrawn. Either can reach the market at any time.
+Inside the circulating supply, the DAO Treasury holds about **6.79M CRV**, up from about 5.73M CRV in September, the grant escrow for Curve's main developer still holds about **919K CRV**, a risk-advisor escrow about **816K CRV** and a grants escrow **3.75M CRV**. Their payments move coins that already count, so they book zero. We read every one of these balances at each rebuild; if the community fund or the early-provider pot falls between rebuilds, the outflow enters the sell side at the next one.
 
 ## How CRV compares to other vote-escrow DeFi tokens
 
-CRV invented the vote-escrow model: lock the coin, get votes over where new coins go, and earn a share of fees. Many DeFi tokens copied it, and most of them share CRV's main trait: supply grows on a schedule, and the lock is what keeps coins off the market. When locks end faster than new ones start, as they did this quarter, the lock works in reverse and adds to supply.
+CRV invented the vote-escrow model that many DeFi tokens later copied: lock the token, get voting power over where new rewards go, and earn a share of fees. The model only holds supply steady when new locking keeps pace with new rewards. In the last 90 days it did not: about **14** CRV reached the market for every coin newly locked, and more CRV came out of ended locks than went into new ones.
 
-Where CRV differs is the size and shape of its schedule. Its pay rate falls by only about 16% a year instead of halving, so emissions stay heavy for many years, and about 590M CRV of the 3.03B cap is still unminted. Tokens whose apps use fees to buy back or burn their own coin can cancel part of their new supply. CRV pays fees out in a stablecoin instead, so nothing on the buy side grows with Curve's business.
+Compared with a hard-capped coin like Bitcoin, CRV also has a ceiling and a falling release rate, but its cut comes every year at about 16% rather than in halvings every four years, and about four-fifths of the ceiling already exists. Compared with governance tokens that pay nothing to holders and have no lock, such as Uniswap's UNI, CRV pays lockers real fees in dollars, which is the main reason anyone still locks.
 
-Compared with chains that pay validators, CRV's new coins go to liquidity providers, who often sell them to fund their returns, unless a locker such as Convex takes them in for good. That is why about three quarters of all locked CRV sits with Convex, StakeDAO and Yearn, which keep renewing their four-year locks.
+The difference from buyback tokens is the important one. Tokens that spend fees to buy their own coin create a buyer on the market every week. Curve pays its fees out in dollars instead, so the only pull on CRV itself is the wish to lock it for those dollars, and at today's low price that pull has weakened.
 
 ## What to watch in the next 90 days
 
-**Dec 29 2026:** the Swiss Stake grant finishes paying its last 1.92M CRV; the coins already count as circulating, but a new grant vote would decide what the core team is paid in 2027.
+Watch **Jan 7 2027**, when about 5.44M CRV of veCRV locks end, most of it one wallet's 5.35M CRV; whether that owner withdraws or re-locks will swing the next reading by about a third of a percentage point.
 
-**Jan 7 2027:** about **5.44M CRV** of veCRV locks end in one week, 5.35M of it from one wallet; if that owner withdraws rather than locks again, it is the largest single release of the quarter.
+Watch the early-provider pot: another bulk claim like the one on Oct 19 2026 could release most of the remaining 4.73M CRV in a single day.
 
-**Every week until Mar 5 2027:** the new fee auction contract, live since Nov 13 2026, sells fees for crvUSD; any vote to point fees at CRV buybacks would be the first real buyer on the buy side.
+Watch the main developer's grant escrow, which should finish paying out around the turn of the year, and any new DAO vote to fund 2027 work from the community fund, which would vest for at least a year.
 
-**Any day:** the **4.73M CRV** early users have not claimed can be pulled out in one batch, as 5.29M was on Oct 19 2026.
+Watch new locking: if Convex, StakeDAO or Yearn users lock faster, the buy side grows; the next yearly rate cut does not come until Aug 12 2027, outside this window.
 
 ## Summary
 
-CRV's circulating supply grew **+2.38%** in the 90 days to Dec 5 2026 and should grow about **+1.96%** in the next 90, matching the on-chain count within 0.04 of a point. New CRV comes from a fixed pay rate of about 266,197 CRV a day to pool users, from ended veCRV locks and from unclaimed early-user coins, while new locks are the only real buyer. Curve pays its fees in crvUSD, not in CRV buybacks, so the business does not support the coin directly. The cap is 3.03B CRV, and the pay rate next falls by about 16% on Aug 12 2027.
+CRV's circulating supply grew **+2.34%** in the 90 days to Dec 16 2026 and is set to grow about **+1.92%** in the next 90. About 266,197 new CRV a day go to Curve pool users, ended veCRV locks hand more coins back, and an Oct 19 2026 bulk claim released 5.29M old early-provider CRV. Only 2.80M CRV was newly locked, and there is no buyback or burn, so new locking is the only brake. The supply is capped at 3.03B CRV, and the reward rate is next cut on Aug 12 2027.
 
-*MrNasDog Pressure Framework analysis of CRV, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 5 2026.*
+*MrNasDog Pressure Framework analysis of CRV, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 16 2026.*

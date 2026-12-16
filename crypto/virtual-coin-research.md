@@ -1,6 +1,6 @@
 ---
 title:         "Virtuals Protocol (VIRTUAL) Tokenomics: +0.04% New Supply in 90 Days"
-description:   "As of Dec 6 2026, new Virtuals Protocol supply runs at +0.04% over 90 days and +0.04% over 12 months."
+description:   "As of Dec 16 2026, new Virtuals Protocol supply runs at +0.04% over 90 days and +0.04% over 12 months."
 canonical_url: "https://mrnasdog.com/research/virtual"
 content_type:  "coin_hub"
 tags:          ["crypto", "virtual", "virtualsprotocol", "should-i-buy"]
@@ -8,11 +8,11 @@ published:     true
 ---
 # Virtuals Protocol (VIRTUAL) Tokenomics: +0.04% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/virtual (checked Dec 15 2026)*
+*Originally published at https://mrnasdog.com/research/virtual (checked Dec 16 2026)*
 
-As of Dec 6 2026, new Virtuals Protocol supply runs at **+0.04%** over 90 days and **+0.04%** over 12 months.
+As of Dec 16 2026, new Virtuals Protocol supply runs at **+0.04%** over 90 days and **+0.04%** over 12 months.
 
-- **Signal:** mixed (Dec 15 2026)
+- **Signal:** mixed (Dec 16 2026)
 - **Score:** 5/10 — supply 3.5/5, demand 1.5/5
 - **Supply growth:** +0.04% in 90 days · +0.04% in a year
 - **How much people want it:** very weak (1.5/5)
@@ -20,13 +20,13 @@ As of Dec 6 2026, new Virtuals Protocol supply runs at **+0.04%** over 90 days a
 
 ## How fast Virtuals Protocol supply grows
 
-Virtuals Protocol has a fixed 1B VIRTUAL supply and no burn. Old payment streams added about 65K coins in 90 days, +0.01%, and at most 295K can follow; the 340.65M treasury has not moved since May 2024.
+Virtuals Protocol has a fixed 1B VIRTUAL supply and no burn. Old payment streams let out about 65K coins in 90 days, +0.01%, and at most about 295K can follow; the 340.65M treasury has not moved since May 2024.
 
 New VIRTUAL: +0.04% in 90 days, +0.04% in a year. Supply score 3.5/5, "steady", #72 of 101 for new supply.
 
 ## Who wants Virtuals Protocol right now
 
-Virtuals Protocol demand: 1.5/5 (**very weak**), place #77 among 110 coins — interest today plus the buying that could come later.
+Virtuals Protocol demand: 1.5/5 (**very weak**), place #75 among 110 coins — interest today plus the buying that could come later.
 
 (Members see more VIRTUAL demand detail on the page; it is not repeated here.)
 
@@ -36,7 +36,7 @@ Virtuals Protocol demand: 1.5/5 (**very weak**), place #77 among 110 coins — i
 
 ### ▼ New agents
 
-New agents kept falling: 418 in November, down from 1,246 in October
+Only 122 new agents from Dec 1 to Dec 16 2026.
 
 More new agents → price up · Fewer new agents → price down. Right now it points down.
 
@@ -49,7 +49,7 @@ More new agents → price up · Fewer new agents → price down. Right now it po
 | Oct 2026 | 1,246 agents |
 | Nov 2026 | 418 agents |
 
-*Checked Dec 6 2026*
+*Checked Dec 16 2026*
 
 ### ▲ Product rollout
 
@@ -68,37 +68,37 @@ App went live on phones; invite-only web beta opened Nov 2 2026.
 | Oct 29 2026 | App live on iOS, Android |
 | Nov 2 2026 | Invite-only web beta |
 
-*Checked Dec 6 2026*
+*Checked Dec 16 2026*
 
 ## Is VIRTUAL inflationary? Questions about Virtuals Protocol supply
 
 ### Is Virtuals Protocol (VIRTUAL) inflationary or deflationary?
 
-Virtuals Protocol (VIRTUAL) is inflationary right now: its supply changes +0.04% over the next 90 days and +0.04% over the next year (checked Dec 6 2026). More VIRTUAL is added than removed.
+Virtuals Protocol (VIRTUAL) is inflationary right now: its supply changes +0.04% over the next 90 days and +0.04% over the next year (checked Dec 16 2026). More VIRTUAL is added than removed.
 
 ### What is the VIRTUAL inflation rate in 2026?
 
-About +0.04% a year: that is how much Virtuals Protocol (VIRTUAL) supply changes over the next 12 months, with +0.04% in the next 90 days (checked Dec 6 2026). That puts VIRTUAL #72 of 101 coins we track for new supply (#1 = the most new supply).
+About +0.04% a year: that is how much Virtuals Protocol (VIRTUAL) supply changes over the next 12 months, with +0.04% in the next 90 days (checked Dec 16 2026). That puts VIRTUAL #72 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VIRTUAL token unlock?
 
-No dated Virtuals Protocol (VIRTUAL) unlock is scheduled in the next 90 days (checked Dec 6 2026). New VIRTUAL still arrives: about 295K VIRTUAL in 90 days.
+No dated Virtuals Protocol (VIRTUAL) unlock is scheduled in the next 90 days (checked Dec 16 2026). New VIRTUAL still arrives: about 295K VIRTUAL in 90 days.
 
 ### Does Virtuals Protocol burn or buy back VIRTUAL?
 
-Not in a way that removes VIRTUAL today: nothing takes VIRTUAL off the market over the next 90 days (checked Dec 6 2026). Nothing buys back or burns VIRTUAL. The project's share of the agent-coin trading fee stays in wallets that already count as circulating, and its buybacks buy agent coins, not VIRTUAL.
+Not in a way that removes VIRTUAL today: nothing takes VIRTUAL off the market over the next 90 days (checked Dec 16 2026). Nothing buys back or burns VIRTUAL. The protocol's share of the agent-coin trading fee stays in wallets that already count as circulating, and its buybacks buy agent coins, not VIRTUAL.
 
 ### Where does new VIRTUAL supply come from?
 
-In our count, about 295K new VIRTUAL reaches the market over the next 90 days (checked Dec 6 2026). How it works: No new VIRTUAL can be made: all 1B exist and the contract has no owner left. Old payment streams paid out 64,922 VIRTUAL in 90 days; 295,279 is left, all free to claim. The 340.65M treasury has not moved since May 2024.
+In our count, about 295K new VIRTUAL reaches the market over the next 90 days (checked Dec 16 2026). How it works: No new VIRTUAL can be made: all 1B exist and the token's owner key is gone. Old payment streams let out 64,922 VIRTUAL in 90 days; 295,279 was left at Dec 16 2026, all free to claim. The 340.65M treasury has not moved since May 2024.
 
 ### How much VIRTUAL is in circulation?
 
-About 658M VIRTUAL is in circulation (checked Dec 6 2026). Over the next 90 days that changes +0.04%, and over a year +0.04%.
+About 658M VIRTUAL is in circulation (checked Dec 16 2026). Over the next 90 days that changes +0.04%, and over a year +0.04%.
 
-### Does VIRTUAL have more new supply than SEI, PENDLE or WLFI?
+### Does VIRTUAL have more new supply than BONK, GRT or FF?
 
-Over the next 90 days (checked Dec 6 2026): VIRTUAL +0.04%, SEI +4.97%, PENDLE +2.66%, WLFI −2.71%. VIRTUAL sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 16 2026): VIRTUAL +0.04%, BONK 0.00%, GRT +1.09%, FF +16.25%. VIRTUAL sits in the middle of these 4 coins.
 
 ## Where to read the rest of VIRTUAL
 

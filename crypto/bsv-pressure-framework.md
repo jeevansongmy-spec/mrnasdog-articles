@@ -1,6 +1,6 @@
 ---
 title: "BSV Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description: "BSV inflation in 90 days: 40,372 new BSV paid to miners for 12,919 blocks, no burn, buyback or vesting. Net +0.20%, the same next, under a hard 21M cap."
+description: "BSV inflation in 90 days: 40,394 new BSV mined in 12,926 blocks, with no burn, buyback or vesting. Net +0.20%, about the same next, under a hard 21M cap."
 canonical_url: "https://mrnasdog.com/research/bsv/inflation"
 tags: ["crypto", "bsv", "bitcoin-sv", "proof-of-work"]
 published: true
@@ -12,60 +12,60 @@ published: true
 
 # BSV Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-BSV supply grows slowly and in one direction only. Between Sep 7 and Dec 6 2026 miners found **12,919** blocks and were paid **40,372 BSV** in new coins, while nothing was burned or bought back, so supply rose a net **+0.20%**. Bitcoin SV has a hard cap of **21M** coins, no vesting and no treasury, and our inflation monitor read **−0.19%** for the same stretch.
+BSV supply grows only through mining, and slowly. From Sep 17 to Dec 16 2026 Bitcoin SV miners found **12,926 blocks** and earned **40,393.75 BSV** in new coins, while nothing burned or bought any back, so supply rose **+0.20%** in 90 days. Bitcoin SV has a hard cap of **21M BSV**, no vesting and no team coins, and an independent tracker reads the same 90 days at **+0.20%** too.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 6 2026 the BSV supply rose by a net **+0.20%**, from about 20.08M to 20.12M coins. Our monitor shows **−0.19%** for the same 90 days, a difference of **0.39** percentage points, and its latest supply reading was taken during the sharp Dec 6 price jump; the difference stays small enough that the coin page carries no warning note. Every new BSV comes from the block reward, and the chain has no way to take coins back out. The plain label for BSV today: **a capped mining coin on a fixed, slowing schedule**, where supply can only rise, and only a little.
+Over the 90 days to Dec 16 2026, BSV supply grew by **+0.20%**: about **40,394 BSV** paid to miners, with **0 BSV** burned, on a circulating supply of **20.13M BSV**. An independent market-data tracker puts the same window at **+0.20%**, a gap of less than **0.01 percentage points**, so the BSV coin page carries no warning note. The Bitcoin SV block reward does not change until block 1,050,000, around April 2028, so the next 90 days should add about the same **+0.20%**. The label that fits Bitcoin SV today: a **mined-only coin late in its halving schedule**, where every new coin goes to a miner and none comes back out of circulation.
 
 ## Sell pressure: where new BSV comes from
 
-Protocol inflation is the only row with a number in it. Each block pays the miner who finds it **3.125 BSV** of freshly made coins, plus the fees inside the block, which are old coins changing hands. From Sep 7 to Dec 6 2026 that came to **40,372 BSV** across 12,919 blocks, about 144 blocks a day. The chain aims for one block every ten minutes, and in this window the average gap was a touch over that, so the real count ran slightly below the round 12,960 blocks that a perfect clock would give. The reward halves every 210,000 blocks, and the next cut, to 1.5625 BSV, lands at block 1,050,000, around April 2028. Until then the next 90 days should add close to the same **40.37K BSV**.
+Protocol inflation is the only source of new BSV. Every Bitcoin SV block pays the miner who finds it **3.125 BSV**, the reward set by the April 2024 halving. Between Sep 17 and Dec 16 2026 miners found **12,926 blocks**, a little under the ideal 144 a day, so the 90 days created **40,393.75 BSV**, about **449 BSV** a day. Miners pay for power and machines in dollars, so a large part of this new BSV is sold over time; that steady selling is the real pressure this row describes.
 
-Vesting unlocks are zero because nothing was ever locked. BSV split from Bitcoin Cash on Nov 15 2018, and every holder simply kept the same balance on the new chain, so there is no team share, investor round or reserve waiting for a release date.
+Vesting unlocks are **0**. Bitcoin SV split from Bitcoin Cash on Nov 15 2018 and copied every existing balance one to one. There was no token sale, no investor round and no team share, so no BSV is waiting on a vesting clock.
 
-Foundation and unscheduled unlocks are zero too. The BSV Association writes and maintains the node software, but it holds no coin treasury that sits outside the circulating count, and no release of locked coins was found in this window.
+Foundation and unscheduled unlocks are **0**. The BSV Association writes the node software and promotes the chain, but it does not sit on a reserve of unreleased BSV that it could drip into the market.
 
-Long-term locked and bankruptcy coins book zero, even though two court piles exist. The Mt. Gox estate was reported in 2020 to hold about **202,000 BSV**, with BSV left out of the payout choices and marked to be sold, and Chinese prosecutors are seeking about **72,746 BSV** in the Qian Zhimin case. All of these coins were mined years ago and already count as circulating, so selling them would move coins between owners rather than create new ones.
+Long-term locked or bankruptcy supply is **0** as new supply, even though two large court piles exist. The Mt. Gox estate held nearly **202,000 BSV** in 2020 and said it would sell its BSV for cash rather than hand it to creditors; it may already have sold. A Chinese court is weighing the seizure of about **72,746 BSV** tied to the Qian Zhimin fraud case. Both piles were mined years ago and already count as circulating BSV, so a sale from either one is selling pressure, not new supply.
 
 ## Buy pressure: where new BSV goes
 
-Every buy row is zero, and each for a plain reason. There is no programmatic buyback: no contract, company or treasury spends money to take BSV off the market.
+Programmatic buyback is **0**. Bitcoin SV has no treasury that buys coins back; every transaction fee goes straight to the miner who finds the block.
 
-There is no protocol fee burn. Bitcoin SV pays every transaction fee to the miner, so fees add to miner income but destroy nothing. The coins people send to known dead addresses by hand came to less than one hundredth of a BSV in the window, far too little to count.
+Protocol fee burn is **0**. Nothing in the Bitcoin SV rules destroys coins. A few thousand BSV sit at well-known dead addresses from mistakes over the years, and those balances did not move in the last 90 days.
 
-There is no foundation buy. The BSV Association does not buy coins, and no listed company has a public plan to hold BSV in its treasury.
+Foundation buy is **0**. No foundation or company buys BSV on a schedule, and none has announced a plan to.
 
-There is no new long-term lock. BSV has no staking, so nothing pulls coins away for rewards. A court order can freeze coins on BSV, but frozen coins still count as circulating, and no new freeze turned up in this window.
+New long-term lock is **0**. Bitcoin SV has no staking and no lock-up product that takes coins out of circulation. Coins frozen by a court order under the chain's asset-recovery process stay counted as circulating, so a freeze removes nothing from the supply count.
 
 ## Foundation and overhang
 
-BSV has no team-controlled overhang. There is no foundation wallet, no buyback wallet, no locked allocation and no DAO treasury, and the circulating count already includes nearly every coin ever mined. The two piles worth naming belong to courts, not the team: the Mt. Gox estate, reported at about 202,000 BSV and due to finish paying creditors by Oct 31 2027 after its latest extension, and about 72,746 BSV named in the Qian Zhimin confiscation case in China. We re-check both every two weeks. If either pile shrinks between checks, the coins move into the market from wallets already counted, so they would show up as selling, not as new supply.
+Bitcoin SV has no team-controlled overhang: no foundation treasury, no buyback wallet, no DAO and no locked allocation. The coins worth watching belong to two outside holders. The Mt. Gox rehabilitation estate held nearly **202,000 BSV** in 2020; its creditor repayment deadline moved on Oct 16 2026 to **Oct 31 2027**, and it has said BSV will be sold rather than repaid in kind. The Qian Zhimin case covers about **72,746 BSV**; the Tianjin court accepted the confiscation request on Sep 28 2026 and opened a six-month notice period on Oct 13 2026. We re-check both every two weeks. If either pile's balance falls between checks, the outflow is booked as selling at the next check.
 
-## How BSV compares to other proof-of-work Bitcoin-fork chains
+## How BSV compares to other proof-of-work chains
 
-BSV runs the same money rules as Bitcoin and Bitcoin Cash: a **21M** cap, a reward that halves every 210,000 blocks, and a reward of 3.125 coins a block today. Because the three chains share the same schedule and nearly the same block count, their supply grows at almost the same pace, close to 0.2% a quarter. The only real differences are block timing and lost coins. A chain whose blocks run slow, as BSV's did this window, adds a little less than the round number.
+BSV shares Bitcoin's money rules: a **21M** cap, a reward that halves every 210,000 blocks and no burn. Bitcoin, Bitcoin Cash and Bitcoin SV all sit in the same halving era at 3.125 coins a block, so each adds roughly **0.2%** to its supply every 90 days. The difference is who buys the new coins. Bitcoin has spot funds and companies that hold it; Bitcoin SV has neither at scale, so its miners must find buyers in a thinner market.
 
-Against Litecoin, BSV looks similar in shape but not in size: Litecoin also halves and has a cap, at 84M coins, but pays more coins per block on a faster clock. Against Dogecoin the gap is sharper: Dogecoin has no cap and pays a fixed number of new coins every minute forever, so its supply never stops growing, while BSV's growth halves again in about two years and ends near 2140.
+Against Litecoin, which also halves but pays 6.25 LTC a block on an 84M cap, BSV's yearly new supply is smaller as a share of the total. Against proof-of-stake chains such as Ethereum, BSV has no staking rewards and no fee burn, so there is nothing that can ever shrink its supply; it can only grow more slowly at each halving.
 
-What BSV lacks, compared with newer chains, is any way to remove coins. There is no fee burn like Ethereum's, no buyback like an exchange token's, and no staking lock. For BSV that means the supply side is simple to read: it rises by the block reward and nothing else, so the steady pace of mining is what everyone else has to absorb.
+Against Monero, which keeps a small reward forever, BSV runs to a hard stop: after about 2140 miners will earn fees only. Until then every Bitcoin SV block adds coins at a rate set years in advance.
 
 ## What to watch in the next 90 days
 
-By about Mar 6 2027 the chain should reach roughly block **991,500**; a much faster or slower pace would move the 90-day count up or down a little, while the reward per block stays the same until 2028.
+Block 1,050,000, around April 2028, is the next BSV halving; until then the reward stays **3.125 BSV** and the supply rate does not change, so nothing on the schedule moves the count before Mar 16 2027.
 
-The Qian Zhimin case in Tianjin, China opened its six-month notice period on Oct 13 2026, so a hearing on the roughly 72,746 BSV is not expected before about Apr 13 2027; any earlier sale would be coins already counted changing hands.
+The Mt. Gox estate: any wallet movement or sale notice for its BSV before the Oct 31 2027 repayment deadline would be new selling from an old pile.
 
-The Mt. Gox trustee now has until Oct 31 2027 to finish repayments; any sale of the estate's BSV could arrive with little notice and would show up as selling, not new supply.
+The Qian Zhimin case: the six-month notice period that opened on Oct 13 2026 ends around Apr 13 2027, so a court hearing on the about **72,746 BSV** cannot come before then; any early custody news is worth noting.
 
-Teranode, the new node software, mined a test block of 504GB on Nov 4 2026 on an internal network, and a public test network is still undated; it changes how many transactions BSV can carry, not how many coins are made.
+Miner hash power: if miners switch off because BSV's price falls, blocks slow down and fewer coins are made; a drop in the number of blocks a day would trim the 90-day figure below **40,394 BSV**.
 
-Any court-ordered freeze or recovery on BSV would be the first big use of that tool; it would move or lock existing coins and leave the total unchanged.
+Teranode, the new node software: the BSV Association has shown big test blocks, but no mainnet switch date is set, and the software does not change the block reward.
 
 ## Summary
 
-BSV supply rose **+0.20%** in the 90 days to Dec 6 2026, all of it the **40,372 BSV** paid to miners for 12,919 blocks. Bitcoin SV has a hard 21M cap, no vesting, no treasury, no burn and no buyback, so new supply depends only on how many blocks are mined. The main risk to holders is not new coins but old ones: court piles such as the Mt. Gox estate and the Qian Zhimin case could sell coins that already circulate. The block reward halves again around April 2028, which will cut new supply in half.
+Bitcoin SV supply grew **+0.20%** in the 90 days to Dec 16 2026, entirely from the **40,393.75 BSV** paid to miners, and should grow about the same in the next 90 days. Bitcoin SV has no vesting, no team coins, no burn and no buyback, so mining is the whole story on both sides. The key risk is not new supply but old coins: the Mt. Gox estate and the Qian Zhimin case hold BSV that could reach the market. The cap of **21M BSV** is fixed, and the next halving to 1.5625 BSV a block comes around April 2028.
 
 ---
 
-*MrNasDog Pressure Framework analysis of BSV, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 6 2026.*
+*MrNasDog Pressure Framework analysis of BSV, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 16 2026.*

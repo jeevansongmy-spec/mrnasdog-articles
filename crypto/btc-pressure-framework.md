@@ -1,6 +1,6 @@
 ---
 title:         "BTC Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "Bitcoin's 90-day supply view: 40,909 new BTC paid to miners, nothing burned, +0.20% net, the same next. No vesting, no foundation, a hard cap of 21M BTC."
+description:   "Bitcoin's 90-day supply: 40,628 new BTC paid to miners for 13,001 blocks, nothing burned, +0.20% net and the same next. No vesting, no foundation, 21M cap."
 canonical_url: "https://mrnasdog.com/research/btc/inflation"
 tags:          ["crypto", "btc", "bitcoin", "proof-of-work"]
 published:     true
@@ -12,58 +12,84 @@ This is the long supply read. For the signal, the price drivers and the question
 
 # BTC Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-Bitcoin's supply grows slowly and on a fixed timetable. Miners earned **40,909 BTC** in the 90 days to Dec 6 2026, nothing was burned or bought back, and supply rose about **0.20%**, with about the same expected in the next 90 days. No more than **21M BTC** can ever exist, and about **20.12M** are already mined.
+Bitcoin supply grows slowly and on a fixed timetable. From Sep 17 to Dec 16 2026 miners received **40,628 BTC** in new coins for **13,001** blocks, and nothing was burned or bought back, so supply rose a net **+0.20%** in 90 days. Bitcoin can never pass **21M BTC**, the reward per block halves about every four years, and an independent tracker reads the same 90 days at **+0.20%** as well.
 
+      
 ## The verdict, in one paragraph
 
-From Sep 7 to Dec 6 2026, Bitcoin added **40,909 BTC** and removed none, so the supply grew by a net **+0.20%**, from about 20.08M to 20.12M coins. Other trackers show **+0.11%** for the same stretch, a difference of about **0.10** percentage points, so the coin page carries no warning note. The next 90 days should add about the same, **+0.20%**. The plain label for BTC today: **a capped coin in its slow final stretch**, where one small, steady flow to miners is the only change to supply.
+      
+BTC supply grew **+0.20%** over the 90 days to Dec 16 2026, and it should grow about the same **+0.20%** over the next 90 days. The independent supply tracker shows **+0.20%** for the same window, a difference of only **−0.004** percentage points, so the coin page carries no warning note. About **20.12M BTC** already circulate, which is close to 96% of everything that will ever exist. Bitcoin is a capped, halving-driven coin with a small and shrinking flow of new supply: low inflation on a fixed schedule.
 
+      
 ## Sell pressure: where new BTC comes from
 
-**Mining is the only source of new BTC.** Each new block pays the miner who found it **3.125 BTC**. Between Sep 7 and Dec 6 2026 miners found **13,091** blocks, a little more than the 12,960 the network aims for, so the 90 days added **40,909 BTC**, about 455 a day. Blocks came a bit slower in the last 30 days, about 140 a day, after the price fell and some miners switched off. The network then resets its difficulty every 2,016 blocks so the pace drifts back to one block every 10 minutes, which is why the next 90 days should add close to the same amount.
+      
+Protocol inflation is the whole story on the sell side. Every block that a miner adds to the chain pays a reward of **3.125 BTC** in brand-new coins, and from Sep 17 to Dec 16 2026 miners added 13,001 blocks, so they received **40,628 BTC**, about **451 BTC** a day. Blocks came a little faster than the ten-minute target, about one every 598 seconds, and because the reward is paid per block, faster blocks mean slightly more new coins. Miners pay for power and machines, so a large share of these new coins tends to be sold, which is why this row is the one that matters.
 
-**Vesting adds nothing.** Bitcoin never had a presale, a team share or an investor share. Every coin was mined, starting with the first block on Jan 3 2009, so there is no locked batch waiting to open.
+      
+Vesting unlocks are zero. Bitcoin had no presale, no team allocation and no investor round; every coin that exists started as a mining reward, so nothing is locked and waiting to vest.
 
-**Foundation and surprise releases add nothing.** No foundation, company or developer fund holds Bitcoin back. On Dec 3 2026 a handful of wallets from 2009 and 2010 moved a few hundred BTC for the first time in about 17 years, but those coins were mined long ago and were always part of the count.
+      
+Foundation and unscheduled unlocks are zero. Bitcoin has no foundation and no company that controls a treasury of coins. Early miners did move about **20,250 BTC** from 2009 and 2010 to fresh wallets between Dec 3 and Dec 10 2026, but those coins were already counted as circulating, so even a sale would change who holds them, not how many exist.
 
-**Court and bankruptcy piles add nothing new either.** The Mt. Gox estate still holds about **34,388 BTC** and now has until Oct 31 2027 to pay creditors. In November 2026 a German court offered to end the Movie2k piracy case if the accused hands over **40,000 BTC**. A payout or a sale from either can push the price, but it does not create a single new coin.
+      
+Long-term locked or bankruptcy supply is zero too. Mt. Gox wallets still hold about **34,400 BTC**, and on Oct 20 2026 the court moved the repayment deadline to Oct 31 2027. A German court case could hand about **40,000 BTC** to the state, and governments hold coins they seized. Every one of these piles already counts in the circulating supply, so a payout or a sale adds selling, but no new coins.
 
+      
 ## Buy pressure: where new BTC goes
 
-**There is no buyback.** No contract or treasury buys BTC on behalf of the network.
+      
+Programmatic buyback is zero. Bitcoin has no protocol revenue that flows back to holders; every transaction fee is paid to the miner who includes it, and none of it is used to buy BTC.
 
-**There is no burn.** Bitcoin's transaction fees go to the miner who finds the block, not to a burn. The few coins people send to dead addresses or never claim came to well under 1 BTC in these 90 days, too small to count.
+      
+Protocol fee burn is zero. Bitcoin destroys nothing by design. A few coins are lost to unspendable outputs by mistake each year, but the amount is tiny and those coins stay in the supply count.
 
-**There is no foundation buyer.** Spot funds and listed companies such as Strategy buy BTC that already circulates. That moves the price, but it removes nothing from the supply. In November 2026 spot funds had their worst month of withdrawals on record.
+      
+Foundation buy is zero because there is no foundation. The closest thing is company treasuries: Strategy holds about **853,500 BTC** and bought about **500 BTC** in the week to Dec 13 2026. That buying is real demand, but it takes coins that already circulate, so it does not shrink supply.
 
-**There is no new long-term lock.** Bitcoin has no staking. A US bill to keep the government's BTC for 20 years without selling reached the full House on Nov 24 2026 but has not passed, and those coins already count as circulating.
+      
+New long-term lock is zero. Bitcoin has no staking, so nothing is locked away by the protocol. Coins held by spot funds, companies and governments all stay inside the circulating count.
 
+      
 ## Foundation and overhang
 
-Bitcoin has no team-controlled overhang at all: there is no foundation, no company treasury and no developer fund. Every one of the **20.12M** mined coins is already unlocked. The large piles people watch are the Mt. Gox estate with about **34,388 BTC**, coins seized by governments, the coins at stake in the Movie2k case, and very old wallets from Bitcoin's first years. Any of them can be sold, and a big sale can move the price, but none of them adds to the supply count.
+      
+Bitcoin has no team-controlled overhang. There is no foundation wallet, no treasury, no unlock pool and no vesting contract. The large piles that people worry about belong to others: about **1.1M BTC** tied to Satoshi Nakamoto that has never moved, the Mt. Gox estate with about **34,400 BTC**, the German court case with about **40,000 BTC**, and coins held by governments. All of them are already part of the **20.12M BTC** in circulation, so they are selling risk rather than new supply. If any of these holders sends coins to an exchange, the move shows up as price pressure on that day; it never changes the 90-day supply figure, which only miners can move.
 
-## How BTC compares to other proof-of-work Layer 1 chains
+      
+## How BTC compares to other proof-of-work chains with a hard cap
 
-Bitcoin pays a block reward that halves about every four years and stops at **21M BTC**. Litecoin and Bitcoin Cash copy that shape, a halving reward and a hard cap. Dogecoin pays a flat 10,000 DOGE per block forever with no cap, so its supply never stops growing. Monero moved to a small tail reward that also never ends. Among proof-of-work coins, Bitcoin sits at the tight end: its reward has already halved four times, and the next halving, at block 1,050,000 around April 2028, cuts new BTC by half again.
+      
+Bitcoin sets the pattern that most capped proof-of-work coins copy: a fixed reward per block, cut in half every 210,000 blocks, with a hard ceiling on total supply. Bitcoin Cash and Bitcoin SV split from Bitcoin and kept the same 21M cap and the same halving timetable, so their supply grows at almost the same rate as Bitcoin's. What separates them is security and use, not the supply rule.
 
-Unlike Ethereum, Bitcoin burns nothing, so it never shrinks. But its new supply, about **0.20%** every 90 days, is already lower than many proof-of-stake chains that pay stakers several percent a year.
+      
+Monero takes the other path. After its main emission ended it kept a small permanent reward of 0.6 XMR per block forever, so its supply never stops growing, though the rate keeps falling as the base gets bigger. Bitcoin chose the opposite trade: supply growth goes to zero, and miners must one day live on fees alone.
 
+      
+Against proof-of-stake chains such as Ethereum, the difference is just as plain. Ethereum has no cap and pays stakers in new coins, while a fee burn takes some back. Bitcoin has a cap and no burn, so its supply only ever goes up, slowly, until the last coin is mined around the year 2140.
+
+      
 ## What to watch in the next 90 days
 
-**Around Dec 12 2026, the next difficulty reset.** Blocks slowed after the early-December crash. If miners keep switching off, the reset makes mining easier and the pace returns to about 144 blocks a day.
+      
+Mining pace after the price crash: Bitcoin fell to about $43,000 on Dec 16 2026, and if miners switch off machines, blocks slow down until the next difficulty reset, every 2,016 blocks, which would mean slightly fewer new coins than the **40,628 BTC** of the last 90 days.
 
-**Late December 2026, the Movie2k case.** If both sides accept the court's offer, the trial could end before Christmas and **40,000 BTC** would pass to the German state, which sold a large seized pile once before, in 2024.
+      
+The post-quantum plans: developers expect to publish draft proposals for new signature types by the end of January 2027. A separate draft from April 2026 would one day freeze coins left in old address types; it has no start date, but if it ever moved forward it would be the first rule change to touch Bitcoin's usable supply.
 
-**Jan 3 2027, the end of this US Congress.** The bill to hold the government's BTC for 20 years dies if the House and Senate do not pass it by then.
+      
+The German court case: a hearing on Dec 3 2026 discussed handing about **40,000 BTC** to the state. A deal and a later sale would add selling, not new coins.
 
-**End of January 2027, quantum-safe drafts.** On Dec 3 2026 nine Bitcoin Core developers promised written proposals for quantum-safe signatures by the end of January 2027. A draft is text, not a switch: it changes no supply rule, but a separate older idea to freeze coins that never move to safe addresses is being argued over again.
+      
+Mt. Gox: the deadline is now Oct 31 2027, but the estate can still move coins before then, and any transfer from its wallets of about **34,400 BTC** is watched closely by traders.
 
+      
+Company holders: Strategy reports its buying on Mondays, and other treasury companies have been moving coins to exchanges in December 2026; their choices change who owns BTC, not how much exists.
+
+      
 ## Summary
 
-Bitcoin added **40,909 BTC** from Sep 7 to Dec 6 2026, all of it paid to miners, and removed none, so the supply grew about **0.20%**.
+      
+Bitcoin supply rose **+0.20%** in the 90 days to Dec 16 2026, and the next 90 days should look the same, with miners receiving about **40,628 BTC** and nothing burned. The only source of new BTC is the fixed block reward of **3.125 BTC**, which halves again around April 2028, and total supply can never pass **21M BTC**. The main supply-side risk is not new coins but old ones: court estates, government stashes and early wallets that already circulate and could be sold. Bitcoin has no foundation, no vesting and no team overhang, which makes it one of the simplest supply stories in crypto.
 
-Bitcoin has no vesting, no foundation, no burn and no buyback, so the miner reward is the whole story.
-
-The next 90 days should add about the same, and the reward halves around April 2028 on the way to a hard cap of **21M BTC**.
-
-The big piles people fear, from Mt. Gox to government seizures, can move the price but cannot add a single new coin.
+*MrNasdog Pressure Framework analysis of BTC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 16 2026.*

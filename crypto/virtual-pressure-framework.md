@@ -1,6 +1,6 @@
 ---
 title:         "VIRTUAL Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "VIRTUAL has a fixed 1B supply: 64.9K VIRTUAL left old payment streams in 90 days, nothing was burned, +0.01% net. The 340.65M treasury has not moved yet."
+description:   "VIRTUAL is fixed at 1B: 64.9K VIRTUAL left old payment streams in 90 days, nothing was burned, +0.01% net. The 340.65M treasury has not moved since 2024."
 canonical_url: "https://mrnasdog.com/research/virtual/inflation"
 tags:          ["crypto", "virtual", "virtuals", "aiagents"]
 published:     true
@@ -11,60 +11,63 @@ Originally published at [VIRTUAL Inflation Analysis · December 2026 · Mixed fl
 
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Virtuals Protocol, see [mrnasdog.com/research/virtual](https://mrnasdog.com/research/virtual).
-VIRTUAL supply is **roughly steady**: no new VIRTUAL can ever be made, the cap is **1B**, and the only coins that entered the market between Sep 7 and Dec 6 2026 were **64,922 VIRTUAL** claimed from old payment streams. Nothing was bought back or burned, so net supply rose about **+0.01%** in 90 days, against a market reading of **−0.06%**. The real question for VIRTUAL is not new coins but its **340.65M** treasury, which has not sent a single coin since May 13 2024.
+
+VIRTUAL supply barely moved. Virtuals Protocol can never make new VIRTUAL: the supply is fixed at **1B** and nothing is burned. From Sep 17 to Dec 16 2026 only **64,922 VIRTUAL** left old payment streams, so supply rose a net **+0.01%** in 90 days, and an independent tracker reads the same 90 days at **−0.01%**.
+
+The real story is what has not moved: a treasury of **340.65M VIRTUAL**, more than half the coins already trading, has sat still since May 2024.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Sep 7 to Dec 6 2026, VIRTUAL's circulating supply grew by about **+0.01%**, all of it from the last claims on four payment streams that were set up in 2024. Over the same days the market's own count of VIRTUAL moved by **−0.06%**, a gap of **0.07 points**, so the two readings agree and the coin page carries no warning note. The next 90 days can add at most **0.04%**, and only if every coin left in those streams is claimed. Label: **a fixed-supply coin with a large, still treasury**.
+VIRTUAL supply is roughly steady. In the 90 days to Dec 16 2026 the coins in circulation grew by **64,922 VIRTUAL**, about **+0.01%** of the **658.39M** already trading, and nothing was taken back out. An independent tracker reads the same 90 days at **−0.01%**, a gap of about **0.02** of a point, so the two readings agree and the coin page carries no warning note. For the next 90 days we count up to **295,279 VIRTUAL**, about **+0.04%**, because the streams can pay out their whole remainder at any time. Label: fixed supply, slow trickle, large idle treasury.
 
 ## Sell pressure: where new VIRTUAL comes from
 
-**Protocol inflation is zero.** All 1B VIRTUAL were created on Ethereum in December 2023, when the old PATH coin was swapped one for one into VIRTUAL. The VIRTUAL contract on Ethereum has no owner left, and it refuses any new coin past the 1B cap. The VIRTUAL that people trade on Base, Solana, Robinhood Chain and Arc are bridged copies: each one only appears when the same amount is locked on Ethereum, so the copies add nothing.
+**Protocol inflation: 0.** All 1,000,000,000 VIRTUAL were made in December 2023, when the older PATH coin was swapped one for one into VIRTUAL. The token's owner key has been given up and the coin is capped at 1B, so a request to make even one more coin is refused. The copies on Base, Solana and other chains are the same 1B carried across by bridges, not extra coins.
 
-**Vesting unlocks added 64,922 VIRTUAL.** Four two-year payment streams opened in 2024 still held coins that were never counted as circulating. Their owners claimed 14,922 VIRTUAL on Sep 29 2026 and 50,000 VIRTUAL on Oct 5 2026, and nobody has claimed since. All four streams ended between Aug 20 and Oct 24 2026, so the **295,279 VIRTUAL** still inside them can be taken out on any day. That remainder is the whole of the next-90-day count.
+**Vesting unlocks: 64,922 VIRTUAL.** Four payment streams set up in 2024 still hold VIRTUAL. They paid out slowly over two years and all four finished by Oct 24 2026, so their owners can take what is left whenever they like. In the 90 days they took **14,922 VIRTUAL** on Sep 29 2026 and **50,000 VIRTUAL** on Oct 5 2026. At Dec 16 2026 about **295,279 VIRTUAL** was still inside, and **39,762** of that was taken later the same day. We count the whole remainder in the next 90 days, because nothing stops it.
 
-**Foundation and unscheduled unlocks are zero.** The ecosystem treasury holds **340.65M VIRTUAL** in a multisig wallet run for the DAO, and its last outgoing coins left on May 13 2024. Some unlock calendars show **2.92M VIRTUAL** leaving the treasury on the 28th of every month, but the wallet did not move on Sep 28, Oct 28 or Nov 28 2026, so those dates are only paper.
+**Foundation and unscheduled unlocks: 0.** The ecosystem treasury holds **340,652,950 VIRTUAL** and sent nothing out in the 90 days. Its last payment was on May 13 2024. Some unlock calendars show a Foundation payment of about 2.92M VIRTUAL on the 28th of each month, but the treasury did not move on Sep 28, Oct 28 or Nov 28 2026, so those payments are on paper only.
 
-**Long-term locked or bankruptcy coins are zero.** No court case or failed company holds VIRTUAL for a later payout.
+**Long-term locks or bankruptcy: 0.** No court estate or locked fund holds VIRTUAL outside the coins that already trade.
 
 ## Buy pressure: where new VIRTUAL goes
 
-**There is no buyback of VIRTUAL.** Virtuals Protocol earns a 1% trading fee on the agent coins launched on it and keeps part of that fee, about **$24K** over the last 30 days. That money stays in wallets that already count as circulating, and the protocol's automatic buybacks buy agent coins, not VIRTUAL.
+**Programmatic buyback: 0.** Virtuals Protocol takes a share of the 1% fee on every agent-coin trade, but that share stays in protocol wallets that already count as circulating. The protocol's anti-sniper buybacks buy agent coins, not VIRTUAL, so they do not shrink the VIRTUAL supply.
 
-**There is no fee burn.** The burn address on Ethereum holds the same **1,498 VIRTUAL** it held 90 days ago, and the one on Base gained less than one coin.
+**Protocol fee burn: 0.** VIRTUAL has no burn. The total stayed at exactly 1B for the whole 90 days, and the dead address held the same 1,498 VIRTUAL at the start and the end.
 
-**There is no foundation buying.** No team or foundation wallet has said it will buy VIRTUAL, and none did in the window.
+**Foundation buy: 0.** We found no sign that the Virtuals Foundation or the team bought VIRTUAL on the market, and no purchase plan has been announced.
 
-**New long-term locks are zero.** Holders can lock VIRTUAL for up to two years to vote and to earn agent-coin airdrops. That lock held **21.05M VIRTUAL** on Dec 6 2026, down from 21.85M on Sep 7 2026, and locked VIRTUAL still counts as circulating, so the lock takes nothing out of the supply.
+**New long-term lock: 0.** Holders can lock VIRTUAL for up to two years as veVIRTUAL to vote and to qualify for agent-coin airdrops. Those locked coins still count as circulating, so locking takes nothing out of the float.
 
 ## Foundation and overhang
 
-The one large overhang is the **ecosystem treasury: 340.65M VIRTUAL**, about a third of all coins, in a multisig wallet. Its rules say it may release at most 10% a year, and only after a vote of locked VIRTUAL holders that reaches a 25% quorum. The wallet has stayed still through every vote so far; the newest of 112 proposals, on Oct 2 2026, asked for a one-time early exit from the lock and did not pass.
+Three pools sit outside the coins that trade today. The biggest is the ecosystem treasury multisig with **340,652,950 VIRTUAL**, about 34% of all coins. The project's own rules let holders vote to release up to 10% a year from it for three years, and each vote takes at least six days from first posting to result, so a release would be visible in advance. The last vote, on Oct 2 2026, did not pass, and none has been posted since.
 
-Inside that treasury sits a promise to the core team: a grant of up to **60M VIRTUAL**, paid in three slices of 20M only if the price holds **$10**, **$20** and **$40**. With VIRTUAL near $0.27 on Dec 6 2026, the grant is far from paying out.
+Inside that treasury sits a promise to the core team, Virgen Labs: up to **60M VIRTUAL**, 20M each time VIRTUAL first reaches $10, $20 and $40. With VIRTUAL near $0.25 on Dec 16 2026, none of these steps is close.
 
-The second, much smaller overhang is the **295,279 VIRTUAL** left in the old payment streams, already fully earned and claimable at any time. We read both balances at each rebuild. If the treasury's balance falls between rebuilds, the coins that leave it enter the foundation unlock row at the next rebuild.
+The third pool is the remainder of the four payment streams, about **255,517 VIRTUAL** after the Dec 16 2026 claim. It is small next to the treasury, but it is the only one that can move without a vote.
 
-## How VIRTUAL compares to other launchpad coins
+## How VIRTUAL compares to other AI-agent platform tokens
 
-Launchpad coins tend to follow one of two designs. In the first, the platform spends its fee income buying its own coin back, so every busy week takes coins off the market. In the second, the coin is the base pair that new launches trade against, and the fees go somewhere else. VIRTUAL is the second kind: agent coins are priced in VIRTUAL, but the fee money does not come back to buy VIRTUAL, so busy trading helps demand without shrinking supply.
+Many AI-linked coins grow their supply on purpose. Bittensor (TAO) pays new coins to miners and validators every day under a 21M cap, so its supply rises a little each day by design. VIRTUAL is built the other way: every coin already exists, and the only question is when the parked ones come out.
 
-On the supply side VIRTUAL sits with the fixed-cap coins. There is no staking reward paid in new coins, no yearly emission, and the documents say every VIRTUAL is already unlocked and vested. That makes the coin quieter than most platform coins, which still release team and investor batches every month.
+Some launchpad tokens send part of their platform fees into buying back their own coin. Virtuals Protocol does not: its fees and buybacks work at the level of the agent coins launched on it, and VIRTUAL gains from them only because every agent coin trades against VIRTUAL. That makes VIRTUAL a fixed-supply base coin whose risk is the treasury, not a printing press.
 
-The trade-off is the treasury. Coins with a fully released supply have nothing waiting; VIRTUAL still has a third of its supply parked under a DAO vote. As long as that wallet stays still, VIRTUAL behaves like a fixed coin. Once it starts paying out, even the 10% yearly limit would mean up to **35M VIRTUAL** a year, about 5% of today's circulating supply.
+Compared with coins that unlock team and investor stakes every month, VIRTUAL has almost no calendar left. Its only scheduled payouts, the 2024 streams, have finished vesting. What remains is a choice for the holders who vote, not a clock.
 
 ## What to watch in the next 90 days
 
-Dec 28 2026, Jan 28 2027 and Feb 28 2027: unlock calendars list a 2.92M VIRTUAL treasury release on each of these days; if the treasury wallet moves on any of them, the release is real and enters the ledger.
+**Dec 28 2026:** some unlock calendars list a last Foundation payment of about 2.92M VIRTUAL on this day. If the treasury really sends it out, it would be the first treasury outflow since May 2024 and would lift the next-90-day figure by about 0.44% of the coins trading.
 
-The last **295,279 VIRTUAL** in the payment streams: any claim before Mar 6 2027 adds to circulating supply, up to the **0.04%** already booked for the next 90 days.
+**Any day to Mar 16 2027:** the payment streams can pay out their last **255,517 VIRTUAL**. This is already counted in the next-90-day figure.
 
-The vote site: any new proposal to spend treasury coins, which needs 72 hours of comments and 72 hours of voting before it can pass.
+**New treasury votes:** any proposal to spend from the **340.65M** treasury needs three days of comments and three days of voting with at least a quarter of veVIRTUAL taking part, so a release would be public about a week ahead.
 
-The lock: locked VIRTUAL fell from 21.85M to 21.05M in 90 days; a faster fall would mean more holders are ready to sell, even though it adds no new coins.
+**$10 price step:** the first 20M VIRTUAL of the core team's grant pays only if VIRTUAL reaches $10, about 40 times its Dec 16 2026 price.
 
 ## Summary
 
-VIRTUAL has a fixed supply of 1B coins, and its circulating supply rose only about **+0.01%** between Sep 7 and Dec 6 2026, from **64,922 VIRTUAL** claimed out of old payment streams. Nothing buys back or burns VIRTUAL, so fee income does not reduce supply. The main risk is the **340.65M VIRTUAL** ecosystem treasury, still since May 13 2024 but allowed to release up to 10% a year after a holder vote. For the next 90 days the ceiling on new supply is about **0.04%**, unless the treasury moves.
+VIRTUAL has a fixed supply of 1B coins and no one can make more. In the 90 days to Dec 16 2026 only **64,922 VIRTUAL** left old payment streams, a net **+0.01%**, and nothing was burned or bought back. The next 90 days could add up to **295,279 VIRTUAL**, about **+0.04%**. The one large risk is the **340.65M VIRTUAL** treasury, which has not moved since May 2024 and can only be released by a holder vote.
 
-*MrNasdog Pressure Framework analysis of VIRTUAL, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 6 2026.*
+*MrNasdog Pressure Framework analysis of VIRTUAL, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 16 2026.*
