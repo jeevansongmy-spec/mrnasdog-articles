@@ -8,7 +8,7 @@ published:     true
 *Originally published at [https://mrnasdog.com/research/sent/inflation](https://mrnasdog.com/research/sent/inflation)*
 
 <!-- main-page -->
-Looking for the buy-or-sell answer? It is on the SENT coin page, with demand and price drivers: [mrnasdog.com/research/sent](https://mrnasdog.com/research/sent)
+This is the long supply read. For the signal, the price drivers and the questions people ask about Sentient, see [mrnasdog.com/research/sent](https://mrnasdog.com/research/sent).
 
 # SENT Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 

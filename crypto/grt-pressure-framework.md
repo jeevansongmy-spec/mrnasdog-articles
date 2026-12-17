@@ -7,6 +7,9 @@ published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/grt/inflation](https://mrnasdog.com/research/grt/inflation)*
 
+<!-- main-page -->
+➜ Start with the The Graph coin page for the short answer (should you buy GRT?) and its price drivers: [mrnasdog.com/research/grt](https://mrnasdog.com/research/grt)
+
 # GRT Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
 **TL;DR:** GRT supply is growing, and it is set to keep growing. From Sep 18 to Dec 17 2026 The Graph minted about **81.32M GRT** in new rewards and the Graph Foundation's lock released **38.75M GRT**, while the network's two burns destroyed only **70,758 GRT**. Net, GRT supply grew about **+1.10%** in 90 days and should grow about **+1.06%** in the next 90, against an on-chain issuance rule of **120.73 GRT** per Ethereum block and no supply cap.

@@ -10,7 +10,7 @@ Originally published at [GNO Inflation Analysis · December 2026 · Mixed flows 
 # GNO Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
 <!-- main-page -->
-
+The Gnosis coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/gno](https://mrnasdog.com/research/gno). Below: supply, line by line.
 GNO supply did not move in the 90 days from Sep 18 to Dec 17 2026: net change **0%**, and we expect **0%** again over the next 90 days. The token was created once, in 2017, and no new GNO can ever be made; the supply counted today is **3M**, of which about **2.64M** circulate. Sell side **0 GNO**, buy side **0 GNO**, and the market-wide supply reading for the same 90 days shows a change of about **−0.01%**, which agrees.
 
 ## The verdict, in one paragraph
