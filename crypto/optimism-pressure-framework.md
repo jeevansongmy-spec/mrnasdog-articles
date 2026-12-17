@@ -1,6 +1,6 @@
 ---
 title:         "OP Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "OP supply in 90 days: 7.95M OP freed by Foundation grants, no mint, no burn, a 14.39M OP buyback still counted. Net +0.35%, about 2.0B OP still held back."
+description:   "OP supply in 90 days: 5.17M OP freed by grants, 8.85M OP of old grants locked again, no mint, no burn, a buyback still counted. Net −0.16%, next +0.23%."
 canonical_url: "https://mrnasdog.com/research/optimism/inflation"
 tags:          ["crypto", "op", "optimism", "layer2"]
 published:     true
@@ -11,56 +11,66 @@ Originally published at [OP Inflation Analysis · December 2026 · Mixed flows �
 
 <!-- main-page -->
 ➜ Start with the Optimism coin page for the short answer (should you buy OP?) and its price drivers: [mrnasdog.com/research/optimism](https://mrnasdog.com/research/optimism)
-**TL;DR** OP supply is creeping up, and only because the Optimism Foundation keeps handing out grants. Between Sep 8 and Dec 7 2026 grants freed **7.95M OP**, no new OP was minted, and nothing left the count, so supply rose a net **+0.35%** over 90 days. OP has a fixed starting supply of 4.29B with a 2% yearly mint option that has never been used, and other trackers put the same 90 days at **+0.11%**.
+**TL;DR** OP supply barely moved in the last 90 days, and it moved down. Between Sep 18 and Dec 17 2026 Foundation grants freed about **5.17M OP**, while a one-time recount by the Optimism Foundation put about **8.85M OP** of older grants back under lock, so the circulating count fell a net **0.16%**. Nothing was minted or burned. OP started with a fixed 4.29B supply and can mint up to 2% more a year only through a vote; other trackers put the same 90 days at **−0.36%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 7 2026 the OP count rose by a net **+0.35%**, from about 2,287.99M to 2,295.94M coins on the Foundation's own books. Other trackers show **+0.11%** for the same stretch, a difference of **0.24** percentage points, because the Foundation's public supply figure has not yet caught up with its latest grant count. The coin page carries no warning note. Every new OP in the window came from one place, Foundation grants that finished vesting, and no buyer took any OP out of the count. The plain label for OP today: **a slowly unlocking treasury token**, where the real question is how fast the Foundation spends the large pile it still holds.
+OP is in a quiet phase. The big unlocks are over: investors are fully unlocked, and early contributors have not received new OP since August. What is left is the Optimism Foundation paying out grants, slowly, from a very large pile. Over the last 90 days the circulating count fell **0.16%**, and over the next 90 days we expect it to rise about **0.23%** if grants keep their recent pace. Other trackers show **−0.36%** for the same window, a gap of about **0.2 points**, because the published circulating figure has not yet caught up with the Foundation's Nov 25 2026 count. That gap is small, so the coin page carries no warning note. Our label: **mixed flows, supply roughly steady**.
 
 ## Sell pressure: where new OP comes from
 
-**Protocol inflation: 0.** The OP contract allows up to 2% more OP to be minted once a year, about 85.9M coins, and that option has been open again since Oct 28 2026. Token holders voted the rate down to 0% in 2023 and nobody has asked to change it, so not one OP was minted between Sep 8 and Dec 7 2026. Total supply actually slipped by a few hundredths of a coin from small burns.
+**Protocol inflation: 0.** No OP was minted. The OP token can mint up to 2% of supply a year, and that option has been open since Oct 28 2026, but a mint needs a governance vote and no one has proposed one. Gas on Optimism is paid in ETH, so the chain itself never pays out new OP.
 
-**Vesting unlocks: 0.** Early investors finished vesting earlier in 2026, and all 735.86M of their OP already counts as circulating. The early team holds 686.92M unlocked OP, a figure that did not change between Aug 6 and Nov 25 2026. No dated team or investor unlock falls in the next 90 days.
+**Vesting unlocks: 0.** Investors hold their full share, **735.86M OP**, all unlocked. Early contributors sit at **686.92M OP**, the same count the Optimism Foundation reported in August, October and November. About **32.64M OP** more is promised to early contributors, but no public date says when it unlocks, so the next 90 days book nothing for it.
 
-**Foundation and unscheduled unlocks: 7.95M OP.** This is the only source of new OP right now. Between Aug 6 and Nov 25 2026 the ecosystem fund freed **7.22M OP** and the governance fund **724K OP**, as grants vested or hit their goals. On-chain the Foundation paid out far more, **26.32M OP** to grant receivers in the window, but most of those coins arrive under lock-ups and only count once they unlock. We expect the next 90 days to free about the same 7.95M OP. The Foundation's yearly plan allows much more, up to 200M OP from the ecosystem fund by April 2027, so this pace can speed up.
+**Foundation and unscheduled unlocks: about 5.17M OP.** This is the only real source of new OP. Between Oct 14 and Nov 25 2026 the Ecosystem Fund added about **7.06M OP** to the circulating count and the Governance Fund dropped about **1.89M OP**, a net of about 5.17M OP. The Foundation actually sent about **31.03M OP** to grant receivers during the 90 days, but most of those grants stay locked until the receivers hit their goals, so they do not count yet. For the next 90 days we book the same 5.17M OP.
 
-**Long-term locked or bankruptcy: 0.** No court case, failed company or long lock holds OP back for a later payout.
+**Long-term locked or bankruptcy: 0.** No court estate or long-term lock is waiting to release OP.
 
 ## Buy pressure: where new OP goes
 
-**Programmatic buyback: 0 off the count.** In January 2026 token holders approved a 12-month trial that turns half of the Superchain's 2026 revenue into OP. The fourth buy, **4.94M OP** for 241.4 ETH, landed on Oct 1 2026 and lifted the treasury to **14.39M OP**. Those coins are kept, not burned, and the Foundation still counts them as circulating, so the buyback takes nothing out of the count. Buys have been uneven since Base stopped sharing its revenue with Optimism in February 2026.
+**Programmatic buyback: 0 in the count.** Optimism does run a buyback. On Oct 1 2026 the treasury bought **4.94M OP** with 241.4 ETH of network revenue, bringing the total to **14.39M OP** since March. The treasury keeps these coins in one wallet, and they still count as circulating, so the buyback does not shrink supply. It is real buying on the market, but it is small next to the grants, and buys have been irregular: the last one before October came in May.
 
-**Protocol fee burn: 0.** People pay for OP Mainnet in ETH, so using the chain burns no OP. Less than one OP was burned or sent to dead wallets in the window.
+**Protocol fee burn: 0.** Nothing on Optimism burns OP. Less than 1 OP was destroyed in the 90 days.
 
-**Foundation buy: 0.** The Foundation does not buy OP for itself; the treasury buyback is the only buyer tied to Optimism.
+**Foundation buy: 0.** The Optimism Foundation does not buy OP on the market outside the buyback.
 
-**New long-term lock: 0.** OP has no staking and no lock that pulls coins out of the count. Grants that land under lock-ups were never counted in the first place.
+**New long-term lock: 0.** After the Oct 29 2026 Binance hack, Optimism's Security Council froze **44.23M OP** taken from Binance and moved it to a holding wallet. Those coins still count as circulating, and Binance has asked for them back, so they add or remove nothing either way.
+
+**Grant tokens counted as locked again: about 8.85M OP.** On Sep 30 2026 the Optimism Foundation's own count of circulating OP fell by about 8.85M: grants it had counted as free were counted as locked again. The public circulating figure dropped on Oct 27 2026. No OP was bought or burned; the coins simply left the count. This happened once, and nothing like it is planned, so the next 90 days book 0.
 
 ## Foundation and overhang
 
-The Optimism Foundation is the whole story on the supply side. Its reserve wallet, which needs a token-holder vote to spend, holds **1.29B OP**, and the same wallet controls the 2% mint. Its budget wallet holds **318.48M OP**, its grant payout wallet **98.36M OP**, its grants wallet **21.39M OP** and its payment wallet **12.77M OP**. None of these coins count as circulating, and none of the first three moved between Sep 8 and Dec 7 2026.
+The Optimism Foundation still controls a very large pile of OP that does not count as circulating. Its main budget wallet holds about **1.29B OP**, a second Foundation wallet about **318.48M OP**, a grant payout wallet about **98.36M OP**, a smaller grants wallet about **21.39M OP** and a payment wallet about 4.34M OP. Together that is about **1.74B OP**, roughly three-quarters of what now circulates. None of it has a release date; it moves only when the Foundation pays a grant.
 
-In August 2026 token holders also agreed to turn the unused airdrop pool, **546.9M OP**, into a new fund for growing OP Mainnet and business customers, so that pile is now open for Foundation deals. The **14.39M OP** in the buyback treasury already counts as circulating and could be spent or handed out later. Taken together, about **2.0B OP**, close to half of all OP, is still outside the circulating count, most of it in Foundation wallets waiting to be released.
+In August 2026 the Optimism Foundation published a plan for May 2026 to April 2027: about 200M OP from the Ecosystem Fund and 10M OP from the Governance Fund, for an expected circulating supply of about **2.50B OP** by April 2027. On Aug 24 2026 holders also voted to turn the **546.9M OP** left from past airdrops into a new Strategic Ecosystem Fund for deals with companies and chains. So far grants run far slower than that plan, but the room to speed up is there.
 
-## How OP compares to other Ethereum Layer 2 tokens
+## How OP compares to other Layer 2 chains
 
-Optimism and Arbitrum work the same way at the base: people pay gas in ETH, so neither token is burned by use, and both tokens give holders a vote on a large shared treasury. The big difference today is the insider calendar. Arbitrum still opens about 92.65M ARB for its team and investors every month until early 2027, with the next batch on Dec 15 2026. OP finished that stage: its investors are fully unlocked and its early team has not received new unlocked OP since early August 2026.
+Most big Layer 2 tokens are still in their team and investor unlock years. Arbitrum's ARB releases about 92.65M ARB to its team and investors every month until March 2027, and Starknet's STRK releases about 127M STRK a month on a similar timetable. OP finished that stage in mid 2026: investor shares are fully out and early contributors have stopped receiving new coins.
 
-That leaves OP's supply in the hands of one spender, the Foundation, rather than a fixed clock. Its pace has been slow, about 7.95M OP a quarter, but the pile behind it is large and a single vote or budget can move a lot of it at once. OP is also one of the few Layer 2 tokens with a live buyback, though a small one that keeps what it buys instead of burning it.
+What OP has instead is a Foundation with a huge, unscheduled grant budget. That makes OP's new supply small and slow most of the time, but harder to predict, because the timing is a Foundation decision, not a calendar. OP is also one of the few Layer 2 tokens with a buyback paid from network revenue, but because the bought coins stay in the treasury and still count, the buyback supports demand rather than cutting supply.
 
 ## What to watch in the next 90 days
 
-**Dec 14 2026:** if token holders approve Upgrade 22, OP Mainnet and Unichain move onto one shared set of settlement contracts on Ethereum. It changes no OP supply, but it is the first step of Optimism's plan to link its chains.
+**The Binance vote.** Binance asked on Dec 10 2026 to get back the 44.23M frozen OP, and delegates have backed sending it to a vote. The coins already count as circulating, but if Binance sells them to refill its reserve, that is real selling on the market.
 
-**Jan 10 2027:** a 4.47M OP release is pencilled in for the Seed Fund. Those coins stay with the Foundation until it grants them out, so this date alone adds nothing to the count.
+**The published circulating figure.** The Foundation's Nov 25 2026 count is about 5.17M OP above the public figure. When the public figure updates, the circulating count will jump by about that much at once.
 
-**Jan 11 and Jan 14 2027:** the Lagoon hard fork goes live on OP Mainnet, Unichain, Ink and Soneium, and three days later zero-knowledge proofs switch on for OP Mainnet and Unichain. Again no supply change, but a test of whether the Superchain can win back attention.
+**Jan 11 2027 upgrade.** Optimism plans its Lagoon upgrade for Jan 11 2027. It changes how the chain works, not how much OP exists.
 
-**Early 2027:** the 12-month buyback trial ends with the revenue of December 2026. Watch for a fifth buy, and for any vote on whether the 14.39M bought OP is burned, kept or handed out. Also watch for a mint proposal: the 2% option, about 85.9M OP, stays open the whole time.
+**The end of the buyback year.** The 12-month buyback program uses 2026 revenue and started in February 2026. Whether it continues into 2027, and whether the 14.39M OP it bought is ever burned, is still open. A burn would be the first real cut to OP supply.
+
+**A mint proposal.** The yearly 2% mint has been open since Oct 28 2026. A proposal to use it would add up to about 85.9M OP and would show up on the forum weeks before any vote.
 
 ## Summary
 
-OP supply rose about **+0.35%** in the 90 days to Dec 7 2026, all of it from Foundation grants that finished vesting. No OP was minted, no OP was burned, and the treasury buyback keeps its 14.39M OP inside the circulating count. Investors are fully unlocked, so the only real supply risk is how fast the Foundation spends the large pile it still holds, part of roughly 2.0B OP still outside the count. We expect another quarter near the same pace, with the 2% mint option and a faster grant budget as the two things that could change it.
+OP circulating supply fell about **0.16%** from Sep 18 to Dec 17 2026, because a one-time Optimism Foundation recount of about 8.85M OP outweighed about 5.17M OP freed by grants.
 
-*MrNasDog Pressure Framework analysis of OP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 7 2026.*
+No OP was minted or burned, investors are fully unlocked, and early contributors received nothing new.
+
+The OP buyback bought 4.94M OP on Oct 1 2026, but the treasury keeps the coins, so OP supply does not shrink.
+
+For the next 90 days we expect OP supply to rise about **0.23%**, with the Optimism Foundation's 1.74B OP grant pile as the main risk.
+
+*MrNasDog Pressure Framework analysis of OP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 17 2026.*
