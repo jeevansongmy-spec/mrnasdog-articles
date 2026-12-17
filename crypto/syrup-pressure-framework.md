@@ -1,6 +1,6 @@
 ---
 title:         "SYRUP Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "SYRUP supply is growing: printing ended Oct 1 2026, yet Maple's treasury paid 6.68M SYRUP into the market in 90 days, +0.57% net; buybacks took none out."
+description:   "SYRUP supply is growing: printing ended Oct 9 2026, yet Maple's treasury released 6.68M SYRUP in 90 days, and the buyback took none out. Net +0.57% now."
 canonical_url: "https://mrnasdog.com/research/syrup/inflation"
 tags:          ["crypto", "syrup", "maple", "defi"]
 published:     true
@@ -12,60 +12,48 @@ Looking for the buy-or-sell answer? It is on the SYRUP coin page, with demand an
 
 # SYRUP Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-SYRUP supply is growing, even though Maple Finance has stopped making new coins. Between Sep 8 and Dec 7 2026 Maple's DAO treasury paid **6.68M SYRUP** into the market, and the monthly buyback of **3.13M SYRUP** landed in a wallet that already counts as circulating, so circulating SYRUP rose **+0.57%** in 90 days. Other trackers still show about **+0.00%**, because the circulating figure they use has not moved since Aug 22 2026; total supply is now fixed at **1.27B SYRUP** unless token holders vote for more.
+SYRUP supply is growing, and the reason is no longer new printing. Maple Finance made its last scheduled batch of new SYRUP on Oct 9 2026, but the Maple treasury released **6.68M SYRUP** into the market between Sep 18 and Dec 17 2026, while the monthly buyback took **0** SYRUP off the market, for a net **+0.57%** in 90 days and about the same in the next 90. SYRUP has no maximum supply, but no new printing is planned unless holders vote for it.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 7 2026, circulating SYRUP grew by a net **+0.57%**, and the next 90 days look the same at **+0.57%**. Other trackers put the same window at **+0.00%**, a difference of **0.57 points**, so the coin page carries a warning note: their circulating figure froze in late August 2026, before Maple made its last batch of coins and before the treasury paid out the 6.68M SYRUP counted here. In one line, SYRUP is a finished-printing coin whose float still grows because the treasury keeps paying people in it.
+Over the 90 days from Sep 18 to Dec 17 2026, circulating SYRUP grew by **+0.57%**: about 6.68M SYRUP came out of Maple's treasury wallets and nothing was burned or locked away. Other supply trackers read **−0.16%** for the same window, a gap of **0.74 percentage points**, so the SYRUP coin page carries a warning note. The circulating figure those trackers use for SYRUP has sat near 1.167B since August 2026 and did not move when the treasury paid coins out, which is why they miss the release. For the next 90 days we expect another **+0.57%**. The cite-able label: SYRUP is a **treasury-release token** — printing is finished, and new supply now comes from what Maple decides to spend.
 
 ## Sell pressure: where new SYRUP comes from
 
-Protocol inflation books **0**. Maple's three-year plan to print new SYRUP for its treasury ran out on Oct 1 2026, and the last batch of **23.2M SYRUP** was made on Oct 9 2026. That batch went straight into the treasury, which does not count as circulating, so it only matters once the treasury spends it. The minting contract now pays nothing and has nothing scheduled, a year ahead included.
+Protocol inflation adds **0** SYRUP to the market for this window. Maple's three-year plan of 5% new SYRUP a year ended with a final batch of about **23.20M SYRUP** printed on Oct 9 2026. That batch went straight into the Maple DAO treasury, which sits outside the circulating supply, and brought the total to exactly **1,267,875,000 SYRUP**, the number Maple's own documents had named as the end point. The minting contract has paid nothing since Oct 1 2026 and has no further round scheduled; a new one would need a SYRUP holder vote.
 
-Vesting unlocks book **0**. Every old MPL coin was already free when holders swapped it into SYRUP at 1 to 100 in late 2024, so no locked investor or founder batch waits for a calendar date.
+Vesting unlocks add **0** SYRUP. SYRUP has no investor or team unlock calendar: the token replaced the older MPL token at 100 SYRUP for 1 MPL, and staff grants are paid out of coins the treasury has already released, so they are counted once, when they leave the treasury.
 
-The treasury row is the one that moves the number: **6.68M SYRUP** in the 90 days. Maple's Treasury 1 wallet paid out **2.68M** on Sep 29 and Oct 8 2026, and the DAO Safe sent **4M** to its Treasury 2 wallet on Oct 13 2026. Most of those coins then flow on to a claim contract that staff and partners withdraw from, which paid out about **10M SYRUP** to its holders in the same 90 days. Maple's treasury has paid SYRUP out in eleven of the last twelve months, so the next 90 days assume the same monthly pace.
+Foundation and unscheduled unlocks are the whole story: **6.68M SYRUP** in the window. The first Maple payout wallet sent out 2.68M SYRUP, mostly 2.30M on Sep 29 2026 and 0.36M on Oct 8 2026, and the Maple DAO treasury sent 4.00M SYRUP to a second payout wallet on Oct 13 2026, four days after the last printed batch arrived. These coins pay staff grants and running costs. The Maple treasury has released SYRUP in every 90-day block of the past year, with small payments every month and larger lots of 2M to 4M every month or two, so the next 90 days are projected at the same 6.68M.
 
-Long-term locked or bankruptcy coins book **0**. No court case, failed lender or escrow holds SYRUP for a later payout.
+Long-term locked or bankruptcy supply adds **0**: no court estate or long lock holds SYRUP outside the circulating supply.
 
 ## Buy pressure: where new SYRUP goes
 
-The buyback books **0**, even though it is real. Under the MIP-021 rules Maple spends 10% of its monthly revenue on SYRUP, 20% when revenue tops $1.5M and 30% above $2M. In the 90 days that bought **3.13M SYRUP** in three lots, on Sep 8, Oct 8 and Nov 13 2026. The coins sit in a public buyback wallet that already counts as circulating, so buying them moves coins from one circulating wallet to another and leaves the float the same size. That wallet also sent **2.1M SYRUP** to a trading desk on Sep 29 2026 and got the same amount back on Nov 25 2026.
+The programmatic buyback counts as **0**, even though Maple really bought SYRUP. Under the MIP-021 rule passed on Jul 17 2026, Maple spends 10% of each month's revenue on SYRUP when revenue is under $1.5 million, 20% between $1.5 million and $2 million, and 30% above that. In the window it bought about **4.29M SYRUP**: 1.37M on Oct 8 2026 for $314,116, 1.08M on Nov 13 2026 for $146,535 and 1.84M on Dec 14 2026 for $132,832. The bought SYRUP lands in a public buyback wallet that already counts as circulating, and that wallet often passes coins on, 2.10M to a trading firm on Sep 29 2026 and 1.87M on Dec 15 2026, so the buyback moves SYRUP from one holder to another without shrinking the market.
 
-The fee burn books **0**: SYRUP has no burn, and total supply moved only once in the window, upward, on Oct 9 2026.
-
-A separate treasury buy books **0**. Apart from the monthly buyback, Maple has announced no plan to buy SYRUP.
-
-A new long-term lock books **0**. Staking rewards ended in late 2025, and staked SYRUP still counts as circulating. The staking contract shrank from **163.86M** to **143.89M SYRUP** during the 90 days as holders walked away.
+The protocol fee burn is **0**: SYRUP has no burn, and no SYRUP was destroyed in the window. Foundation buying outside the buyback rule is **0**. New long-term locks are **0**: SYRUP staking stopped paying rewards in November 2025, staked SYRUP still counts as circulating, and holders have been leaving, from about 163.48M staked SYRUP on Sep 18 2026 to about 143.47M now.
 
 ## Foundation and overhang
 
-Two Maple wallets still sit outside the float. The DAO Safe holds **42.29M SYRUP**, about twice what it held in early September because the Oct 9 2026 batch landed there. A reserve Safe holds **48.62M SYRUP** and has not moved since Jan 27 2026. Together that is **90.92M SYRUP**, or about 7.8% of the circulating supply, all of it free to be spent at any time.
+Maple controls three SYRUP balances that sit outside the circulating supply and could reach the market. The Maple DAO treasury holds about **42.29M SYRUP**, up from 23.09M on Sep 18 2026 because the last printed batch landed there; it feeds the payout wallets every month or two. A Maple reserve Safe holds about **48.62M SYRUP** and has not moved since January 2026. The first payout wallet is empty after its Oct 8 2026 transfer and is normally refilled by the DAO treasury. Together that is about 90.92M SYRUP, about 7.8% of the circulating supply.
 
-Three more Maple-run wallets already count as circulating: the buyback wallet with **4.50M SYRUP**, Treasury 2 with **1.05M**, and the claim contract with about **11.43M**. We read every one of these balances at each rebuild. If the DAO Safe or the reserve Safe shrinks between two checks, the coins that left join the treasury row at the next check.
+Inside the circulating supply, Maple also runs the buyback wallet (about 4.47M SYRUP on Dec 17 2026 before a 4.40M transfer out the same evening), a second payout wallet with about 1.00M SYRUP and a contributor claim contract with about 11.01M SYRUP. These are tracked but already counted as circulating. We read all of these wallets on-chain at every rebuild: if the DAO treasury or the reserve Safe balance falls between rebuilds, the outflow enters the treasury release row at the next rebuild.
 
 ## How SYRUP compares to other DeFi lending tokens
 
-Most lending tokens fall into two camps. Some still pay holders or users with freshly printed coins, so their supply rises on a schedule. Others have a fixed supply and send part of the protocol's income back to holders through buybacks. SYRUP now sits in the second camp on paper: printing is over and a share of revenue buys coins every month.
+Among DeFi lending tokens, SYRUP sits between two models. Aave spends protocol revenue on an ongoing AAVE buyback, and several younger lending tokens still pay out token rewards or release team and investor coins on a vesting calendar. SYRUP has neither a rewards stream nor a vesting calendar any more; its printing schedule is complete and its supply changes only when the Maple treasury spends.
 
-The difference is where the bought coins go. A buyback that burns coins, or parks them in a wallet the market treats as locked, shrinks the float. Maple keeps its bought SYRUP in a wallet that the market already counts as circulating, while its treasury keeps paying staff and partners in SYRUP. So the coin behaves less like a buyback token and more like a company stock with an employee share plan: no new shares are printed, yet the float still grows as the company hands out the ones it holds.
+The buyback is the main difference. Many revenue-buyback tokens send bought coins to a burn or to a treasury that sits outside the float, so the buying shrinks the market. Maple's MIP-021 buyback lands SYRUP in a wallet that counts as circulating and that passes coins on, so for supply it is neutral, while the treasury releases are not. That is why SYRUP shows growth even with a monthly buyback and no new printing.
+
+Against fixed-cap tokens, SYRUP has no maximum supply, and a holder vote could start a new printing round. Against tokens with large locked team and investor allocations, SYRUP's overhang is small: about 90.92M SYRUP, held by Maple itself, with no cliff dates.
 
 ## What to watch in the next 90 days
 
-The buyback lot for November 2026 revenue, due in mid-December 2026 if it follows the Oct 8 and Nov 13 pattern. Maple's outstanding loans fell from about $1.54B in mid-November to about $1.11B on Dec 3 2026, so a smaller lot is likely.
-
-The end of the first MIP-021 term, which covers revenue through December 2026 with its lot due in January 2027. If no vote extends it, the monthly buyback stops.
-
-The next refill of Treasury 2, which held only **1.05M SYRUP** on Dec 7 2026 against about 1.7M of monthly pay-outs. A transfer from the DAO Safe would land in the treasury row.
-
-Any token-holder vote on supply. A community post on Nov 10 2026 asked Maple to burn half of every bought-back coin and to set a hard cap on supply; it is still only a forum idea with no vote date, but a passed version would turn the buyback into a real buy row.
-
-Maple's next quarterly call in January 2027, where the team usually reports the buyback total and treasury plans.
+By Jan 15 2027 Maple should make the last buyback under MIP-021, from December 2026 revenue; any buyback after that needs a new holder vote, and a vote that sends bought SYRUP to a burn or to the treasury would turn the buyback into real buy pressure. A new DAO treasury transfer to a payout wallet is likely within weeks, since the first payout wallet is empty; a lot of 2M to 4M SYRUP would match the past year. A community forum post from November 2026 asks Maple to burn half of all bought-back SYRUP and set a maximum supply; it has had no vote and no team reply so far. Watch the reserve Safe's 48.62M SYRUP, which has not moved since January 2026, and any proposal for a new printing round, which would add new SYRUP for the first time since Oct 9 2026.
 
 ## Summary
 
-SYRUP supply grew **+0.57%** in the 90 days to Dec 7 2026 and is set to grow about as much again. Maple Finance stopped printing new SYRUP on Oct 1 2026, and total supply is fixed at 1.27B unless token holders vote otherwise. The growth comes from Maple's own treasury, which paid **6.68M SYRUP** into the market, while the 3.13M bought back stays in a wallet that already counts as circulating. The biggest risk to the float is the 90.92M SYRUP still held in Maple's two outside wallets.
+SYRUP supply grew **+0.57%** from Sep 18 to Dec 17 2026 and is projected to grow about the same over the next 90 days. Maple Finance printed its last new SYRUP on Oct 9 2026, so new supply now comes from the Maple treasury, which released 6.68M SYRUP in the window to pay staff and running costs. The 4.29M SYRUP Maple bought back stayed in circulation, so the buyback does not offset the releases. About 90.92M SYRUP still sits in Maple's DAO treasury and reserve Safe, and with no maximum supply, the biggest risks are faster treasury spending or a holder vote for new printing.
 
----
-
-*MrNasDog Pressure Framework analysis of SYRUP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 7 2026.*
+*MrNasDog Pressure Framework analysis of SYRUP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 17 2026.*
