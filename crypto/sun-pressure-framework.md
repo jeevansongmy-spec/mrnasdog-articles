@@ -1,6 +1,6 @@
 ---
 title:         "SUN Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "SUN can never be minted, and SUN.io's fee buyback burned 7.23M SUN on Oct 27 2026, so supply fell 0.04% in 90 days. About 9.54M more due near Jan 27 2027."
+description:   "No new SUN can ever be minted. SUN.io fees bought and burned 7.23M SUN on Oct 27 2026, a 0.04% drop in 90 days; about 9.41M more is due near Jan 27 2027."
 canonical_url: "https://mrnasdog.com/research/sun/inflation"
 tags:          ["crypto", "sun", "sunswap", "defi"]
 published:     true
@@ -12,54 +12,62 @@ Originally published at [SUN Inflation Analysis · December 2026 · Mixed flows 
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about SUN, see [mrnasdog.com/research/sun](https://mrnasdog.com/research/sun).
 
-SUN supply is roughly steady and edging down. No SUN can ever be minted, so the supply is stuck at **19.90B**, and part of what traders pay on SunSwap, SunPump and SunX buys SUN back and burns it every three months. Between Sep 8 and Dec 7 2026 new supply was **0 SUN**, the buyback burned **7,232,977 SUN**, and the net change was about **−0.04%**; the on-chain supply count shows **−0.03%** over the same 90 days.
+SUN cannot inflate: the token has a fixed supply of **19.90B** and no way to make more. Between Sep 18 and Dec 17 2026 no new SUN appeared, while SUN.io's fee buyback burned **7.23M SUN**, so the circulating supply shrank about **0.04%**, close to the **0.03%** fall seen in the market count. The next quarterly burn, expected in late January 2027, should be a little larger, about **9.41M SUN**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 7 2026, SUN's circulating supply fell by about **0.04%**, from one quarterly burn of **7,232,977 SUN** on Oct 27 2026 and no new coins at all. The on-chain supply count over the same days fell **0.03%**, a gap of **0.00 points**, so the two readings agree and the coin page carries no warning note. For the next 90 days we expect about **−0.05%**, because the next burn, expected near Jan 27 2027, should be larger at today's lower price. SUN is a fixed-supply token that shrinks slowly by buyback: a quiet supply with a small, steady drain.
+SUN is a fixed-supply token that shrinks slowly. Nothing was added in the 90 days to Dec 17 2026, and one burn removed **7,232,977 SUN** on Oct 27 2026, a net change of about **−0.04%** of the **19.21B** SUN in circulation. The market count of circulating SUN fell about **−0.03%** over the same days, a gap of about **0.01** percentage points, so the two agree and the coin page carries no warning note. For the next 90 days we expect about **−0.05%**. Both numbers sit well inside the steady band, so the label is "Mixed flows · supply roughly steady": the direction is down, but the pace is small.
 
 ## Sell pressure: where new SUN comes from
 
-**Protocol inflation is 0.** The SUN token contract on TRON contains only the standard transfer functions. It has no function that creates coins and no owner who could add one, so the supply of **19,900,730,000 SUN** set in May 2021, when the old SUN was split 1,000 to 1, can never grow.
+**Protocol inflation is zero.** The SUN token contract only knows how to move coins and set allowances. It has no mint function and no owner who could add one, so the supply of **19.90B SUN** is fixed for good.
 
-**Vesting unlocks are 0.** SUN had no team share and no private sale. Its coins were handed out through mining and a DAO share over five years, from July 2021 to June 2026, and that handout is finished. Every coin that is not sitting at the burn address already counts as circulating, so no locked batch is waiting to open.
+**Vesting unlocks are zero.** SUN was handed out through mining programs and a SUN DAO governance pool of **47.16%** of all SUN that was released in a straight line over four years. That release is finished, nothing is waiting to unlock, and SUN.io says there was never a team share, an investor round or a private sale.
 
-**Foundation and unscheduled unlocks are 0.** SUN.io publishes no team or treasury wallet. A few very large wallets hold billions of SUN, but they count as circulating already, so even a big move out of them adds no new SUN to the count. **Long-term locked or bankruptcy supply is 0**: no court case or failed company is holding SUN back for a later payout.
+**Foundation and unscheduled unlocks are zero.** No foundation or team wallet is publicly named. The coins that do exist outside the burn address already count as circulating, so even a large sale from a big holder would move coins that are already in the count, not add new ones.
+
+**Long-term locks and bankruptcy are zero.** No court case or long lock-up holds SUN that could come back to the market.
 
 ## Buy pressure: where new SUN goes
 
-**The programmatic buyback removed 7,232,977 SUN.** SUN.io sends part of its product income to buy SUN: **0.05%** of every SunSwap V2 trade, a sixth of the fees from SunSwap V3's main TRX/USDT pool since May 2 2026, all of SunPump's protocol income, and half of SunX's net income. The bought coins wait in a buyback contract and are sent to TRON's burn address once a quarter, where no one can ever move them. The 52nd burn, on Oct 27 2026, destroyed **7,232,977 SUN** bought between Jul 25 and Oct 25 2026: about **6.06M** from SunSwap V2 and **1.17M** from SunX. SunPump added nothing this round.
+**The programmatic buyback is the only thing that removes SUN.** Four SUN.io apps feed it: SunSwap V2 sets aside 0.05% of every trade, SunSwap V3 gives one sixth of the fees from its main TRX/USDT pool (since May 2 2026), SunPump gives all of its protocol revenue, and the SunX trading app gives half of its net revenue. That money is swapped into SUN about once a month, parked in a buyback contract, and burned once a quarter. The 52nd round, covering Jul 25 to Oct 25 2026, burned **7,232,977 SUN** on Oct 27 2026. All SUN burned since Dec 2021 now adds up to about **685.78M**, about **3.45%** of everything ever made.
 
-For the next 90 days we book the 53rd burn at about **9.54M SUN**: the same dollar spending as the last round, at today's price of about **$0.0128**. As of Dec 7 2026, **4,249,430 SUN** are already waiting in the buyback contract from the Oct 30 and Nov 30 2026 purchases.
+The rounds have been getting smaller: **18.84M SUN** for the five months to Apr 25 2026, **9.03M** for the three months to Jul 25 2026, and **7.23M** for the three months to Oct 25 2026. The SunPump share has stopped growing: its running total has not moved since the summer of 2025, so today's burns come almost all from SunSwap and a little from SunX.
 
-**Protocol fee burn is 0** as a separate line, because the fee share that pays for the burn is counted once, in the buyback. **Foundation buying is 0**: no company or foundation has said it will buy SUN. **New long-term locks are 0**: about **451.53M SUN** are locked as veSUN for voting power, but locked SUN still counts as circulating.
+**The next round looks a little bigger in coins.** The buyback contract already holds about **4.25M SUN** bought on Oct 30 and Nov 30 2026. If the next round spends the same dollars as the last one, the lower SUN price buys more coins, about **9.41M SUN** in total, burned around Jan 27 2027. More SUN for the same money is the only reason the number rises; the dollars going in have not grown.
+
+**The protocol fee burn is zero** as its own line, because every fee share that removes SUN runs through the buyback above and is counted once. **Foundation buying is zero**: no foundation buys SUN outside the buyback. **New long-term locks are zero**: about **447.72M SUN** is locked as veSUN for voting, for 6 months to 4 years, but locked SUN still counts as circulating.
 
 ## Foundation and overhang
 
-SUN has no published foundation or team treasury, and its token plan has no team share. The one wallet tied to the project that we track is the buyback contract, which held **4,249,430 SUN** on Dec 7 2026, all bought since the Oct 27 burn and waiting for the next one. Its owner could still move those coins before they reach the burn address, so we only count them as burned when they arrive there. We read it from the chain every day; if its balance falls without a matching burn, the outflow will show up as new sell pressure at the next check.
+The one team-controlled pile of SUN is the buyback contract itself. It holds about **4.25M SUN** waiting for the next burn, and its owner can move coins out, so the burn only counts once the coins reach the burn address. If that balance ever falls without a burn, the outflow would count as new selling at the next check.
 
-Eight large wallets with no public owner together hold about **15.36B SUN**, the biggest about **3.11B**. Seven of them did not move between Sep 8 and Dec 7 2026; one received **441.31M SUN** on Nov 17 2026. All of them already count as circulating, so they add nothing new to the supply, but they are worth watching because a sale from any of them would be large next to normal trading volume.
+There is no published treasury, foundation or team wallet. A handful of very large wallets hold much of the supply, but none has a public owner, almost none of them moved in the 90 days, and all of their coins already count as circulating. For SUN, the overhang question is about trust in a few big holders, not about coins that could suddenly be added.
 
-## How SUN compares to other DEX tokens with buybacks
+## How SUN compares to other DEX tokens
 
-Most exchange-app tokens either print new coins to pay liquidity providers or rely on a burn to offset that printing. CAKE on BNB Chain still mints new coins every block and burns more than it mints, so its supply shrinks by about **1%** a quarter. CRV goes the other way: it pays out new coins to liquidity providers all the time, so its supply grows by about **2%** a quarter even with buybacks. SUN sits in a third group: the printing is over for good, and only the burn is left.
+Most exchange tokens were built to pay new coins to liquidity providers and voters, so they carry steady inflation that their burns or buybacks have to beat. SUN has already left that stage. Its mining programs are over, the supply is fixed, and the only open flow points down.
 
-Next to JST, another TRON token whose lending app buys back and burns, SUN's drain is much smaller. JST burned about **2%** of its supply in its last 90 days; SUN burned about **0.04%**. The reason is size: the trading fees SUN.io sets aside are small next to a token worth about **$247M**, so even a full year of burns at this pace would remove only about **0.2%** of the supply.
+The weak side is size. A burn of a few million SUN a quarter is a thin slice of **19.21B**, so SUN shrinks far more slowly than tokens that send most of their fees into burns. On SUN.io most trading fees go to the people who supply liquidity; only the set fee shares above buy SUN. The burn is steady and easy to check, but it is small.
 
 ## What to watch in the next 90 days
 
-**Late January 2027:** the 53rd buyback burn, for the quarter from Oct 25 2026 to Jan 25 2027, expected near Jan 27 2027. We expect about 9.54M SUN; the size will depend on trading on SunSwap and SunX and on the SUN price when the coins are bought.
+**Dec 18 2026:** the last day to claim old veSUN rewards in TUSD on SUN Farm. These rewards ended on Nov 18 2026 and are paid in TUSD, so they do not change the SUN supply, but they do remove one reason to hold veSUN.
 
-**Dec 31 2026:** the next month-end top-up of the buyback contract. The last two, on Oct 30 and Nov 30 2026, each added about 2.1M SUN.
+**End of December 2026 and end of January 2027:** the monthly top-ups to the buyback contract. The last two were about **2.18M** and **2.07M SUN**; a smaller top-up would mean less fee money is flowing into the buyback.
 
-**Dec 18 2026:** the self-service deadline for veSUN holders to claim the old TUSD fee rewards, which ended on Nov 18 2026. It moves no SUN, but it shows SUN.io reshaping what veSUN holders get.
+**Around Jan 27 2027:** the 53rd quarterly burn, expected at about **9.41M SUN**. A late or skipped burn would leave SUN with no removal at all for the quarter.
 
-**The large wallets:** any move by the eight biggest holders toward exchanges. It adds no new supply, but it would be the main selling risk for holders.
-
-**SunPump:** its share of the burn has not grown since 2025. If meme-coin launches on TRON pick up again, SunPump income would make the quarterly burn bigger.
+**Through Mar 17 2027:** any move out of the large ownerless wallets or out of the buyback contract without a burn. Neither adds new SUN, but both would show coins heading to the market.
 
 ## Summary
 
-SUN has a fixed supply of **19.90B** with no way to mint more, and the five-year handout to miners and the DAO ended in June 2026, so no new SUN enters the market. A buyback paid for by SunSwap, SunPump and SunX income burns SUN every quarter: **7,232,977 SUN** on Oct 27 2026, and about **9.54M** expected near Jan 27 2027. That leaves supply roughly steady and drifting lower, about **−0.04%** over the last 90 days and **−0.05%** over the next. The main risk for holders is not new supply but selling from a few very large wallets that already hold most of the coins.
+SUN has a fixed supply of **19.90B**, and no new SUN can ever be made.
 
-*MrNasdog Pressure Framework analysis of SUN, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 7 2026.*
+SUN.io's fee buyback burned **7.23M SUN** on Oct 27 2026, so supply shrank about **0.04%** in the 90 days to Dec 17 2026, in line with the market count.
+
+The next quarterly burn, expected around Jan 27 2027, should remove about **9.41M SUN**, a net change of about **−0.05%**.
+
+SUN has no inflation to fear, but its burn is small, so the supply side neither helps nor hurts the price much.
+
+*MrNasdog Pressure Framework analysis of SUN, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 17 2026.*
