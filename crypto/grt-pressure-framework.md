@@ -1,67 +1,66 @@
 ---
 title:         "GRT Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "GRT supply grows: 80.22M new GRT and a 38.75M Foundation unlock against a 70.22K burn give +1.09% in 90 days, about the same next. No supply cap."
+description:   "GRT supply is growing: 81.32M GRT minted and a 38.75M Foundation unlock in 90 days against a 70.76K GRT burn, +1.10% net. No cap; the lock runs to 2030."
 canonical_url: "https://mrnasdog.com/research/grt/inflation"
 tags:          ["crypto", "grt", "the-graph", "infrastructure"]
 published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/grt/inflation](https://mrnasdog.com/research/grt/inflation)*
 
-<!-- main-page -->
-➜ Start with the The Graph coin page for the short answer (should you buy GRT?) and its price drivers: [mrnasdog.com/research/grt](https://mrnasdog.com/research/grt)
-
 # GRT Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-GRT supply is growing by about a third of a percent a month, and the burn barely dents it. Between Sep 8 and Dec 7 2026 The Graph made **80.22M GRT** of new coins and a locked Foundation wallet released **38.75M GRT**, while burns took back only **70.22K GRT**, so supply rose a net **+1.09%** over 90 days. GRT has no supply cap, and other trackers show supply flat at **−0.02%** because the circulating count they use has not moved since August.
+**TL;DR:** GRT supply is growing, and it is set to keep growing. From Sep 18 to Dec 17 2026 The Graph minted about **81.32M GRT** in new rewards and the Graph Foundation's lock released **38.75M GRT**, while the network's two burns destroyed only **70,758 GRT**. Net, GRT supply grew about **+1.10%** in 90 days and should grow about **+1.06%** in the next 90, against an on-chain issuance rule of **120.73 GRT** per Ethereum block and no supply cap.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 7 2026 the number of GRT in circulation rose by a net **+1.09%**, and the next 90 days should add about the same. Other trackers put the same stretch at **−0.02%**, a difference of **1.11** percentage points, so the coin page carries a warning note. The reason is plain: those trackers have shown about **10.94B GRT** in circulation since Aug 19 2026, while the network kept making new coins every block and the Foundation's lock kept paying out every month. Two sources do almost all of the work: new coins for the people who run the network, and the Foundation's monthly unlock. The plain label for GRT today: **a steadily inflating work token**, with a burn too small to matter.
+The Graph added **120.07M GRT** of new supply in the 90 days to Dec 17 2026 and took back **70,758 GRT**, a net rise of **+1.10%** on a circulating supply of about **10.94B GRT**. The next 90 days project **+1.06%**: the same issuance rule, three more Foundation lock slices, and a slightly larger curation burn. Market data shows almost no change over the same window, **+0.02%**, a gap of **1.08 percentage points**. The market-data supply count has stood near 10.94B GRT since early Sep 2026 while the chain kept minting, so the coin page carries a warning note. In one line: GRT is inflationary by design, with a fixed mint rate and burns that barely register.
 
 ## Sell pressure: where new GRT comes from
 
-**Protocol inflation, 80.22M GRT.** The Graph makes **120.73 GRT** for every Ethereum block, which works out to roughly 3% of supply a year. From Sep 8 to Dec 7 2026 that came to **80.22M GRT**. Indexers, the operators who store and serve blockchain data, and the people who delegate GRT to them received **57.76M GRT**. Since Aug 31 2026 a fifth of every block's new GRT goes to the Foundation's Innovation Allocation, which took **16.55M GRT** and pays it out to fund the Foundation's own building work. The last **5.91M GRT** went to a reclaim contract: these are rewards that indexers lost by failing the network's new service checks. Before those checks started in late August, rewards nobody could claim were simply never made; now they are made and parked. The rate has not changed, and no plan to change it is on the table.
+Protocol inflation is the largest source of new GRT. The Graph's rewards contract on Arbitrum mints **120.73 GRT** for every Ethereum block, about **316M GRT** a year, and that rate did not change during the window. From Sep 18 to Dec 17 2026 the chain minted **81.32M GRT**: **57.51M GRT** went to indexers as indexing rewards, **18.30M GRT** went to the Foundation's new Innovation Allocation, and **5.51M GRT** went to a reclaim pot.
 
-**Vesting unlocks, 38.75M GRT.** One Foundation wallet still holds GRT from the 2020 launch and releases **12.92M GRT** every month until Dec 17 2030. Three slices left it in the window, on Sep 23, Oct 26 and Nov 19 2026. The next three vest on Dec 17 2026, Jan 17 2027 and Feb 16 2027, so the next 90 days bring the same **38.75M GRT**.
+Two governance changes reshaped where the new GRT goes, not how much is made. Since Sep 1 2026 the Innovation Allocation takes 20% of every block's issuance, 24.146 GRT, for the Graph Foundation to spend on building the network; its first payment in the window included a one-time **3.48M GRT** catch-up for Sep 1–18. The Rewards Eligibility Oracle now refuses rewards to indexers that fail service checks, and those refused rewards are minted into the reclaim pot instead of being skipped. With the catch-up removed, the next 90 days of protocol inflation come to about **77.84M GRT**.
 
-**Foundation and unscheduled unlocks, 0.** Nothing left a locked wallet apart from those monthly slices. Other Foundation wallets already count as circulating, so when they pay grants or staff, no new GRT appears.
+Vesting unlocks are the second source. The Graph Foundation received a **1.55B GRT** allocation at launch on Dec 17 2020, locked in a contract that releases **12.92M GRT** a period for ten years, until Dec 2030. Three slices left the lock in the window, on Sep 23, Oct 26 and Nov 19 2026, for **38.75M GRT**, and three more vest in the next 90 days, on Dec 17 2026, Jan 17 2027 and Feb 16 2027, for another **38.75M GRT**. Every other launch allocation of The Graph, for the team, early backers and Edge & Node, has fully vested.
 
-**Long-term locked or bankruptcy, 0.** No court case or failed company is holding GRT back for a later payout.
+Foundation and unscheduled unlocks add **0**: the Foundation's wallets hold GRT that already counts as circulating, so spending it moves coins between holders rather than creating supply. The long-term locked or bankruptcy row is also **0**: no estate or long-term lock holds GRT outside the Foundation lock already counted above.
 
 ## Buy pressure: where new GRT goes
 
-**Programmatic buyback, 0.** The Graph has no buyback. No contract or treasury buys GRT back from the market.
+The programmatic buyback row is **0**. The Graph has no buyback. A community post in Sep 2026 asked for a share of protocol revenue to buy and burn GRT, but no vote has been held on it.
 
-**Protocol fee burn, 70.22K GRT.** GRT is burned in two places. When someone puts GRT behind a subgraph to signal that it is worth indexing, part of the deposit is destroyed; that burned **49.54K GRT** in the window. When apps pay for queries, a small cut is destroyed too; that burned **20.68K GRT**. On Nov 18 2026 the signal burn went from 1% to 3%, after one indexer was found moving its own signal around to pull in about 22 times the usual rewards. At the new rate the next 90 days should burn about **100.65K GRT**, which is still only one GRT burned for every 800 the network makes.
+The protocol fee burn is the only buy-side flow, and it is small. Curators pay a tax when they deposit GRT to signal on a subgraph, and 1% of every query-fee payment is burned. From Sep 18 to Dec 17 2026 the two burns destroyed **70,758 GRT**: **49,568 GRT** from curation and **21,190 GRT** from query fees. On Nov 18 2026 a governance vote raised the curation tax from 1% to 3%, so the next 90 days should burn about **87.03K GRT**. That is less than one GRT burned for every thousand created.
 
-**Foundation buy, 0.** The Foundation spends GRT and has no plan to buy any.
-
-**New long-term lock, 0.** Staked and delegated GRT still counts as circulating and can leave after a 28-day wait, so a bigger stake does not shrink the count.
+The Foundation buy row is **0**: the Graph Foundation receives GRT rather than buying it. The new long-term lock row is also **0**: about **1.88B GRT** sits on The Graph's staking contract, but staked and delegated GRT still counts as circulating, so staking takes nothing out of the float.
 
 ## Foundation and overhang
 
-The one large overhang is the Foundation's locked wallet, which still held **632.92M GRT** on Dec 7 2026. It cannot release faster than 12.92M GRT a month, and that schedule is already part of the numbers above. Two smaller pots sit with the protocol: the Innovation Allocation contract held **4.54M GRT** waiting to be paid out, and the reclaim contract held **6.32M GRT**. The Foundation says no decision has been made on how the reclaimed GRT will be used. Both pots were counted when they were made, so spending them would not add new supply.
+The largest overhang is the Graph Foundation lock itself, which still holds **632.92M GRT** and releases one 12.92M GRT slice a period until Dec 2030. That schedule is already booked as vesting unlocks, and the lock balance is read on-chain at every rebuild.
 
-## How GRT compares to other data network tokens
+Released slices pass through a Foundation Safe, which holds **183.3K GRT**, to the Foundation's wallets, which hold about **9.51M GRT** across Ethereum and Arbitrum. The Innovation Allocation contract holds **349.4K GRT** because the Foundation draws its share out regularly. The reclaim pot holds **6.51M GRT** of refused indexer rewards, and The Graph has said no decision has been made on how that GRT will be used. Each of these balances is read on-chain at every rebuild. If any of them falls faster than its known pattern between refreshes, the outflow enters Foundation and unscheduled unlocks at the next refresh.
 
-Data and oracle networks pay their operators in different ways. Chainlink has no block reward at all: new LINK reaches the market when the project releases coins from its own reserves. Filecoin pays storage providers newly made FIL that shrinks over time and burns part of the network's fees. GRT sits in the middle. Like Filecoin, it makes new coins for the people who do the work, but at a flat rate per block that does not shrink. Like Chainlink, it also carries a project reserve that unlocks over time.
+## How GRT compares to other uncapped staking-reward chains
 
-Where GRT stands out is how little its users take back out of supply. Query fees on The Graph are small, so the part that is burned is tiny next to issuance, and the new 3% signal burn changes the totals only at the margin. For GRT to stop inflating, paid use would have to grow by hundreds of times, or the network would have to vote to cut issuance. Neither is in sight today.
+GRT belongs to the family of work tokens that pay service providers in newly minted coins with no supply cap. What sets The Graph apart is how little it burns. Ethereum also mints new ETH for validators without a cap, but its base-fee burn takes back a visible share of issuance on busy days. The Graph's burns took back about 0.06% of the GRT it minted and unlocked in the same 90 days, so the mint rate is close to the whole story.
+
+The Graph's issuance is also fixed per block rather than tied to how much is staked. Networks such as Livepeer move their reward rate up or down with staking participation, and many proof-of-stake chains cut rewards as stake rises. GRT issuance stays at 120.73 GRT a block until a governance vote changes it, and the two 2026 changes, GIP-0089 and the Rewards Eligibility Oracle, redirected rewards without cutting the total.
+
+Finally, The Graph still has a dated insider unlock on top of inflation. Many uncapped chains that launched in 2020 have finished vesting; The Graph's Foundation lock runs to Dec 2030, adding about **38.75M GRT** every 90 days, roughly a third of the new supply.
 
 ## What to watch in the next 90 days
 
-**Dec 8 2026, the next service check:** indexers now need to serve one qualifying subgraph for every 3M GRT of stake, with the full effect by Dec 22 2026. More indexers failing would send more of the new GRT to the reclaim contract, but the total made does not change.
+**Dec 17 2026, Jan 17 2027 and Feb 16 2027:** three Graph Foundation lock slices of 12.92M GRT vest; in 2026 each slice left the lock within about ten days of vesting.
 
-**Dec 17 2026, the next Foundation unlock:** 12.92M GRT vests, and recent slices have been claimed six to nine days later.
+**Dec 22 2026:** the fifth step of the Rewards Eligibility Oracle reaches full effect. Stricter service rules for large indexers can push more rewards into the reclaim pot, which changes who gets new GRT but not how much is minted.
 
-**Jan 17 and Feb 16 2027:** two more slices of 12.92M GRT each, which complete the 38.75M GRT booked for the next 90 days.
+**January 2027:** the broader rollout of Direct Indexer Payments is targeted. It changes how data buyers pay indexers; any change to the 1% query-fee burn would show up in the burn row.
 
-**The reclaim pot:** any vote to hand out or burn the 6.32M GRT parked there would be the first new decision on GRT supply since the burn change on Nov 18 2026.
+**Any time:** a governance decision on the 6.51M GRT reclaim pot, or a vote on the community proposals to redirect 0.1% of issuance or to burn part of protocol revenue. None has a date yet.
 
 ## Summary
 
-GRT supply rose **+1.09%** in the 90 days to Dec 7 2026, with **80.22M GRT** of new coins and a **38.75M GRT** Foundation unlock against only **70.22K GRT** burned. The Graph has no supply cap, makes 120.73 GRT every Ethereum block and still has 632.92M GRT locked in a Foundation wallet that pays out monthly until 2030. The higher signal burn from Nov 18 2026 is real but small, so the next 90 days should look almost the same. Other trackers show GRT supply as flat only because their circulating count has not been updated since August 2026.
+GRT is inflationary by design: The Graph mints 120.73 GRT per Ethereum block with no supply cap, and the Graph Foundation lock adds 12.92M GRT a period until Dec 2030. In the 90 days to Dec 17 2026 that meant about **120.07M GRT** of new supply against a burn of only **70,758 GRT**, a net rise of **+1.10%**, with about **+1.06%** expected in the next 90 days. Market data showed only +0.02% over the same window because its supply count has not moved since early Sep 2026, so the coin page carries a warning note. The key risk for GRT holders is steady dilution with almost nothing burned; the only ceiling on it is a governance vote to change the mint rate.
 
 ---
 
-*MrNasDog Pressure Framework analysis of GRT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 7 2026.*
+*MrNasDog Pressure Framework analysis of GRT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 17 2026.*
