@@ -1,6 +1,6 @@
 ---
 title:         "LUNC Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "Terra Classic makes no new LUNC: a 1.5% transfer tax burned 10.01B in 90 days, Binance 1.06B, and staking took 7.88B, so supply fell 0.37%. Next: −0.21%."
+description:   "Terra Classic mints no LUNC and burns 1.5% of every transfer: 11.9B LUNC gone in 90 days. Yet 25.35B LUNC left staking, so trading supply rose +0.22%."
 canonical_url: "https://mrnasdog.com/research/lunc/inflation"
 tags:          ["crypto", "lunc", "terraclassic", "tokenomics"]
 published:     true
@@ -12,64 +12,64 @@ This is the long supply read. For the signal, the price drivers and the question
 
 # LUNC Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-Terra Classic makes no new LUNC, and a **1.5%** tax on every on-chain transfer burns coins, so the LUNC count can only fall unless stakers vote to pay coins out of the community pool. Between Sep 8 and Dec 7 2026 the count lost **20.54B LUNC** and gained back only **253.07M**, a net change of **−0.37%**; the independent market-data count shows **−0.38%** over the same 90 days. For the next 90 days we expect about **−0.21%**.
+Terra Classic mints no new LUNC, and a **1.5%** tax on every transfer burns coins, so the total supply keeps falling. But staked LUNC is not counted as circulating, and from Sep 18 to Dec 17 2026 a net **25.35B LUNC** left staking and joined the coins people can trade. Against **13.58B LUNC** burned or moved into the community pool, the circulating supply grew about **+0.22%**, and the market-wide supply reading for the same 90 days shows about the same.
 
 ## The verdict, in one paragraph
 
-LUNC is shrinking slowly. Most of the shrink is burning; the rest is coins being staked or kept in the community pool, which do not count as circulating. In the 90 days to Dec 7 2026 the LUNC count fell **0.37%**. The independent market-data count fell **0.38%**, only **0.02** points away, so the coin page carries no warning note. Both numbers sit inside the band we call "Mixed flows · supply roughly steady", because a change under half a percent in 90 days is small for a coin with **5.51T** in circulation. The next 90 days should be gentler, about **−0.21%**, because the big staking wave seen this autumn is not counted forward and one community pool payment for a security audit is.
+LUNC is a coin with two supplies moving in opposite directions. The total number of LUNC that exist fell by about **11.89B** in 90 days, every single day of the window, because the chain destroys part of every transfer and Binance burns part of its trading fees. The number of LUNC that can be traded rose by about **12.02B**, because more coins came out of staking than the burn destroyed. Our 90-day result is **+0.22%**; the independent market-wide reading is **+0.22%** as well, a difference of about **0.002 points**, so the coin page carries no warning note. We expect about **+0.23%** in the next 90 days. Label: mixed flows, supply roughly steady.
 
 ## Sell pressure: where new LUNC comes from
 
-Protocol inflation is zero. Minting on Terra Classic is set to zero, and the old swap that turned USTC into fresh LUNC is switched off, so over the whole window the total LUNC supply never went up on a single day. Stakers still earn rewards, but those come from network fees and from a reward pool that already holds **33.82B LUNC**, not from new coins.
+Protocol inflation is zero. Terra Classic's mint rate is set to zero, and the old swap that once created LUNC out of stablecoins is switched off. Stakers are still paid, but from coins that already exist: the chain's reward pool fell from about **37.10B** to **33.61B LUNC** as it paid them, and that pool already counts as circulating.
 
-Vesting unlocks are zero. LUNC has no team, investor or foundation schedule; those ended with the May 2022 collapse.
+Vesting unlocks are zero. LUNC has no vesting schedule and no team or investor coins waiting to unlock.
 
-Foundation and unscheduled unlocks are the only real source of new coins on the market, and they all come from the community pool, a treasury that only a stakers' vote can spend. On Oct 15 2026 a vote paid **253.07M LUNC** to the team that built the Hyperlane bridge for Terra Classic. Nothing else left the pool between Sep 8 and Dec 7 2026. For the next 90 days we count **857.57M LUNC**: on Nov 23 2026 holders approved a **$85,200** security audit of the core chain, and the first **40%**, **$34,080**, is due from the pool before the work starts. At today's price that is about 857.57M LUNC.
+Foundation and unscheduled unlocks are zero. Terra Classic has no foundation treasury, and Terraform Labs, which is being wound down, holds no known LUNC.
 
-Long-term locked or bankruptcy coins are zero. The Terraform Labs estate repays its creditors in cash, not LUNC, and its eight leftover wallets did not move in the window.
+Long-term locks and bankruptcy estates are zero. No estate or lock holds LUNC outside the circulating supply.
+
+Net unstaking is the big one. Staked LUNC is left out of the circulating count, so when holders unstake, their coins join the coins that can be traded. The staked total fell from about **912.44B** to **887.09B LUNC**, a net **25.35B** out. About **14.3B** of that left one validator between Dec 6 and Dec 11 2026. We expect the next 90 days to run at the same pace, which is cautious: the 90 days before this window saw only about **2.32B** leave.
+
+Community pool spending added **253.07M LUNC**. Holders voted on Oct 15 2026 to pay that amount for bridge work, and nothing else was paid out. One payout is coming: on Nov 23 2026 holders approved a security audit of the chain for a fixed **$85,200**, paid from the pool in two later votes. We count the first 40%, about **960M LUNC** at today's price, in the next 90 days.
 
 ## Buy pressure: where new LUNC goes
 
-There is no programmatic buyback. No contract or treasury buys LUNC on the market for the network.
+The transfer tax is the main burn. Every LUNC transfer pays **1.5%**, a rate holders voted in from Aug 2 2026, and 80% of it is destroyed. From Sep 18 to Dec 17 2026 the tax burned about **10.83B LUNC**, roughly **120M** a day. Big moves make big burns: a single transfer of about 28.92B LUNC on Oct 23 2026 burned **347M** on its own.
 
-The protocol fee burn is the engine. Every on-chain transfer pays a **1.5%** tax, and **80%** of that tax is destroyed on the spot. Between Sep 8 and Dec 7 2026 the tax burned **10.01B LUNC**, about **111M** a day. A handful of very large wallet moves did a lot of it: one transfer of **20B LUNC** on Sep 15 2026 burned **240M** by itself, and a **28.92B** move out of a Binance wallet on Oct 23 2026 burned **347.04M**. We expect the same pace in the next 90 days.
+Binance's fee burn added **1.06B LUNC**. Binance burns LUNC from its trading fees, usually once a month. It burned about **356M** on Oct 1 2026, skipped November for the first time since 2023, and burned about **704M** on Dec 4 2026, covering two months. We count on about three more monthly burns in the next 90 days, but this is Binance's choice, not a rule of the chain.
 
-There is no foundation buy, because Terra Classic has no foundation or company buying for it.
+The community pool took in about **1.69B LUNC**. Part of the transfer tax and half of every staking reward go into this pool, which is not counted as circulating.
 
-New long-term locks came from staking. Staked LUNC does not count as circulating, and holders staked **7.88B LUNC** more than they took out over the window, bringing the staked total to **902.18B**. Staking can be undone with a 21-day wait, and there is no programme pushing it either way, so we count nothing for the next 90 days.
-
-The Binance monthly burn is the fifth flow. Binance burns half of the trading fees it earns on LUNC. It burned **355.89M** on Oct 1 2026 and a small **714K** top-up on Oct 16, skipped its Nov 1 burn after the exchange was hacked in late October, then burned **704.31M** on Dec 4 2026 to catch up, **1.06B** in all. If it keeps to its monthly habit, three burns of about **354M** each land in early January, February and March 2027.
-
-The community pool intake is the sixth. A tenth of the transfer tax and half of the network fees flow into the community pool, and coins there stop counting as circulating until a vote pays them out. The pool took in **1.59B LUNC** in the window and now holds **10.14B**.
+There is no buyback, no foundation buying and no new long-term lock. Staking is already counted on the sell side.
 
 ## Foundation and overhang
 
-Terra Classic has no foundation, so the overhang is short. The community pool holds **10.14B LUNC**, and every coin in it needs a stakers' vote to move; the audit payment above is the only spend already approved. The Terraform Labs estate still has eight wallets holding about **302.23M LUNC**, plus **50.03M** staked. A 2025 vote to burn them failed, they have not moved, and they are small next to **5.51T** in circulation. The reward pool for stakers holds **33.82B LUNC**; it pays out slowly to stakers and already counts as circulating. Binance's old wallet holds about **1.64T LUNC** of its customers' coins. A chain upgrade on Dec 1 2026 lets Binance move those coins into its new wallets without paying the tax, so that move, when it comes, will not burn anything.
+Terra Classic has no foundation and no team wallet with a schedule. The one pot outside the circulating count that the chain itself controls is the community pool, about **10.47B LUNC** today, and it can only be spent by a holder vote. The staked supply, about **887.09B LUNC**, is the larger overhang: any of it can be unstaked and becomes tradable as soon as it is. About **53.58B LUNC** is in the 21-day unstaking wait right now, and it already counts as circulating. Binance holds a very large amount for its users, about **1.59T LUNC** in a new cold wallet and **9.18B** in a new hot wallet after it moved its coins on Dec 10 2026; those coins already count as circulating, so the move added nothing.
 
-## How LUNC compares to other Cosmos proof-of-stake chains
+## How LUNC compares to other proof-of-stake Layer 1 chains
 
-Most Cosmos chains pay stakers by printing new coins every block. Cosmos Hub, for example, has a yearly minting rate that rises when too little is staked, so its supply keeps growing by several percent a year. Terra Classic went the other way after its collapse: it turned minting off entirely and pays stakers from fees and an existing reward pool. That makes LUNC one of very few Cosmos coins where the supply can only go down unless a vote spends treasury coins.
+Most proof-of-stake Layer 1 chains pay their stakers in newly minted coins, so their supply rises every day and a fee burn, where one exists, only takes back part of it. Terra Classic works the other way round: it mints nothing, pays stakers from fees and an old reward pool, and burns a share of every transfer, so its total supply only goes down.
 
-The trade-off is the tax. A **1.5%** charge on transfers is far higher than the small gas fees on other Cosmos chains, and it is the reason LUNC burns so much. It also pushes trading off the chain and onto exchanges, where no tax is paid. That is why the Binance burn, a voluntary promise by one exchange, still makes up about a tenth of all the LUNC destroyed in the window.
+The difference shows up in how LUNC is counted. Many chains count staked coins as circulating, so staking changes nothing in their supply figures. Terra Classic leaves staked coins out, so the coins people can trade rise when holders unstake and fall when they stake. In this window unstaking beat the burn. When staking grows again, the same burn would make LUNC's trading supply shrink.
 
 ## What to watch in the next 90 days
 
-The SolidProof audit payments. A pool spend for the first **$34,080** of the audit has to pass a vote before the work starts; the remaining **$51,120** is due when the findings are delivered. If that second payment also lands before Mar 7 2027, it adds about **1.29B LUNC** at today's price.
+**Around Jan 1 2027**, Binance's next monthly burn, expected at about **352M LUNC** if Binance keeps its habit after the missed November burn and the Dec 4 2026 catch-up.
 
-The Binance burns on or around Jan 1, Feb 1 and Mar 1 2027. The November skip showed the burn can slip; a second missed month would cut about **354M LUNC** from the buy side each time.
+**Around Jan 1 2027**, the 21-day unstaking wait ends for the big exit seen between Dec 6 and Dec 11 2026. Those coins already count as circulating, but if they go to exchanges, the transfers pay the 1.5% tax.
 
-A tax change. Since Dec 2 2026 a developer has been asking for feedback on a "dynamic" burn tax that would move with on-chain volume. Nothing has gone to a vote yet, but any change to the **1.5%** rate changes the biggest number on this page.
+**Feb 1 and Mar 1 2027**, the following two Binance burns. Two more skipped months would cut the buy side by about **700M LUNC**.
 
-Network health. On Dec 2 2026 the chain stopped making blocks for **84 minutes** after validators saw unusual activity, then restarted; no coins were created. Axelar holders also voted in early December 2026 on ending Axelar's link to Terra Classic, with Jan 14 2027 named as the last day to move assets back. Fewer bridges and less activity mean fewer taxed transfers and a smaller burn.
+**Before Mar 17 2027**, the vote to pay the first 40% of the chain audit, about **960M LUNC** from the community pool. The other 60%, about 1.44B LUNC at today's price, falls due when the audit is delivered. The audit also covers a planned return of the old swap market, the one part of the code that could create LUNC again, so its findings matter for supply.
 
 ## Summary
 
-Terra Classic makes no new LUNC, and a **1.5%** transfer tax burned **10.01B LUNC** between Sep 8 and Dec 7 2026.
+Terra Classic mints no new LUNC, and its total supply fell by about **11.89B** in the 90 days to Dec 17 2026.
 
-Binance burned another **1.06B**, holders staked **7.88B** more, and the community pool kept **1.59B**, against just **253.07M** paid out by vote, so the LUNC count fell **0.37%**.
+The 1.5% transfer tax burned about **10.83B LUNC**, Binance burned **1.06B**, and the community pool took in **1.69B**.
 
-For the next 90 days the count should fall about **0.21%**, with an audit payment of about **857.57M LUNC** as the one known addition.
+Because staked LUNC is not counted as circulating, a net **25.35B LUNC** leaving staking pushed the circulating supply up about **+0.22%**.
 
-The things that could change this picture are the tax rate, Binance keeping its monthly burn, and how many large transfers still happen on the chain.
+We expect about **+0.23%** in the next 90 days, with the audit payment added, and the sign flips back to shrinking if holders stop unstaking.
 
-*MrNasDog Pressure Framework analysis of LUNC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 7 2026.*
+*MrNasDog Pressure Framework analysis of LUNC, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 17 2026.*
