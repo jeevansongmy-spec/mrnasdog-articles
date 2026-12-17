@@ -1,6 +1,6 @@
 ---
 title:         "JTO Inflation Analysis · December 2026 · Supply was growing · trend cooling"
-description:   "JTO supply rose 5.92% in 90 days as the last team and investor unlocks added 33.46M JTO. Vesting ended Dec 7 2026, so the next 90 days should be near flat."
+description:   "JTO supply grew 5.20% in 90 days as the last team and investor coins unlocked on Dec 7 2026. No new JTO can be minted, and buybacks burned about 1.30M JTO."
 canonical_url: "https://mrnasdog.com/research/jto/inflation"
 tags:          ["crypto", "jito", "solana", "jto"]
 published:     true
@@ -12,60 +12,62 @@ Originally published at [JTO Inflation Analysis · December 2026 · Supply was g
 <!-- main-page -->
 The Jito coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/jto](https://mrnasdog.com/research/jto). Below: supply, line by line.
 
-JTO supply grew fast for one last stretch and is now close to flat. Between Sep 8 and Dec 7 2026 team and investor vesting released **33.46M JTO** and a DAO incentive wallet paid out **300,000 JTO**, while a burn and trading-app fee buybacks took back **1.09M JTO**, so circulating supply rose a net **5.92%**, against **+6.41%** on an independent supply tracker. No JTO can ever be minted, and the last team and investor coins unlocked on **Dec 7 2026**, so the next 90 days should come out near **0%**.
+JTO supply grew **+5.20%** in the 90 days to Dec 17 2026, almost all of it from team and investor coins unlocking, and that unlock schedule ended on Dec 7 2026. No new JTO can ever be created, so from here the supply only grows when the DAO pays out coins it already holds. Over the 90 days about **30.42M JTO** reached the market and **1.69M JTO** left it (market data shows **+5.69%**), and for the next 90 days we expect a small net shrink of **−0.02%**.
 
 ## The verdict, in one paragraph
 
-Jito's token spent the last 90 days absorbing the final part of its insider unlock, and that one row explains almost everything. The sell side came to **33.76M JTO** and the buy side to **1.09M JTO**, a net rise of **5.92%** on the **552.31M JTO** now circulating. An independent supply tracker reads **+6.41%** for the same window, half a point higher; the two readings agree closely enough that the coin page carries no warning note. The label is "supply was growing, trend cooling": the growth is real, but its main cause stopped on Dec 7 2026. For the next 90 days the ledger shows only **300,000 JTO** of new supply against about **412,000 JTO** flowing into the DAO treasury, a small net shrink of **0.02%**.
+Our count puts JTO's net supply change at **+5.20%** over Sep 18 to Dec 17 2026. Market data puts it at **+5.69%**. The gap is **0.49 points**, so the coin page carries no warning note. The difference is mostly the **1.30M JTO** burned on Nov 6 and Dec 15 2026, which market data still counts as existing. The label we would give JTO today: a fixed-supply coin whose insider unlocks have just finished, now held flat by small buybacks.
 
 ## Sell pressure: where new JTO comes from
 
-**Protocol inflation is zero, and it is zero for good.** The power to create new JTO was switched off, so the 1B coins made at launch are the most that will ever exist. Burns have already taken that down to **985.84M JTO** on-chain.
+**Protocol inflation is zero, for good.** Jito made 1B JTO at launch on Dec 7 2023 and then switched off the key that could create more, so no new JTO can ever be made. Burns since launch leave **985.22M JTO** in existence today.
 
-**Vesting unlocks released 33.46M JTO.** Jito set aside **245M JTO** for its core contributors and **162.14M JTO** for investors, to unlock over three years with a one-year cliff. A third opened on Dec 7 2024, and the other two thirds have opened at an even **371,820 JTO a day** since then. Over the 90 days from Sep 8 to Dec 7 2026 that came to **33.46M JTO**, about 6% of everything circulating. Dec 7 2026 was the last day of that schedule, which is why this row falls to zero from here on.
+**Vesting unlocks were the whole story, and they are over.** Core contributors received 245M JTO and investors about 162.14M. A third unlocked at once on Dec 7 2024; the rest unlocked a little every day, about **371,820 JTO** a day, until Dec 7 2026. From Sep 18 to Dec 7 2026 that added about **30.12M JTO**. In the next 90 days this row is zero.
 
-**Foundation and other releases added 300,000 JTO.** A wallet funded by the Jito DAO to pay incentives sends out **100,000 JTO** at the start of each month; it paid three times in the window and still holds **13.54M JTO**. It has paid every month since mid-2025, so three more payouts are counted for the next 90 days.
+**Foundation and unscheduled unlocks are small but steady.** The DAO's liquidity and incentive wallet sent out **100,000 JTO** on Oct 2, Nov 2 and Nov 30 2026, a total of **300,000 JTO**. It has paid this amount every month since September, so we expect about the same **300,000 JTO** in the next 90 days.
 
-**Long-term locked or bankruptcy coins: none.** No court case or failed company holds JTO back for a later payout.
+**Long-term locks and bankruptcy: zero.** No court estate or long lock holds JTO waiting to be released.
 
 ## Buy pressure: where new JTO goes
 
-**Programmatic buyback: 412,046 JTO.** Jito's JTX trading app swaps the fees it earns into JTO and sends 80% of it to the DAO treasury, under JIP-38, the plan the Jito DAO put forward in July 2026. From Sep 8 to Dec 7 2026 the treasury took in **412,046 JTO** this way, but the pace fell hard: about 130,000 in the first month, 246,000 in the second and only **36,248 JTO** in the month to Dec 7. The plan says this JTO will be burned; so far it sits in the treasury, where anyone can watch it on-chain.
+**The fee buyback is real but has slowed.** Jito's trading app, JTX, turns the DAO's share of its fees into JTO and sends it to the DAO treasury. Between Sep 18 and Dec 17 2026 the treasury took in about **393,085 JTO** this way. A July 2026 vote said these coins will be burned; none have been burned yet, but they sit with the DAO, away from the market. Most of this came in September and October; fee income since November has been much smaller.
 
-**Protocol fee burn: zero.** No fee is destroyed automatically. Holders burned about 697 JTO of leftover dust in the window, far too little to count.
+**There is no automatic fee burn.** Holders burned only a few hundred JTO of small leftovers in the 90 days.
 
-**Foundation buy: 681,971 JTO burned.** The Cryptoeconomics subDAO, a small DAO body set up to buy back JTO, burned **681,971 JTO** on Nov 6 2026, and between Nov 4 and Nov 14 it bought **566,969 JTO** on the open market with its staked SOL. The bought coins have not been burned yet. This subDAO acts when its signers choose, with no fixed calendar, so nothing is counted for the next 90 days.
+**The DAO's buyback group burned 1.30M JTO.** The Cryptoeconomics subDAO, a small DAO group that runs buybacks, burned **681,971 JTO** on Nov 6 2026 and **616,693 JTO** on Dec 15 2026. Between Nov 4 and Nov 14 and again from Dec 15 2026 it bought about **856,596 JTO** from the market in small orders. Its burns come in bursts with no published dates, so we book none for the next 90 days until the next one happens.
 
-**New long-term lock: zero.** JTO placed in governance to vote can be taken back at any time, so it still counts as circulating.
+**New long-term locks: zero.** JTO deposited for voting still counts as circulating, so it takes nothing out of the market.
 
 ## Foundation and overhang
 
-The largest pile of JTO is the Jito DAO treasury, with **210.15M JTO** on Dec 7 2026. It sent nothing out in the window and only took coins in, but token holders can vote to spend it, so it is the overhang to watch. About **209.84M JTO** more, including the Foundation's ecosystem pool, also sits outside the circulating count with no public release plan; none of it moved in the window. The DAO incentive wallet holds **13.54M JTO** and is paying it out at 100,000 a month. The buyback subDAO holds **4.79M JTO**, part of it the coins it bought in November; those coins already count as circulating, so selling them would add nothing new, and burning them would count as a buy. If the DAO passes JIP-41 and JIP-42, posted on Nov 23 2026, about **742,000 JTO** from the bug bounty fund and about **1.7M JTO** from a retired grants committee would go back to the treasury.
+The biggest holding that could reach the market is the **DAO treasury**, with about **210.15M JTO**. It can only be spent by a token-holder vote, and it grew in the 90 days because the JTX fees flow into it. The **DAO incentive wallet** holds about **13.54M JTO** and pays 100,000 a month. Another **209.23M JTO** is held back from trading in other wallets, including the Jito Foundation's ecosystem pool, which has no public spending schedule. The buyback group holds about **4.47M JTO**, which already count as circulating.
+
+Two November proposals would send coins back into the DAO treasury: about 1.7M JTO from a closed grants committee and about 742K JTO from the bug bounty fund. If any of these balances falls between our checks, the outflow is added to the Foundation and unscheduled unlocks row at the next check.
 
 ## How JTO compares to other Solana DeFi tokens
 
-JTO now sits with the Solana DeFi tokens whose supply is capped for good. Jupiter's JUP is the closest match: no JUP can be minted either, and its supply has been steady while its team payouts are on hold. The big difference is that JTO only just finished a large insider unlock, so its last 90 days look far heavier than a coin that was already past that stage.
+JTO now looks like the fixed-supply DeFi tokens on Solana that have finished their insider unlocks: no new coins are minted, so supply only moves when a treasury pays out or a buyback takes coins away. Tokens that still have large yearly team or investor cliffs ahead of them face sell pressure that JTO no longer has.
 
-Raydium's RAY shows the other model: a fixed share of trading fees buys RAY back without a fresh vote each time. JTO's buy side still rests on DAO decisions, the JIP-38 promise for JTX fees and a subDAO that buys when its signers choose, and the JTX intake slowed sharply in the last month. With vesting over, a hard cap and a small but real buyback, JTO's supply from here should behave like a mature capped token, where the treasury's choices matter more than any schedule.
+Where JTO differs is the buyer. Tokens such as JUP and RAY buy back with a fixed share of busy trading fees, so their buyback grows with use. JTO's fee buyback comes only from JTX, a young trading app, while the much larger staking and block-building fees still go mostly to validators and stakers. JTO's burns depend on the DAO's buyback group deciding to act, not on a fixed rule.
 
 ## What to watch in the next 90 days
 
-**From Dec 8 2026:** circulating supply should stop climbing by about 371,820 JTO a day now that the team and investor schedule is done. If it keeps rising, someone is releasing coins we have not found.
+**Early January, February and March 2027:** the DAO incentive wallet's monthly payouts of about 100,000 JTO each, the only new supply we expect.
 
-**Pending since Nov 23 2026:** the votes on JIP-40 to JIP-43, with no published result by Dec 7 2026. JIP-41 and JIP-42 would send about 2.4M JTO back to the treasury, and JIP-40 would route new revenue streams to the Jito Foundation until they reach $20M a year.
+**The next burn by the buyback group:** it has been buying again since Dec 15 2026 and holds about 4.47M JTO; a burn of a size like November's or December's would push the 90-day count further down.
 
-**Around Jan 2 2027 and each month after:** the next 100,000 JTO payout from the incentive wallet.
+**The first burn of the DAO's JTX coins:** the July 2026 vote promised it; when it happens, the coins leave the treasury for good.
 
-**Any day:** the first burn of the JTX buyback JTO held in the treasury, which JIP-38 promises before the Q4 2027 review, and whether the buyback subDAO burns the 566,969 JTO it bought in November.
+**The votes on the November 2026 proposals:** one would send new revenue streams to the Jito Foundation until they reach $20M a year, one sets the 2027 subDAO budgets, and one returns about 2.4M JTO to the DAO treasury.
+
+**The end of the block-building subsidy:** under the current plan it runs at full rate through the end of 2026 and winds down by mid-2027, after which more protocol fees could return to the DAO.
 
 ## Summary
 
-JTO supply rose a net **5.92%** between Sep 8 and Dec 7 2026, almost all of it from the final stretch of team and investor vesting.
+JTO supply grew **+5.20%** in the 90 days to Dec 17 2026, driven by **30.12M JTO** of team and investor unlocks.
 
-That vesting ended on **Dec 7 2026**, no new JTO can ever be minted, and the next 90 days should land near **0%**.
+That unlock schedule ended on Dec 7 2026, and no new JTO can ever be minted.
 
-A **681,971 JTO** burn on Nov 6 2026 and **412,046 JTO** of trading-app fee buybacks took back about 3% of what the unlock added.
+Buybacks took **1.69M JTO** off the market in the 90 days, including **1.30M JTO** burned.
 
-The Jito DAO treasury, with **210.15M JTO**, is the one large pile that a vote could still bring to market.
-
-*MrNasDog Pressure Framework analysis of JTO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 7 2026.*
+For the next 90 days we expect supply to stay about flat, at **−0.02%**, with the DAO treasury of **210.15M JTO** as the main holding to watch.
