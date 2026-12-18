@@ -1,6 +1,6 @@
 ---
 title:         "FORM Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "Four (FORM) supply is roughly steady: 43.3K new coins vs a one-time 408.6K FORM buyback burn on Sep 21 2026, so supply fell 0.10% in 90 days. No unlocks."
+description:   "Four (FORM) supply is roughly steady: 25.5K new coins against a 408.6K FORM buyback burn on Sep 21 2026, so supply fell 0.10% in 90 days. No set unlocks."
 canonical_url: "https://mrnasdog.com/research/form/inflation"
 tags:          ["crypto", "form", "four", "launchpad"]
 published:     true
@@ -12,62 +12,58 @@ Originally published at [FORM Inflation Analysis · December 2026 · Mixed flows
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Four, see [mrnasdog.com/research/form](https://mrnasdog.com/research/form).
 
-FORM supply is roughly steady, and it shrank a little over the last 90 days. Between Sep 9 and Dec 8 2026 Four added only **43,344 FORM** of new supply, from team payouts and swaps of the oldest BinaryX coin, while a one-time team buyback on Sep 21 2026 burned **408,602 FORM**, so supply fell a net **−0.10%**. FORM pays no new coins to stakers, has no vesting calendar and is capped at 580M coins; other trackers show supply flat at **+0.06%**.
+FORM supply is **roughly steady**. Four's coin has no staking pay, no mining reward and no fee burn, and it can never pass a cap of **580M**. In the 90 days to Dec 18 2026 only **25,521 FORM** reached the market, while one buyback on Sep 21 2026 burned **408,602 FORM**, so supply fell about **0.10%**; our supply tracker reads about **+0.01%** for the same 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 8 2026 FORM supply moved a net **−0.10%**. Other trackers read the same 90 days at **+0.06%**, a gap of **0.15 points**, which is small, so the FORM coin page carries no warning note. The published FORM circulating figure has stayed at **381.87M** for months, so it does not show the September burn. Looking ahead, nothing burns FORM on a schedule, so the next 90 days point to about **+0.01%**. The short label for FORM today: a low-issuance launchpad token whose one buyback outweighed its new coins, with no second buyback set.
+Over the 90 days from Sep 19 to Dec 18 2026, FORM supply shrank by a net **0.10%**: about **25,521 FORM** came out, and Four burned **408,602 FORM** it bought on the market, on a circulating supply of **381.87M FORM**. Our supply tracker puts the same window at about **+0.01%**, a gap of about **0.11 percentage points**, so the FORM coin page carries no warning note. The next 90 days should be almost flat, about **+0.01%**, because the buyback has not come back since September and nothing new is scheduled. The label that fits FORM today: a **quiet supply with a large sleeping team reserve**, where almost nothing new comes out but the team still holds old coins that could be swapped and sold at any time.
 
 ## Sell pressure: where new FORM comes from
 
-Protocol inflation is zero. FORM has no staking rewards and no block rewards; the only way new FORM is minted is when a holder swaps the older BinaryX coin one for one, and that old coin goes to a burn address in the same step, so the swap adds nothing to the total.
+Protocol inflation is zero. FORM pays no one in new coins; new FORM only appears when a holder swaps an old BinaryX coin one for one, and the old coin is destroyed in the same step. Holders swapped **105,801** coins this way in the 90 days, which changes the name of the coin they hold but not how many exist.
 
-Vesting unlocks are zero too. FORM replaced BinaryX one for one in March 2025, and there is no investor or team batch waiting to open on a set date.
+Vesting unlocks are zero. Four has never published a vesting calendar for FORM, and no scheduled unlock fell in the window.
 
-The Foundation and unscheduled row carries **20,547 FORM**. One of Four's shared team wallets sent **6,849** BinaryX coins on each of Sep 23, Oct 14 and Nov 10 2026 into a payout contract the team runs, and that contract passed about **2,221** on to users in the window. The team wallet has paid out about once a month since late 2025, so the next 90 days should bring three more payments of the same size.
+Foundation and unscheduled unlocks added **2,724 FORM**. Once a month a team wallet moves **6,849** old BinaryX coins into a payout contract the team controls, on Sep 23, Oct 14, Nov 10 and Dec 15 2026. Users claimed 2,724 of those coins in the 90 days, often the same people taking the same amount each month. The rest, about **324.70K**, still waits inside the contract.
 
-The long-term locked or bankruptcy row is zero, because no court case or failed company holds FORM for a later payout.
+Long-term locks and bankruptcy estates add nothing. No court case or locked estate holds FORM.
 
-One extra row covers the oldest BinaryX coin from 2021, which can still be swapped at 100 new coins for one. Those old coins were never part of the FORM count, so every swap is new supply. Swaps added **22,797 FORM** between Sep 9 and Dec 8 2026, and about 649.69K old coins, worth about 65M new ones, are still unswapped. The hard cap of 580M stops most of that from ever arriving.
+Old-token swaps added **22,797 FORM**. The very first BinaryX coin from 2021 still turns into today's coin at 1 to 100, and these coins were never part of FORM's count, so each swap adds to it. Holders swapped only 228 of the oldest coins in the 90 days. About **649.69K** of them are still out there, which would become about **64.97M** of today's coins if every last one were swapped.
 
 ## Buy pressure: where new FORM goes
 
-Programmatic buyback is zero. No rule sends a fixed share of Four's income into FORM. The Four.meme launchpad does run a daily buyback campaign, set to end Dec 9 2026, but it buys and burns the busiest meme coins made on the launchpad, not FORM.
+Programmatic buybacks are zero. No contract and no fixed share of fees buys FORM. Four.meme ran a buyback every day from Sep 9 to Dec 9 2026, but that money bought the meme coins launched on the platform, not FORM.
 
-Protocol fee burn is zero. Trading or using FORM destroys nothing; apart from the buyback below, users sent only about 2 FORM to the burn address in the window.
+Protocol fee burns are zero. Trading and launch fees on Four.meme do not burn FORM.
 
-The Foundation buy row carries the whole buy side: **408,602 FORM**. On Sep 21 2026 a single wallet bought that amount from the two main FORM trading pools in about half an hour, worth about $129,000 at the time, and sent every coin to a burn address. Four said future platform profit will keep going to buybacks, but it set no amount and no date, and no second buyback has happened in the 78 days since. That is why the next 90 days count no buyback at all.
+The team buy removed **408,602 FORM**. On Sep 21 2026 a wallet bought that amount in about 30 minutes for about **$117,400** and sent every coin to a burn address, where it can never come back. Four said future platform profit would pay for more buybacks, but no second buyback has happened in the 88 days since and there is no schedule, so the next 90 days count it as zero.
 
-New long-term lock is zero, because no staking pool or lock contract takes FORM off the market.
+New long-term locks are zero. Two wallets tied to Binance hold about **241.42M FORM**, mostly for its customers, and those coins still count as circulating.
 
 ## Foundation and overhang
 
-Four's team controls four shared wallets that still hold the older BinaryX coin, about **179.12M** in total: **75.90M**, **61.61M**, **25.16M** and **16.44M**. Each coin can be swapped into FORM one for one at any time, and there is no public schedule for when that might happen. The same team signers own the FORM contract itself.
+The real overhang sits in old BinaryX coins that the team never swapped into FORM. Four team wallets, run by the same six signers that control the FORM token contract, hold about **179.11M** of them: **75.89M** in the wallet that feeds the monthly payouts, then **61.61M**, **25.16M** and **16.44M**. That is close to half of all FORM in circulation. Apart from the monthly payouts, none of these wallets moved in the 90 days, and Four has published no plan for them.
 
-The payout contract that the biggest team wallet feeds holds **318.62K** more. The **408.60K FORM** from the September buyback sit in a burn address and can never come back. Large exchange wallets hold well over 200M FORM for their customers; those coins move between owners and add no new supply.
-
-We read these balances again at every rebuild. If any team wallet's balance falls between two checks, the outflow enters the Foundation and unscheduled row at the next refresh.
+The payout contract adds about **324.70K** more coins waiting to be claimed. The burn address now holds **408,604 FORM** and nobody can spend it. If any team wallet starts to send coins to exchanges or swaps them into FORM, that release will show up as new supply on the coin page at the next check.
 
 ## How FORM compares to other launchpad tokens
 
-FORM is the coin of a meme-coin launchpad, so the closest comparison is PUMP, the coin of Pump.fun on Solana. Since Apr 29 2026 Pump.fun has spent half of its net revenue on buying back and burning PUMP, every day, under a published rule. FORM has no such rule: its only buyback was a single team decision on Sep 21 2026. On mechanism, PUMP has a standing buyer and FORM has an occasional one.
+Launchpad tokens split into two groups: those whose platform buys the coin back by rule, and those that do it by choice. Pump.fun is the clearest case of buying by rule: since late April 2026 it has spent half of its net revenue on buying and burning PUMP, every day, for a year. FORM sits in the second group. Four ran one buyback in September and said profit would fund more, but no contract or fixed share of fees makes it happen.
 
-On the sell side FORM is quieter than most young launchpad tokens. It has no investor unlocks and no staking emission, and its new supply comes from small team payouts and old-coin swaps, about **0.01%** of supply per 90 days. The larger risk is not a schedule but a choice: the team wallets hold far more BinaryX than the whole yearly flow, and nothing in the code limits when they could swap and sell it.
-
-Compared with exchange tokens such as BNB, which burns coins every quarter under a published rule, FORM has a hard cap of 580M but no regular burn at all. Its supply only shrinks when the team chooses to buy.
+On the sell side, FORM is unusually calm. It has no emission and no unlock calendar, while many younger launchpad tokens still release large team and investor tranches every month. Its weak point is different: a team reserve of old coins with no published schedule, so the risk is a sudden release rather than a steady drip.
 
 ## What to watch in the next 90 days
 
-Dec 9 2026: the Four.meme daily meme-coin buyback campaign is set to end. If Four renews it with FORM as a target, or turns its September promise into a fixed share of revenue, the buy side changes at once.
+First, a second buyback. Four promised that platform profit would fund more burns after Sep 21 2026; another firing of the same size would push FORM supply down about another **0.10%**.
 
-December 2026, January 2027 and February 2027: the next monthly payouts from the biggest team wallet are due, about 6,849 coins each if the pattern holds.
+Second, the four team wallets holding **179.11M** old BinaryX coins. Any move to an exchange or into the FORM swap would be the biggest supply event this coin could have.
 
-Any move from the four team wallets holding about 179.12M unswapped coins. A swap of even 1% of that stack would add more FORM than a whole year of today's new supply.
+Third, the monthly payouts. The next top-ups of **6,849** coins should land around mid January, mid February and mid March 2027, and claims from the contract should stay small.
 
-A second buyback-and-burn from platform profit, and whether it comes with an amount, a date or a public wallet.
+Fourth, Four.meme's new products. The 4Gacha draw pools went live on Dec 7 2026 and the platform added a privacy wallet on Dec 14 2026; if any of them start to pay out or burn FORM, the flows here would change.
 
 ## Summary
 
-FORM supply fell **−0.10%** in the 90 days to Dec 8 2026: a one-time team buyback burned **408,602 FORM** against only **43,344 FORM** of new supply from team payouts and old BinaryX swaps. Four's FORM pays no staking rewards, has no vesting calendar and is capped at 580M coins. The key risk is the team's 179.12M unswapped BinaryX coins, which have no release schedule. With no second buyback set, the next 90 days point to supply roughly flat, up about **+0.01%**.
+FORM supply fell about **0.10%** in the 90 days to Dec 18 2026, because one buyback on Sep 21 2026 burned **408,602 FORM** while only **25,521 FORM** came out. FORM has no staking pay, no unlock calendar and a hard cap of 580M, so day to day almost nothing new reaches the market. The buyback is a team choice with no schedule, so the next 90 days look flat at about **+0.01%**. The one large risk is the team's reserve of about **179.11M** unswapped old coins, which could be released at any time without notice.
 
-*MrNasDog Pressure Framework analysis of FORM, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 8 2026.*
+*MrNasDog Pressure Framework analysis of FORM, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 18 2026.*

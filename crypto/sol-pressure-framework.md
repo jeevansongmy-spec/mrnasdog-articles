@@ -1,67 +1,70 @@
 ---
 title:         "SOL Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "SOL supply is growing: 5.05M new SOL to stakers and 2.80M from monthly lock endings vs 148K burned or locked, +1.36% in 90 days and +1.24% next. No cap."
+description:   "SOL supply is growing: 5.02M new SOL to stakers plus 3.83M SOL out of locks in 90 days against an 84K SOL burn, +1.45% net. Rate 3.51% a year, no cap."
 canonical_url: "https://mrnasdog.com/research/sol/inflation"
 tags:          ["crypto", "sol", "solana", "layer1"]
 published:     true
 ---
-# SOL Inflation Analysis · December 2026 · Supply growing · projected to keep growing
-
 *Originally published at [https://mrnasdog.com/research/sol/inflation](https://mrnasdog.com/research/sol/inflation)*
 
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Solana, see [mrnasdog.com/research/sol](https://mrnasdog.com/research/sol).
 
-SOL supply is growing, and it should keep growing at about the same pace. Solana pays its stakers in newly made SOL with no supply cap, and locked SOL from the early sales opens in monthly batches. From Sep 9 to Dec 8 2026 about **8.20M SOL** joined the market and about **148K SOL** left it, a net rise of **+1.36%**; the network-wide supply count shows **+1.30%** for the same 90 days, and the next 90 days look like about **+1.24%**.
+# SOL Inflation Analysis · December 2026 · Supply growing · projected to keep growing
+
+SOL supply is growing at about **1.45%** every 90 days. From Sep 19 to Dec 18 2026 Solana paid stakers about **5.02M SOL** of new coins that reached the market, monthly lockups released **2.38M SOL**, and launch-era and reserve accounts released **1.45M SOL**, while burns destroyed only **84,319 SOL**. Solana has no supply cap; its yearly rate is **3.51%** and falling, and an independent tracker reads the same 90 days at **+1.40%**.
 
 ## The verdict, in one paragraph
 
-Solana adds about **1.36%** to the SOL that can trade every 90 days, and the next 90 days should add about **1.24%**. The network-wide supply count agrees within a few hundredths of a point (**+1.30%**), so the coin page carries no warning note. The label is simple: supply growing, and projected to keep growing. Two forces do almost all of the work. The first is staking pay, which creates about **5.05M** SOL for holders every 90 days. The second is the monthly opening of locked SOL, about **2.80M** in the last 90 days. Burns are small next to both: about **89K** SOL were destroyed, roughly one coin for every 59 that were made.
+Over the 90 days to Dec 18 2026, SOL in the market grew by a net **+1.45%**. The independent tracker of circulating supply measured **+1.40%** for the same 90 days, a gap of **−0.05 points**, so the two readings agree and the coin page carries no warning note. For the next 90 days we expect about **+1.30%**: staking pay continues at the same pace, about **2.80M SOL** of lockups end on fixed dates, and the burn stays small. Solana is an inflationary proof-of-stake chain whose new supply comes mostly from staking pay, with a steady second stream from lockups that end every month.
 
 ## Sell pressure: where new SOL comes from
 
-**Staking pay, about 5.05M SOL.** At the end of every epoch, which now lasts about a day, Solana pays new SOL to everyone who stakes and to the validators they back. The yearly rate stood at **3.52%** on Dec 8 2026 and falls by 15% each year until it reaches a floor of 1.5%. From Sep 9 to Dec 8 2026 the network paid out about **5.24M** SOL. About **195K** of that landed in accounts that are still locked, so it cannot be sold until those locks end, which leaves about **5.05M** SOL that reached people who can sell it.
+**Protocol inflation: about 5.02M SOL.** Solana pays new SOL to stakers and validators at the start of every epoch, which now lasts about one day. Between Sep 19 and Dec 18 2026 the network created about **5.21M SOL**; about **5.02M SOL** landed in wallets and stake accounts that count as circulating, and about **194K SOL** went to locked stake accounts, which only join the market when their lock ends. The yearly rate is **3.51%** and falls by 15% each year toward a **1.5%** floor. Faster slots since October do not change this: Solana raised the number of slots in its year at the same time, so the pay per day stayed the same.
 
-Faster blocks did not change this pay. Between Aug 21 and Oct 9 2026 Solana cut the time between blocks from 400 to 200 milliseconds in four steps, and the network raised its count of blocks per year by the same ratio, so pay per real day stayed where it was. Blocks actually arrive about every 214 milliseconds, a little slower than the target, so the real pay runs slightly under the nominal rate.
+**Vesting unlocks: about 2.38M SOL.** Solana has no token vesting contract; instead, early holders keep SOL in stake accounts with a lock date, and those coins join the circulating supply the day the lock ends. Locks ended on Oct 7, Oct 11, Nov 7, Nov 11, Dec 7 and Dec 11 2026, and almost all of the coins were withdrawn within days. Reports tie the tranche around the 11th of each month, about **205K SOL**, to the FTX/Alameda estate. The next 90 days hold about **2.80M SOL** of lock ends.
 
-**Lock endings, about 2.80M SOL.** About **15.73M** SOL still sits in stake accounts that are locked to a date. When the date passes, the account joins the market. The biggest ladder opens about **642K** SOL on the 7th of every month until January 2028; a second opens about **205K** on the 11th until September 2027. In the window the 7th-of-month batches opened on Oct 7, Nov 7 and Dec 7 2026, the 11th-of-month batches on Sep 11, Oct 11 and Nov 11, and a few smaller grants opened in between. The largest holder on the first ladder has withdrawn its share within a day or two of each date.
+**Foundation and unscheduled unlocks: about 1.45M SOL.** A stake authority from Solana's launch, which the network always counts as locked, withdrew **1.10M SOL** to two ordinary wallets on Dec 15 2026. It released coins four times in the past year, on Jan 12, Mar 20–21, Apr 13 and Dec 15 2026, with no fixed schedule. Reserve accounts that the network lists by name paid out about **349,917 SOL** more, on Sep 25, Oct 4, Nov 3 and Dec 3 2026, the largest being **240,898 SOL** on Dec 3. The sizes change every time, so the next 90 days book **0** for both until a new release shows up.
 
-**Reserve payouts, about 350K SOL.** A second kind of held-back SOL has no end date: reserve accounts that only count once they are emptied. Five of them paid out in the window, about 5.9K SOL on Sep 25, two payments of 49.25K on Oct 4, 4.7K on Nov 3 and the largest, 240.9K, on Dec 3 2026. These payouts follow no public schedule, so none is assumed for the next 90 days.
-
-**No bankruptcy payout.** No court case holds SOL for a later payout. The FTX estate sold its locked SOL to funds in 2024, and any of it still locked opens on its lock date, which the lock-ending count above already includes.
+**Long-term locked or bankruptcy: 0.** No bankruptcy estate holds SOL outside the circulating supply apart from locked stake accounts, and the estate's monthly release is already counted once, under vesting unlocks.
 
 ## Buy pressure: where new SOL goes
 
-**Fee burn, about 66K SOL.** Every signature on Solana pays a fixed fee, and half of it is destroyed; tips and priority fees go to validators instead. Until Oct 21 2026 validators also paid that fee on every vote, which made votes the biggest source of the burn. Since the Alpenglow upgrade went live that day, votes are no longer paid transactions, and the burn fell to roughly **450** SOL a day.
+**Programmatic buyback: 0.** Solana has no buyback. Priority fees and tips go to validators, and nothing in the protocol buys SOL back.
 
-**Validator ticket burn, about 23K SOL.** Alpenglow replaced the vote fee with a ticket: each validator pays **0.8 SOL** every epoch to take part, and the ticket is destroyed. With about 640 validators that comes to roughly 511 SOL a day.
+**Protocol fee burn: about 84,319 SOL.** Half of every transaction's base fee is destroyed, which took about **56,671 SOL** in the 90 days. Since the Alpenglow upgrade on Oct 21 2026, every active validator also pays a **0.8 SOL** entry ticket each epoch, and the ticket is destroyed: about **27,648 SOL** from about 640 validators over 54 epochs. Alpenglow also stopped votes from paying fees, so the fee burn fell from about **1,030 SOL** a day to about **400 SOL**. At the new pace the next 90 days should burn about **79,360 SOL**, roughly one coin for every hundred that reach the market.
 
-**A new lock, about 59K SOL.** On Nov 4 2026 about 58.98K SOL moved from ordinary stake accounts into a reserve account that does not count as circulating, so it left the market. That same account paid everything out again on Dec 3 2026.
+**Foundation buy: 0.** No foundation or treasury program buys SOL back, and we found no public sign of one in the 90 days.
 
-**No buyback.** Solana has no buyback, and the Foundation does not buy SOL. Treasury companies and the US spot funds buy SOL that already circulates, which moves coins between owners but burns nothing. Staking does not remove SOL from the count either.
+**New long-term lock: about 137,517 SOL.** About **78,539 SOL** moved from ordinary wallets into new stake accounts with a lock date, in small lots every week or two from Sep 25 to Dec 14 2026, and **58,978 SOL** went into a listed reserve account on Nov 4 2026. These locks have no public schedule, so the next 90 days book none. About **413.0M SOL** is staked, but most of it still counts as circulating, so staking itself takes nothing out of the market, and companies that hold SOL, such as Forward Industries with about **8.48M SOL** on Dec 11 2026, stay inside it.
 
 ## Foundation and overhang
 
-About **45.09M** SOL, near 7% of all SOL, is held back from the market today. Reserve accounts tied to the Solana Foundation hold about **27.43M** of it with no end date; their one large move in the window, **500K** SOL on Oct 8 2026, went straight into a new lock that runs to September 2028. Other no-date reserve accounts hold about **1.93M**, and stake accounts locked to a date hold about **15.73M**, opening month by month until September 2028. Any SOL that leaves these accounts for an ordinary wallet joins the market, so the reserves are the main thing that could lift the next 90 days above the forecast.
+About **43.79M SOL** sits outside the circulating supply, almost all of it in stake accounts. The biggest block, about **26.36M SOL** in 706 stake accounts, belongs to the launch-era stake authority that released 1.10M SOL on Dec 15 2026; the network counts it as locked for as long as that authority holds it, but its lock dates have already passed, so it can release coins at any time. About **15.50M SOL** sits in stake accounts with later lock dates: about **2.80M SOL** ends in the next 90 days, about **10.35M SOL** later in 2027 and about **2.35M SOL** in 2028. The last **1.93M SOL** sits in reserve accounts the network lists by name, with no lock date; they paid out on Sep 25, Oct 4, Nov 3 and Dec 3 2026. If the launch-era block or the listed reserve accounts shrink between rebuilds, the outflow enters the Foundation and unscheduled unlocks row at the next rebuild.
 
 ## How SOL compares to other proof-of-stake Layer 1 chains
 
-Solana sits at the high-issuance end of the big proof-of-stake chains. Ethereum also pays stakers in new coins, but its pay shrinks as more ETH is staked and every transaction burns a base fee, so its supply rose only about 0.21% in its latest 90 days. Solana pays a set yearly rate on all SOL that falls 15% a year, and its burn is a fixed half of a small signature fee, so the burn cannot keep up with the pay however busy the chain gets.
+Like Ethereum, Solana pays stakers in new coins and has no supply cap. The difference is the size of the pay and the burn. Ethereum's pay depends on how much is staked and comes to about 0.2% a quarter, and its fee burn takes back a few percent of it. Solana's pay follows a fixed falling schedule, now **3.51%** a year, and its burn takes back about one coin in a hundred, so SOL supply grows several times faster than ETH supply.
 
-Solana is also unusual in still carrying monthly lock endings six years after launch. Most chains of its age have finished their early-sale vesting; Solana's last large dated batch opens in September 2028. Proposals to cut the yearly rate faster or to burn more of each fee would narrow the gap, but neither is live on Dec 8 2026.
+Solana also carries a lockup stream that most large chains no longer have. Chains with an early investor cliff release coins in a few big days; Solana instead releases a steady **~850K SOL** a month from stake accounts whose locks end on the 7th and 11th, plus a large launch-era block that can move at any time. That makes SOL closer to younger chains with monthly unlocks than to Bitcoin-style chains, whose only new supply is a fixed mining reward that halves on a schedule.
+
+On the burn side, Solana now has two parts: half of each base fee, and the validator entry ticket that replaced vote fees in October 2026. Neither is tied to the price of SOL, so even a busy month burns only a small share of what is paid out.
 
 ## What to watch in the next 90 days
 
-**Dec 11 2026:** about 205K SOL leaves its lock, and the same batch opens again on Jan 11 and Feb 11 2027.
+**Faster disinflation switch-on.** The change validators approved on Aug 28 2026, cutting the yearly rate 30% a year instead of 15%, could switch on any epoch now; it starts from today's rate, so it trims issuance slowly rather than all at once.
 
-**Jan 7 2027:** about 642K SOL leaves its lock, followed by similar batches on Feb 7 and Mar 7 2027. Together the lock endings add about **2.82M** SOL by Mar 8 2027.
+**Monthly lock ends.** About **642.88K SOL** unlocks on Jan 7 2027, **644.59K SOL** on Feb 7 2027 and **641.14K SOL** on Mar 7 2027, with about **205K SOL** more on Jan 11, Feb 11 and Mar 11 2027.
 
-**The faster rate cut.** Validators approved doubling the yearly cut from 15% to 30% on Aug 28 2026. On Dec 8 2026 the change still waits on a client release and a testnet run, with no mainnet date. If it goes live inside the window, staking pay would fall only slowly at first, so the forecast barely moves.
+**The launch-era block.** After releasing 1.10M SOL on Dec 15 2026, any further withdrawal from its **26.36M SOL** would add to new supply without warning.
 
-**Reserve payouts.** The last one was on Dec 3 2026. Any new payout from the 29.36M SOL held in no-date reserve accounts would add to the count.
+**Treasury companies under strain.** Forward Industries reported a preliminary **$548M** loss for its year to Sep 30 2026 in a Dec 17 2026 filing; sales by holders like it change who owns SOL, not how much SOL exists.
 
 ## Summary
 
-SOL supply rose about **1.36%** from Sep 9 to Dec 8 2026 and should rise about **1.24%** in the next 90 days, with no supply cap. Staking pay of about 5.05M SOL and monthly lock endings of about 2.80M SOL made almost all of the new supply. Burns of about 89K SOL, from the signature fee and the new validator ticket, took back roughly one coin in 59. The largest open question is the 29.36M SOL in no-date reserve accounts, which follow no public schedule.
+SOL is inflationary: supply in the market grew about **1.45%** in the 90 days to Dec 18 2026 and should grow about **1.30%** in the next 90. Most of it is staking pay on a fixed schedule that falls 15% a year toward a 1.5% floor, plus monthly lockups that release about 850K SOL. The burn, about **84,319 SOL** in 90 days, offsets only about one percent of what reaches the market. The main supply risk is the **26.36M SOL** launch-era block, which has no schedule and can be released at any time; Solana has no supply cap.
 
-*MrNasdog Pressure Framework analysis of SOL, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 8 2026.*
+
+---
+
+*MrNasDog Pressure Framework analysis of SOL, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 18 2026.*

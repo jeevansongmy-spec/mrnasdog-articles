@@ -1,6 +1,6 @@
 ---
 title:         "KAIA Inflation Rate: +1.04% New Supply in 90 Days"
-description:   "Kaia mints 9.6 KAIA every block, about 74.6M every 90 days, and monthly burns of unearned rewards take back only about a tenth. Supply grows about 1% a quarter."
+description:   "Kaia, the LINE-linked Layer 1, mints 9.6 KAIA a block with no cap. Monthly burns of unpaid rewards cancel under a tenth of it, so supply grows about 1.07% every 90 days."
 canonical_url: "https://mrnasdog.com/research/kaia"
 content_type:  "coin_hub"
 tags:          ["crypto", "kaia", "kaia", "should-i-buy"]
@@ -8,25 +8,25 @@ published:     true
 ---
 # KAIA Inflation Rate: +1.04% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 15 2026*
+*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 18 2026*
 
-**+1.04%** in 90 days, **+4.21%** in a year: that is how fast KAIA supply changes as of Dec 8 2026.
+**+1.04%** in 90 days, **+4.20%** in a year: that is how fast KAIA supply changes as of Dec 18 2026.
 
 - **Signal today:** negative — KAIA, read by supply and demand
-- **MrNasDog score:** 2/10 — supply 2/5, demand 0/5
-- **New coins:** +1.04% in 90 days · +4.21% in a year
-- **Demand:** minimal (0/5)
+- **MrNasDog score:** 2.5/10 — supply 2/5, demand 0.5/5
+- **New coins:** +1.04% in 90 days · +4.20% in a year
+- **Demand:** very low (0.5/5)
 - **Drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Supply: how much new KAIA is coming
 
-Kaia mints 9.6 KAIA every block, about 74.6M every 90 days, and monthly burns of unearned rewards take back only about a tenth. Supply grows about 1% a quarter.
+Kaia, the LINE-linked Layer 1, mints 9.6 KAIA a block with no cap. Monthly burns of unpaid rewards cancel under a tenth of it, so supply grows about 1.07% every 90 days.
 
-Expect +1.04% more KAIA in 90 days (+4.21% over the year). On supply alone Kaia gets 2/5 — growing (place 43 of 101).
+Expect +1.04% more KAIA in 90 days (+4.20% over the year). On supply alone Kaia gets 2/5 — growing (place 44 of 102).
 
 ## Demand: how much people want KAIA
 
-How much do people want KAIA? **minimal** — 0 out of 5, #108 of 110.
+How much do people want KAIA? **very low** — 0.5 out of 5, #98 of 111.
 
 Extra Kaia demand detail for members stays on the live page.
 
@@ -45,9 +45,9 @@ More dollar coins on Kaia → price up · Dollar coins leave → price down. Tod
 | Sep 30 2026 | $242M |
 | Oct 31 2026 | $201M |
 | Nov 30 2026 | $196M |
-| Dec 15 2026 | $156M |
+| Dec 19 2026 | $152M |
 
-*Checked Dec 8 2026*
+*Checked Dec 18 2026*
 
 ### ▼ Korea won-coin law
 
@@ -66,7 +66,7 @@ Good for the price: Law passes, banks use Kaia. Bad for it: Law stalls or skips 
 | Dec 7 2026 | Bill stalls on 20% cap |
 | H1 2027 | Kaia won coin launch (coming) |
 
-*Checked Dec 8 2026*
+*Checked Dec 18 2026*
 
 ### • LINE wallet push
 
@@ -83,37 +83,37 @@ LINE tested a bank top-up for its yen wallet Oct 21 2026.
 | Sep 30 2026 | Quantum guard for Unifi |
 | Oct 21 2026 | SBJ bank top-up test |
 
-*Checked Dec 8 2026*
+*Checked Dec 18 2026*
 
 ## Questions about KAIA supply
 
 ### Is KAIA inflationary or deflationary?
 
-As of Dec 8 2026, KAIA supply moves +1.04% in 90 days and +4.21% in a year, so KAIA is inflationary. New KAIA outweighs what is burned or bought back.
+As of Dec 18 2026, KAIA supply moves +1.04% in 90 days and +4.20% in a year, so KAIA is inflationary. New KAIA outweighs what is burned or bought back.
 
 ### What is the KAIA inflation rate in 2026?
 
-KAIA supply grows +4.21% over the next 12 months and +1.04% over the next 90 days (checked Dec 8 2026). That puts KAIA #43 of 101 coins we track for new supply (#1 = the most new supply).
+KAIA supply grows +4.20% over the next 12 months and +1.04% over the next 90 days (checked Dec 18 2026). That puts KAIA #44 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KAIA token unlock?
 
-No dated KAIA unlock is scheduled in the next 90 days (checked Dec 8 2026). New KAIA still arrives: about 74.6M KAIA in 90 days.
+No dated KAIA unlock is scheduled in the next 90 days (checked Dec 18 2026). New KAIA still arrives: about 74.6M KAIA in 90 days.
 
 ### Is any KAIA burned or bought back?
 
-Yes. In our count, about 7.38M KAIA is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 8 2026). How it works: Unearned rewards burned 4.91M KAIA on Oct 21 and Nov 20 2026, and fees 130K more. Three more burns worth about 7.25M come by Feb 18 2027, about a tenth of the new KAIA.
+Yes. In our count, about 7.37M KAIA is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 18 2026). How it works: Unpaid reward money is burned each month: 4.91M KAIA on Oct 21 and Nov 20 2026, with about 7.22M more due by Feb 18 2027. Fee burns add about 156K.
 
 ### Where does new KAIA supply come from?
 
-In our count, about 74.6M new KAIA reaches the market over the next 90 days (checked Dec 8 2026). How it works: Every block creates 9.6 new KAIA with no cap: 74.61M from Sep 9 to Dec 8 2026. Stakers get 40%, two Foundation funds 50% and a reward pool 10%. Nothing vests, and fund spending uses coins already counted.
+In our count, about 74.6M new KAIA reaches the market over the next 90 days (checked Dec 18 2026). How it works: Kaia mints a fixed 9.6 KAIA every block: about 74.60M new KAIA in 90 days, 40% to stakers, half to two Kaia funds, 10% to a reward pool. No vesting, no cap.
 
 ### How much KAIA is in circulation?
 
-KAIA has about 6.48B coins in circulation as of Dec 8 2026; the next 90 days change that by +1.04% (+4.21% over a year).
+KAIA has about 6.49B coins in circulation as of Dec 18 2026; the next 90 days change that by +1.04% (+4.20% over a year).
 
-### Does KAIA have more new supply than CFX, OP or FLOKI?
+### Does KAIA have more new supply than GNO, BONK or WLFI?
 
-Over the next 90 days (checked Dec 8 2026): KAIA +1.04%, CFX +0.43%, OP +0.35%, FLOKI −0.03%. KAIA has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 18 2026): KAIA +1.04%, GNO 0.00%, BONK 0.00%, WLFI −2.71%. KAIA has the most new supply of these 4 coins.
 
 ## Next steps for KAIA
 
