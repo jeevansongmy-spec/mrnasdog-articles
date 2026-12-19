@@ -8,12 +8,12 @@ published:     true
 ---
 # Bitcoin SV (BSV) Tokenomics: +0.20% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/bsv (checked Dec 16 2026)*
+*Originally published at https://mrnasdog.com/research/bsv (checked Dec 19 2026)*
 
 As of Dec 16 2026, new Bitcoin SV supply runs at **+0.20%** over 90 days and **+0.81%** over 12 months.
 
-- **Signal:** mixed (Dec 16 2026)
-- **Score:** 4/10 — supply 3/5, demand 1/5
+- **Signal:** mixed (Dec 19 2026)
+- **Score:** 4.5/10 — supply 3.5/5, demand 1/5
 - **Supply growth:** +0.20% in 90 days · +0.81% in a year
 - **How much people want it:** low (1/5)
 - **Price drivers:** 1 ▲ price up · 0 ▼ price down
@@ -52,7 +52,7 @@ Miner power bounced back in the last 30 days, still below 2024.
 | Sep 30 2026 | 202 PH/s |
 | Oct 31 2026 | 190 PH/s |
 | Nov 30 2026 | 252 PH/s |
-| Dec 17 2026 | 299 PH/s |
+| Dec 19 2026 | 384 PH/s |
 
 *Checked Dec 16 2026*
 
@@ -60,11 +60,11 @@ Miner power bounced back in the last 30 days, still below 2024.
 
 Bitcoin SV adds about 449 new coins a day from mining and destroys none. Supply grows about 0.20% every 90 days under a fixed 21M cap, with the next halving around April 2028.
 
-New BSV: +0.20% in 90 days, +0.81% in a year. Supply score 3/5, "light", #66 of 101 for new supply.
+New BSV: +0.20% in 90 days, +0.81% in a year. Supply score 3.5/5, "steady", #68 of 102 for new supply.
 
 ## How strong is Bitcoin SV demand?
 
-Bitcoin SV demand: 1/5 (**low**), place #91 among 110 coins — interest today plus the buying that could come later.
+Bitcoin SV demand: 1/5 (**low**), place #90 among 111 coins — interest today plus the buying that could come later.
 
 The members-only part of BSV's demand section is not included.
 
@@ -76,7 +76,7 @@ Bitcoin SV (BSV) is inflationary right now: its supply changes +0.20% over the n
 
 ### What is the BSV inflation rate in 2026?
 
-About +0.81% a year: that is how much Bitcoin SV (BSV) supply changes over the next 12 months, with +0.20% in the next 90 days (checked Dec 16 2026). That puts BSV #66 of 101 coins we track for new supply (#1 = the most new supply).
+About +0.81% a year: that is how much Bitcoin SV (BSV) supply changes over the next 12 months, with +0.20% in the next 90 days (checked Dec 16 2026). That puts BSV #68 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next BSV token unlock?
 

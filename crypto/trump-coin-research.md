@@ -8,7 +8,7 @@ published:     true
 ---
 # Official Trump (TRUMP) Inflation Rate: +18.19% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/trump — numbers checked Dec 15 2026*
+*Source: https://mrnasdog.com/research/trump — numbers checked Dec 19 2026*
 
 **+18.19%** in 90 days, **+72.76%** in a year: that is how fast Official Trump (TRUMP) supply changes as of Dec 15 2026.
 
@@ -44,9 +44,9 @@ In our count, about 60.7M new TRUMP reaches the market over the next 90 days (ch
 
 Official Trump (TRUMP) has about 334M coins in circulation as of Dec 15 2026; the next 90 days change that by +18.19% (+72.76% over a year).
 
-### Does TRUMP have more new supply than FF, SUN or SPX?
+### Does TRUMP have more new supply than BSV, SUN or TIA?
 
-Over the next 90 days (checked Dec 15 2026): TRUMP +18.19%, FF +16.25%, SUN −0.05%, SPX 0.00%. TRUMP has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): TRUMP +18.19%, BSV +0.20%, SUN −0.05%, TIA +2.28%. TRUMP has the most new supply of these 4 coins.
 
 ## Supply — new TRUMP in the next 90 days
 
@@ -56,7 +56,7 @@ Expect +18.19% more TRUMP in 90 days (+72.76% over the year). On supply alone Of
 
 ## Who wants Official Trump right now
 
-How much do people want TRUMP? **weak** — 2 out of 5, #62 of 110.
+How much do people want TRUMP? **weak** — 2 out of 5, #62 of 111.
 
 (Members see more TRUMP demand detail on the page; it is not repeated here.)
 

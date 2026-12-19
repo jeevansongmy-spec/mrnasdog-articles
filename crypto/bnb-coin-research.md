@@ -8,7 +8,7 @@ published:     true
 ---
 # BNB Supply & Demand: −1.27% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/bnb · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/bnb · checked Dec 19 2026*
 
 BNB supply changes **−1.27%** over the next 90 days and **−5.44%** over a year (checked Dec 15 2026).
 
@@ -22,7 +22,7 @@ BNB supply changes **−1.27%** over the next 90 days and **−5.44%** over a ye
 
 BNB is never minted, and a formula-set quarterly burn plus a gas-fee burn cut the supply about 1.26% every 90 days, until 100M BNB are left.
 
-Over the next 90 days BNB supply changes −1.27%; across a full year, −5.44%. That puts supply at 5/5 (shrinking) (place 105 of 101).
+Over the next 90 days BNB supply changes −1.27%; across a full year, −5.44%. That puts supply at 5/5 (shrinking) (place 106 of 102).
 
 ## BNB price drivers
 
@@ -64,7 +64,7 @@ They hold more → price up · They sell → price down. Right now it points up.
 
 ## Demand: how much people want BNB
 
-People's appetite for BNB is **strong**: 3.5/5, ranked #20 of 110.
+People's appetite for BNB is **strong**: 3.5/5, ranked #22 of 111.
 
 The members-only part of BNB's demand section is not included.
 
@@ -96,7 +96,7 @@ BNB has about 132M coins in circulation as of Dec 15 2026; the next 90 days chan
 
 ### Does BNB have more new supply than ETH, XRP or SOL?
 
-Over the next 90 days (checked Dec 15 2026): BNB −1.27%, ETH +0.21%, XRP +1.42%, SOL +1.24%. BNB has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): BNB −1.27%, ETH +0.21%, XRP +1.41%, SOL +1.30%. BNB has the least new supply of these 4 coins.
 
 ## Read more on BNB
 

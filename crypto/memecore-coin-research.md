@@ -8,7 +8,7 @@ published:     true
 ---
 # Is MemeCore (M) Inflationary? +1.44% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/memecore, updated Dec 15 2026*
+*From https://mrnasdog.com/research/memecore, updated Dec 19 2026*
 
 How much new M is coming? **+1.44%** in the next 90 days, **+5.86%** in the next year — checked Dec 10 2026.
 
@@ -22,11 +22,11 @@ How much new M is coming? **+1.44%** in the next 90 days, **+5.86%** in the next
 
 MemeCore mints 30 new M every block, about 1.5% more supply every 90 days, while 3.14B M waits in seven team wallets that release in rare large blocks.
 
-MemeCore adds +1.44% new supply in the next 90 days and +5.86% over a year — supply scores 1.5/5 (heavy) (place 36 of 101).
+MemeCore adds +1.44% new supply in the next 90 days and +5.86% over a year — supply scores 1.5/5 (heavy) (place 37 of 102).
 
 ## Demand today
 
-Demand reads **low** (1/5), #92 of 110 coins we track — that is how much people want M now and how much buying could still come.
+Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want M now and how much buying could still come.
 
 The members-only part of M's demand section is not included.
 
@@ -69,7 +69,7 @@ MemeCore (M) is inflationary right now: its supply changes +1.44% over the next 
 
 ### What is the M inflation rate in 2026?
 
-About +5.86% a year: that is how much MemeCore (M) supply changes over the next 12 months, with +1.44% in the next 90 days (checked Dec 10 2026). That puts M #36 of 101 coins we track for new supply (#1 = the most new supply).
+About +5.86% a year: that is how much MemeCore (M) supply changes over the next 12 months, with +1.44% in the next 90 days (checked Dec 10 2026). That puts M #37 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next M token unlock?
 

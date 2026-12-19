@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Kaspa (KAS) Inflationary? +0.48% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kas, updated Dec 15 2026*
+*From https://mrnasdog.com/research/kas, updated Dec 19 2026*
 
 How much new KAS is coming? **+0.48%** in the next 90 days, **+1.52%** in the next year — checked Dec 13 2026.
 
@@ -50,7 +50,7 @@ Good for the price: Miners return. Bad for it: Miners leave. Now: ▼ down side.
 | Sep 30 2026 | 346 PH/s |
 | Oct 31 2026 | 365 PH/s |
 | Nov 30 2026 | 312 PH/s |
-| Dec 15 2026 | 224 PH/s |
+| Dec 19 2026 | 222 PH/s |
 
 *Checked Dec 13 2026*
 
@@ -58,11 +58,11 @@ Good for the price: Miners return. Bad for it: Miners leave. Now: ▼ down side.
 
 Kaspa is a fast mined chain with no presale and no team share. Miners are the only new supply, about 0.57% in 90 days, and their reward shrinks every month toward a 28.70B cap that is already 97% mined.
 
-Kaspa adds +0.48% new supply in the next 90 days and +1.52% over a year — supply scores 2.5/5 (moderate) (place 56 of 101).
+Kaspa adds +0.48% new supply in the next 90 days and +1.52% over a year — supply scores 2.5/5 (moderate) (place 57 of 102).
 
 ## Demand: how much people want KAS
 
-Demand reads **moderate** (3/5), #31 of 110 coins we track — that is how much people want KAS now and how much buying could still come.
+Demand reads **moderate** (3/5), #31 of 111 coins we track — that is how much people want KAS now and how much buying could still come.
 
 The members-only part of KAS's demand section is not included.
 
@@ -74,7 +74,7 @@ Kaspa (KAS) is inflationary right now: its supply changes +0.48% over the next 9
 
 ### What is the KAS inflation rate in 2026?
 
-About +1.52% a year: that is how much Kaspa (KAS) supply changes over the next 12 months, with +0.48% in the next 90 days (checked Dec 13 2026). That puts KAS #56 of 101 coins we track for new supply (#1 = the most new supply).
+About +1.52% a year: that is how much Kaspa (KAS) supply changes over the next 12 months, with +0.48% in the next 90 days (checked Dec 13 2026). That puts KAS #57 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KAS token unlock?
 

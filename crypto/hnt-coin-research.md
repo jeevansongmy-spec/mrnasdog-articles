@@ -8,7 +8,7 @@ published:     true
 ---
 # Helium (HNT) Supply & Demand: +8.83% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/hnt · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/hnt · checked Dec 19 2026*
 
 Helium (HNT) supply changes **+8.83%** over the next 90 days and **+33.90%** over a year (checked Dec 15 2026).
 
@@ -62,7 +62,7 @@ Good for the price: Plan wins carriers. Bad for it: Plan stalls.
 
 ## How strong is Helium demand?
 
-People's appetite for Helium is **minimal**: 0/5, ranked #108 of 110.
+People's appetite for Helium is **minimal**: 0/5, ranked #108 of 111.
 
 Extra Helium demand detail for members stays on the live page.
 
@@ -74,7 +74,7 @@ As of Dec 15 2026, Helium (HNT) supply moves +8.83% in 90 days and +33.90% in a 
 
 ### What is the HNT inflation rate in 2026?
 
-Helium (HNT) supply grows +33.90% over the next 12 months and +8.83% over the next 90 days (checked Dec 15 2026). That puts HNT #11 of 101 coins we track for new supply (#1 = the most new supply).
+Helium (HNT) supply grows +33.90% over the next 12 months and +8.83% over the next 90 days (checked Dec 15 2026). That puts HNT #12 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next HNT token unlock?
 

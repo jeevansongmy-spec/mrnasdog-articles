@@ -8,7 +8,7 @@ published:     true
 ---
 # Raydium (RAY) Inflation Rate: +0.14% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/ray — numbers checked Dec 15 2026*
+*Source: https://mrnasdog.com/research/ray — numbers checked Dec 19 2026*
 
 **+0.14%** in 90 days, **+0.55%** in a year: that is how fast Raydium (RAY) supply changes as of Dec 9 2026.
 
@@ -26,7 +26,7 @@ Expect +0.14% more RAY in 90 days (+0.55% over the year). On supply alone Raydiu
 
 ## Who wants Raydium right now
 
-How much do people want RAY? **strong** — 4 out of 5, #11 of 110.
+How much do people want RAY? **strong** — 4 out of 5, #9 of 111.
 
 (Members see more RAY demand detail on the page; it is not repeated here.)
 
@@ -72,7 +72,7 @@ As of Dec 9 2026, Raydium (RAY) supply moves +0.14% in 90 days and +0.55% in a y
 
 ### What is the RAY inflation rate in 2026?
 
-Raydium (RAY) supply grows +0.55% over the next 12 months and +0.14% over the next 90 days (checked Dec 9 2026). That puts RAY #69 of 101 coins we track for new supply (#1 = the most new supply).
+Raydium (RAY) supply grows +0.55% over the next 12 months and +0.14% over the next 90 days (checked Dec 9 2026). That puts RAY #71 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next RAY token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 369K new RAY reaches the market over the next 90 days (check
 
 Raydium (RAY) has about 270M coins in circulation as of Dec 9 2026; the next 90 days change that by +0.14% (+0.55% over a year).
 
-### Does RAY have more new supply than VET, AERO or FLR?
+### Does RAY have more new supply than VET, AERO or PYTH?
 
-Over the next 90 days (checked Dec 9 2026): RAY +0.14%, VET 0.00%, AERO +9.01%, FLR +0.96%. RAY sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 9 2026): RAY +0.14%, VET 0.00%, AERO +9.01%, PYTH 0.00%. RAY sits in the middle of these 4 coins.
 
 ## Go deeper on Raydium
 

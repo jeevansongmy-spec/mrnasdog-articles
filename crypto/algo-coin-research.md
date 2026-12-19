@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Algorand (ALGO) Inflationary? +0.35% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/algo, updated Dec 15 2026*
+*From https://mrnasdog.com/research/algo, updated Dec 19 2026*
 
 How much new ALGO is coming? **+0.35%** in the next 90 days, **+1.35%** in the next year — checked Dec 13 2026.
 
 - **Long-run signal:** mixed for Algorand
-- **Score:** 5/10 — supply 3/5, demand 2/5
+- **Score:** 5.5/10 — supply 3/5, demand 2.5/5
 - **New supply:** +0.35% in 90 days · +1.35% in a year
-- **Demand:** weak (2/5)
+- **Demand:** modest (2.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Algorand supply questions, answered
@@ -26,7 +26,7 @@ Algorand (ALGO) is inflationary right now: its supply changes +0.35% over the ne
 
 ### What is the ALGO inflation rate in 2026?
 
-About +1.35% a year: that is how much Algorand (ALGO) supply changes over the next 12 months, with +0.35% in the next 90 days (checked Dec 13 2026). That puts ALGO #60 of 101 coins we track for new supply (#1 = the most new supply).
+About +1.35% a year: that is how much Algorand (ALGO) supply changes over the next 12 months, with +0.35% in the next 90 days (checked Dec 13 2026). That puts ALGO #60 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ALGO token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 13 2026): ALGO +0.35%, BGB 0.00%, ICP +0.56%,
 
 Algorand never mints a coin, but the Foundation keeps letting its own ALGO out: +0.52% in 90 days from validator pay and Foundation payments, with nothing burned.
 
-Algorand adds +0.35% new supply in the next 90 days and +1.35% over a year — supply scores 3/5 (light), #60 of 101 for new supply.
+Algorand adds +0.35% new supply in the next 90 days and +1.35% over a year — supply scores 3/5 (light), #60 of 102 for new supply.
 
 ## How strong is Algorand demand?
 
-Demand reads **weak** (2/5), #62 of 110 coins we track — that is how much people want ALGO now and how much buying could still come.
+Demand reads **modest** (2.5/5), #47 of 111 coins we track — that is how much people want ALGO now and how much buying could still come.
 
 (Members see more ALGO demand detail on the page; it is not repeated here.)
 

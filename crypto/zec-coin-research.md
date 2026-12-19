@@ -8,7 +8,7 @@ published:     true
 ---
 # Zcash (ZEC) Supply & Demand: +0.65% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/zec · checked Dec 18 2026*
+*Live page: https://mrnasdog.com/research/zec · checked Dec 19 2026*
 
 Zcash (ZEC) supply changes **+0.65%** over the next 90 days and **+3.54%** over a year (checked Dec 18 2026).
 

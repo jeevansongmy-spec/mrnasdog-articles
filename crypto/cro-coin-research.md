@@ -8,25 +8,25 @@ published:     true
 ---
 # Cronos (CRO) Supply & Demand: +7.00% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/cro · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/cro · checked Dec 19 2026*
 
 Cronos (CRO) supply changes **+7.00%** over the next 90 days and **+27.73%** over a year (checked Dec 10 2026).
 
 - **Long-run signal:** negative (by the law of supply and demand)
-- **Score:** 4/10 — supply 0.5/5, demand 3.5/5
+- **Score:** 3.5/10 — supply 0.5/5, demand 3/5
 - **New supply:** +7.00% in 90 days · +27.73% in a year
-- **Demand:** strong (3.5/5)
+- **Demand:** moderate (3/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## CRO supply
 
 Cronos releases 1.17B CRO a month from its locked reserve, far more than it burns, so supply grew 6.62% in 90 days. A vote on burning 50B CRO closes Dec 17 2026.
 
-Over the next 90 days CRO supply changes +7.00%; across a full year, +27.73%. That puts supply at 0.5/5 (flooding), #12 of 101 for new supply.
+Over the next 90 days CRO supply changes +7.00%; across a full year, +27.73%. That puts supply at 0.5/5 (flooding), #13 of 102 for new supply.
 
 ## CRO demand
 
-People's appetite for Cronos is **strong**: 3.5/5, ranked #20 of 110.
+People's appetite for Cronos is **moderate**: 3/5, ranked #31 of 111.
 
 (Members see more CRO demand detail on the page; it is not repeated here.)
 
@@ -93,7 +93,7 @@ As of Dec 10 2026, Cronos (CRO) supply moves +7.00% in 90 days and +27.73% in a 
 
 ### What is the CRO inflation rate in 2026?
 
-Cronos (CRO) supply grows +27.73% over the next 12 months and +7.00% over the next 90 days (checked Dec 10 2026). That puts CRO #12 of 101 coins we track for new supply (#1 = the most new supply).
+Cronos (CRO) supply grows +27.73% over the next 12 months and +7.00% over the next 90 days (checked Dec 10 2026). That puts CRO #13 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next CRO token unlock?
 

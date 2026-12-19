@@ -8,14 +8,14 @@ published:     true
 ---
 # OKB Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/okb — numbers checked Dec 15 2026*
+*Source: https://mrnasdog.com/research/okb — numbers checked Dec 19 2026*
 
 **0.00%** in 90 days, **0.00%** in a year: that is how fast OKB supply changes as of Dec 9 2026.
 
 - **Signal today:** positive — OKB, read by supply and demand
-- **MrNasDog score:** 7.5/10 — supply 4.5/5, demand 3/5
+- **MrNasDog score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **New coins:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** modest (2.5/5)
 - **Drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Is OKB inflationary? Questions about OKB supply
@@ -26,7 +26,7 @@ As of Dec 9 2026, OKB supply moves 0.00% in 90 days and 0.00% in a year, so OKB 
 
 ### What is the OKB inflation rate in 2026?
 
-OKB supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 9 2026). That puts OKB #84 of 101 coins we track for new supply (#1 = the most new supply).
+OKB supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 9 2026). That puts OKB #87 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next OKB token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 9 2026): OKB 0.00%, QNT 0.00%, PEPE 0.00%, AA
 
 OKB is locked at 21M. Nothing was minted and nothing was burned from Sep 10 to Dec 9 2026, so supply is flat; the old buyback ended in 2025 and X Layer keeps the gas it collects.
 
-Expect 0.00% more OKB in 90 days (0.00% over the year). On supply alone OKB gets 4.5/5 — flat, #84 of 101 for new supply.
+Expect 0.00% more OKB in 90 days (0.00% over the year). On supply alone OKB gets 4.5/5 — flat, #87 of 102 for new supply.
 
 ## Demand today
 
-How much do people want OKB? **moderate** — 3 out of 5, #31 of 110.
+How much do people want OKB? **modest** — 2.5 out of 5, #47 of 111.
 
 A deeper OKB demand breakdown is on the page for members.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # DASH Supply & Demand: +0.66% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/dash · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/dash · checked Dec 19 2026*
 
 DASH supply changes **+0.66%** over the next 90 days and **+2.62%** over a year (checked Dec 14 2026).
 
@@ -22,11 +22,11 @@ DASH supply changes **+0.66%** over the next 90 days and **+2.62%** over a year 
 
 Dash pays miners, masternodes and a voted treasury in new coins every block: +0.32% in 90 days, softened by one big move onto Dash Platform, about +0.66% next.
 
-Over the next 90 days DASH supply changes +0.66%; across a full year, +2.62%. That puts supply at 2.5/5 (moderate) (place 51 of 101).
+Over the next 90 days DASH supply changes +0.66%; across a full year, +2.62%. That puts supply at 2.5/5 (moderate) (place 51 of 102).
 
 ## DASH demand
 
-People's appetite for Dash is **modest**: 2.5/5, ranked #48 of 110.
+People's appetite for Dash is **modest**: 2.5/5, ranked #47 of 111.
 
 The members-only part of DASH's demand section is not included.
 
@@ -80,7 +80,7 @@ As of Dec 14 2026, DASH supply moves +0.66% in 90 days and +2.62% in a year, so 
 
 ### What is the DASH inflation rate in 2026?
 
-DASH supply grows +2.62% over the next 12 months and +0.66% over the next 90 days (checked Dec 14 2026). That puts DASH #51 of 101 coins we track for new supply (#1 = the most new supply).
+DASH supply grows +2.62% over the next 12 months and +0.66% over the next 90 days (checked Dec 14 2026). That puts DASH #51 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next DASH token unlock?
 
@@ -98,9 +98,9 @@ In our count, about 134K new DASH reaches the market over the next 90 days (chec
 
 DASH has about 12.9M coins in circulation as of Dec 14 2026; the next 90 days change that by +0.66% (+2.62% over a year).
 
-### Does DASH have more new supply than STX, ETHFI or FIL?
+### Does DASH have more new supply than BTT, FLR or STRK?
 
-Over the next 90 days (checked Dec 14 2026): DASH +0.66%, STX +1.24%, ETHFI 0.00%, FIL +2.62%. DASH sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 14 2026): DASH +0.66%, BTT −2.12%, FLR +1.00%, STRK +9.03%. DASH sits in the middle of these 4 coins.
 
 ## Read more on DASH
 

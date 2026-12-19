@@ -8,7 +8,7 @@ published:     true
 ---
 # Ethereum Classic (ETC) Supply & Demand: +0.59% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/etc · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/etc · checked Dec 19 2026*
 
 Ethereum Classic (ETC) supply changes **+0.59%** over the next 90 days and **+2.40%** over a year (checked Dec 12 2026).
 
@@ -22,11 +22,11 @@ Ethereum Classic (ETC) supply changes **+0.59%** over the next 90 days and **+2.
 
 ETC is capped near 210.7M coins and 159.31M already exist. Miners added 944.66K ETC in 90 days (+0.59%) with nothing burned or bought back; the next 20% reward cut is about Sep 2028.
 
-Over the next 90 days ETC supply changes +0.59%; across a full year, +2.40%. That puts supply at 2.5/5 (moderate), #53 of 101 for new supply.
+Over the next 90 days ETC supply changes +0.59%; across a full year, +2.40%. That puts supply at 2.5/5 (moderate), #54 of 102 for new supply.
 
 ## How strong is Ethereum Classic demand?
 
-People's appetite for Ethereum Classic is **very weak**: 1.5/5, ranked #77 of 110.
+People's appetite for Ethereum Classic is **very weak**: 1.5/5, ranked #80 of 111.
 
 A deeper ETC demand breakdown is on the page for members.
 
@@ -60,7 +60,7 @@ More mining power → price up · Miners leave → price down. Today: the price-
 | Sep 30 2026 | 182 TH/s |
 | Oct 31 2026 | 198 TH/s |
 | Nov 30 2026 | 181 TH/s |
-| Dec 15 2026 | 162 TH/s |
+| Dec 19 2026 | 159 TH/s |
 
 *Checked Dec 12 2026*
 
@@ -90,7 +90,7 @@ As of Dec 12 2026, Ethereum Classic (ETC) supply moves +0.59% in 90 days and +2.
 
 ### What is the ETC inflation rate in 2026?
 
-Ethereum Classic (ETC) supply grows +2.40% over the next 12 months and +0.59% over the next 90 days (checked Dec 12 2026). That puts ETC #53 of 101 coins we track for new supply (#1 = the most new supply).
+Ethereum Classic (ETC) supply grows +2.40% over the next 12 months and +0.59% over the next 90 days (checked Dec 12 2026). That puts ETC #54 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ETC token unlock?
 

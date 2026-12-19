@@ -8,14 +8,14 @@ published:     true
 ---
 # Conflux (CFX) Tokenomics: +0.42% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/cfx (checked Dec 18 2026)*
+*Originally published at https://mrnasdog.com/research/cfx (checked Dec 19 2026)*
 
 As of Dec 18 2026, new Conflux supply runs at **+0.42%** over 90 days and **+1.70%** over 12 months.
 
-- **Signal:** negative (Dec 18 2026)
-- **Score:** 3/10 — supply 2.5/5, demand 0.5/5
+- **Signal:** negative (Dec 19 2026)
+- **Score:** 3.5/10 — supply 2.5/5, demand 1/5
 - **Supply growth:** +0.42% in 90 days · +1.70% in a year
-- **How much people want it:** very low (0.5/5)
+- **How much people want it:** low (1/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Where new Conflux comes from
@@ -64,7 +64,7 @@ HK passed a crypto tax break Dec 9 2026; mainland ban stands.
 
 ## Who wants Conflux right now
 
-Conflux demand: 0.5/5 (**very low**), place #98 among 111 coins — interest today plus the buying that could come later.
+Conflux demand: 1/5 (**low**), place #90 among 111 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Conflux demand read on mrnasdog.com.
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # BitTorrent (BTT) Supply & Demand: −2.12% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/btt · checked Dec 16 2026*
+*Live page: https://mrnasdog.com/research/btt · checked Dec 19 2026*
 
 BitTorrent (BTT) supply changes **−2.12%** over the next 90 days and **−8.48%** over a year (checked Dec 16 2026).
 
 - **Signal today:** mixed (by the law of supply and demand)
-- **MrNasDog score:** 6/10 — supply 5/5, demand 1/5
+- **MrNasDog score:** 7/10 — supply 5/5, demand 2/5
 - **New coins:** −2.12% in 90 days · −8.48% in a year
-- **Demand:** low (1/5)
+- **Demand:** weak (2/5)
 - **Drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## BitTorrent (BTT) supply: questions people ask
@@ -56,7 +56,7 @@ Over the next 90 days BTT supply changes −2.12%; across a full year, −8.48%.
 
 ## BTT demand
 
-People's appetite for BitTorrent is **low**: 1/5, ranked #91 of 110.
+People's appetite for BitTorrent is **weak**: 2/5, ranked #62 of 111.
 
 A deeper BTT demand breakdown is on the page for members.
 

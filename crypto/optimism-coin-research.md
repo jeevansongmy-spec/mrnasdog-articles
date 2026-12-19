@@ -8,7 +8,7 @@ published:     true
 ---
 # Optimism (OP) Inflation Rate: +0.23% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/optimism — numbers checked Dec 17 2026*
+*Source: https://mrnasdog.com/research/optimism — numbers checked Dec 19 2026*
 
 **+0.23%** in 90 days, **+0.90%** in a year: that is how fast Optimism (OP) supply changes as of Dec 17 2026.
 
@@ -62,7 +62,7 @@ More money on OP → price up · Money leaves → price down. Right now it point
 
 ## How strong is Optimism demand?
 
-How much do people want OP? **very weak** — 1.5 out of 5, #79 of 111.
+How much do people want OP? **very weak** — 1.5 out of 5, #80 of 111.
 
 A deeper OP demand breakdown is on the page for members.
 
@@ -92,9 +92,9 @@ In our count, about 5.17M new OP reaches the market over the next 90 days (check
 
 Optimism (OP) has about 2.29B coins in circulation as of Dec 17 2026; the next 90 days change that by +0.23% (+0.90% over a year).
 
-### Does OP have more new supply than LDO, PENDLE or KITE?
+### Does OP have more new supply than LDO, FLOKI or PENDLE?
 
-Over the next 90 days (checked Dec 17 2026): OP +0.23%, LDO +5.46%, PENDLE +2.66%, KITE +10.87%. OP has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 17 2026): OP +0.23%, LDO +5.46%, FLOKI −0.03%, PENDLE +2.66%. OP sits in the middle of these 4 coins.
 
 ## Next steps for OP
 

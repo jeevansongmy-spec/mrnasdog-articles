@@ -8,14 +8,14 @@ published:     true
 ---
 # Avalanche (AVAX) Inflation Rate: +0.93% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/avax — numbers checked Dec 15 2026*
+*Source: https://mrnasdog.com/research/avax — numbers checked Dec 19 2026*
 
 **+0.93%** in 90 days, **+3.70%** in a year: that is how fast Avalanche (AVAX) supply changes as of Dec 10 2026.
 
 - **Long-run signal:** mixed — AVAX, read by supply and demand
-- **Score:** 5.5/10 — supply 2/5, demand 3.5/5
+- **Score:** 5/10 — supply 2/5, demand 3/5
 - **New supply:** +0.93% in 90 days · +3.70% in a year
-- **Demand:** strong (3.5/5)
+- **Demand:** moderate (3/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Supply — new AVAX in the next 90 days
@@ -60,7 +60,7 @@ US funds' AVAX rose to about 5.4M by Sep 30 2026.
 
 ## Who wants Avalanche right now
 
-How much do people want AVAX? **strong** — 3.5 out of 5, #20 of 110.
+How much do people want AVAX? **moderate** — 3 out of 5, #31 of 111.
 
 A deeper AVAX demand breakdown is on the page for members.
 
@@ -72,7 +72,7 @@ As of Dec 10 2026, Avalanche (AVAX) supply moves +0.93% in 90 days and +3.70% in
 
 ### What is the AVAX inflation rate in 2026?
 
-Avalanche (AVAX) supply grows +3.70% over the next 12 months and +0.93% over the next 90 days (checked Dec 10 2026). That puts AVAX #46 of 101 coins we track for new supply (#1 = the most new supply).
+Avalanche (AVAX) supply grows +3.70% over the next 12 months and +0.93% over the next 90 days (checked Dec 10 2026). That puts AVAX #46 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next AVAX token unlock?
 

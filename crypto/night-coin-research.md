@@ -8,7 +8,7 @@ published:     true
 ---
 # Midnight (NIGHT) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/night · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/night · checked Dec 19 2026*
 
 Midnight (NIGHT) supply changes **0.00%** over the next 90 days and **+2.02%** over a year (checked Dec 13 2026).
 
@@ -22,7 +22,7 @@ Midnight (NIGHT) supply changes **0.00%** over the next 90 days and **+2.02%** o
 
 Midnight is a privacy chain linked to Cardano. All 24B NIGHT already exist and supply was flat over 90 days; the Foundation and its company hold just over half, and block rewards wait to open in 2027.
 
-Over the next 90 days NIGHT supply changes 0.00%; across a full year, +2.02%. That puts supply at 4.5/5 (flat) (place 83 of 101).
+Over the next 90 days NIGHT supply changes 0.00%; across a full year, +2.02%. That puts supply at 4.5/5 (flat) (place 86 of 102).
 
 ## NIGHT price drivers the score does not count
 
@@ -68,7 +68,7 @@ Big promises come true → price up · Hype fades, goals slip → price down. To
 
 ## Who wants Midnight right now
 
-People's appetite for Midnight is **weak**: 2/5, ranked #62 of 110.
+People's appetite for Midnight is **weak**: 2/5, ranked #62 of 111.
 
 Members get the rest of the Midnight demand read on mrnasdog.com.
 
@@ -80,7 +80,7 @@ As of Dec 13 2026, Midnight (NIGHT) supply moves 0.00% in 90 days and +2.02% in 
 
 ### What is the NIGHT inflation rate in 2026?
 
-Midnight (NIGHT) supply grows +2.02% over the next 12 months and 0.00% over the next 90 days (checked Dec 13 2026). That puts NIGHT #83 of 101 coins we track for new supply (#1 = the most new supply).
+Midnight (NIGHT) supply grows +2.02% over the next 12 months and 0.00% over the next 90 days (checked Dec 13 2026). That puts NIGHT #86 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NIGHT token unlock?
 

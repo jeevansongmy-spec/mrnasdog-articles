@@ -8,7 +8,7 @@ published:     true
 ---
 # Venice Token (VVV) Supply & Demand: +2.45% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/vvv · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/vvv · checked Dec 19 2026*
 
 Venice Token (VVV) supply changes **+2.45%** over the next 90 days and **+4.30%** over a year (checked Dec 12 2026).
 
@@ -58,11 +58,11 @@ Good for the price: Growth reaches token. Bad for it: Equity keeps growth.
 
 About 1.76M VVV reached the market in the 90 days to Dec 12 2026, mostly team vesting and staking pay, against 147K burned with Venice revenue. Supply rose 3.07%, with about 2.45% due next as team unlocks end and staking pay halves.
 
-Over the next 90 days VVV supply changes +2.45%; across a full year, +4.30%. That puts supply at 1/5 (very heavy), #25 of 101 for new supply.
+Over the next 90 days VVV supply changes +2.45%; across a full year, +4.30%. That puts supply at 1/5 (very heavy), #26 of 102 for new supply.
 
 ## Who wants Venice Token right now
 
-People's appetite for Venice Token is **strong**: 4/5, ranked #11 of 110.
+People's appetite for Venice Token is **strong**: 4/5, ranked #9 of 111.
 
 The members-only part of VVV's demand section is not included.
 
@@ -74,7 +74,7 @@ As of Dec 12 2026, Venice Token (VVV) supply moves +2.45% in 90 days and +4.30% 
 
 ### What is the VVV inflation rate in 2026?
 
-Venice Token (VVV) supply grows +4.30% over the next 12 months and +2.45% over the next 90 days (checked Dec 12 2026). That puts VVV #25 of 101 coins we track for new supply (#1 = the most new supply).
+Venice Token (VVV) supply grows +4.30% over the next 12 months and +2.45% over the next 90 days (checked Dec 12 2026). That puts VVV #26 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VVV token unlock?
 

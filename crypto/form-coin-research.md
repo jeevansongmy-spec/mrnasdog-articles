@@ -8,7 +8,7 @@ published:     true
 ---
 # Four (FORM) Inflation Rate: +0.01% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/form — numbers checked Dec 18 2026*
+*Source: https://mrnasdog.com/research/form — numbers checked Dec 19 2026*
 
 **+0.01%** in 90 days, **+0.03%** in a year: that is how fast Four (FORM) supply changes as of Dec 18 2026.
 
@@ -60,7 +60,7 @@ Expect +0.01% more FORM in 90 days (+0.03% over the year). On supply alone Four 
 
 ## Demand: how much people want FORM
 
-How much do people want FORM? **very low** — 0.5 out of 5, #98 of 111.
+How much do people want FORM? **very low** — 0.5 out of 5, #99 of 111.
 
 The members-only part of FORM's demand section is not included.
 

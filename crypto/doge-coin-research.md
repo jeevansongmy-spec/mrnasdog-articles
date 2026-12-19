@@ -8,11 +8,11 @@ published:     true
 ---
 # Dogecoin (DOGE) Tokenomics: +0.78% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/doge (checked Dec 18 2026)*
+*Originally published at https://mrnasdog.com/research/doge (checked Dec 19 2026)*
 
 As of Dec 18 2026, new Dogecoin supply runs at **+0.78%** over 90 days and **+3.17%** over 12 months.
 
-- **Signal:** mixed (Dec 18 2026)
+- **Signal:** mixed (Dec 19 2026)
 - **Score:** 5.5/10 — supply 1.5/5, demand 4/5
 - **Supply growth:** +0.78% in 90 days · +3.17% in a year
 - **How much people want it:** strong (4/5)
@@ -63,7 +63,7 @@ New DOGE: +0.78% in 90 days, +3.17% in a year. Supply score 1.5/5, "meme coin".
 
 ## Demand today
 
-Dogecoin demand: 4/5 (**strong**), place #8 among 111 coins — interest today plus the buying that could come later.
+Dogecoin demand: 4/5 (**strong**), place #9 among 111 coins — interest today plus the buying that could come later.
 
 (Members see more DOGE demand detail on the page; it is not repeated here.)
 

@@ -8,25 +8,25 @@ published:     true
 ---
 # Uniswap (UNI) Supply & Demand: −0.50% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/uni · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/uni · checked Dec 19 2026*
 
 Uniswap (UNI) supply changes **−0.50%** over the next 90 days and **−2.01%** over a year (checked Dec 10 2026).
 
 - **Signal:** positive (by the law of supply and demand)
-- **Score:** 8.5/10 — supply 4.5/5, demand 4/5
+- **Score:** 9.5/10 — supply 5/5, demand 4.5/5
 - **Supply growth:** −0.50% in 90 days · −2.01% in a year
-- **How much people want it:** strong (4/5)
+- **How much people want it:** very strong (4.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Supply — new UNI in the next 90 days
 
 UNI has never been minted since launch, but treasury payouts to Uniswap Labs and the Foundation added 20.5M UNI in 90 days, four times what fees burned. With one 5M slice left before April, the burn may now win.
 
-Over the next 90 days UNI supply changes −0.50%; across a full year, −2.01%. That puts supply at 4.5/5 (shrinking).
+Over the next 90 days UNI supply changes −0.50%; across a full year, −2.01%. That puts supply at 5/5 (shrinking).
 
 ## Demand: how much people want UNI
 
-People's appetite for Uniswap is **strong**: 4/5, ranked #11 of 110.
+People's appetite for Uniswap is **very strong**: 4.5/5, ranked #5 of 111.
 
 A deeper UNI demand breakdown is on the page for members.
 
@@ -45,7 +45,7 @@ Treasury keeps its UNI → price up · Treasury pays out UNI → price down. Now
 | Sep 30 2026 | 267 M UNI |
 | Oct 31 2026 | 262 M UNI |
 | Nov 30 2026 | 262 M UNI |
-| Dec 15 2026 | 262 M UNI |
+| Dec 19 2026 | 262 M UNI |
 
 *Checked Dec 10 2026*
 
@@ -92,7 +92,7 @@ As of Dec 10 2026, Uniswap (UNI) supply moves −0.50% in 90 days and −2.01% i
 
 ### What is the UNI inflation rate in 2026?
 
-Uniswap (UNI) supply shrinks −2.01% over the next 12 months and −0.50% over the next 90 days (checked Dec 10 2026). That puts UNI #100 of 101 coins we track for new supply (#1 = the most new supply).
+Uniswap (UNI) supply shrinks −2.01% over the next 12 months and −0.50% over the next 90 days (checked Dec 10 2026). That puts UNI #102 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next UNI token unlock?
 

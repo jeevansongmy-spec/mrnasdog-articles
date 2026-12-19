@@ -8,11 +8,11 @@ published:     true
 ---
 # KuCoin Token (KCS) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/kcs (checked Dec 15 2026)*
+*Originally published at https://mrnasdog.com/research/kcs (checked Dec 19 2026)*
 
 As of Dec 13 2026, new KuCoin Token supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 15 2026)
+- **Long-run signal:** mixed (Dec 19 2026)
 - **Score:** 5/10 — supply 4.5/5, demand 0.5/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
 - **Demand:** very low (0.5/5)
@@ -60,11 +60,11 @@ Users bring BTC in → price up · Users pull BTC out → price down. Now: ▲ u
 
 KuCoin Token makes no new coins and its monthly burn went quiet after Dec 31 2025. The real risk is a 47.5M KCS lock wallet, about a third of circulation, that has not moved since 2022.
 
-New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 80 of 101).
+New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 82 of 102).
 
 ## KCS demand
 
-KuCoin Token demand: 0.5/5 (**very low**), place #99 among 110 coins — interest today plus the buying that could come later.
+KuCoin Token demand: 0.5/5 (**very low**), place #99 among 111 coins — interest today plus the buying that could come later.
 
 Members get the rest of the KuCoin Token demand read on mrnasdog.com.
 
@@ -76,7 +76,7 @@ KuCoin Token (KCS) is flat, neither inflationary nor deflationary right now: its
 
 ### What is the KCS inflation rate in 2026?
 
-About 0.00% a year: that is how much KuCoin Token (KCS) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 13 2026). That puts KCS #80 of 101 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much KuCoin Token (KCS) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 13 2026). That puts KCS #82 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KCS token unlock?
 

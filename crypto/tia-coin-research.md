@@ -8,14 +8,14 @@ published:     true
 ---
 # Celestia (TIA) Supply & Demand: +2.28% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/tia · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/tia · checked Dec 19 2026*
 
 Celestia (TIA) supply changes **+2.28%** over the next 90 days and **+8.40%** over a year (checked Dec 15 2026).
 
 - **Signal:** negative (by the law of supply and demand)
-- **Score:** 3.5/10 — supply 1/5, demand 2.5/5
+- **Score:** 3/10 — supply 1/5, demand 2/5
 - **Supply growth:** +2.28% in 90 days · +8.40% in a year
-- **How much people want it:** modest (2.5/5)
+- **How much people want it:** weak (2/5)
 - **Price drivers:** 1 ▲ price up · 0 ▼ price down
 
 ## Celestia (TIA) supply: questions people ask
@@ -26,7 +26,7 @@ As of Dec 15 2026, Celestia (TIA) supply moves +2.28% in 90 days and +8.40% in a
 
 ### What is the TIA inflation rate in 2026?
 
-Celestia (TIA) supply grows +8.40% over the next 12 months and +2.28% over the next 90 days (checked Dec 15 2026). That puts TIA #27 of 101 coins we track for new supply (#1 = the most new supply).
+Celestia (TIA) supply grows +8.40% over the next 12 months and +2.28% over the next 90 days (checked Dec 15 2026). That puts TIA #28 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next TIA token unlock?
 
@@ -44,9 +44,9 @@ In our count, about 22.8M new TIA reaches the market over the next 90 days (chec
 
 Celestia (TIA) has about 999M coins in circulation as of Dec 15 2026; the next 90 days change that by +2.28% (+8.40% over a year).
 
-### Does TIA have more new supply than SPX, STABLE or KITE?
+### Does TIA have more new supply than SUN, STABLE or SPX?
 
-Over the next 90 days (checked Dec 15 2026): TIA +2.28%, SPX 0.00%, STABLE 0.00%, KITE +17.56%. TIA sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): TIA +2.28%, SUN −0.05%, STABLE 0.00%, SPX 0.00%. TIA has the most new supply of these 4 coins.
 
 ## Supply: how much new TIA is coming
 
@@ -56,7 +56,7 @@ Over the next 90 days TIA supply changes +2.28%; across a full year, +8.40%. Tha
 
 ## Who wants Celestia right now
 
-People's appetite for Celestia is **modest**: 2.5/5, ranked #48 of 110.
+People's appetite for Celestia is **weak**: 2/5, ranked #62 of 111.
 
 (Members see more TIA demand detail on the page; it is not repeated here.)
 

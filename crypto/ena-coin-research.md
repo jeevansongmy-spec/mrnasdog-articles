@@ -8,12 +8,12 @@ published:     true
 ---
 # Ethena (ENA) Supply & Demand: +2.07% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ena · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/ena · checked Dec 19 2026*
 
 Ethena (ENA) supply changes **+2.07%** over the next 90 days and **+8.28%** over a year (checked Dec 11 2026).
 
-- **Long-run signal:** negative (by the law of supply and demand)
-- **Score:** 3.5/10 — supply 1/5, demand 2.5/5
+- **Long-run signal:** mixed (by the law of supply and demand)
+- **Score:** 4/10 — supply 1.5/5, demand 2.5/5
 - **New supply:** +2.07% in 90 days · +8.28% in a year
 - **Demand:** modest (2.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
@@ -22,11 +22,11 @@ Ethena (ENA) supply changes **+2.07%** over the next 90 days and **+8.28%** over
 
 Ethena's investor unlocks ended on Oct 5 2026; the team still unlocks 93.75M ENA a month, and the approved buyback waits for USDe to reach $7.5B.
 
-Over the next 90 days ENA supply changes +2.07%; across a full year, +8.28%. That puts supply at 1/5 (very heavy).
+Over the next 90 days ENA supply changes +2.07%; across a full year, +8.28%. That puts supply at 1.5/5 (heavy).
 
 ## How strong is Ethena demand?
 
-People's appetite for Ethena is **modest**: 2.5/5, ranked #48 of 110.
+People's appetite for Ethena is **modest**: 2.5/5, ranked #47 of 111.
 
 The members-only part of ENA's demand section is not included.
 
@@ -45,7 +45,7 @@ Good for the price: More USDe in use. Bad for it: USDe shrinks. Now: ▲ up side
 | Sep 30 2026 | 4.9 B USDe |
 | Oct 31 2026 | 4.53 B USDe |
 | Nov 30 2026 | 4.94 B USDe |
-| Dec 15 2026 | 4.74 B USDe |
+| Dec 19 2026 | 4.76 B USDe |
 
 *Checked Dec 11 2026*
 
@@ -74,7 +74,7 @@ As of Dec 11 2026, Ethena (ENA) supply moves +2.07% in 90 days and +8.28% in a y
 
 ### What is the ENA inflation rate in 2026?
 
-Ethena (ENA) supply grows +8.28% over the next 12 months and +2.07% over the next 90 days (checked Dec 11 2026). That puts ENA #29 of 101 coins we track for new supply (#1 = the most new supply).
+Ethena (ENA) supply grows +8.28% over the next 12 months and +2.07% over the next 90 days (checked Dec 11 2026). That puts ENA #30 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ENA token unlock?
 

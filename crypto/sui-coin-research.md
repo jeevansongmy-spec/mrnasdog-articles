@@ -8,11 +8,11 @@ published:     true
 ---
 # Sui Network (SUI) Tokenomics: +1.43% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/sui (checked Dec 15 2026)*
+*Originally published at https://mrnasdog.com/research/sui (checked Dec 19 2026)*
 
 As of Dec 10 2026, new Sui Network supply runs at **+1.43%** over 90 days and **+5.13%** over 12 months.
 
-- **Signal today:** mixed (Dec 15 2026)
+- **Signal today:** mixed (Dec 19 2026)
 - **MrNasDog score:** 4.5/10 — supply 1.5/5, demand 3/5
 - **New coins:** +1.43% in 90 days · +5.13% in a year
 - **Demand:** moderate (3/5)
@@ -57,11 +57,11 @@ Sui halted 3 times since late 2024; none in 196 days.
 
 All 10B SUI already exist, but only 4.16B circulate. Staking pay and monthly releases add about 1.5% every 90 days, and almost nothing is burned.
 
-New SUI: +1.43% in 90 days, +5.13% in a year. Supply score 1.5/5, "heavy", #37 of 101 for new supply.
+New SUI: +1.43% in 90 days, +5.13% in a year. Supply score 1.5/5, "heavy", #38 of 102 for new supply.
 
 ## SUI demand
 
-Sui Network demand: 3/5 (**moderate**), place #31 among 110 coins — interest today plus the buying that could come later.
+Sui Network demand: 3/5 (**moderate**), place #31 among 111 coins — interest today plus the buying that could come later.
 
 Extra Sui Network demand detail for members stays on the live page.
 
@@ -73,7 +73,7 @@ Sui Network (SUI) is inflationary right now: its supply changes +1.43% over the 
 
 ### What is the SUI inflation rate in 2026?
 
-About +5.13% a year: that is how much Sui Network (SUI) supply changes over the next 12 months, with +1.43% in the next 90 days (checked Dec 10 2026). That puts SUI #37 of 101 coins we track for new supply (#1 = the most new supply).
+About +5.13% a year: that is how much Sui Network (SUI) supply changes over the next 12 months, with +1.43% in the next 90 days (checked Dec 10 2026). That puts SUI #38 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SUI token unlock?
 

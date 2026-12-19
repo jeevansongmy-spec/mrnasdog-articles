@@ -8,7 +8,7 @@ published:     true
 ---
 # BONK Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/bonk · checked Dec 17 2026*
+*Live page: https://mrnasdog.com/research/bonk · checked Dec 19 2026*
 
 BONK supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 17 2026).
 
@@ -59,7 +59,7 @@ Over the next 90 days BONK supply changes 0.00%; across a full year, 0.00%. That
 
 ## Who wants Bonk right now
 
-People's appetite for Bonk is **weak**: 2/5, ranked #64 of 111.
+People's appetite for Bonk is **weak**: 2/5, ranked #62 of 111.
 
 The members-only part of BONK's demand section is not included.
 
@@ -89,9 +89,9 @@ Almost no new BONK reaches the market over the next 90 days (checked Dec 17 2026
 
 BONK has about 88T coins in circulation as of Dec 17 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does BONK have more new supply than GNO, WLFI or VIRTUAL?
+### Does BONK have more new supply than KAIA, WLFI or VIRTUAL?
 
-Over the next 90 days (checked Dec 17 2026): BONK 0.00%, GNO 0.00%, WLFI −2.71%, VIRTUAL +0.04%. BONK sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 17 2026): BONK 0.00%, KAIA +1.04%, WLFI −2.71%, VIRTUAL +0.04%. BONK sits in the middle of these 4 coins.
 
 ## Go deeper on Bonk
 

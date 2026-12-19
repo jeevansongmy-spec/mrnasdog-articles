@@ -8,7 +8,7 @@ published:     true
 ---
 # Is LayerZero (ZRO) Inflationary? +11.06% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/zro, updated Dec 15 2026*
+*From https://mrnasdog.com/research/zro, updated Dec 19 2026*
 
 How much new ZRO is coming? **+11.06%** in the next 90 days, **+26.42%** in the next year — checked Dec 12 2026.
 
@@ -65,7 +65,7 @@ LayerZero adds +11.06% new supply in the next 90 days and +26.42% over a year �
 
 ## Demand today
 
-Demand reads **moderate** (3/5), #31 of 110 coins we track — that is how much people want ZRO now and how much buying could still come.
+Demand reads **moderate** (3/5), #31 of 111 coins we track — that is how much people want ZRO now and how much buying could still come.
 
 The members-only part of ZRO's demand section is not included.
 
@@ -77,7 +77,7 @@ LayerZero (ZRO) is inflationary right now: its supply changes +11.06% over the n
 
 ### What is the ZRO inflation rate in 2026?
 
-About +26.42% a year: that is how much LayerZero (ZRO) supply changes over the next 12 months, with +11.06% in the next 90 days (checked Dec 12 2026). That puts ZRO #7 of 101 coins we track for new supply (#1 = the most new supply).
+About +26.42% a year: that is how much LayerZero (ZRO) supply changes over the next 12 months, with +11.06% in the next 90 days (checked Dec 12 2026). That puts ZRO #8 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ZRO token unlock?
 
@@ -95,9 +95,9 @@ In our count, about 72.5M new ZRO reaches the market over the next 90 days (chec
 
 About 655M ZRO is in circulation (checked Dec 12 2026). Over the next 90 days that changes +11.06%, and over a year +26.42%.
 
-### Does ZRO have more new supply than CAKE, STRK or STX?
+### Does ZRO have more new supply than CAKE, STX or BTT?
 
-Over the next 90 days (checked Dec 12 2026): ZRO +11.06%, CAKE −1.16%, STRK +8.63%, STX +1.24%. ZRO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 12 2026): ZRO +11.06%, CAKE −1.16%, STX +1.24%, BTT −2.12%. ZRO has the most new supply of these 4 coins.
 
 ## Read more on ZRO
 

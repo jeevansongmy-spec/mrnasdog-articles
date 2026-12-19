@@ -8,7 +8,7 @@ published:     true
 ---
 # Falcon Finance (FF) Supply & Demand: +16.25% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ff · checked Dec 16 2026*
+*Live page: https://mrnasdog.com/research/ff · checked Dec 19 2026*
 
 Falcon Finance (FF) supply changes **+16.25%** over the next 90 days and **+64.99%** over a year (checked Dec 16 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days FF supply changes +16.25%; across a full year, +64.99%. Th
 
 ## Demand: how much people want FF
 
-People's appetite for Falcon Finance is **very low**: 0.5/5, ranked #99 of 110.
+People's appetite for Falcon Finance is **very low**: 0.5/5, ranked #99 of 111.
 
 Members get the rest of the Falcon Finance demand read on mrnasdog.com.
 
@@ -45,7 +45,7 @@ Good for the price: More USDf minted. Bad for it: USDf shrinks. Now: ▼ down si
 | Dec 4 2026 | $1,555M |
 | Dec 6 2026 | $1,305M |
 | Dec 11 2026 | $1,418M |
-| Dec 17 2026 | $1,343M |
+| Dec 19 2026 | $1,343M |
 
 *Checked Dec 16 2026*
 
@@ -72,7 +72,7 @@ As of Dec 16 2026, Falcon Finance (FF) supply moves +16.25% in 90 days and +64.9
 
 ### What is the FF inflation rate in 2026?
 
-Falcon Finance (FF) supply grows +64.99% over the next 12 months and +16.25% over the next 90 days (checked Dec 16 2026). That puts FF #5 of 101 coins we track for new supply (#1 = the most new supply).
+Falcon Finance (FF) supply grows +64.99% over the next 12 months and +16.25% over the next 90 days (checked Dec 16 2026). That puts FF #6 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FF token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 609M new FF reaches the market over the next 90 days (checke
 
 Falcon Finance (FF) has about 3.75B coins in circulation as of Dec 16 2026; the next 90 days change that by +16.25% (+64.99% over a year).
 
-### Does FF have more new supply than GRT, CFX or KAIA?
+### Does FF have more new supply than CFX, GRT or LDO?
 
-Over the next 90 days (checked Dec 16 2026): FF +16.25%, GRT +1.09%, CFX +0.43%, KAIA +1.04%. FF has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 16 2026): FF +16.25%, CFX +0.42%, GRT +1.06%, LDO +5.46%. FF has the most new supply of these 4 coins.
 
 ## Where to read the rest of FF
 

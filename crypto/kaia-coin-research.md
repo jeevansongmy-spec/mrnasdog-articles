@@ -8,7 +8,7 @@ published:     true
 ---
 # KAIA Inflation Rate: +1.04% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 18 2026*
+*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 19 2026*
 
 **+1.04%** in 90 days, **+4.20%** in a year: that is how fast KAIA supply changes as of Dec 18 2026.
 
@@ -26,7 +26,7 @@ Expect +1.04% more KAIA in 90 days (+4.20% over the year). On supply alone Kaia 
 
 ## Demand: how much people want KAIA
 
-How much do people want KAIA? **very low** — 0.5 out of 5, #98 of 111.
+How much do people want KAIA? **very low** — 0.5 out of 5, #99 of 111.
 
 Extra Kaia demand detail for members stays on the live page.
 

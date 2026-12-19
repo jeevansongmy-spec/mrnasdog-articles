@@ -8,14 +8,14 @@ published:     true
 ---
 # TRON (TRX) Supply & Demand: +0.14% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/trx · checked Dec 18 2026*
+*Live page: https://mrnasdog.com/research/trx · checked Dec 19 2026*
 
 TRON (TRX) supply changes **+0.14%** over the next 90 days and **+0.59%** over a year (checked Dec 18 2026).
 
-- **Long-run signal:** mixed (by the law of supply and demand)
-- **Score:** 6.5/10 — supply 3.5/5, demand 3/5
+- **Long-run signal:** positive (by the law of supply and demand)
+- **Score:** 7/10 — supply 3.5/5, demand 3.5/5
 - **New supply:** +0.14% in 90 days · +0.59% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** strong (3.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## TRX supply
@@ -26,7 +26,7 @@ Over the next 90 days TRX supply changes +0.14%; across a full year, +0.59%. Tha
 
 ## How strong is TRON demand?
 
-People's appetite for TRON is **moderate**: 3/5, ranked #30 of 111.
+People's appetite for TRON is **strong**: 3.5/5, ranked #22 of 111.
 
 A deeper TRX demand breakdown is on the page for members.
 

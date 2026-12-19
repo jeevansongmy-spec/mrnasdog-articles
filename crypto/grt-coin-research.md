@@ -8,11 +8,11 @@ published:     true
 ---
 # The Graph (GRT) Tokenomics: +1.06% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/grt (checked Dec 17 2026)*
+*Originally published at https://mrnasdog.com/research/grt (checked Dec 19 2026)*
 
 As of Dec 17 2026, new The Graph supply runs at **+1.06%** over 90 days and **+4.30%** over 12 months.
 
-- **Long-run signal:** negative (Dec 17 2026)
+- **Long-run signal:** negative (Dec 19 2026)
 - **Score:** 4/10 — supply 2/5, demand 2/5
 - **New supply:** +1.06% in 90 days · +4.30% in a year
 - **Demand:** weak (2/5)
@@ -26,7 +26,7 @@ New GRT: +1.06% in 90 days, +4.30% in a year. Supply score 2/5, "growing" (place
 
 ## How strong is The Graph demand?
 
-The Graph demand: 2/5 (**weak**), place #64 among 111 coins — interest today plus the buying that could come later.
+The Graph demand: 2/5 (**weak**), place #62 among 111 coins — interest today plus the buying that could come later.
 
 A deeper GRT demand breakdown is on the page for members.
 
@@ -80,7 +80,7 @@ About +4.30% a year: that is how much The Graph (GRT) supply changes over the ne
 
 ### When is the next GRT token unlock?
 
-The next The Graph (GRT) unlock we track is on Dec 17 2026: about 12.9M GRT, 0.12% of the GRT in circulation (Foundation lock slice vests — unlocked). Checked Dec 17 2026.
+The next The Graph (GRT) unlock we track is on Jan 17 2027: about 12.9M GRT, 0.12% of the GRT in circulation (Foundation lock slice vests — unlocked). Checked Dec 17 2026.
 
 ### Does The Graph burn or buy back GRT?
 
@@ -94,9 +94,9 @@ In our count, about 117M new GRT reaches the market over the next 90 days (check
 
 About 10.9B GRT is in circulation (checked Dec 17 2026). Over the next 90 days that changes +1.06%, and over a year +4.30%.
 
-### Does GRT have more new supply than FF, CFX or KAIA?
+### Does GRT have more new supply than FF, LDO or OP?
 
-Over the next 90 days (checked Dec 17 2026): GRT +1.06%, FF +16.25%, CFX +0.43%, KAIA +1.04%. GRT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 17 2026): GRT +1.06%, FF +16.25%, LDO +5.46%, OP +0.23%. GRT sits in the middle of these 4 coins.
 
 ## Read more on GRT
 

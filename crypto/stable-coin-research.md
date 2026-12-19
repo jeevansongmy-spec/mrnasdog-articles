@@ -8,7 +8,7 @@ published:     true
 ---
 # Is STABLE Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/stable, updated Dec 15 2026*
+*From https://mrnasdog.com/research/stable, updated Dec 19 2026*
 
 How much new STABLE is coming? **0.00%** in the next 90 days, **+0.76%** in the next year — checked Dec 14 2026.
 
@@ -26,7 +26,7 @@ STABLE is flat, neither inflationary nor deflationary right now: its supply chan
 
 ### What is the STABLE inflation rate in 2026?
 
-About +0.76% a year: that is how much STABLE supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 14 2026). That puts STABLE #87 of 101 coins we track for new supply (#1 = the most new supply).
+About +0.76% a year: that is how much STABLE supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 14 2026). That puts STABLE #91 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next STABLE token unlock?
 
@@ -44,19 +44,19 @@ Almost no new STABLE reaches the market over the next 90 days (checked Dec 14 20
 
 About 18B STABLE is in circulation (checked Dec 14 2026). Over the next 90 days that changes 0.00%, and over a year +0.76%.
 
-### Does STABLE have more new supply than TIA, KITE or FET?
+### Does STABLE have more new supply than TIA, SPX or MON?
 
-Over the next 90 days (checked Dec 14 2026): STABLE 0.00%, TIA +2.29%, KITE +17.56%, FET +5.50%. STABLE has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 14 2026): STABLE 0.00%, TIA +2.28%, SPX 0.00%, MON +11.60%. STABLE sits in the middle of these 4 coins.
 
 ## New STABLE hitting the market
 
 Stable made all 100B STABLE at launch and pays validators in USDT, so no new STABLE came out in 90 days. 82B stay under one lock until at least Dec 8 2027; a cancelled vote burned 25,000.5 STABLE.
 
-Stable adds 0.00% new supply in the next 90 days and +0.76% over a year — supply scores 4.5/5 (flat) (place 87 of 101).
+Stable adds 0.00% new supply in the next 90 days and +0.76% over a year — supply scores 4.5/5 (flat) (place 91 of 102).
 
 ## Who wants Stable right now
 
-Demand reads **minimal** (0/5), #108 of 110 coins we track — that is how much people want STABLE now and how much buying could still come.
+Demand reads **minimal** (0/5), #108 of 111 coins we track — that is how much people want STABLE now and how much buying could still come.
 
 A deeper STABLE demand breakdown is on the page for members.
 

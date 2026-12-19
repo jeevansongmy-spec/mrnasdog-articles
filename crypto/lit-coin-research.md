@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Lighter (LIT) Inflationary? +16.67% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/lit, updated Dec 15 2026*
+*From https://mrnasdog.com/research/lit, updated Dec 19 2026*
 
 How much new LIT is coming? **+16.67%** in the next 90 days, **+66.67%** in the next year — checked Dec 13 2026.
 
 - **Signal:** negative for Lighter
-- **Score:** 3.5/10 — supply 0/5, demand 3.5/5
+- **Score:** 3/10 — supply 0/5, demand 3/5
 - **Supply growth:** +16.67% in 90 days · +66.67% in a year
-- **How much people want it:** strong (3.5/5)
+- **How much people want it:** moderate (3/5)
 - **Price drivers:** 0 ▲ price up · 3 ▼ price down
 
 ## Lighter (LIT) supply: questions people ask
@@ -26,7 +26,7 @@ Lighter (LIT) is inflationary right now: its supply changes +16.67% over the nex
 
 ### What is the LIT inflation rate in 2026?
 
-About +66.67% a year: that is how much Lighter (LIT) supply changes over the next 12 months, with +16.67% in the next 90 days (checked Dec 13 2026). That puts LIT #4 of 101 coins we track for new supply (#1 = the most new supply).
+About +66.67% a year: that is how much Lighter (LIT) supply changes over the next 12 months, with +16.67% in the next 90 days (checked Dec 13 2026). That puts LIT #5 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LIT token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 13 2026): LIT +16.67%, ATOM +2.45%, NEXO 0.00
 
 Lighter's LIT: 250M of 1B circulate. Supply was flat for 90 days; from Dec 30 2026 about 13.89M team and investor LIT unlock every month.
 
-Lighter adds +16.67% new supply in the next 90 days and +66.67% over a year — supply scores 0/5 (extreme), #4 of 101 for new supply.
+Lighter adds +16.67% new supply in the next 90 days and +66.67% over a year — supply scores 0/5 (extreme), #5 of 102 for new supply.
 
 ## How strong is Lighter demand?
 
-Demand reads **strong** (3.5/5), #20 of 110 coins we track — that is how much people want LIT now and how much buying could still come.
+Demand reads **moderate** (3/5), #31 of 111 coins we track — that is how much people want LIT now and how much buying could still come.
 
 A deeper LIT demand breakdown is on the page for members.
 
@@ -75,7 +75,7 @@ Down about two-thirds since Dec 2025; dropped after Nov 16 key leak.
 | Sep 30 2026 | $656M |
 | Oct 31 2026 | $582M |
 | Nov 30 2026 | $505M |
-| Dec 15 2026 | $494M |
+| Dec 19 2026 | $510M |
 
 *Checked Dec 13 2026*
 
@@ -90,7 +90,7 @@ Good for the price: Robinhood users add money. Bad for it: Robinhood users pull 
 | Sep 30 2026 | $107M |
 | Oct 31 2026 | $112M |
 | Nov 30 2026 | $97M |
-| Dec 15 2026 | $84.2M |
+| Dec 19 2026 | $86M |
 
 *Checked Dec 13 2026*
 

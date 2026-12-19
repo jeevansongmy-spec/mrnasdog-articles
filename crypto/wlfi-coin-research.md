@@ -8,25 +8,25 @@ published:     true
 ---
 # World Liberty Financial (WLFI) Inflation Rate: −2.71% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 15 2026*
+*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 19 2026*
 
 **−2.71%** in 90 days, **−10.82%** in a year: that is how fast World Liberty Financial (WLFI) supply changes as of Dec 12 2026.
 
 - **Long-run signal:** mixed — WLFI, read by supply and demand
-- **Score:** 9.5/10 — supply 5/5, demand 4.5/5
+- **Score:** 9/10 — supply 5/5, demand 4/5
 - **New supply:** −2.71% in 90 days · −10.82% in a year
-- **Demand:** very strong (4.5/5)
+- **Demand:** strong (4/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## Supply — new WLFI in the next 90 days
 
 World Liberty Financial's vote token: no minting, and 4.99B WLFI of loan collateral back in the treasury plus a 100M buyback burn cut the float 19.14% in 90 days.
 
-Expect −2.71% more WLFI in 90 days (−10.82% over the year). On supply alone World Liberty Financial gets 5/5 — shrinking, #107 of 101 for new supply.
+Expect −2.71% more WLFI in 90 days (−10.82% over the year). On supply alone World Liberty Financial gets 5/5 — shrinking, #109 of 102 for new supply.
 
 ## Demand today
 
-How much do people want WLFI? **very strong** — 4.5 out of 5, #5 of 110.
+How much do people want WLFI? **strong** — 4 out of 5, #9 of 111.
 
 The members-only part of WLFI's demand section is not included.
 
@@ -45,7 +45,7 @@ USD1 keeps shrinking after its Nov 28 depeg.
 | Sep 30 2026 | $4.43B |
 | Oct 31 2026 | $3.89B |
 | Nov 30 2026 | $2.59B |
-| Dec 15 2026 | $2.07B |
+| Dec 19 2026 | $2B |
 
 *Checked Dec 12 2026*
 
@@ -94,9 +94,9 @@ In our count, about 4.07M new WLFI reaches the market over the next 90 days (che
 
 World Liberty Financial (WLFI) has about 26.7B coins in circulation as of Dec 12 2026; the next 90 days change that by −2.71% (−10.82% over a year).
 
-### Does WLFI have more new supply than PENDLE, BONK or LDO?
+### Does WLFI have more new supply than BONK, VIRTUAL or CFX?
 
-Over the next 90 days (checked Dec 12 2026): WLFI −2.71%, PENDLE +2.66%, BONK 0.00%, LDO +5.08%. WLFI has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 12 2026): WLFI −2.71%, BONK 0.00%, VIRTUAL +0.04%, CFX +0.42%. WLFI has the least new supply of these 4 coins.
 
 ## Go deeper on World Liberty Financial
 

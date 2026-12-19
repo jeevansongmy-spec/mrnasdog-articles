@@ -8,7 +8,7 @@ published:     true
 ---
 # Starknet (STRK) Supply & Demand: +9.03% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/strk · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/strk · checked Dec 19 2026*
 
 Starknet (STRK) supply changes **+9.03%** over the next 90 days and **+19.17%** over a year (checked Dec 15 2026).
 
@@ -26,7 +26,7 @@ As of Dec 15 2026, Starknet (STRK) supply moves +9.03% in 90 days and +19.17% in
 
 ### What is the STRK inflation rate in 2026?
 
-Starknet (STRK) supply grows +19.17% over the next 12 months and +9.03% over the next 90 days (checked Dec 15 2026). That puts STRK #9 of 101 coins we track for new supply (#1 = the most new supply).
+Starknet (STRK) supply grows +19.17% over the next 12 months and +9.03% over the next 90 days (checked Dec 15 2026). That puts STRK #10 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next STRK token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 15 2026): STRK +9.03%, FLR +1.00%, ETHFI 0.00
 
 Starknet's STRK added about 714M coins in 90 days, +9.03%: monthly contributor and investor unlocks, Foundation and StarkWare releases and staking pay, with nothing burned.
 
-Over the next 90 days STRK supply changes +9.03%; across a full year, +19.17%. That puts supply at 0/5 (extreme) (place 9 of 101).
+Over the next 90 days STRK supply changes +9.03%; across a full year, +19.17%. That puts supply at 0/5 (extreme) (place 10 of 102).
 
 ## How strong is Starknet demand?
 
-People's appetite for Starknet is **moderate**: 3/5, ranked #31 of 110.
+People's appetite for Starknet is **moderate**: 3/5, ranked #31 of 111.
 
 (Members see more STRK demand detail on the page; it is not repeated here.)
 

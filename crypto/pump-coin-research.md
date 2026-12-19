@@ -8,7 +8,7 @@ published:     true
 ---
 # Pump.fun (PUMP) Inflation Rate: −5.60% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pump — numbers checked Dec 15 2026*
+*Source: https://mrnasdog.com/research/pump — numbers checked Dec 19 2026*
 
 **−5.60%** in 90 days, **−1.86%** in a year: that is how fast Pump.fun (PUMP) supply changes as of Dec 11 2026.
 
@@ -61,7 +61,7 @@ Expect −5.60% more PUMP in 90 days (−1.86% over the year). On supply alone P
 
 ## Demand today
 
-How much do people want PUMP? **exceptional** — 5 out of 5, #1 of 110.
+How much do people want PUMP? **exceptional** — 5 out of 5, #1 of 111.
 
 (Members see more PUMP demand detail on the page; it is not repeated here.)
 

@@ -8,25 +8,25 @@ published:     true
 ---
 # PancakeSwap (CAKE) Supply & Demand: −1.16% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/cake · checked Dec 15 2026*
+*Live page: https://mrnasdog.com/research/cake · checked Dec 19 2026*
 
 PancakeSwap (CAKE) supply changes **−1.16%** over the next 90 days and **−4.66%** over a year (checked Dec 14 2026).
 
 - **Signal:** positive (by the law of supply and demand)
-- **Score:** 8/10 — supply 5/5, demand 3/5
+- **Score:** 8.5/10 — supply 5/5, demand 3.5/5
 - **Supply growth:** −1.16% in 90 days · −4.66% in a year
-- **How much people want it:** moderate (3/5)
+- **How much people want it:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Supply: how much new CAKE is coming
 
 PancakeSwap burns CAKE every week with swap fees: 4.44M CAKE destroyed in 90 days against about 747K new or released, so supply fell 1.17%.
 
-Over the next 90 days CAKE supply changes −1.16%; across a full year, −4.66%. That puts supply at 5/5 (shrinking), #103 of 101 for new supply.
+Over the next 90 days CAKE supply changes −1.16%; across a full year, −4.66%. That puts supply at 5/5 (shrinking), #104 of 102 for new supply.
 
 ## Demand today
 
-People's appetite for PancakeSwap is **moderate**: 3/5, ranked #31 of 110.
+People's appetite for PancakeSwap is **strong**: 3.5/5, ranked #22 of 111.
 
 A deeper CAKE demand breakdown is on the page for members.
 
@@ -92,9 +92,9 @@ In our count, about 563K new CAKE reaches the market over the next 90 days (chec
 
 PancakeSwap (CAKE) has about 317M coins in circulation as of Dec 14 2026; the next 90 days change that by −1.16% (−4.66% over a year).
 
-### Does CAKE have more new supply than BLIFE, ZRO or STRK?
+### Does CAKE have more new supply than INJ, ZRO or STX?
 
-Over the next 90 days (checked Dec 14 2026): CAKE −1.16%, BLIFE 0.00%, ZRO +11.06%, STRK +8.63%. CAKE has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 14 2026): CAKE −1.16%, INJ +0.76%, ZRO +11.06%, STX +1.24%. CAKE has the least new supply of these 4 coins.
 
 ## Go deeper on PancakeSwap
 

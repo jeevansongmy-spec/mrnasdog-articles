@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Tezos (XTZ) Inflationary? +0.69% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/tezos, updated Dec 17 2026*
+*From https://mrnasdog.com/research/tezos, updated Dec 19 2026*
 
 How much new XTZ is coming? **+0.69%** in the next 90 days, **+2.78%** in the next year — checked Dec 17 2026.
 
@@ -33,7 +33,7 @@ Good for the price: More money on Etherlink. Bad for it: Money leaves Etherlink.
 | Sep 30 2026 | $16.1M |
 | Oct 31 2026 | $17.4M |
 | Nov 30 2026 | $14.9M |
-| Dec 18 2026 | $13.1M |
+| Dec 19 2026 | $12.6M |
 
 *Checked Dec 17 2026*
 
@@ -79,7 +79,7 @@ Tezos adds +0.69% new supply in the next 90 days and +2.78% over a year — supp
 
 ## How strong is Tezos demand?
 
-Demand reads **modest** (2.5/5), #48 of 111 coins we track — that is how much people want XTZ now and how much buying could still come.
+Demand reads **modest** (2.5/5), #47 of 111 coins we track — that is how much people want XTZ now and how much buying could still come.
 
 Extra Tezos demand detail for members stays on the live page.
 
@@ -91,7 +91,7 @@ Tezos (XTZ) is inflationary right now: its supply changes +0.69% over the next 9
 
 ### What is the XTZ inflation rate in 2026?
 
-About +2.78% a year: that is how much Tezos (XTZ) supply changes over the next 12 months, with +0.69% in the next 90 days (checked Dec 17 2026). That puts XTZ #51 of 102 coins we track for new supply (#1 = the most new supply).
+About +2.78% a year: that is how much Tezos (XTZ) supply changes over the next 12 months, with +0.69% in the next 90 days (checked Dec 17 2026). That puts XTZ #50 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XTZ token unlock?
 

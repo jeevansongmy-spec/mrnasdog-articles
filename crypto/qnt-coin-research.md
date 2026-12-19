@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Quant (QNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/qnt, updated Dec 15 2026*
+*From https://mrnasdog.com/research/qnt, updated Dec 19 2026*
 
 How much new QNT is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 10 2026.
 
-- **Long-run signal:** positive for Quant
-- **Score:** 7/10 — supply 4.5/5, demand 2.5/5
+- **Long-run signal:** mixed for Quant
+- **Score:** 6.5/10 — supply 4.5/5, demand 2/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** weak (2/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Where new Quant comes from
@@ -26,7 +26,7 @@ Quant adds 0.00% new supply in the next 90 days and 0.00% over a year — supply
 
 ## How strong is Quant demand?
 
-Demand reads **modest** (2.5/5), #48 of 110 coins we track — that is how much people want QNT now and how much buying could still come.
+Demand reads **weak** (2/5), #62 of 111 coins we track — that is how much people want QNT now and how much buying could still come.
 
 The members-only part of QNT's demand section is not included.
 
@@ -42,10 +42,10 @@ Good for the price: Coins stay put. Bad for it: Coins leave wallets. Today: the 
 
 | Date | Wallet 0x48E9 | Wallet 0x8266 |
 |---|---|---|
-| Oct 31 2026 | 600 K QNT | 600 K QNT |
 | Nov 29 2026 | 600 K QNT | — |
 | Nov 30 2026 | 600 K QNT | 600 K QNT |
-| Dec 15 2026 | 600 K QNT | 600 K QNT |
+| Dec 18 2026 | — | 600 K QNT |
+| Dec 19 2026 | 600 K QNT | — |
 
 *Checked Dec 10 2026*
 
@@ -76,7 +76,7 @@ Quant (QNT) is flat, neither inflationary nor deflationary right now: its supply
 
 ### What is the QNT inflation rate in 2026?
 
-About 0.00% a year: that is how much Quant (QNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 10 2026). That puts QNT #90 of 101 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much Quant (QNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 10 2026). That puts QNT #93 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next QNT token unlock?
 
