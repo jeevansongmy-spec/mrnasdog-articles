@@ -1,6 +1,6 @@
 ---
 title:         "PEPE Supply & Demand: 0.00% Supply in 90 Days"
-description:   "PEPE supply changes 0.00% over the next 90 days and 0.00% over a year (checked Dec 11 2026)."
+description:   "PEPE supply changes 0.00% over the next 90 days and 0.00% over a year (checked Dec 20 2026)."
 canonical_url: "https://mrnasdog.com/research/pepe"
 content_type:  "coin_hub"
 tags:          ["crypto", "pepe", "pepe", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # PEPE Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/pepe · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/pepe · checked Dec 20 2026*
 
-PEPE supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 11 2026).
+PEPE supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 20 2026).
 
 - **Signal today:** mixed (by the law of supply and demand)
 - **MrNasDog score:** 4.5/10 — supply 1.5/5, demand 3/5
@@ -22,35 +22,35 @@ PEPE supply changes **0.00%** over the next 90 days and **0.00%** over a year (c
 
 ### Is PEPE inflationary or deflationary?
 
-As of Dec 11 2026, PEPE supply moves 0.00% in 90 days and 0.00% in a year, so PEPE is about flat. What is created and what is removed roughly match.
+As of Dec 20 2026, PEPE supply moves 0.00% in 90 days and 0.00% in a year, so PEPE is about flat. What is created and what is removed roughly match.
 
 ### What is the PEPE inflation rate in 2026?
 
-PEPE supply shrinks 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 11 2026).
+PEPE supply shrinks 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 20 2026).
 
 ### When is the next PEPE token unlock?
 
-No dated PEPE unlock is scheduled in the next 90 days (checked Dec 11 2026).
+No dated PEPE unlock is scheduled in the next 90 days (checked Dec 20 2026).
 
 ### Is any PEPE burned or bought back?
 
-Not in a way that removes PEPE today: nothing takes PEPE off the market over the next 90 days (checked Dec 11 2026). About 1.04B PEPE left for good in 90 days, sent to dead addresses or the token's own address; no buyback or fee burn.
+Not in a way that removes PEPE today: nothing takes PEPE off the market over the next 90 days (checked Dec 20 2026). The only flow is coins lost for good: about 986M PEPE in 90 days, mostly sent by mistake to the token's own address, plus 21.36M to dead wallets. No fee, no burn program, no buyback.
 
 ### Where does new PEPE supply come from?
 
-Almost no new PEPE reaches the market over the next 90 days (checked Dec 11 2026). No new PEPE can ever be made: no mint, no vesting, and the 2.12T team wallet did not move.
+Almost no new PEPE reaches the market over the next 90 days (checked Dec 20 2026). No new PEPE can ever be made: the contract has no owner and no mint function. Nothing vests, and the 2.12T PEPE team wallet did not move from Sep 21 to Dec 20 2026.
 
 ### How much PEPE is in circulation?
 
-PEPE has about 421T coins in circulation as of Dec 11 2026; the next 90 days change that by 0.00% (0.00% over a year).
+PEPE has about 421T coins in circulation as of Dec 20 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does PEPE have more new supply than OKB, AAVE or PIEVERSE?
+### Does PEPE have more new supply than CRO, OKB or ENA?
 
-Over the next 90 days (checked Dec 11 2026): PEPE 0.00%, OKB 0.00%, AAVE +0.12%, PIEVERSE +21.84%. PEPE sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): PEPE 0.00%, CRO −8.40%, OKB 0.00%, ENA +2.07%. PEPE sits in the middle of these 4 coins.
 
 ## Supply: how much new PEPE is coming
 
-PEPE has a fixed 420.69T supply that is fully out. Nothing is added, and only a sliver is lost each quarter, so price rests on demand alone.
+Pepe has a fixed 420.69T supply that can only shrink. About 986M PEPE was lost for good in 90 days, too little to move the supply.
 
 Over the next 90 days PEPE supply changes 0.00%; across a full year, 0.00%. That puts supply at 1.5/5 (meme coin).
 
@@ -77,7 +77,7 @@ Good for the price: ETF opens to buyers. Bad for it: ETF delayed or denied.
 | Oct 2 2026 | Filing updated for Cboe |
 | No date yet | ETF starts trading (coming) |
 
-*Checked Dec 11 2026*
+*Checked Dec 20 2026*
 
 ### • Top 10 wallets
 
@@ -88,9 +88,9 @@ Ten wallets hold about 39% of PEPE; Sun-linked wallets ~3%.
 | When | Who holds what |
 |---|---|
 | Apr 2026 | Top 10 wallets 41% · Everyone else 59% |
-| Dec 11 2026 | Top 10 wallets 38.6% · Everyone else 61.4% |
+| Dec 20 2026 | Top 10 wallets 39.2% · Everyone else 60.8% |
 
-*Checked Dec 11 2026*
+*Checked Dec 20 2026*
 
 ## Next steps for PEPE
 

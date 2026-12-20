@@ -1,6 +1,6 @@
 ---
 title:         "Is MemeCore (M) Inflationary? +1.44% New Supply in 90 Days"
-description:   "How much new M is coming? +1.44% in the next 90 days, +5.86% in the next year — checked Dec 10 2026."
+description:   "How much new M is coming? +1.44% in the next 90 days, +5.85% in the next year — checked Dec 20 2026."
 canonical_url: "https://mrnasdog.com/research/memecore"
 content_type:  "coin_hub"
 tags:          ["crypto", "m", "memecore", "should-i-buy"]
@@ -8,21 +8,21 @@ published:     true
 ---
 # Is MemeCore (M) Inflationary? +1.44% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/memecore, updated Dec 19 2026*
+*From https://mrnasdog.com/research/memecore, updated Dec 20 2026*
 
-How much new M is coming? **+1.44%** in the next 90 days, **+5.86%** in the next year — checked Dec 10 2026.
+How much new M is coming? **+1.44%** in the next 90 days, **+5.85%** in the next year — checked Dec 20 2026.
 
 - **Signal:** negative for MemeCore
 - **Score:** 2.5/10 — supply 1.5/5, demand 1/5
-- **Supply growth:** +1.44% in 90 days · +5.86% in a year
+- **Supply growth:** +1.44% in 90 days · +5.85% in a year
 - **How much people want it:** low (1/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## Where new MemeCore comes from
 
-MemeCore mints 30 new M every block, about 1.5% more supply every 90 days, while 3.14B M waits in seven team wallets that release in rare large blocks.
+MemeCore mints 30 new M every block, about 33.33M in 90 days, while the burn takes back almost nothing and seven team wallets still hold 3.14B M: supply up 1.52%.
 
-MemeCore adds +1.44% new supply in the next 90 days and +5.86% over a year — supply scores 1.5/5 (heavy) (place 37 of 102).
+MemeCore adds +1.44% new supply in the next 90 days and +5.85% over a year — supply scores 1.5/5 (heavy) (place 36 of 102).
 
 ## Demand today
 
@@ -44,7 +44,7 @@ Wider ownership → price up · Few wallets sell → price down. Today: the pric
 |---|---|
 | Dec 2026 | 7 timelock wallets (one creator) 57.6% · Staking contract 21.2% · Everyone else 21.2% |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ### • ZeroStack treasury
 
@@ -59,37 +59,37 @@ ZeroStack still held about 926M M on Nov 30 2026.
 | Nov 16 2026 | 926 M coins |
 | Nov 30 2026 | 926 M coins |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ## M tokenomics: questions and answers
 
 ### Is MemeCore (M) inflationary or deflationary?
 
-MemeCore (M) is inflationary right now: its supply changes +1.44% over the next 90 days and +5.86% over the next year (checked Dec 10 2026). More M is added than removed.
+MemeCore (M) is inflationary right now: its supply changes +1.44% over the next 90 days and +5.85% over the next year (checked Dec 20 2026). More M is added than removed.
 
 ### What is the M inflation rate in 2026?
 
-About +5.86% a year: that is how much MemeCore (M) supply changes over the next 12 months, with +1.44% in the next 90 days (checked Dec 10 2026). That puts M #37 of 102 coins we track for new supply (#1 = the most new supply).
+About +5.85% a year: that is how much MemeCore (M) supply changes over the next 12 months, with +1.44% in the next 90 days (checked Dec 20 2026). That puts M #36 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next M token unlock?
 
-No dated MemeCore (M) unlock is scheduled in the next 90 days (checked Dec 10 2026). New M still arrives: about 33.3M M in 90 days.
+No dated MemeCore (M) unlock is scheduled in the next 90 days (checked Dec 20 2026). New M still arrives: about 33.3M M in 90 days.
 
 ### Does MemeCore burn or buy back M?
 
-Yes. In our count, about 613 M is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 10 2026). How it works: Only the fee burn removes M, and fees sit at the floor price: 613 M in 90 days, about 7 a day. The Foundation's July 2026 buyback promise has left no trace in any team wallet.
+Yes. In our count, about 610 M is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 20 2026). How it works: Only the fee burn removes M, and fees sit at the floor: about 610 M in 90 days. The Foundation's July 2026 buyback promise left no trace on-chain.
 
 ### Where does new M supply come from?
 
-In our count, about 33.3M new M reaches the market over the next 90 days (checked Dec 10 2026). How it works: Each block mints 30 new M, 33.33M over 90 days, and a team payout wallet paid out 2.40M more in late September. The monthly calendar unlocks have stayed in the team wallets, which still hold 3.14B M.
+In our count, about 33.3M new M reaches the market over the next 90 days (checked Dec 20 2026). How it works: Each block mints 30 new M: 33.33M over 90 days, plus a 1.90M team payout in late September. The monthly unlock batches stayed in the team wallets, which hold 3.14B M.
 
 ### How much M is in circulation?
 
-About 2.31B M is in circulation (checked Dec 10 2026). Over the next 90 days that changes +1.44%, and over a year +5.86%.
+About 2.31B M is in circulation (checked Dec 20 2026). Over the next 90 days that changes +1.44%, and over a year +5.85%.
 
-### Does M have more new supply than ENA, JST or VVV?
+### Does M have more new supply than PIEVERSE, JST or VVV?
 
-Over the next 90 days (checked Dec 10 2026): M +1.44%, ENA +2.07%, JST −1.21%, VVV +2.45%. M sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): M +1.44%, PIEVERSE +21.84%, JST −1.21%, VVV +2.45%. M sits in the middle of these 4 coins.
 
 ## Where to read the rest of M
 

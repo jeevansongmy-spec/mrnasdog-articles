@@ -1,6 +1,6 @@
 ---
 title:         "ENA Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "ENA supply grew +13.11% in 90 days as 1.78B ENA came free, led by investors' last 1.41B on Oct 5 2026. Only 281.25M team ENA are due in the next 90 days."
+description:   "ENA supply grew +13.11% in 90 days as 1.78B ENA came free, led by the investors' last 1.41B on Oct 5 2026. About 281M team ENA are due in the next 90 days."
 canonical_url: "https://mrnasdog.com/research/ena/inflation"
 tags:          ["crypto", "ena", "ethena", "stablecoins"]
 published:     true
@@ -12,60 +12,60 @@ Looking for the buy-or-sell answer? It is on the ENA coin page, with demand and 
 
 # ENA Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-ENA supply grew fast this autumn, and almost all of it came from one day. Between Sep 12 and Dec 11 2026 about **1.78B ENA** came free, **+13.11%** of the **13.59B** now circulating, led by the last **1.41B** investor coins on Oct 5 2026. Nothing was burned or bought back. The cap is fixed at 15B, and only team unlocks are left on the calendar: about **+2.07%** in the next 90 days.
+ENA supply grew fast in the last 90 days and keeps growing more slowly in the next 90. Between Sep 21 and Dec 20 2026 about **1.78B ENA** unlocked, most of it the investors' last **1.41B** on Oct 5 2026, while nothing was bought back or burned, so the circulating supply rose about **+13.11%**. The cap is fixed at **15B ENA**; the only coins still locked are about **1.41B** team coins that unlock at **93.75M** a month, about **+2.07%** in the next 90 days. Other trackers show **+34.65%**, because they also started counting Foundation reserves that did not unlock.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 11 2026, ENA in circulation grew by **+13.11%**. Other trackers show a much bigger **+34.58%**, a gap of about **21.47** percentage points, so the coin page carries a warning note. The difference is not hidden selling: on Oct 6 2026 the circulating figure those trackers use began counting about **1.72B ENA** that the Foundation and the ecosystem fund still hold, with no unlock behind it. The plain label for ENA today: **a fixed-supply token at the end of its big unlock wave**, with a smaller, steady team unlock still running every month.
+Ethena's ENA added a net **+13.11%** to its circulating supply between Sep 21 and Dec 20 2026, and the next 90 days are set to add about **+2.07%**. Other trackers show **+34.65%** for the same 90 days, a gap of **21.54 points**, so the coin page carries a warning note. The gap has a plain cause: on Oct 6 2026 the circulating figure those trackers use began counting about **1.72B ENA** that the Ethena Foundation and the ecosystem fund still hold, with no unlock behind it, and they measure from a smaller starting base. Coins that really became free added **1.78B ENA**. The label for ENA today: a fixed-supply token past its biggest unlock, with team vesting as the last scheduled seller.
 
 ## Sell pressure: where new ENA comes from
 
-**Protocol inflation: zero.** ENA pays no rewards in new coins. All 15B ENA were made on Mar 5 2024. The token contract does let Ethena's owner wallet add up to 10% more once a year, behind a 24-hour delay, but that power has never been used, and total supply sat at exactly 15B from Sep 12 to Dec 11 2026.
+Protocol inflation is **zero**. All 15B ENA were created at launch in March 2024. The token contract lets its owner mint up to 10% more once a year, but no ENA has been minted since launch, and the total supply read exactly 15B at both ends of the 90 days.
 
-**Vesting unlocks: about 1.69B ENA.** Team and investor coins were locked for a year after launch, then released in monthly slices. In August 2026 the Foundation ended the investors' monthly schedule early and freed all of what was left in one go on Oct 5 2026, **1.41B ENA**, instead of spreading it out until 2028. The team kept its own schedule and received **93.75M ENA** on Oct 5, Nov 5 and Dec 5 2026.
+Vesting unlocks are the main seller at about **1.69B ENA**. Ethena's investors were on a monthly schedule that would have run to March 2028. In August 2026 the Ethena Foundation and the lead investors agreed to end it, and on **Oct 5 2026** every remaining investor coin, about **1.41B ENA**, unlocked in a single day. The team, called core contributors, kept its schedule: **93.75M ENA** unlocked on each of Oct 5, Nov 5 and Dec 5 2026.
 
-**Foundation and other unlocks: about 95.31M ENA.** Until early October the Foundation and the ecosystem fund released a regular batch each month. Their October 2026 batch is the last one that added to the count, because from Oct 6 2026 their whole reserve is already treated as circulating.
+Foundation and unscheduled unlocks add about **95.31M ENA**. That is the October batch of Foundation and ecosystem coins, which joined the circulating supply on Oct 6 2026. From that day all Foundation and ecosystem reserves already count as circulating, so their later monthly tranches add nothing new to the float.
 
-**Locked estates: zero.** No court case or failed company holds ENA. StablecoinX, a listed company that owns about **3.03B ENA**, saw its lock end on Oct 5 2026, but its coins already count as circulating and its three wallets had not moved by Dec 11 2026.
+Long-term locks and bankruptcy estates are **zero**. No court estate or long-term lock holds ENA outside the circulating supply.
 
 ## Buy pressure: where new ENA goes
 
-**Buybacks: zero, for now.** In September 2026 holders voted to send up to 95% of Ethena's net revenue into buying ENA. The catch is the starting line: buying only begins when USDe, Ethena's dollar token, averages **$7.5B** over 14 days. USDe peaked at **$4.99B** on Nov 10 2026 and was near $4.88B on Dec 1 2026, so no ENA has been bought.
+The programmatic buyback is **zero** for now. ENA holders approved a fee switch on **Sep 2 2026**: once USDe, Ethena's synthetic dollar, averages **$7.5B** of supply over 14 days, a share of revenue goes to the Ethena Foundation, which spends 95% of it buying ENA. USDe stood at about **$4.76B** on Dec 20 2026, so the switch has not fired. Any coins it buys would sit with the Foundation; a burn has not been decided.
 
-**Fee burn: zero.** Ethena does not burn fees, and the total supply did not move. The burn address held the same tiny balance at both ends of the window.
+The fee burn is **zero**. ENA has no burn, and no coins were sent to a dead address in the 90 days.
 
-**Foundation buying: zero.** In August 2026 the Foundation bought locked coins from early investors who had been selling, but that was before this window and those coins were never counted as circulating. No open-market buying turned up between Sep 12 and Dec 11 2026.
+Foundation buying is **zero** in this window. The Ethena Foundation bought locked coins from some early investors in August 2026, before the window started, and no open-market buying was reported between Sep 21 and Dec 20 2026.
 
-**New long-term locks: zero.** Staked ENA still counts as circulating, and so does ENA locked in the Ethena Pay app for card upgrades. Staking actually shrank, from about 1.28B ENA on Sep 12 to about **918M** on Dec 11 2026.
+New long-term locks are **zero**. Staked ENA and the ENA people lock in Ethena Pay to reach higher card tiers still count as circulating, so neither takes coins out of the float.
 
 ## Foundation and overhang
 
-The biggest locked pile left is the team's: **1.41B ENA**, freed in 15 monthly slices of 93.75M from Jan 5 2027 to Mar 5 2028. The Foundation still has about **650M ENA** on its monthly calendar to Apr 2028, and the ecosystem fund about **1.09B** with no set dates; both already count as circulating, so they add nothing new when their dates arrive, but they are coins that could be sold. The Foundation also holds the locked coins it bought from early investors in August 2026, an amount it has not disclosed. StablecoinX's 3.03B ENA is the largest outside holding, and any sale by it needs the Foundation's consent or five business days' notice.
+The largest overhang still outside the float is the team remainder of about **1.41B ENA**, fifteen monthly tranches of 93.75M that run from Jan 5 2027 to Mar 5 2028. These coins are held in custody rather than a public contract, and the schedule is checked at every refresh.
 
-## How ENA compares to other stablecoin and DeFi protocol tokens
+The Ethena Foundation also controls its own reserve and the ecosystem fund. Both already count as circulating, so a sale from them would not add new supply, but they are large: the Foundation's calendar still runs to April 2028, and it holds the locked investor coins it bought in August 2026, whose amount was never disclosed. If the Foundation's balance falls between refreshes, the outflow is added to the Foundation row at the next refresh.
 
-ENA belongs to the group of tokens whose project earns real fees from a dollar product or a lending market. The difference is in what those fees do for the token. Sky already turns part of its USDS income into SKY buybacks every few minutes, so its supply is being bought back right now. Pendle spends most of its fees buying PENDLE, but hands the coins to stakers, so the count does not fall. Aave paused its buyback in April 2026 and has not restarted it.
+Two outside holders matter too. StablecoinX, a listed company built to hold ENA, owns about **3.03B ENA**; its lock ended on Oct 5 2026, but any sale still needs the Foundation's consent after five business days' notice. Tether, which announced an investment in Ethena Labs on Dec 8 2026, has an option on up to **3%** of ENA, about 450M coins, over the next year; the price and the source of those coins are not public.
 
-Ethena sits in the middle: a buyback is approved and written down, but it waits for USDe to grow by about half before it starts. Meanwhile ENA, unlike Sky or Pendle, still has a scheduled team unlock every month until 2028. Its supply story is therefore a race between those monthly team slices and the day USDe reaches $7.5B.
+## How ENA compares to other DeFi tokens
+
+Most DeFi tokens fall into two groups. Some run a live fee buyback or burn, so part of every month's revenue takes coins back out of the market; Hyperliquid's HYPE is the best-known case. Others are pure governance tokens with a fixed cap and a vesting calendar, where supply only moves when insiders unlock. ENA has sat in the second group so far, but its fee switch is already voted in and waits only for USDe to grow.
+
+Compared with tokens still deep in vesting, ENA is late in its schedule. About **91%** of the 15B cap already circulates, investors have no coins left to unlock, and the remaining team tranches add roughly **0.7%** of supply a month. That makes the next year's supply growth small next to the last one, when the one-day investor release did most of the work.
+
+The difference with buyback tokens is the trigger. Their buybacks run on today's fees; ENA's run only after USDe supply crosses a line, and grow in steps at $10B, $15B and $20B. Until then, ENA has no buyer built into the protocol.
 
 ## What to watch in the next 90 days
 
-**Jan 5, Feb 5 and Mar 5 2027:** team unlocks of **93.75M ENA** each, or **281.25M** in total. These are the only dated events that add coins in the window.
+Team tranches of **93.75M ENA** unlock on **Jan 5 2027**, **Feb 5 2027** and **Mar 5 2027**, about 281M ENA in total.
 
-**Jan 2, Feb 2 and Mar 2 2027:** the Foundation's monthly batches of about 40.63M ENA. They already count as circulating, but watch whether they move to exchanges.
+Around Jan 4 2027 the Oct 6 2026 jump leaves other trackers' 90-day window, so the higher figure they show should fade.
 
-**USDe size:** about $4.58B on Dec 8 2026. Buybacks start only at a 14-day average of $7.5B, so it would take a big jump in USDe before Mar 2027 to switch them on.
+If USDe's 14-day average supply reaches $7.5B, the fee switch turns on and the first ENA buybacks start; at about $4.76B on Dec 20 2026, that needs about 57% growth.
 
-**Tether's option:** announced Dec 8 2026, it lets Tether buy up to 3% of all ENA, about 450M, over the next year. Where those coins would come from has not been said.
-
-**Around Jan 4 2027:** the other trackers' 90-day figure should drop sharply once Oct 6 2026 falls out of their window, and the warning note on the coin page should no longer be needed.
+Tether's option on up to 3% of ENA, announced Dec 8 2026, could move coins if it is exercised, and any StablecoinX sale notice would show coins from its 3.03B ENA heading to market.
 
 ## Summary
 
-ENA supply grew **+13.11%** between Sep 12 and Dec 11 2026, mostly from the one-day release of the last 1.41B investor coins on Oct 5 2026.
+ENA's circulating supply grew about **+13.11%** between Sep 21 and Dec 20 2026, driven by the one-day release of the investors' last **1.41B ENA** on Oct 5 2026 plus three team tranches, with no buyback or burn on the other side. The supply is capped at 15B ENA, about 91% already circulates, and the only locked coins left are about 1.41B team coins unlocking at 93.75M a month, about **+2.07%** in the next 90 days. The main risks are sales by large holders who already count as circulating: the Ethena Foundation, StablecoinX with about 3.03B ENA, and Tether's option. ENA's first protocol buyer arrives only when USDe supply reaches $7.5B.
 
-Ethena burned nothing and bought nothing back, because its approved buyback waits for USDe to reach $7.5B.
-
-Only the team's monthly 93.75M ENA is still locked on a schedule, so the next 90 days add about **+2.07%**, far less than the last 90.
-
-The bigger risk now is not new coins but existing ones: the Foundation, the ecosystem fund and StablecoinX hold billions of ENA that already count as circulating and could reach the market.
+*MrNasdog Pressure Framework analysis of ENA, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 20 2026.*

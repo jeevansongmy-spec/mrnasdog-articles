@@ -1,6 +1,6 @@
 ---
 title:         "TAO Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "TAO supply is growing: 323,732 TAO from block rewards in 90 days plus a one-time 172,001 TAO top-up, only 10,714 recycled, +4.13% net under a 21M cap."
+description:   "Bittensor mints 0.5 TAO a block: 323,917 TAO in 90 days against 13,256 destroyed, +2.65% net. A new pool burn since Dec 16 2026 takes about 1,065 TAO a day."
 canonical_url: "https://mrnasdog.com/research/tao/inflation"
 tags:          ["crypto", "tao", "bittensor", "ai"]
 published:     true
@@ -12,62 +12,60 @@ published:     true
 
 # TAO Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-**TAO** supply is growing, and it will keep growing: from Sep 11 to Dec 10 2026 the Bittensor chain added a net **485,019 TAO**, or **+4.13%** of the circulating supply, and the next 90 days point to about **+2.67%**. The block reward paid **323,732 TAO**, a one-time fix on Sep 15 2026 added **172,001 TAO**, and recycling took back **10,714 TAO**, all under a hard cap of **21M** TAO. Other trackers show **+22.25%** because their supply figure was stuck for over a year, so the coin page carries a warning note.
+Bittensor's supply is growing, and it will keep growing, but more slowly than before. The chain mints **0.5 TAO** every 12-second block under a **21M** cap, and from Sep 21 to Dec 20 2026 that came to **323,917 TAO** against **13,256 TAO** destroyed, a net of **+2.65%**. A new pool burn that started on **Dec 16 2026** takes back about **1,065 TAO a day**, so the next 90 days look closer to **+1.94%**; other trackers read **+3.47%** for the last 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Sep 11 to Dec 10 2026, Bittensor's TAO supply grew by a net **+4.13%** on **11.73M** circulating TAO, and the forward reading for the next 90 days is **+2.67%**, lower only because the one-time Sep 15 2026 top-up will not happen again. Outside trackers put the same 90 days at **+22.25%**, a gap of **18.12 points**. That gap is not new TAO: the outside supply figure sat near 9.60M TAO until Sep 14 2026 while the chain already held about 11.33M, and it caught up in two jumps of 1.75M TAO on Sep 15 and 318K TAO on Oct 27 2026. The TAO coin page carries a warning note that says so. In one line: TAO is a capped, halving-schedule coin that is still in its high-issuance years, with a small recycling offset.
+Over the 90 days to **Dec 20 2026**, TAO's supply grew by a net **310,661 TAO**, or **+2.65%** of the **11.73M** TAO in circulation. Other trackers show **+3.47%** for the same 90 days, a gap of **0.82** percentage points, so the coin page carries a warning note. The whole gap comes from their supply figure, not from new coins: it sat near **11.34M** until Oct 26 2026, about **195K** below the chain, jumped **318K TAO** on Oct 27 2026 and has stayed near **11.73M** since Nov 17 2026, while the chain kept adding about 3,500 TAO a day. Looking forward, the new burn cuts the expected net to about **228K TAO**, or **+1.94%**, in the next 90 days. TAO is **inflationary by design on a capped, halving schedule**, with a burn that now cancels close to a third of each day's new coins.
 
 ## Sell pressure: where new TAO comes from
 
-The block reward is the main source. Every Bittensor block, about every 12 seconds, creates **0.5 TAO**, which is split between subnet miners, validators, subnet owners and stakers. Over the 647,464 blocks from Sep 11 to Dec 10 2026 that came to **323,732 TAO**, close to 3,600 TAO a day, and the next 90 days should pay the same, since the chain keeps a steady 12-second pace and the reward only changes at a halving.
+Protocol inflation is the only real source of new TAO. Every block mints **0.5 TAO**, about **3,600 TAO a day**, and it is shared between subnet miners, validators, subnet owners and stakers. From Sep 21 to Dec 20 2026 the chain produced **647,834 blocks**, which minted **323,917 TAO**. The reward was cut in half once already, in December 2025, and the next cut, to 0.25 TAO a block, comes when **15.75M** TAO have been issued, about three years from now.
 
-Vesting unlocks add **0** TAO. Bittensor launched in 2021 with no premine and no team or investor allocation, so every TAO in existence was earned through the block reward and there is no locked batch waiting to open.
+Vesting unlocks are **zero**. Bittensor launched in 2021 with no premine and no allocation for a team or investors, so there is no unlock calendar at all.
 
-Foundation and unscheduled unlocks add **0** TAO. The Opentensor Foundation never received a share of TAO, publishes no treasury balance, and holds nothing outside the circulating count.
+Foundation and unscheduled unlocks are **zero**. The Opentensor Foundation never received a token allocation, and anything it or the core developers hold already counts as circulating, so selling it would not add to supply.
 
-Long-term locked or bankruptcy supply adds **0** TAO, because no court case or failed company is holding Bittensor coins back for a later payout.
-
-One extra line matters this quarter: a one-time root pot top-up of **172,001 TAO**. On Sep 15 2026 a Bittensor chain upgrade created these coins in a single block and placed them in the root staking pot. For years, rewards had been added to root stakers' balances with no TAO behind them, so the last people to unstake could not withdraw. The fix is built to run only once, so it adds nothing to the next 90 days.
+Long-term locked or bankruptcy supply is **zero**. No court estate or long-term lock holds TAO outside the circulating count.
 
 ## Buy pressure: where new TAO goes
 
-There is no programmatic buyback of TAO, so that line is **0**. Subnet owners who buy back their own subnet tokens pay with TAO that stays in circulation.
+A programmatic buyback is **zero**. The network does not buy TAO back. Some subnets buy back their own alpha tokens, but that leaves the amount of TAO unchanged.
 
-Recycling is the only built-in way TAO leaves the supply. Transaction fees, the cost of registering on a subnet, and part of the TAO held by a subnet that gets shut down are removed from the Bittensor total. From Sep 11 to Dec 10 2026 that removed **10,714 TAO**, about 3% of the block reward. It arrives in bursts rather than evenly: a single subnet shutdown on Nov 15 2026 removed about 1,527 TAO in one block, while quiet weeks remove only a few dozen TAO a day. A Sep 18 2026 upgrade halved transaction fees, which makes the steady part even smaller.
+The protocol burn is the one thing that removes TAO, and it changed during the window. Until Dec 16 2026 the chain only took out fees and registration costs, **9,915 TAO** in 86 days, a little over 100 TAO a day. On Dec 16 2026 an upgrade made every removal a true burn, so destroyed TAO can never be minted again, and added a pool burn: each block, a small slice of TAO and the matching amount of alpha is burned from every subnet pool. Because both sides shrink together, prices in the pools do not move and nobody's balance is touched. In its first **3.1 days** the new burn destroyed **3,341 TAO**, about **1,065 TAO a day**, bringing the 90-day total to **13,256 TAO**. At that pace it removes about **95.81K TAO** in the next 90 days.
 
-Foundation buying is **0**. Listed companies that hold TAO, and the funds that track it, buy coins that already circulate, so they take nothing out of the count.
+A Foundation buy is **zero**. The Opentensor Foundation does not buy TAO on the market.
 
-New long-term locks are also **0**. About **7.52M TAO**, close to 64% of the supply, was staked on Dec 10 2026, and holders can now lock stake for longer periods, but staked and locked TAO still counts as circulating.
+A new long-term lock is **zero**. About **7.55M TAO** is staked and about **1.83M TAO** sits in subnet pools, but all of it still counts as circulating, so staking takes nothing out of the float. Exchange staking, which Coinbase switched on for TAO on Dec 17 2026, and companies or funds that hold TAO stay inside the float too.
 
 ## Foundation and overhang
 
-Bittensor has no team-controlled overhang to track. There is no unscheduled reserve, no Foundation allocation, no buyback wallet and no DAO treasury, because the network never set any TAO aside at launch. The Opentensor Foundation and the developers who write the chain's code publish no TAO balance, and whatever they earn as stakers already counts as circulating. The Sep 15 2026 top-up went to the root staking pot that backs existing stakes, not to a team wallet. If a future Bittensor runtime upgrade creates or removes TAO outside the block reward, that change enters the ledger at the next refresh, the same way the Sep 15 2026 top-up did.
+TAO has no team-controlled overhang. There was never a premine, so no foundation reserve, investor wallet or unscheduled pool is waiting to be released. The Opentensor Foundation publishes no TAO balance, and its known validator owner wallet holds under **1 TAO** that is not staked. Listed companies that keep TAO in their treasury and the trust products that hold it for investors are outside holders, not the team, and every coin they own is already part of the **11.73M** in circulation.
 
-## How TAO compares to other halving-schedule chains
+The thing to track is the chain itself. Both supply counters and the burn counter are read again at every rebuild. If an upgrade ever mints TAO outside the block reward, or the Foundation's wallets start sending out coins that were not counted, that outflow enters the sell side at the next refresh.
 
-TAO copies Bitcoin's shape: a hard cap of 21M coins and a reward that halves over time. The difference is the trigger. Bitcoin halves every 210,000 blocks, so its dates are fixed in advance. Bittensor halves when total issuance crosses set levels: the first came at 10.5M TAO in December 2025, cutting the reward from 1 TAO to 0.5 TAO a block, and the next comes at 15.75M TAO. Because recycled TAO is taken off the total, every recycled coin pushes the next halving a little later.
+## How TAO compares to other capped, halving-schedule chains
 
-The bigger difference is age. Bitcoin has already mined most of its 21M, so its 90-day supply growth sits near **0.20%**. TAO has issued only about 11.8M of its 21M, so the same 0.5-coin reward is a far larger share of what exists: **+2.67%** a quarter going forward, or roughly 11% a year before recycling. TAO is where Bitcoin was in its early years, when each halving still changed the supply picture a lot.
+TAO copies Bitcoin's shape: a **21M** cap, no premine, and a block reward that halves each time half of the remaining supply has been issued. The difference is what happens after a coin is minted. Bitcoin destroys nothing, so its supply only moves up along the schedule. TAO now burns a share of the coins sitting in its subnet pools every block, so its real supply runs below the schedule and the 21M cap can never be fully reached.
 
-Against uncapped proof-of-stake chains that burn part of their fees, Bittensor's recycling is small and lumpy. It depends on how many subnets sign up and shut down, not on everyday transfers, so it takes back only about 3% of new issuance. The cap, not the recycling, is what eventually ends TAO inflation.
+Against an uncapped proof-of-stake chain such as Ethereum, TAO looks the other way round. Ethereum has no cap, pays validators a reward that grows with the amount staked, and burns part of every fee, so its burn rises and falls with how busy the chain is. TAO's mint is fixed per block, whatever happens, and its new burn follows the size of the subnet pools rather than transaction traffic.
+
+Inside the AI token group, TAO stands apart because it has no vesting overhang. Many AI tokens launched with large team and investor allocations that still unlock month by month. With TAO, every coin that will ever exist comes from block rewards, so the supply picture is the mint, the burn and nothing else.
 
 ## What to watch in the next 90 days
 
-**From Dec 15 2026**, the much higher figure other trackers show for TAO should drop sharply, as their Sep 15 2026 catch-up jump leaves their 90-day window, and again around Jan 26 2027 when the Oct 27 2026 jump leaves it.
+**Jan 16 2027** marks one full month of the pool burn. If it holds near 1,065 TAO a day, it will have destroyed about **32K TAO** by then; a smaller pool total or a lower rate set by the chain's operators would shrink that number.
 
-**Subnet shutdowns** drive most of the recycling. The number of active Bittensor subnets rose from 129 to 137 during the window, and a busy month of shutdowns could lift the burn above 10,714 TAO.
+The Opentensor Foundation called the burn the first of several steps to tighten TAO's economics. Any follow-up upgrade in the first quarter of 2027 that changes the burn rate or adds a new removal would move the next reading.
 
-**Runtime upgrades** ship almost every week, with runtime 501 released on Dec 10 2026. Any upgrade that creates or removes TAO outside the block reward, like the Sep 15 2026 top-up, would change the reading.
+Coinbase staking went live on **Dec 17 2026**. It does not change the supply, but it shows how much TAO holders choose to keep earning on instead of trading.
 
-**The planned US Bittensor fund** from Grayscale, filed on Dec 30 2025 for a listing as GTAO, is still waiting on approval; a listing would add a buyer but would not change TAO supply.
-
-**Post-quantum keys**: new quantum-safe account types are live, and developers aim to let users register quantum-safe recovery keys by Mar 31 2027. It changes security, not supply.
+Other trackers' TAO supply figure has stood still since **Nov 17 2026**. When it catches up, expect their 90-day number to jump again for a few days, with no change in real issuance.
 
 ## Summary
 
-TAO supply grew a net **+4.13%** from Sep 11 to Dec 10 2026, and the next 90 days point to about **+2.67%**. The Bittensor block reward of 0.5 TAO, about 3,600 TAO a day, does almost all of the work, a one-time root pot top-up added 172,001 TAO on Sep 15 2026, and recycling took back only 10,714 TAO. The key risk is steady new supply that buyers must absorb every day until the next halving, around the start of 2030. The ceiling is fixed: Bittensor can never issue more than 21M TAO.
+TAO is inflationary by design: the Bittensor chain mints **0.5 TAO** every block, about **3,600 TAO a day**, under a **21M** cap, which added **323,917 TAO** between Sep 21 and Dec 20 2026. A pool burn that began on **Dec 16 2026** now destroys about **1,065 TAO a day**, so net supply growth falls from **+2.65%** in the last 90 days to about **+1.94%** in the next 90. There is no vesting, no team reserve and no buyback, which leaves the burn rate as the main thing that can change the picture. The next halving, about three years away, is the hard ceiling on how fast new TAO can arrive.
 
 ---
 
-*MrNasDog Pressure Framework analysis of TAO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 10 2026.*
+*MrNasDog Pressure Framework analysis of TAO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 20 2026.*

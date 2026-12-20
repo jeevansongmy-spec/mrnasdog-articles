@@ -1,6 +1,6 @@
 ---
 title:         "Is BEAM Inflationary? 0.00% Supply in 90 Days"
-description:   "How much new BEAM is coming? 0.00% in the next 90 days, −0.87% in the next year — checked Dec 10 2026."
+description:   "How much new BEAM is coming? 0.00% in the next 90 days, −0.87% in the next year — checked Dec 20 2026."
 canonical_url: "https://mrnasdog.com/research/beam"
 content_type:  "coin_hub"
 tags:          ["crypto", "beam", "beam", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # Is BEAM Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/beam, updated Dec 19 2026*
+*From https://mrnasdog.com/research/beam, updated Dec 20 2026*
 
-How much new BEAM is coming? **0.00%** in the next 90 days, **−0.87%** in the next year — checked Dec 10 2026.
+How much new BEAM is coming? **0.00%** in the next 90 days, **−0.87%** in the next year — checked Dec 20 2026.
 
 - **Signal today:** mixed for Beam
 - **MrNasDog score:** 5/10 — supply 4.5/5, demand 0.5/5
@@ -22,37 +22,37 @@ How much new BEAM is coming? **0.00%** in the next 90 days, **−0.87%** in the 
 
 ### Is BEAM inflationary or deflationary?
 
-BEAM is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and −0.87% over the next year (checked Dec 10 2026). New BEAM and removed BEAM about cancel out.
+BEAM is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and −0.87% over the next year (checked Dec 20 2026). New BEAM and removed BEAM about cancel out.
 
 ### What is the BEAM inflation rate in 2026?
 
-About −0.87% a year: that is how much BEAM supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 10 2026). That puts BEAM #76 of 102 coins we track for new supply (#1 = the most new supply).
+About −0.87% a year: that is how much BEAM supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 20 2026). That puts BEAM #75 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next BEAM token unlock?
 
-No dated BEAM unlock is scheduled in the next 90 days (checked Dec 10 2026).
+No dated BEAM unlock is scheduled in the next 90 days (checked Dec 20 2026).
 
 ### Is any BEAM burned or bought back?
 
-Not in a way that removes BEAM today: nothing takes BEAM off the market over the next 90 days (checked Dec 10 2026). The treasury burned 500M BEAM on Sep 20 2026, and the Foundation burned the 984.25M BEAM stolen in the Oct 29 2026 Binance hack. No burn is scheduled, and gas fees are no longer burned.
+Not in a way that removes BEAM today: nothing takes BEAM off the market over the next 90 days (checked Dec 20 2026). On Oct 29 2026 the Beam Foundation destroyed the 984.25M BEAM stolen in the Binance hack. Treasury burns come with no schedule (last one 500M BEAM on Sep 20 2026), and Beam network gas is not burned.
 
 ### Where does new BEAM supply come from?
 
-Almost no new BEAM reaches the market over the next 90 days (checked Dec 10 2026). No BEAM was minted in the last year, and every coin already counts as circulating. The Beam Foundation still holds 12.43B BEAM in its treasury, plus a 7.17B BEAM multisig wallet that has not moved since Dec 2023.
+Almost no new BEAM reaches the market over the next 90 days (checked Dec 20 2026). No BEAM was minted in the last 90 days and nobody holds the mint right today. Every coin already counts as circulating; the Beam treasury reported 12.43B BEAM on Sep 30 2026, and a 7.17B BEAM multisig has not moved since Dec 2023.
 
 ### How much BEAM is in circulation?
 
-About 57.5B BEAM is in circulation (checked Dec 10 2026). Over the next 90 days that changes 0.00%, and over a year −0.87%.
+About 57.5B BEAM is in circulation (checked Dec 20 2026). Over the next 90 days that changes 0.00%, and over a year −0.87%.
 
-### Does BEAM have more new supply than SENT, SEI or CRV?
+### Does BEAM have more new supply than CAP, SENT or SEI?
 
-Over the next 90 days (checked Dec 10 2026): BEAM 0.00%, SENT +48.06%, SEI +5.61%, CRV +1.92%. BEAM has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): BEAM 0.00%, CAP 0.00%, SENT +48.06%, SEI +5.61%. BEAM sits in the middle of these 4 coins.
 
 ## How fast Beam supply grows
 
-Beam's gaming and app network coin: no new BEAM in a year, and two burns took 2.58% of supply out in 90 days.
+Beam's games-and-apps chain coin: no new BEAM, and the 984.25M BEAM stolen from Binance were destroyed, so supply fell 1.71% in 90 days.
 
-Beam adds 0.00% new supply in the next 90 days and −0.87% over a year — supply scores 4.5/5 (flat), #76 of 102 for new supply.
+Beam adds 0.00% new supply in the next 90 days and −0.87% over a year — supply scores 4.5/5 (flat), #75 of 102 for new supply.
 
 ## How strong is Beam demand?
 
@@ -77,7 +77,7 @@ Treasury grows → price up · Treasury shrinks → price down. Now: ▲ up side
 | Jun 30 2026 | $149M |
 | Sep 30 2026 | $160M |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ### • Treasury BEAM
 
@@ -92,11 +92,11 @@ Foundation BEAM fell from 13.5B to 8.4B, then rose to 12.4B.
 | Jun 30 2026 | 8.4 B BEAM |
 | Sep 30 2026 | 12.4 B BEAM |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ### ▼ Beam chain use
 
-Beam chain use fell by about two-thirds from its July 2025 peak.
+Beam chain use is down about 80% from its July 2025 peak.
 
 Good for the price: More daily use. Bad for it: Use keeps falling. Right now it points down.
 
@@ -105,9 +105,9 @@ Good for the price: More daily use. Bad for it: Use keeps falling. Right now it 
 | Sep 30 2026 | 5.26 K txs |
 | Oct 31 2026 | 6.32 K txs |
 | Nov 30 2026 | 5.7 K txs |
-| Dec 10 2026 | 4.07 K txs |
+| Dec 20 2026 | 3.49 K txs |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ## Go deeper on Beam
 

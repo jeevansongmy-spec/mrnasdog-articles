@@ -1,28 +1,28 @@
 ---
-title:         "Hedera (HBAR) Tokenomics: +1.16% New Supply in 90 Days"
-description:   "As of Dec 10 2026, new Hedera supply runs at +1.16% over 90 days and +4.66% over 12 months."
+title:         "Hedera (HBAR) Tokenomics: +0.87% New Supply in 90 Days"
+description:   "As of Dec 20 2026, new Hedera supply runs at +0.87% over 90 days and +3.55% over 12 months."
 canonical_url: "https://mrnasdog.com/research/hbar"
 content_type:  "coin_hub"
 tags:          ["crypto", "hbar", "hedera", "should-i-buy"]
 published:     true
 ---
-# Hedera (HBAR) Tokenomics: +1.16% New Supply in 90 Days
+# Hedera (HBAR) Tokenomics: +0.87% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/hbar (checked Dec 19 2026)*
+*Originally published at https://mrnasdog.com/research/hbar (checked Dec 20 2026)*
 
-As of Dec 10 2026, new Hedera supply runs at **+1.16%** over 90 days and **+4.66%** over 12 months.
+As of Dec 20 2026, new Hedera supply runs at **+0.87%** over 90 days and **+3.55%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 19 2026)
+- **Long-run signal:** mixed (Dec 20 2026)
 - **Score:** 4.5/10 — supply 2/5, demand 2.5/5
-- **New supply:** +1.16% in 90 days · +4.66% in a year
+- **New supply:** +0.87% in 90 days · +3.55% in a year
 - **Demand:** modest (2.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## How fast Hedera supply grows
 
-Hedera mints nothing, but its Council keeps releasing reserve HBAR: 496.07M in 90 days, +1.12% supply, no burn. A 3.83B HBAR grant is still listed and unpaid.
+Hedera cannot mint HBAR, but the Council released 517.60M HBAR from its reserve in 90 days and nothing burns. Supply up about 1.17%, about 0.87% next, with 5.65B HBAR still held back.
 
-New HBAR: +1.16% in 90 days, +4.66% in a year. Supply score 2/5, "growing", #42 of 102 for new supply.
+New HBAR: +0.87% in 90 days, +3.55% in a year. Supply score 2/5, "growing", #45 of 102 for new supply.
 
 ## The things that move Hedera
 
@@ -30,18 +30,18 @@ New HBAR: +1.16% in 90 days, +4.66% in a year. Supply score 2/5, "growing", #42 
 
 ### ▲ ETF holdings
 
-Only US HBAR ETF holds about 69% more HBAR than end-2025.
+ETF holds 69% more HBAR than end-2025; flat since Sep 30.
 
 ETF holds more → price up · ETF holds less → price down. Right now it points up.
 
 | Date | Canary HBAR ETF |
 |---|---|
-| Sep 30 2026 | 807 M HBAR |
 | Oct 9 2026 | 806 M HBAR |
 | Oct 22 2026 | 801 M HBAR |
 | Oct 30 2026 | 799 M HBAR |
+| Dec 18 2026 | 798 M HBAR |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ### ▲ Big-name members
 
@@ -60,7 +60,7 @@ Council plans to buy Hashgraph; Apex joined, Hitachi left.
 | Nov 11 2026 | Apex Group joins |
 | Nov 12 2026 | Vote: buy Hashgraph |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ## HBAR demand
 
@@ -72,31 +72,31 @@ Members get the rest of the Hedera demand read on mrnasdog.com.
 
 ### Is Hedera (HBAR) inflationary or deflationary?
 
-Hedera (HBAR) is inflationary right now: its supply changes +1.16% over the next 90 days and +4.66% over the next year (checked Dec 10 2026). More HBAR is added than removed.
+Hedera (HBAR) is inflationary right now: its supply changes +0.87% over the next 90 days and +3.55% over the next year (checked Dec 20 2026). More HBAR is added than removed.
 
 ### What is the HBAR inflation rate in 2026?
 
-About +4.66% a year: that is how much Hedera (HBAR) supply changes over the next 12 months, with +1.16% in the next 90 days (checked Dec 10 2026). That puts HBAR #42 of 102 coins we track for new supply (#1 = the most new supply).
+About +3.55% a year: that is how much Hedera (HBAR) supply changes over the next 12 months, with +0.87% in the next 90 days (checked Dec 20 2026). That puts HBAR #45 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next HBAR token unlock?
 
-No dated Hedera (HBAR) unlock is scheduled in the next 90 days (checked Dec 10 2026). New HBAR still arrives: about 516M HBAR in 90 days.
+No dated Hedera (HBAR) unlock is scheduled in the next 90 days (checked Dec 20 2026). New HBAR still arrives: about 388M HBAR in 90 days.
 
 ### Does Hedera burn or buy back HBAR?
 
-Not in a way that removes HBAR today: nothing takes HBAR off the market over the next 90 days (checked Dec 10 2026). Nothing takes HBAR back: fees go to node operators, the network and stakers instead of being burned, and there is no buyback. Staked HBAR has no lockup and still counts as circulating.
+Not in a way that removes HBAR today: nothing takes HBAR off the market over the next 90 days (checked Dec 20 2026). No burn, no buyback. Fees go to nodes, stakers and the network's fee account, and staking never locks coins, so nothing takes HBAR out of the market.
 
 ### Where does new HBAR supply come from?
 
-In our count, about 516M new HBAR reaches the market over the next 90 days (checked Dec 10 2026). How it works: No HBAR is minted, but the Hedera Council released 496.07M HBAR from its reserve in 90 days: 450M in two October 2026 batches, 28M on Oct 15 and staff pay. About 36.13M more is due around Dec 31 2026, and 5.67B HBAR still sits in the reserve.
+In our count, about 388M new HBAR reaches the market over the next 90 days (checked Dec 20 2026). How it works: The Hedera Council released 517.60M HBAR from its reserve in 90 days (Sep 21 to Dec 20 2026): 479.95M in Council and ecosystem payouts, 37.65M to staff. Hedera never mints new HBAR.
 
 ### How much HBAR is in circulation?
 
-About 44.3B HBAR is in circulation (checked Dec 10 2026). Over the next 90 days that changes +1.16%, and over a year +4.66%.
+About 44.3B HBAR is in circulation (checked Dec 20 2026). Over the next 90 days that changes +0.87%, and over a year +3.55%.
 
-### Does HBAR have more new supply than GRAM, SHIB or CRO?
+### Does HBAR have more new supply than GRAM, TAO or SHIB?
 
-Over the next 90 days (checked Dec 10 2026): HBAR +1.16%, GRAM +3.85%, SHIB 0.00%, CRO +7.00%. HBAR sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): HBAR +0.87%, GRAM +3.85%, TAO +1.94%, SHIB 0.00%. HBAR sits in the middle of these 4 coins.
 
 ## Go deeper on Hedera
 

@@ -1,6 +1,6 @@
 ---
 title:         "Ethena (ENA) Supply & Demand: +2.07% New Supply in 90 Days"
-description:   "Ethena (ENA) supply changes +2.07% over the next 90 days and +8.28% over a year (checked Dec 11 2026)."
+description:   "Ethena (ENA) supply changes +2.07% over the next 90 days and +8.28% over a year (checked Dec 20 2026)."
 canonical_url: "https://mrnasdog.com/research/ena"
 content_type:  "coin_hub"
 tags:          ["crypto", "ena", "ethena", "should-i-buy"]
@@ -8,21 +8,21 @@ published:     true
 ---
 # Ethena (ENA) Supply & Demand: +2.07% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ena · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/ena · checked Dec 20 2026*
 
-Ethena (ENA) supply changes **+2.07%** over the next 90 days and **+8.28%** over a year (checked Dec 11 2026).
+Ethena (ENA) supply changes **+2.07%** over the next 90 days and **+8.28%** over a year (checked Dec 20 2026).
 
-- **Long-run signal:** mixed (by the law of supply and demand)
-- **Score:** 4/10 — supply 1.5/5, demand 2.5/5
+- **Long-run signal:** negative (by the law of supply and demand)
+- **Score:** 3.5/10 — supply 1/5, demand 2.5/5
 - **New supply:** +2.07% in 90 days · +8.28% in a year
 - **Demand:** modest (2.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Supply: how much new ENA is coming
 
-Ethena's investor unlocks ended on Oct 5 2026; the team still unlocks 93.75M ENA a month, and the approved buyback waits for USDe to reach $7.5B.
+Ethena's 15B ENA is past its big unlock: investors' last 1.41B came free on Oct 5 2026, and only team coins still unlock, 93.75M a month.
 
-Over the next 90 days ENA supply changes +2.07%; across a full year, +8.28%. That puts supply at 1.5/5 (heavy).
+Over the next 90 days ENA supply changes +2.07%; across a full year, +8.28%. That puts supply at 1/5 (very heavy).
 
 ## How strong is Ethena demand?
 
@@ -36,7 +36,7 @@ Besides supply and demand, we track 2 price drivers for Ethena: 2 ▲ and 0 ▼ 
 
 ### ▲ USDe supply
 
-USDe holding near $4.7B; Tether plans to invest in Ethena.
+USDe holding near $4.8B; Tether plans to invest in Ethena.
 
 Good for the price: More USDe in use. Bad for it: USDe shrinks. Now: ▲ up side.
 
@@ -45,9 +45,9 @@ Good for the price: More USDe in use. Bad for it: USDe shrinks. Now: ▲ up side
 | Sep 30 2026 | 4.9 B USDe |
 | Oct 31 2026 | 4.53 B USDe |
 | Nov 30 2026 | 4.94 B USDe |
-| Dec 19 2026 | 4.76 B USDe |
+| Dec 21 2026 | 4.83 B USDe |
 
-*Checked Dec 11 2026*
+*Checked Dec 20 2026*
 
 ### ▲ StablecoinX's ENA
 
@@ -64,37 +64,37 @@ Held ~3.0B ENA at Sep 30; sale lock ended Oct 5.
 | Oct 5 2026 | ENA lock-ups end |
 | Nov 16 2026 | Q3: still ~3.0B ENA |
 
-*Checked Dec 11 2026*
+*Checked Dec 20 2026*
 
 ## Ethena supply questions, answered
 
 ### Is Ethena (ENA) inflationary or deflationary?
 
-As of Dec 11 2026, Ethena (ENA) supply moves +2.07% in 90 days and +8.28% in a year, so ENA is inflationary. New ENA outweighs what is burned or bought back.
+As of Dec 20 2026, Ethena (ENA) supply moves +2.07% in 90 days and +8.28% in a year, so ENA is inflationary. New ENA outweighs what is burned or bought back.
 
 ### What is the ENA inflation rate in 2026?
 
-Ethena (ENA) supply grows +8.28% over the next 12 months and +2.07% over the next 90 days (checked Dec 11 2026). That puts ENA #30 of 102 coins we track for new supply (#1 = the most new supply).
+Ethena (ENA) supply grows +8.28% over the next 12 months and +2.07% over the next 90 days (checked Dec 20 2026). That puts ENA #29 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ENA token unlock?
 
-The next Ethena (ENA) unlock we track is on Jan 5 2027: about 93.8M ENA, 0.69% of the ENA in circulation (Team unlock). Checked Dec 11 2026.
+The next Ethena (ENA) unlock we track is on Jan 5 2027: about 93.8M ENA, 0.69% of the ENA in circulation (Monthly unlock · Team). Checked Dec 20 2026.
 
 ### Does Ethena burn or buy back ENA?
 
-Not in a way that removes ENA today: nothing takes ENA off the market over the next 90 days (checked Dec 11 2026). No burn and no buyback yet. The buyback holders approved waits until USDe averages $7.5B; it peaked at $4.99B in November.
+Not in a way that removes ENA today: nothing takes ENA off the market over the next 90 days (checked Dec 20 2026). No burn and no buyback yet. The buyback holders approved waits until USDe averages $7.5B; it is near $4.76B.
 
 ### Where does new ENA supply come from?
 
-In our count, about 281M new ENA reaches the market over the next 90 days (checked Dec 11 2026). How it works: 1.78B ENA came free between Sep 12 and Dec 11 2026, most of it the investors' last 1.41B on Oct 5. The next 90 days bring only the team's 281.25M.
+In our count, about 281M new ENA reaches the market over the next 90 days (checked Dec 20 2026). How it works: 1.78B ENA came free between Sep 21 and Dec 20 2026, most of it the investors' last 1.41B on Oct 5. The next 90 days bring only the team's 281M.
 
 ### How much ENA is in circulation?
 
-Ethena (ENA) has about 13.6B coins in circulation as of Dec 11 2026; the next 90 days change that by +2.07% (+8.28% over a year).
+Ethena (ENA) has about 13.6B coins in circulation as of Dec 20 2026; the next 90 days change that by +2.07% (+8.28% over a year).
 
-### Does ENA have more new supply than PIEVERSE, M or JST?
+### Does ENA have more new supply than OKB, AAVE or PIEVERSE?
 
-Over the next 90 days (checked Dec 11 2026): ENA +2.07%, PIEVERSE +21.84%, M +1.44%, JST −1.21%. ENA sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): ENA +2.07%, OKB 0.00%, AAVE +0.12%, PIEVERSE +21.84%. ENA sits in the middle of these 4 coins.
 
 ## Where to read the rest of ENA
 

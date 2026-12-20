@@ -1,28 +1,28 @@
 ---
-title:         "Cronos (CRO) Supply & Demand: +7.00% New Supply in 90 Days"
-description:   "Cronos (CRO) supply changes +7.00% over the next 90 days and +27.73% over a year (checked Dec 10 2026)."
+title:         "Cronos (CRO) Supply & Demand: −8.40% Supply in 90 Days"
+description:   "Cronos (CRO) supply changes −8.40% over the next 90 days and −8.40% over a year (checked Dec 20 2026)."
 canonical_url: "https://mrnasdog.com/research/cro"
 content_type:  "coin_hub"
 tags:          ["crypto", "cro", "cronos", "should-i-buy"]
 published:     true
 ---
-# Cronos (CRO) Supply & Demand: +7.00% New Supply in 90 Days
+# Cronos (CRO) Supply & Demand: −8.40% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/cro · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/cro · checked Dec 20 2026*
 
-Cronos (CRO) supply changes **+7.00%** over the next 90 days and **+27.73%** over a year (checked Dec 10 2026).
+Cronos (CRO) supply changes **−8.40%** over the next 90 days and **−8.40%** over a year (checked Dec 20 2026).
 
-- **Long-run signal:** negative (by the law of supply and demand)
-- **Score:** 3.5/10 — supply 0.5/5, demand 3/5
-- **New supply:** +7.00% in 90 days · +27.73% in a year
+- **Long-run signal:** mixed (by the law of supply and demand)
+- **Score:** 8/10 — supply 5/5, demand 3/5
+- **New supply:** −8.40% in 90 days · −8.40% in a year
 - **Demand:** moderate (3/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## CRO supply
 
-Cronos releases 1.17B CRO a month from its locked reserve, far more than it burns, so supply grew 6.62% in 90 days. A vote on burning 50B CRO closes Dec 17 2026.
+Cronos added 3.50B CRO from its reserve in 90 days, but a vote passed on Dec 17 2026 ends new coins and starts a 50B CRO burn on Jan 12 2027.
 
-Over the next 90 days CRO supply changes +7.00%; across a full year, +27.73%. That puts supply at 0.5/5 (flooding), #13 of 102 for new supply.
+Over the next 90 days CRO supply changes −8.40%; across a full year, −8.40%. That puts supply at 5/5 (shrinking), #111 of 102 for new supply.
 
 ## CRO demand
 
@@ -36,7 +36,7 @@ Besides supply and demand, we track 3 price drivers for Cronos: 0 ▲ and 2 ▼ 
 
 ### • Trump Media's CRO
 
-Notes repaid with bitcoin loans; no CRO sale in filings.
+Trump Media merged with fusion firm TAE; no CRO sale filed.
 
 ▲ Price up if: Trump Media keeps CRO. ▼ Price down if: Trump Media sells CRO.
 
@@ -47,11 +47,11 @@ Notes repaid with bitcoin loans; no CRO sale in filings.
 | Jun 30 2026 | 756 M CRO |
 | Sep 30 2026 | 756 M CRO |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ### ▼ Crypto.com itself
 
-Still no new reserve proof since 2022; questions raised Nov 29.
+Nebraska sued Dec 17; reserve proof still dates to 2022.
 
 Crypto.com grows → price up · Crypto.com in trouble → price down. Now: ▼ down side.
 
@@ -61,12 +61,12 @@ Crypto.com grows → price up · Crypto.com in trouble → price down. Now: ▼ 
 | Jul 16 2026 | Citadel invests $400M |
 | Aug 30 2026 | Chain halt + rollback |
 | Sep 29 2026 | House probe letter |
-| Oct 13 2026 | Probe answers due |
 | Oct 27 2026 | US retail perps launch |
 | Nov 2 2026 | Hong Kong app to close |
 | Nov 29 2026 | Reserve proof questioned |
+| Dec 17 2026 | Nebraska sues Crypto.com |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ### ▼ CRO ETFs
 
@@ -83,37 +83,37 @@ A CRO ETF is approved → price up · Filings get pulled → price down. Now: �
 | May 19 2026 | Blue Chip ETF pulled |
 | Aug 13 2026 | Truth CRO ETF pulled |
 
-*Checked Dec 10 2026*
+*Checked Dec 20 2026*
 
 ## CRO tokenomics: questions and answers
 
 ### Is Cronos (CRO) inflationary or deflationary?
 
-As of Dec 10 2026, Cronos (CRO) supply moves +7.00% in 90 days and +27.73% in a year, so CRO is inflationary. New CRO outweighs what is burned or bought back.
+As of Dec 20 2026, Cronos (CRO) supply moves −8.40% in 90 days and −8.40% in a year, so CRO is deflationary. Burns or buybacks take out more CRO than is created.
 
 ### What is the CRO inflation rate in 2026?
 
-Cronos (CRO) supply grows +27.73% over the next 12 months and +7.00% over the next 90 days (checked Dec 10 2026). That puts CRO #13 of 102 coins we track for new supply (#1 = the most new supply).
+Cronos (CRO) supply shrinks −8.40% over the next 12 months and −8.40% over the next 90 days (checked Dec 20 2026).
 
 ### When is the next CRO token unlock?
 
-No dated Cronos (CRO) unlock is scheduled in the next 90 days (checked Dec 10 2026). New CRO still arrives: about 3.64B CRO in 90 days.
+No dated Cronos (CRO) unlock is scheduled in the next 90 days (checked Dec 20 2026). New CRO still arrives: about 35.9M CRO in 90 days.
 
 ### Does Cronos burn or buy back CRO?
 
-Not in a way that removes CRO today: nothing takes CRO off the market over the next 90 days (checked Dec 10 2026). Holders voted to burn 228M CRO on Oct 3 2026; the monthly burns paid for by app revenue are still tiny and stay in the circulating count.
+Yes. In our count, about 4.5B CRO is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 20 2026). How it works: Holders voted on Dec 17 2026 to burn 50B CRO of the reserve; the 4.50B CRO that already unlocked must go to the burn pot before Jan 12 2027.
 
 ### Where does new CRO supply come from?
 
-In our count, about 3.64B new CRO reaches the market over the next 90 days (checked Dec 10 2026). How it works: A locked Strategic Reserve releases 1.17B CRO every month until March 2030, and stakers earn new CRO at a rate that shrinks 6.8% a month.
+In our count, about 35.9M new CRO reaches the market over the next 90 days (checked Dec 20 2026). How it works: The reserve unlocked 3.50B CRO in the last 90 days, but from the Jan 12 2027 upgrade no new CRO is made and the locked reserve goes to a burn instead.
 
 ### How much CRO is in circulation?
 
-Cronos (CRO) has about 52B coins in circulation as of Dec 10 2026; the next 90 days change that by +7.00% (+27.73% over a year).
+Cronos (CRO) has about 53.2B coins in circulation as of Dec 20 2026; the next 90 days change that by −8.40% (−8.40% over a year).
 
-### Does CRO have more new supply than SHIB, TAO or QNT?
+### Does CRO have more new supply than QNT, PEPE or OKB?
 
-Over the next 90 days (checked Dec 10 2026): CRO +7.00%, SHIB 0.00%, TAO +2.67%, QNT 0.00%. CRO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): CRO −8.40%, QNT 0.00%, PEPE 0.00%, OKB 0.00%. CRO has the least new supply of these 4 coins.
 
 ## Read more on CRO
 

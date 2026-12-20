@@ -1,6 +1,6 @@
 ---
 title:         "QNT Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "QNT supply is roughly steady: +0.08% in 90 days. No QNT created since 2018; a Quant team wallet let 12,002 QNT out in October 2026. Flat for the next 90."
+description:   "QNT supply is roughly steady: +0.08% in 90 days. No QNT minted since 2019; one Quant team wallet released 12,002 QNT in October 2026. Flat for the next 90."
 canonical_url: "https://mrnasdog.com/research/qnt/inflation"
 tags:          ["crypto", "qnt", "quant", "interoperability"]
 published:     true
@@ -12,68 +12,66 @@ Looking for the buy-or-sell answer? It is on the QNT coin page, with demand and 
 
 # QNT Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-**QNT supply is roughly steady**: from Sep 11 to Dec 10 2026 it rose about **+0.08%**, and the next 90 days look flat at about **0.00%**. Quant has not created a single new QNT since Jun 25 2018, there is no staking pay and no vesting left, so the only new coins on the market came from one Quant team wallet that released **12,002 QNT** on Oct 6 and Oct 10 2026. Against that, holders lost **15.45 QNT** by mistake, and the market-data reading of **+0.09%** agrees with ours.
+QNT supply is roughly steady. Quant does not create new QNT: there are no block rewards, no staking pay and no vesting left, and the countable supply stops at **14.61M** QNT. From Sep 21 to Dec 20 2026 the only new supply was **12,002 QNT** let out by one Quant team wallet, against about **14 QNT** lost by mistake, so supply rose **+0.08%**; our supply tracker read **+0.07%** for the same 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Sep 11 to Dec 10 2026, QNT's circulating supply grew by a net **+0.08%**, all of it from a single release out of a Quant team wallet. The monitor reads **+0.09%** for the same 90 days, a gap of only **0.01 percentage points**, so the QNT coin page carries no warning note. For the next 90 days the expected change is about **0.00%**: no QNT is being minted, no unlock is scheduled, and the team wallet has no published plan for another release. In one line, QNT is a **closed-supply token with a small company reserve**, where the only thing that can move the count is Quant itself.
+Over the 90 days to Dec 20 2026, QNT supply grew by **+0.08%**, and for the next 90 days we expect it to stay about flat at **0.00%**. Our supply tracker shows **+0.07%** over the same window, a difference of about **0.01** points, so the coin page carries no warning note. The label is **Mixed flows · supply roughly steady**: one small release from a team wallet, a tiny loss of coins on the other side, and nothing else. For a token worth about **$1.78B**, a release of 12,002 QNT is close to **$1.5M** at today's price of about **$122.6**.
 
 ## Sell pressure: where new QNT comes from
 
-Protocol inflation for QNT is **0**. QNT is an ERC-20 token on Ethereum with no block rewards and no staking pay. All 24,431,259 QNT ever created were made in one sale-day batch on Jun 25 2018, and no new QNT has appeared in the more than seven years since. The token contract shows a much larger total of 45,467,000 QNT, but that number was written into the code at launch and never changes; it is not the real count of coins.
+Protocol inflation is **zero**. QNT is a token on Ethereum, not its own chain, so nobody is paid in new QNT for running the network. Every coin came out of the 2018 token sale contract, and its admin wallet last acted on **Jun 8 2019**.
 
-One honest caveat belongs here. The 2018 sale contract can still create QNT if its owner key restarts the sale or records more presale buyers, up to about **27.5M QNT** on paper. That key has not sent a transaction since Jun 8 2019, and no new QNT was created in this window, so the row stays at zero, but QNT's fixed supply rests on that key staying quiet, not on code that forbids new coins.
+Vesting unlocks are **zero**. The sale buyers and the company got their coins years ago, and no vesting contract holds QNT today.
 
-Vesting unlocks are **0**. Staff coins finished vesting in 2019, and no QNT sits in a vesting contract today, so no locked batch is waiting to open.
+Foundation and unscheduled unlocks are **12,002 QNT**. Quant keeps two team wallets that are not counted as circulating. One of them sent out **2,001 QNT** on Oct 6 2026 and **10,001 QNT** on Oct 10 2026, each time starting with a 1 QNT test transfer, all to one address that passed the coins on. Those coins now count as circulating. There is no public schedule for more, so the next 90 days book **zero** here.
 
-Foundation and unscheduled unlocks are **12,002 QNT**. Quant keeps a small reserve outside the circulating count in two team wallets. Team wallet 2 sent out 2,001 QNT on Oct 6 2026 and 10,001 QNT on Oct 10 2026, which moved those coins into the market count; it now holds 30,376 QNT. There is no schedule for further releases, so the next 90 days count nothing from this source until a new release is seen.
-
-Long-term locked or bankruptcy supply is **0**. No court case or failed company holds QNT for a later payout. The 9.55M QNT that Quant sent into the token's own address on Sep 14 2018 can never move again, so it is gone rather than waiting.
+Long-term locked or bankruptcy holdings are **zero**. No court estate, failed lender or long lock sits on QNT outside the circulating supply.
 
 ## Buy pressure: where new QNT goes
 
-The programmatic buyback is **0**. Quant sells its Overledger and Fusion software to banks and firms, but QNT holders have no claim on that revenue, and no contract uses it to buy QNT.
+There is no programmatic buyback. Quant earns money by selling software licences to banks and companies, and none of that money is tied to buying QNT on the market.
 
-The protocol fee burn is **0**. Using QNT does not destroy any of it, so there is no burn to offset new coins.
+There is no fee burn. Using Quant's network, including the Fusion rollup that opened to the public on Nov 23 2026, does not destroy any QNT.
 
-The Foundation buy is **0**. Quant has announced no plan to buy QNT on the market. Licence fees that clients pay in QNT land with the company, and those coins already count as circulating.
+There is no foundation buying. Quant has not announced any purchase of QNT for its own treasury.
 
-The new long-term lock is **0**. QNT staking for node operators on the Fusion network is still in testing, with no start date, and coins bridged from Ethereum to other chains still count as circulating.
+There is no new long-term lock. QNT staking for node operators is still being built and has no start date. Coins moved to Solana or onto Fusion still count as circulating, so they take nothing out.
 
-One small extra row exists: coins sent to the token's own address. Between Sep 11 and Dec 10 2026, holders made 25 transfers that sent **15.45 QNT** into the QNT contract by mistake. Nothing can move coins out of that address, so they are lost for good, a steady but tiny drain.
+The only coins that left the supply were about **14.18 QNT** sent by mistake to the token's own contract address, where no one can ever move them again. That is too small to matter, but it is real, and it keeps happening at about the same slow pace.
 
 ## Foundation and overhang
 
-Quant's reserve outside the market count is small. Team wallet 1 holds **25,939 QNT** and did not move in the window. Team wallet 2 holds **30,376 QNT** after its October release. Together they come to about 56,315 QNT, less than 0.4% of the circulating supply, and both trace back on-chain to the company's original 2018 allocation.
+The overhang is small. The two Quant team wallets outside the circulating supply hold **30,376 QNT** (the wallet that released coins in October) and **25,938.84 QNT** (Quant Team Wallet 1, unchanged in the window). Together that is about **56.31K QNT**, or **0.39%** of the circulating supply. If all of it came out at once, supply would rise by less than half a percent.
 
-The larger overhang is a capacity, not a balance: the dormant 2018 sale contract and its owner key, which could create up to about 27.5M QNT if they ever woke up. Any new QNT would show on-chain the same day.
+A second, much larger risk is only on paper. The 2018 sale contract can still create new QNT if its admin wallet sends the right commands, up to about **27.5M** more coins under the contract's own caps. That admin wallet has made no transaction since **2019**, and none happened between Sep 21 and Dec 20 2026. We do not count it as a release, but it is why we never call QNT's supply permanently fixed.
 
-Two older wallets that trackers link to the founder hold **599,999 QNT** and **600,000 QNT**, and both moved some coins on Sep 29 2026. Those coins already count as circulating, so a sale from them would add selling but no new supply. We re-read every one of these wallets at each rebuild: if either team wallet's balance falls between checks, the outflow enters the Foundation row at the next refresh.
+Large holders did move coins inside the circulating supply this autumn. One old wallet sent out about **492.72K QNT** and two others about **48.58K QNT** between them after the late-September rally. Those coins were already counted, so they can add selling on the market but add no new supply.
 
-## How QNT compares to other enterprise and payments chains
+## How QNT compares to other interoperability tokens
 
-Most payments and enterprise tokens still have a big pool of company coins to hand out. Some release coins from a company escrow on a fixed calendar, others pay new tokens to validators or stakers every day, and some keep large treasuries that fund grants and partners. In each case the market has to absorb a steady stream of fresh supply, whatever the price does.
+Most tokens that connect blockchains pay for security with new coins. Polkadot and Cosmos pay stakers in fresh DOT and ATOM every day, so their supply grows on a schedule whether or not anyone uses the network. QNT has nothing like that: no staking pay, no block rewards, and no emission curve.
 
-QNT works the other way. Its supply was fixed in a single 2018 batch, more than a third of what was created was locked away for good that same year, and the company now keeps only about 56,315 QNT outside the market count. There is no emission schedule, no validator pay and no unlock calendar, so the supply side of QNT barely moves; the 12,002 QNT October release was the only change in this window.
+Chainlink is the closer match. LINK also has a fixed number of coins, and its new circulating supply comes from reserve wallets that the team releases from time to time. QNT works the same way, but its reserve outside circulation is tiny, about **56.31K QNT**, so a release moves the supply by a fraction of a percent rather than by whole percentage points.
 
-The trade-off is that QNT also has no built-in buyer. Unlike tokens with a fee burn or a revenue buyback, nothing in QNT's design takes coins off the market when Quant's bank business grows. Whether more use of Quant's software turns into demand for the token is a question for the Demand side of the coin page, not the supply ledger.
+XRP sits at the other end: its company releases coins from escrow on a monthly rhythm. QNT has no escrow and no calendar, which makes its supply one of the quietest in this group.
 
 ## What to watch in the next 90 days
 
-Watch Quant team wallet 2 and its **30,376 QNT**: its last releases came on Oct 6 and Oct 10 2026, and any new outflow would be the first supply change since then.
+**The two team wallets.** The October releases came on Oct 6 and Oct 10 2026. If the 30,376 QNT wallet or Quant Team Wallet 1 sends coins out again before Mar 20 2027, that amount becomes new supply at the next check.
 
-Watch the 2018 sale contract's owner key, quiet since Jun 8 2019: any new QNT it creates would show up as fresh supply on the same day.
+**QNT staking.** Quant's developer guide still lists staking as coming with a testnet release in its Quant Connect dashboard, with no date. If staking starts and locks coins away from trading, it could pull QNT off the market, but only once it is live.
 
-Watch for a start date for QNT staking on Fusion, whose mainnet opened to the public on Nov 23 2026; staking with a lock-up could take coins out of the circulating count for the first time.
+**The old sale contract.** Its admin wallet has been silent since 2019. Any transaction from it would be the first sign of new QNT being created, and we read it at every rebuild.
 
-Watch the two founder-linked wallets of about 600,000 QNT each, which last moved coins on Sep 29 2026: a move to exchanges would add selling, though not new supply.
-
-Watch The Clearing House's tokenized deposit network, which picked Quant on Sep 24 2026 and aims to go live in 2027: if banks must pay fees in QNT, Quant could become a regular holder or buyer.
+**Fusion use.** Fusion opened to the public on Nov 23 2026. Whether its users must hold or pay QNT will decide if real use turns into buying, so we will watch for fee rules in Quant's updates.
 
 ## Summary
 
-QNT's supply rose about **+0.08%** from Sep 11 to Dec 10 2026, close to the market-data reading of **+0.09%**, and the next 90 days look flat. No new QNT has been made since Jun 25 2018; the only new coins came from a **12,002 QNT** release out of a Quant team wallet in October 2026. The main supply risk is the dormant 2018 sale contract, which could still create up to about 27.5M QNT if its owner key were used. With about 56,315 QNT left in Quant's reserve outside the market count and no burn or buyback, QNT is a closed-supply token whose count barely changes unless Quant itself acts.
+QNT supply rose **+0.08%** in the 90 days to Dec 20 2026, all from **12,002 QNT** released by one Quant team wallet on Oct 6 and Oct 10.
 
----
+Quant creates no new QNT, pays no staking rewards, runs no buyback and burns no fees, so the next 90 days look flat at **0.00%**.
 
-*MrNasdog Pressure Framework analysis of QNT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 10 2026.*
+Only about **56.31K QNT** sits outside the circulating supply in two team wallets, less than half a percent of the coins already trading.
+
+The one thing that could change the picture is the 2018 sale contract, which can still create coins; its admin wallet has been silent since 2019.
