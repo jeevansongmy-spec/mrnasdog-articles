@@ -1,6 +1,6 @@
 ---
 title:         "Ondo Finance (ONDO) Supply & Demand: +35.12% New Supply in 90 Days"
-description:   "Ondo Finance (ONDO) supply changes +35.12% over the next 90 days and +35.12% over a year (checked Dec 11 2026)."
+description:   "Ondo Finance (ONDO) supply changes +35.12% over the next 90 days and +35.12% over a year (checked Dec 21 2026)."
 canonical_url: "https://mrnasdog.com/research/ondo"
 content_type:  "coin_hub"
 tags:          ["crypto", "ondo", "ondofinance", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # Ondo Finance (ONDO) Supply & Demand: +35.12% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ondo · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/ondo · checked Dec 21 2026*
 
-Ondo Finance (ONDO) supply changes **+35.12%** over the next 90 days and **+35.12%** over a year (checked Dec 11 2026).
+Ondo Finance (ONDO) supply changes **+35.12%** over the next 90 days and **+35.12%** over a year (checked Dec 21 2026).
 
 - **Long-run signal:** negative (by the law of supply and demand)
 - **Score:** 2.5/10 — supply 0/5, demand 2.5/5
@@ -24,22 +24,22 @@ Besides supply and demand, we track 2 price drivers for Ondo Finance: 1 ▲ and 
 
 ### ▲ Ondo tokenized assets
 
-Treasury tokens flat near $2.7B; Cboe deal signed Dec 9 2026.
+Tokenized stocks hold near $1.44B; treasury tokens flat near $2.7B.
 
 More money tokenized → price up · Money leaves → price down. Right now it points up.
 
 | Date | Treasury tokens (USDY+OUSG) | Tokenized stocks |
 |---|---|---|
 | Oct 31 2026 | $2.7B | $1.37B |
-| Nov 21 2026 | — | $1.36B |
-| Nov 30 2026 | $2.69B | — |
-| Dec 11 2026 | $2.67B | — |
+| Nov 30 2026 | $2.69B | $1.44B |
+| Dec 16 2026 | — | $1.44B |
+| Dec 21 2026 | $2.68B | — |
 
-*Checked Dec 11 2026*
+*Checked Dec 21 2026*
 
 ### ▼ Who runs Ondo
 
-Founder's death left control of Ondo in a Delaware court fight.
+Court backed founder's mother Dec 18; appeal and trial still ahead.
 
 Good for the price: Clear, stable leadership. Bad for it: Long court fight. Now: ▼ down side.
 
@@ -50,19 +50,21 @@ Good for the price: Clear, stable leadership. Bad for it: Long court fight. Now:
 | Jul 24 2026 | Mother sues to oust CEO |
 | Sep 3 2026 | Court keeps De Bode |
 | Sep 24 2026 | Sale report; Ondo denies |
-| No date yet | Delaware court ruling (coming) |
+| Dec 18 2026 | Court sides with mother |
+| Jan 2027 | Trial on duty claims (coming) |
+| Feb 2027 | Estate tax bill due (coming) |
 
-*Checked Dec 11 2026*
+*Checked Dec 21 2026*
 
 ## Supply: how much new ONDO is coming
 
-Ondo Finance's governance token: no new supply for 90 days, then 1.71B ONDO unlocks on Jan 18 2027 with nothing on the buy side.
+ONDO stayed flat for 90 days, then 1.71B coins unlock on Jan 18 2027, about 35% more in one day, with no buyback or burn to meet them.
 
 Over the next 90 days ONDO supply changes +35.12%; across a full year, +35.12%. That puts supply at 0/5 (extreme), #2 of 102 for new supply.
 
 ## How strong is Ondo Finance demand?
 
-People's appetite for Ondo Finance is **modest**: 2.5/5, ranked #47 of 111.
+People's appetite for Ondo Finance is **modest**: 2.5/5, ranked #45 of 111.
 
 Extra Ondo Finance demand detail for members stays on the live page.
 
@@ -70,31 +72,31 @@ Extra Ondo Finance demand detail for members stays on the live page.
 
 ### Is Ondo Finance (ONDO) inflationary or deflationary?
 
-As of Dec 11 2026, Ondo Finance (ONDO) supply moves +35.12% in 90 days and +35.12% in a year, so ONDO is inflationary. New ONDO outweighs what is burned or bought back.
+As of Dec 21 2026, Ondo Finance (ONDO) supply moves +35.12% in 90 days and +35.12% in a year, so ONDO is inflationary. New ONDO outweighs what is burned or bought back.
 
 ### What is the ONDO inflation rate in 2026?
 
-Ondo Finance (ONDO) supply grows +35.12% over the next 12 months and +35.12% over the next 90 days (checked Dec 11 2026). That puts ONDO #2 of 102 coins we track for new supply (#1 = the most new supply).
+Ondo Finance (ONDO) supply grows +35.12% over the next 12 months and +35.12% over the next 90 days (checked Dec 21 2026). That puts ONDO #2 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ONDO token unlock?
 
-The next Ondo Finance (ONDO) unlock we track is on Jan 18 2027: about 1.71B ONDO, 35.12% of the ONDO in circulation (Yearly unlock of the locked pools). Checked Dec 11 2026.
+The next Ondo Finance (ONDO) unlock we track is on Jan 18 2027: about 1.71B ONDO, 35.12% of the ONDO in circulation (Yearly unlock of the locked pools). Checked Dec 21 2026.
 
 ### Does Ondo Finance burn or buy back ONDO?
 
-Not in a way that removes ONDO today: nothing takes ONDO off the market over the next 90 days (checked Dec 11 2026). No buyback, no burn and no staking lock: none of Ondo Finance's fees reach the ONDO token.
+Not in a way that removes ONDO today: nothing takes ONDO off the market over the next 90 days (checked Dec 21 2026). No buyback, no burn and no staking: none of Ondo Finance's income reaches the ONDO token.
 
 ### Where does new ONDO supply come from?
 
-In our count, about 1.71B new ONDO reaches the market over the next 90 days (checked Dec 11 2026). How it works: Nothing was created or unlocked from Sep 12 to Dec 11 2026. On Jan 18 2027 the yearly unlock adds 1.71B ONDO, about 35% more coins in circulation in one day.
+In our count, about 1.71B new ONDO reaches the market over the next 90 days (checked Dec 21 2026). How it works: Nothing was created or unlocked from Sep 22 to Dec 21 2026. On Jan 18 2027 the yearly unlock adds 1.71B ONDO, about 35% more coins in circulation in one day.
 
 ### How much ONDO is in circulation?
 
-Ondo Finance (ONDO) has about 4.87B coins in circulation as of Dec 11 2026; the next 90 days change that by +35.12% (+35.12% over a year).
+Ondo Finance (ONDO) has about 4.87B coins in circulation as of Dec 21 2026; the next 90 days change that by +35.12% (+35.12% over a year).
 
-### Does ONDO have more new supply than VVV, ASTER or SKY?
+### Does ONDO have more new supply than BGB, ETC or PI?
 
-Over the next 90 days (checked Dec 11 2026): ONDO +35.12%, VVV +2.45%, ASTER +0.18%, SKY −0.79%. ONDO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): ONDO +35.12%, BGB 0.00%, ETC +0.59%, PI +3.63%. ONDO has the most new supply of these 4 coins.
 
 ## More on Ondo Finance
 

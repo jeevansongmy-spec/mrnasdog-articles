@@ -1,6 +1,6 @@
 ---
 title:         "JST Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking"
-description:   "JST supply is shrinking: no new coins, and JUST burned 170.72M JST from income in 90 days, down 2.13%. The next burn, mid-January 2027, takes ~1.21% more."
+description:   "JST supply is shrinking: no new coins, and JUST burned 170.72M JST bought with income, down 2.13% in 90 days. A mid-January 2027 burn takes ~1.12% more."
 canonical_url: "https://mrnasdog.com/research/jst/inflation"
 tags:                    ["crypto", "jst", "just", "defi"]
 published:     true
@@ -12,58 +12,58 @@ Originally published at [JST Inflation Analysis · December 2026 · Supply shrin
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about JUST, see [mrnasdog.com/research/jst](https://mrnasdog.com/research/jst).
 
-**JST is shrinking.** No new JST was created between Sep 12 and Dec 11 2026, while JUST DAO bought back and burned **170,723,144 JST** with its own income, so the circulating supply fell about **2.13%** in 90 days. The next buyback and burn, expected around mid-January 2027, should remove about **97.19M JST**, another **1.21%**. JST launched with 9.9B coins in 2020, none have been created since, and only **8,018.0M** are left after five burns.
+JST supply is shrinking, and it should keep shrinking. JUST creates no new JST at all: there are no staking rewards, no mining and nothing left to unlock. On the other side, JUST DAO spends its income buying JST and burns what it buys. Between Sep 22 and Dec 21 2026 that burn took **170.72M JST** out of the market, against **0** new coins, so supply fell about **2.13%**. The next burn is expected around mid-January 2027, about **89.82M JST** at today's price, another **1.12%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 11 2026 the JST supply fell by **2.13%**, and the market-wide supply reading for JST shows a fall of **2.09%** over the same days. The two readings sit **0.04 points** apart, so the coin page carries no warning note. Every bit of the change comes from one event: the fifth JST buyback and burn on Oct 16 2026. Nothing was added on the other side, because JST has no staking rewards, no mining and no coins left to unlock. The label for JST is simple: **deflationary by an income-funded buyback and burn**.
+JST is one of the rare coins where the count of coins only goes one way: down. In the last 90 days the net change was **−2.13%**, all of it from a single burn on Oct 16 2026. The supply tracker we run across every coin shows **−2.09%** over the same 90 days, a gap of about **0.04** percentage points, so the two readings agree and the coin page carries no warning note. The label is simple: supply shrinking, and projected to keep shrinking. The one caution is size. The burns are getting smaller, because the stored money that paid for the early rounds is now spent, and from here each round depends on what JUST DAO earns in that quarter.
 
 ## Sell pressure: where new JST comes from
 
-**Protocol inflation: 0.** JST pays no staking or mining rewards. All 9.9B JST were created in a single step when JUST launched on Apr 3 2020, and the token contract has not created a single coin since. The contract owner still holds the power to create more JST, which is why we never call the JST supply fixed, but that power has never been used.
+Protocol inflation is **0**. JST pays nobody in new coins. The total on-chain count is **9.79B JST**, and the only change since the **9.9B** created at launch was a one-off burn of **106.66M JST** on Jul 17 2026. Not a single JST has been added since launch.
 
-**Vesting unlocks: 0.** The JST team, seed and partner allocations finished unlocking on Mar 30 2023. Every JST that still exists already counts as circulating, so there is no locked batch left to open and no unlock date to watch.
+Vesting unlocks are **0**. All 9.9B JST were created in 2020, and the last coins for the team, partners and early buyers finished unlocking in 2023. Nothing is waiting in a vesting contract.
 
-**Foundation and unscheduled unlocks: 0.** The JUST Treasury, the wallet that pays for each burn, holds **499,999,996 JST**. It sent 200,000,001 JST out on Nov 22 2026 and received the same amount back on Nov 27 2026. Because those coins already count as circulating, even a sale from the JUST Treasury would move existing JST rather than add new JST.
+Foundation and unscheduled unlocks are **0**. Project wallets hold JST, but those coins already count as circulating, so moving them creates nothing new. They are listed in the overhang section below.
 
-**Long-term locked or bankruptcy: 0.** No court case, failed exchange or bankrupt company holds JST for a later payout, and no long lock is waiting to release JST onto the market.
+Long-term locks and bankruptcy estates are **0**. No court case or locked pot holds JST outside the circulating count.
 
 ## Buy pressure: where new JST goes
 
-**Programmatic buyback: 170,723,144 JST.** JUST runs a buyback and burn: income from the JUST products buys JST on the market, and the coins are sent to the TRON dead address, where they can never move again and anyone can check them. The fifth round landed on Oct 16 2026 and destroyed 170,723,144 JST, worth about **$23.53M** at the time. The five rounds so far fell on Oct 19 2025, Jan 14 2026, Apr 15 2026, Jul 17 2026 and Oct 16 2026, each two to three weeks after a quarter closed.
+The programmatic buyback is the whole story. JUST DAO, the group behind the JustLend lending market, the USDD stablecoin and the GasFree transfer service, agreed in October 2025 to spend all of its lending profit, plus USDD income above **$10M**, on buying JST and burning it. Five rounds have run so far. The fifth, on Oct 16 2026, burned **170,723,144 JST**, bought with about **$19.6M**: **$9.28M** of profit from July to September and **$10.34M**, the last quarter of money JUST DAO had saved from earlier years. The coins went to the dead address on TRON, where anyone can check the balance. Over all five rounds plus the July fee burn, JUST has destroyed about **1.88B JST**, about **19%** of the coins ever created.
 
-The money behind the JST buyback changed on Oct 24 2026. The October round used up the last of the income JUST had saved from earlier years. From now on JUST DAO runs the buyback and pays for it with all new income from JustLend, USDD (above $10M) and GasFree, while keeping at least $50M in reserve, plus a $20.34M surplus split into four parts from late 2026. Using the third quarter's income as a guide, the next JST burn should be worth about $14.37M, which at today's price is **about 97.19M JST**, smaller than the October round.
+The rules changed on Oct 24 2026. The fifth round closed the first phase. From now on JUST DAO buys JST all the time and burns the coins on a regular schedule. The money comes from all of its income, now including GasFree, plus a **$20.34M** reserve paid out in four parts starting in the last quarter of 2026. It keeps **$50M** aside as a safety floor. Every earlier round came two to three weeks after a quarter ended, so the next burn is expected around Jan 15 2027. With last quarter's profit and one reserve part, that is about **89.82M JST** at today's price. If JST rises, the same dollars buy fewer coins.
 
-**Protocol fee burn: 0.** Using JustLend, USDD or GasFree does not burn JST by itself. The only fee burn in JST history, 106.66M JST of old USDJ stability fees on Jul 17 2026, was a one-off that came before this window.
+The protocol fee burn is **0**. Fees paid in JST on the old USDJ stablecoin were burned once, on Jul 17 2026. That fee pot is empty, and the USDJ market is being closed, so no repeat is coming.
 
-**Foundation buy: 0.** Apart from the buyback and burn, no JUST wallet buys JST to keep it, and no fund or listed company has said it is building a JST position.
-
-**New long-term lock: 0.** About 700.02M JST is wrapped for voting in JUST DAO, but wrapped JST can be unwrapped at any time and still counts as circulating. No new JST lock was announced.
+Foundation buying outside the program is **0**, and new long-term locks are **0**: about **900M JST** sits wrapped for voting, but wrapped JST still counts as circulating.
 
 ## Foundation and overhang
 
-The one team wallet that matters for JST is the JUST Treasury, with **499,999,996 JST** on Dec 11 2026. It is the wallet that collects the bought-back JST just before each burn, and its balance has stayed close to 500M JST since July 2026, apart from the 200,000,001 JST that left on Nov 22 2026 and came back on Nov 27 2026. The JST contract owner, a separate address, keeps the power to create new JST but has never used it. Large holders without a public owner and exchange wallets are left out of this list.
+The JUST Treasury is the wallet that pays for every burn. It holds about **300M JST** today. On Dec 15 2026 it moved **200M JST** into the wrapped voting contract, ahead of a vote on market changes, after doing the same from Nov 22 to Nov 27 2026. These are coins the project already counts as circulating, so they are not new supply. Still, they are the biggest pile under one known owner, and a sale from it would reach the market.
 
-We re-check the JUST Treasury balance and the dead address at every update. If the JUST Treasury balance falls between checks, the coins that left show up as sell pressure at the next check, and if the owner ever creates new JST, that shows up too.
+The JST contract also has an owner with the power to create new coins. That power has never been used since launch, but it exists, so we do not call the supply fixed. A few large wallets with no public owner hold between about **386M** and **661M JST** each; none of them moved in the last 90 days.
 
-## How JST compares to other DeFi tokens with buybacks
+## How JST compares to other DeFi governance tokens
 
-JST belongs to the small group of DeFi tokens whose supply shrinks because the project spends real income on buying the token back. Hyperliquid's HYPE and Raydium's RAY buy back every day from trading fees, so their buying is smooth. JST instead buys over a quarter and burns in one large step, so the JST supply drops in jumps four times a year and stays flat in between. The other difference is what happens to the coins: JST is destroyed for good, while some buyback tokens are kept in a treasury that could sell them again later.
+Most DeFi governance tokens still grow. They pay new coins to users or to the team for years, and any buyback has to fight that flow. Some projects that buy back their own token keep it in a treasury, where it can be spent again later. JST sits at the strict end of the group: nothing new comes in, and the coins it buys are destroyed, not stored.
 
-Next to lending tokens such as Aave's AAVE, JST has no staking rewards to pay out, so none of its buyback is offset by new coins. Next to TRON's own TRX, which creates new coins for block producers and burns part of every fee, JST is cleaner: nothing comes in, and only the buyback goes out. The weak point is that the JST burn depends on a small set of products, mostly JustLend's TRX staking and lending, so a slow quarter for JustLend means a smaller JST burn.
+The weak spot is the engine. A burn paid from income is only as strong as the income. JUST DAO earns mostly from TRX staking and lending on TRON, so a quieter TRON means smaller burns. And because the buying is set in dollars, a higher JST price shrinks the number of coins each round removes. A token whose burn is tied to every transaction keeps burning by itself; JST's burn waits for a decision each quarter.
 
 ## What to watch in the next 90 days
 
-**Mid-January 2027:** the sixth JST buyback and burn, expected two to three weeks after Dec 31 2026, the first round paid only from new income and the first part of the $20.34M surplus. A round well below 97.19M JST would mean income slipped.
+**Around Jan 15 2027:** the first burn under the new rules. We expect about **89.82M JST**. A bigger number means GasFree and USDD income added more than profit alone; a smaller one, or a delay, means the new schedule is slower than the old one.
 
-**Late January 2027:** the JUST report on the fourth quarter of 2026, which should show how much GasFree now adds to the JST buyback next to JustLend and USDD.
+**January 2027:** the report for October to December 2026. It shows how much JUST DAO actually earned, which sets the size of every burn after this one.
 
-**Any day:** a fall in the JUST Treasury's 499,999,996 JST, or a first-ever use of the owner's power to create JST. Either one would add sell pressure to the next reading.
+**The JUST Treasury's 200M JST wrapped on Dec 15 2026:** watch whether it comes back to the Treasury, as it did on Nov 27 2026, or goes anywhere else.
 
-**Early April 2027:** the end of the first quarter of 2027, which sets the size of the seventh JST burn after this window.
+**The USDDOLD and USDJ markets:** their closing began on Dec 20 2026, and more votes are promised. They do not change the JST count, but they are part of the cleanup of older products around JST.
 
 ## Summary
 
-JST is a deflationary DeFi token: no new JST was created between Sep 12 and Dec 11 2026, and JUST DAO burned **170,723,144 JST** with its income, cutting the supply about **2.13%**. The next JST buyback and burn, expected around mid-January 2027, should remove about **97.19M JST**, or **1.21%**, a smaller step because the savings from earlier years ran out in October 2026. The main risk is income: the JST burn is only as large as what JustLend, USDD and GasFree earn. JST started with 9.9B coins, only 8,018.0M remain after five burns, and the owner's unused power to create more is the one door that could reverse the trend.
+JST supply fell about **2.13%** in the 90 days to Dec 21 2026, because JUST DAO burned **170.72M JST** bought with its income and created no new coins.
 
-*Checked Dec 11 2026. Data and explanation only, not financial advice.*
+The next burn, expected around Jan 15 2027, should take about **89.82M JST**, roughly **1.12%** of supply, smaller than past rounds because the saved money is now spent.
+
+JST has no emission and no unlocks left, so the only real supply risks are a sale from the JUST Treasury's **300M JST** or the contract owner using its unused power to create more.

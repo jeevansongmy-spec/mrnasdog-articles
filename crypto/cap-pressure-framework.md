@@ -1,6 +1,6 @@
 ---
 title:         "CAP Inflation Analysis · December 2026 · Supply was growing · trend cooling"
-description:   "No CAP is ever minted, but Cap's lock contract let out 23.13M CAP on Oct 1 and Nov 1 2026, supply up 1.48% in 90 days. Nothing is queued; next looks flat."
+description:   "No CAP is minted, yet the lock contract let out 23.13M CAP on Oct 1 and Nov 1 2026, so supply rose 1.48% in 90 days. Nothing is queued; next 90 look flat."
 canonical_url: "https://mrnasdog.com/research/cap/inflation"
 tags:          ["crypto", "cap", "defi", "tokenomics"]
 published:     true
@@ -10,58 +10,64 @@ published:     true
 <!-- main-page -->
 **Main page:** the full CAP coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/cap](https://mrnasdog.com/research/cap)
 
-CAP supply grew over the last 90 days, but only because locked coins were let out, never because new ones were made. Between Sep 12 and Dec 11 2026 the Cap lock contract released **23.13M CAP** in two batches, on Oct 1 and Nov 1, while nothing was burned or bought back. That is **+1.48%** of the **1.56B CAP** in circulation; with no release queued, the next 90 days look flat at **0.00%**. Other trackers show **0.00%** for the past 90 days as well, because they still count the launch-day supply.
+CAP never mints new coins, so its supply only grows when Cap opens its lock contract. Between Sep 22 and Dec 21 2026 the lock let out **23.13M CAP** in two batches, while nothing was burned or bought back, so supply grew **+1.48%** on a base of **1.56B CAP**. Nothing new is queued, so the next 90 days look flat at **0.00%**. Other trackers show **−0.02%** for the past 90 days because they still count the launch-day supply.
 
 ## The verdict, in one paragraph
 
-CAP is a fixed-supply token whose circulating amount grows only when Cap lets coins out of its lock contract. On Dec 11 2026 about **1.56B CAP** counted as circulating out of a fixed **10B CAP**, so only **15.6%** of all CAP is out. Over the 90 days from Sep 12 the lock contract released **23,125,000 CAP** and nothing left the supply, a rise of **+1.48%**. Other trackers show **0.00%** for the same period because they still count the same **1.56B CAP** as on launch day, Jun 26 2026, a gap of **1.48 points**, so the coin page carries a warning note. For the next 90 days nothing is queued, so the forecast is **0.00%**. The plain label: a young token with a small float and a very large locked reserve.
+CAP is the token of Cap, a lending app built around its own dollar, cUSD. All **10B CAP** were created on May 8 2026 and placed in a lock contract, and only **1.56B CAP**, or **15.6%**, count as circulating today. Over the 90 days to Dec 21 2026 the lock released **23,125,000 CAP** and no CAP left the market, so the net change is **+1.48%**. Other trackers show **−0.02%** for the same 90 days, because their circulating count has stayed at the launch-day figure since Jun 26 2026; the gap is about **1.50 points**, so the coin page carries a warning note. For the next 90 days nothing is queued in the lock and no vesting date falls inside the window, so the forecast is **0.00%**. The plain label: a young token with a small float, a very large locked reserve, and releases that come when the project chooses.
 
 ## Sell pressure: where new CAP comes from
 
-**Protocol inflation is zero.** Every CAP that will ever exist, **10B CAP**, was created in one transaction on May 8 2026 and placed in the lock contract. The CAP token has no mint function, and the total read exactly **10B CAP** on Sep 12 and again on Dec 11 2026. The token contract can be upgraded, but its owner is the lock contract itself, so any upgrade would sit in public view for **30 days** before it could take effect.
+**Protocol inflation is zero.** CAP has no emission and no staking reward. The token contract has no function that makes new coins; adding one would need an upgrade passed through the same lock, which gives 30 days of public notice, and none has been filed.
 
-**Vesting unlocks are zero in both windows.** Cap's investors, its team and the Echo community sale receive nothing during the first year. On Jun 26 2027, one year after launch, up to **1.08B CAP** unlocks at once, a quarter of their combined share, followed by monthly payouts for three years. That cliff is close to **69%** of today's circulating CAP, but it falls well after Mar 11 2027, so it adds nothing to either 90-day count.
+**Vesting unlocks are zero in both windows.** Coins for private investors, the team and the Echo community sale, up to **4.33B CAP** together, stay locked until the first anniversary on Jun 26 2027. On that day up to **1.08B CAP** unlock, followed by up to about **90.17M CAP** a month for three years. That date sits well past the next 90 days.
 
-**Foundation and unscheduled unlocks: 23.13M CAP.** This is the whole sell side. The lock contract released **12.5M CAP** on Oct 1 2026 and **10.63M CAP** on Nov 1 2026, each after a 30-day public wait, into a payout wallet that passed the coins on within a day. The lock contract's balance fell from **8.45B CAP** to **8.43B CAP** over the window, exactly the size of the two batches. Cap has published no calendar for these releases. After Nov 1 nothing new was queued, so there was no December batch, and no CAP can leave the lock contract before about Jan 10 2027 even if a release were queued today. The forward figure is therefore **zero** until a new release appears.
+**Unscheduled releases are where the growth came from.** The lock contract let out **12.5M CAP** on Oct 1 2026 and **10.63M CAP** on Nov 1 2026, both to a project payout wallet that passed the coins on within a day. Each release was filed 30 days ahead. Nothing has been filed since Sep 30 2026, so no release can land before about Jan 21 2027, and none is booked for the next 90 days.
 
-**Long-term locked or bankruptcy: zero.** No court case, failed company or hack is holding CAP for a later payout.
+**Long-term locked or bankruptcy holdings are zero.** There is no bankruptcy estate. The locked reserve is counted when it comes out, as above, not as a separate flow.
 
 ## Buy pressure: where new CAP goes
 
-**Programmatic buyback: zero.** Cap's tokenomics say revenue will be used for buybacks at the team's choice, but no buyback has taken place and no amount or date has been set. Today the interest Cap earns is sold for cUSD in an auction and paid to stcUSD holders, so it never touches CAP.
+**Programmatic buyback is zero.** Cap says revenue will be used for buybacks at its own choice, but no buyback has happened, no size or date has been named, and today the lending fees are paid to people who stake cUSD rather than used to buy CAP.
 
-**Protocol fee burn: zero.** CAP has no burn function. The usual dead addresses hold no CAP, and the total stayed at exactly **10B CAP** from Sep 12 to Dec 11 2026.
+**Fee burn is zero.** Nothing destroys CAP. The total stayed at exactly **10B CAP** from Sep 22 to Dec 21 2026, and the usual burn addresses hold none.
 
-**Foundation buy: zero.** The Cap team has not bought CAP on the market and has announced no plan to.
+**Foundation buying is zero.** We found no sign of the project buying CAP in the market during the window.
 
-**New long-term lock: zero.** On Nov 25 2026 the treasury moved **25M CAP** into a second lock contract with a **14-day** wait. Those coins already counted as circulating and can come back out within two weeks, so they do not leave the count. CAP has no staking.
+**New long-term locks are zero.** On Nov 25 2026 the treasury moved **25M CAP** into a second lock with a 14-day delay. Those coins already counted as circulating, so the move did not take anything out of the market, and CAP has no staking that could.
 
 ## Foundation and overhang
 
-The main overhang is the lock contract itself, which holds **8.43B CAP**, about **84%** of all CAP. It covers the investor, team and Echo sale shares that start on Jun 26 2027, plus the rest of the ecosystem pool and the private TVL deals, which have no published schedule. Every release from it must be queued **30 days** ahead, so a new batch is visible a month before it lands.
+The biggest overhang by far is the main lock contract, which holds **8.43B CAP**, about **84%** of all coins. It holds the investor, team and Echo allocations that start unlocking on Jun 26 2027, plus the rest of the ecosystem pool, which has no published schedule and is let out when the project files a release.
 
-Two more wallets are under the team's control. The treasury wallet holds **326.23M CAP**, down from **386.48M CAP** on Sep 12 2026, and the second lock contract holds **25M CAP**. Both already count as circulating, so their moves change nothing in the ledger, but they show how much CAP the team can bring to market without any new release. We read all three balances on-chain at every check: if the lock contract's balance falls between checks, the outflow counts as new supply at the next one.
+Three more project wallets hold coins that already count as circulating. The treasury wallet holds **326.23M CAP**, down from **386.48M CAP** on Sep 22 2026; it paid out the Dec 2 2026 batch of **12.5M CAP** to the same receiver as the Oct 1 release, so the monthly payment simply moved from the lock to the treasury. The second lock holds **25M CAP**, and the payout wallet holds about **3.0M CAP**. Sales from these wallets would add selling, but not new supply.
 
 ## How CAP compares to other DeFi lending tokens
 
-Most DeFi lending tokens fall into two groups. Older ones have little or nothing left locked, so their supply moves mainly through rewards paid to users and, for some, buybacks funded by fees. Newer ones, like CAP, launch with a small float and a large locked reserve, so their supply story is almost entirely about when locked coins come out. CAP has no emission at all and no rewards paid in new coins, which keeps the day-to-day count still; the risk sits in the release calendar instead.
+Older lending tokens such as Aave's have run buybacks written into governance, with a yearly budget paid from fees and bought in weekly steps, so holders could see a regular buyer. Cap has only promised buybacks at its own choice, with no budget and no history yet, so CAP has no built-in buyer today.
 
-Against lending tokens that route fees into buybacks, CAP has nothing on the buy side yet: Cap's fees go to stcUSD holders in cUSD. Against tokens with a public monthly unlock, CAP is less predictable before Jun 2027, because its ecosystem releases have no calendar, but more transparent in one way: every release waits **30 days** in a public queue, so nothing can surprise a holder who checks the queue.
+On the supply side, CAP looks like most new tokens: a fixed total, a small float at launch and a big cliff a year later. What sets it apart is that the reserve sits in a lock with a 30-day public delay, so every release is visible a month before it happens. That makes CAP's near-term supply easy to read, but the size of the June 2027 cliff, about two thirds of today's float, is the number that will matter most.
 
 ## What to watch in the next 90 days
 
-**New releases from the lock contract.** Nothing has been queued since Sep 30 2026. A release queued now could land no earlier than about Jan 10 2027; a monthly pace like October and November would add roughly **0.7%** to **0.8%** of the float each time.
+**New filings in the lock.** Any release has to be filed 30 days ahead, so a filing after Dec 21 2026 would land no earlier than about Jan 21 2027. The Oct and Nov batches were 12.5M and 10.63M CAP; a similar filing would add roughly **0.7–0.8%** to supply.
 
-**The V2 lending launch.** Cap said on Dec 3 2026 that V2, which adds fixed-rate loans, is planned for January 2027. It changes no CAP supply rule, but it is the most likely place for any buyback or new rewards plan to show up.
+**Cap's V2 launch in January 2027.** The upgrade, detailed on Dec 15 2026, adds fixed-rate loans, split underwriting and a withdrawal queue, and drops the auction that paid fees to cUSD stakers. It does not change CAP's supply, but it could change where revenue goes.
 
-**Treasury moves.** The treasury wallet fell by **60.25M CAP** in the window, and the **25M CAP** second lock can open after 14 days. Large treasury moves to exchanges would not change the count, but they would add coins for sale.
+**Treasury payouts.** If the treasury wallet keeps paying about **12.5M CAP** a month, those coins reach the market without counting as new supply.
 
-**The Jun 26 2027 cliff.** It is outside this window, but up to **1.08B CAP** unlocks that day, and any change to that date or size would be announced before then.
+**A first buyback.** Any buyback would be the first buy-side flow CAP has ever had; so far there is none.
 
 ## Summary
 
-CAP circulating supply rose **+1.48%** between Sep 12 and Dec 11 2026, because the Cap lock contract released **23.13M CAP** on Oct 1 and Nov 1, while nothing was burned or bought back. No CAP is ever minted: all **10B CAP** exist already, and **8.43B CAP** still sit in the lock contract. With nothing queued and a 30-day wait on every release, the next 90 days look flat at **0.00%**. The big risk is later: up to **1.08B CAP** for investors, the team and the Echo sale unlocks on Jun 26 2027.
+CAP's supply grew **+1.48%** in the 90 days to Dec 21 2026, all from **23.13M CAP** that Cap let out of its lock contract on Oct 1 and Nov 1 2026.
+
+No CAP is minted, burned or bought back, and nothing is queued in the lock, so the next 90 days look flat at **0.00%**.
+
+The lock still holds **8.43B CAP**, and up to **1.08B CAP** unlock for investors, the team and the Echo sale on Jun 26 2027.
+
+Other trackers show CAP flat because they still count the launch-day supply, so the coin page carries a warning note.
 
 ---
 
-*MrNasDog Pressure Framework analysis of CAP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 11 2026.*
+*MrNasDog Pressure Framework analysis of CAP, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 21 2026.*

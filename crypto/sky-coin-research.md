@@ -1,20 +1,20 @@
 ---
-title:         "Is SKY Inflationary? −0.79% Supply in 90 Days"
-description:   "How much new SKY is coming? −0.79% in the next 90 days, −3.21% in the next year — checked Dec 12 2026."
+title:         "Is SKY Inflationary? −0.67% Supply in 90 Days"
+description:   "How much new SKY is coming? −0.67% in the next 90 days, −2.73% in the next year — checked Dec 21 2026."
 canonical_url: "https://mrnasdog.com/research/sky"
 content_type:  "coin_hub"
 tags:          ["crypto", "sky", "sky", "should-i-buy"]
 published:     true
 ---
-# Is SKY Inflationary? −0.79% Supply in 90 Days
+# Is SKY Inflationary? −0.67% Supply in 90 Days
 
-*From https://mrnasdog.com/research/sky, updated Dec 19 2026*
+*From https://mrnasdog.com/research/sky, updated Dec 21 2026*
 
-How much new SKY is coming? **−0.79%** in the next 90 days, **−3.21%** in the next year — checked Dec 12 2026.
+How much new SKY is coming? **−0.67%** in the next 90 days, **−2.73%** in the next year — checked Dec 21 2026.
 
 - **Long-run signal:** positive for Sky
 - **Score:** 8/10 — supply 5/5, demand 3/5
-- **New supply:** −0.79% in 90 days · −3.21% in a year
+- **New supply:** −0.67% in 90 days · −2.73% in a year
 - **Demand:** moderate (3/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
@@ -30,16 +30,16 @@ More USDS in use → price up · USDS shrinks → price down. Right now it point
 
 | Date | USDS | DAI |
 |---|---|---|
-| Nov 30 2026 | $3.11B | — |
 | Dec 2 2026 | — | $4.32B |
 | Dec 12 2026 | — | $4.22B |
-| Dec 18 2026 | $4.42B | — |
+| Dec 21 2026 | — | $4.22B |
+| Dec 22 2026 | $4.49B | — |
 
-*Checked Dec 12 2026*
+*Checked Dec 21 2026*
 
 ### ▲ SDEV's SKY pile
 
-One listed company holds about 10% of all SKY, still adding.
+One listed company holds about 10% of all SKY, never sold.
 
 ▲ Price up if: Keeps buying SKY. ▼ Price down if: Sells its SKY. Today: the price-up case.
 
@@ -50,13 +50,13 @@ One listed company holds about 10% of all SKY, still adding.
 | Oct 26 2026 | 2.33 B SKY |
 | Nov 18 2026 | 2.34 B SKY |
 
-*Checked Dec 12 2026*
+*Checked Dec 21 2026*
 
 ## New SKY hitting the market
 
-Sky spends its USDS income buying SKY back and pays part of it to stakers. Buybacks beat payouts, so SKY supply fell about 0.73% in 90 days.
+Sky mints no new SKY and buys it back with protocol profit: 298.92M SKY bought in 90 days against 105.94M paid to stakers, supply down 0.83%.
 
-Sky adds −0.79% new supply in the next 90 days and −3.21% over a year — supply scores 5/5 (shrinking).
+Sky adds −0.67% new supply in the next 90 days and −2.73% over a year — supply scores 5/5 (shrinking).
 
 ## SKY demand
 
@@ -68,31 +68,31 @@ Demand reads **moderate** (3/5), #31 of 111 coins we track — that is how much 
 
 ### Is SKY inflationary or deflationary?
 
-SKY is deflationary right now: its supply changes −0.79% over the next 90 days and −3.21% over the next year (checked Dec 12 2026). More SKY is removed than added.
+SKY is deflationary right now: its supply changes −0.67% over the next 90 days and −2.73% over the next year (checked Dec 21 2026). More SKY is removed than added.
 
 ### What is the SKY inflation rate in 2026?
 
-About −3.21% a year: that is how much SKY supply changes over the next 12 months, with −0.79% in the next 90 days (checked Dec 12 2026).
+About −2.73% a year: that is how much SKY supply changes over the next 12 months, with −0.67% in the next 90 days (checked Dec 21 2026). That puts SKY #102 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SKY token unlock?
 
-No dated SKY unlock is scheduled in the next 90 days (checked Dec 12 2026). New SKY still arrives: about 105M SKY in 90 days.
+No dated SKY unlock is scheduled in the next 90 days (checked Dec 21 2026). New SKY still arrives: about 105M SKY in 90 days.
 
 ### Is any SKY burned or bought back?
 
-Yes. In our count, about 289M SKY is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 12 2026). How it works: Sky's stablecoin income buys SKY back into its treasury: 286.20M SKY in 90 days, 124.05M of it in an extra week of buying from Nov 19 to Nov 27 2026. About 288.99M more is due in the next 90 days at today's price.
+Yes. In our count, about 261M SKY is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 21 2026). How it works: Sky's profit buys SKY back into its treasury: 298.92M SKY in 90 days, 124.05M of it in an extra week of buying from Nov 19 to Nov 27 2026. About 261.48M more is due in the next 90 days at today's settings and price.
 
 ### Where does new SKY supply come from?
 
-In our count, about 105M new SKY reaches the market over the next 90 days (checked Dec 12 2026). How it works: No SKY is printed. The treasury pays stakers with coins it bought back: 115.43M SKY from Sep 13 to Dec 12 2026, and about 104.90M in the next 90 days under the plan set on Nov 23 2026.
+In our count, about 105M new SKY reaches the market over the next 90 days (checked Dec 21 2026). How it works: No SKY is minted. The treasury pays stakers with coins it bought back: 105.94M SKY from Sep 22 to Dec 21 2026, and about 104.90M in the next 90 days under the stream set on Nov 23 2026.
 
 ### How much SKY is in circulation?
 
-About 23.3B SKY is in circulation (checked Dec 12 2026). Over the next 90 days that changes −0.79%, and over a year −3.21%.
+About 23.2B SKY is in circulation (checked Dec 21 2026). Over the next 90 days that changes −0.67%, and over a year −2.73%.
 
-### Does SKY have more new supply than ASTER, DOT or MORPHO?
+### Does SKY have more new supply than MORPHO, ASTER or DOT?
 
-Over the next 90 days (checked Dec 12 2026): SKY −0.79%, ASTER +0.18%, DOT +0.80%, MORPHO +6.38%. SKY has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): SKY −0.67%, MORPHO +5.32%, ASTER +0.18%, DOT +0.80%. SKY has the least new supply of these 4 coins.
 
 ## More on Sky
 

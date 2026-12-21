@@ -1,6 +1,6 @@
 ---
 title: "PUMP Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking"
-description: "PUMP supply in 90 days: 16.84B PUMP bought back and burned for $67.58M, near-zero net vesting, no new coins ever, supply down 4.82% and still shrinking."
+description: "PUMP supply in 90 days: 16.75B PUMP bought back and burned for $64.58M against 1.25B unlocked, no new coins ever, supply down 4.45% and still shrinking."
 canonical_url: "https://mrnasdog.com/research/pump/inflation"
 tags: ["crypto", "pump", "pumpfun", "solana"]
 published: true
@@ -12,60 +12,58 @@ Looking for the buy-or-sell answer? It is on the PUMP coin page, with demand and
 
 # PUMP Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking
 
-PUMP is shrinking. No new PUMP can ever be made, and half of what Pump.fun earns buys PUMP on the market and burns it every day. Between Sep 12 and Dec 11 2026 the buyback burned **16.84B** PUMP, while team and investor pay added close to **0** to the coins people can trade, so the count fell about **4.82%**. Other trackers show **−15.66%** for the same 90 days, and the coin page carries a warning note that explains why.
+PUMP supply is shrinking. From Sep 22 to Dec 21 2026 Pump.fun bought back and burned **16.75B PUMP** with half of its revenue, while only **1.25B PUMP** of insider coins reached the market, so the circulating supply fell a net **4.45%**. No new PUMP can ever be created. Other trackers read the same 90 days at **−25.6%**, because they changed which wallets they count on Nov 21 2026.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days the PUMP count fell about **4.82%**, and on today's numbers it falls about **5.60%** in the next 90 days. Our verdict is **supply shrinking, projected to keep shrinking**. Other trackers read a much bigger drop, **−15.66%**, a gap of about **10.84 points**. Almost all of that gap comes from one day: on **Nov 21 2026** they stopped counting about **104B** PUMP held in team and investor vesting wallets. Nothing was burned or made that day; the coins simply moved from one column to another, so the coin page carries a warning note with that finding.
+PUMP is a deflationary token for now. The buyback burned about **13 coins** for every insider coin that came to market in the last 90 days, and the net change was **−4.45%**. Over the next 90 days we expect the burn to win again, but by less: about **24.77B PUMP** burned at today's price against about **14.38B PUMP** of team and investor pay, a net of about **−2.99%**. Other trackers show **−25.6%** for the same window. That gap of about **21.14 points** does not come from coins being sold or burned: on Nov 21 2026 they stopped counting about **103.95B PUMP** held in wallets that did not move that day. The coin page carries a warning note about it. Our label: shrinking, with a growing insider overhang.
 
 ## Sell pressure: where new PUMP comes from
 
-Protocol inflation is zero, and it stays zero. The power to create new PUMP was switched off for good, so all **1T** coins were made at launch and about **817.55B** are left after burns.
+Protocol inflation is zero. PUMP launched with a fixed supply of one trillion coins, and the power to create more was switched off on-chain, so the total can only fall.
 
-Vesting is the only real source of new coins. The team holds **20%** of the first supply and early investors **13%**. Their one-year lock ended on Jul 14 2026, and since then they are paid every month. On Sep 13 2026 the main vesting wallet sent **54.0B** PUMP to a payout wallet, and the next day **52.58B** of it went into personal vesting wallets, one for each person, that pay a fixed amount every month. Those **405** personal wallets are not counted as circulating. Between Sep 12 and Dec 11 2026 about **9.53B** reached counted wallets as monthly pay, but about the same amount moved from the payout wallets into the personal ones, so the vesting line books **0** for the last 90 days. At the same monthly pace about **9.53B** reaches counted wallets in the next 90 days.
+Vesting unlocks added **1.25B PUMP**. The team holds 20% of all PUMP and early investors 13%. After a one-year wait that ended in July 2026, both vest a combined **6.875B PUMP** a month until July 2029. Most of those coins sit in wallets that are not counted as circulating until they move, and in this window only one early-investor wallet moved coins out: **625M PUMP** on Oct 12 and **625M PUMP** on Nov 13 2026. Two other insider wallets paid out monthly too, but they were already counted as circulating, so those moves added nothing.
 
-Foundation and unscheduled unlocks book **0**: the main vesting wallet has no public date for its next release, and the quiet project wallets did not move. Long-term locked or bankruptcy coins book **0**, because no court case or failed company holds PUMP for later.
+For the next 90 days we count the team's **4.17B PUMP** a month plus that investor wallet's **625M** a month, on Jan 11, Feb 10 and Mar 13 2027. That is about **14.38B PUMP**, more than ten times what actually reached the market in the last window.
+
+Foundation and unscheduled unlocks were zero. The Pump.fun treasury vault paid nothing out between Sep 22 and Dec 21 2026; its last two payouts, **20B** on Sep 8 and **54B** on Sep 13 2026, came just before the window. There is no bankruptcy estate or long-term lock holding PUMP.
 
 ## Buy pressure: where new PUMP goes
 
-The buyback does all the work. Since Apr 28 2026 Pump.fun has used half of its net revenue to buy PUMP on the open market every day, and two wallets burn the coins right after each buy. Between Sep 12 and Dec 11 2026 that came to **16.84B** PUMP for about **$67.58M**. The burns show up in the token's own supply, which keeps falling day by day.
+The buyback is the only buyer that removes coins, and it is large. Since April 28 2026 about half of Pump.fun's net revenue from its launchpad, its PumpSwap exchange and its trading app has bought PUMP on the open market every day, and every coin bought is burned. From Sep 22 to Dec 20 2026 that came to **16.75B PUMP** for about **$64.58M**, roughly **186M PUMP** a day. In total about **184B PUMP**, close to a fifth of the original supply, has been destroyed since July 2025.
 
-The buyback is set in dollars, not in coins. At today's price of about **$0.0023**, the same **$67.58M** would buy about **29.12B** PUMP in the next 90 days. The dollars are shrinking, though: the buyback spent about **$29.6M** in October 2026 but only about **$15.0M** in the last 30 days, as fewer people traded meme coins. If that slower pace holds, the next 90 days burn closer to **19.4B**.
+The burn is paid in dollars, not in coins, so its size moves with revenue and price. Revenue has been falling: the buyback spent about **$386K** on Dec 20 2026, well below October's pace. Since Dec 4 2026 a new 1% fee on trades in a coin's first block also sends half to the buyback, but so far it adds little. At today's price the last 90 days of buyback dollars would burn about **24.77B PUMP**.
 
-There is no separate fee burn. Since Dec 4 2026 Pump.fun charges a **1%** fee on trades made in the same block a new coin is created, and half of it joins the buyback, so it is counted there once. No treasury buys PUMP outside the buyback, and there is no staking or lock program that takes coins off the market.
+There is no separate fee burn, no company buying for its own treasury, and no staking or lock that takes PUMP out of circulation. Those rows are zero.
 
 ## Foundation and overhang
 
-A large part of the supply still sits in wallets the count leaves out. The main vesting wallet holds **229.26B** PUMP, the source of every team and investor payout so far. Two project wallets hold **80.0B** and **35.0B** and have not moved in the window. One investor wallet holds **20.0B** and pays out **625M** a month. The 405 personal vesting wallets hold **105.71B** together.
+The biggest overhang is the Pump.fun treasury vault, with about **229.26B PUMP**: team coins not yet paid, plus community and foundation funds. It pays out in large lumps, not monthly. Two company payout wallets that received the September lumps now hold about **12.38B** and **5.48B PUMP** and are already counted as circulating.
 
-Two payout wallets, holding **5.48B** and **12.56B**, already count as circulating, so their sends add nothing new. The main vesting wallet's last big releases were on Jun 25 2026, Sep 8 2026 and Sep 13 2026. The personal wallets filled on Sep 14 2026 hold about a year of pay, so the next large refill is not expected before about Sep 2027. If any of these balances falls between checks, the outflow goes into the ledger at the next check.
+Two early-investor wallets hold **80B** and **35B PUMP** and have never moved since July 2025. A third early-investor wallet holds **20B PUMP** and releases **625M** a month. About **103.6B PUMP** more sits in team payout wallets that other trackers stopped counting on Nov 21 2026. Together that is several times what the buyback burns in a year, so the burn only wins as long as insiders keep selling slowly.
 
-## How PUMP compares to other revenue buyback tokens
+## How PUMP compares to other app tokens with buybacks
 
-Most tokens that buy themselves back keep the coins in a treasury, where they can be sold again later. PUMP burns every coin it buys, so each buyback is final, and its fixed supply means nothing new is printed to undo it. In the week of Nov 9 to Nov 15 2026 only Hyperliquid's buyback was larger, at about **$19.5M** against PUMP's **$3.75M**.
+PUMP works like other revenue-funded buyback tokens: the app earns fees and spends part of them buying its own token. Hyperliquid's HYPE spends most of its trading fees this way and is the largest buyer in the sector. Pump.fun is one of the few that burns every coin it buys instead of holding it in a treasury, so its supply really falls.
 
-The weak spot is where the money comes from. The buyback is tied to meme-coin trading on one platform, so it grows and shrinks with that market, and the pledge only runs for one year, to about Apr 28 2027. Chains that pay validators in new coins add supply every day whatever happens; PUMP has the opposite problem, a buyer whose size depends on how busy its traders are.
+The weak side is the unlock calendar. Many buyback tokens have finished vesting, while PUMP still has about two and a half years of team and investor pay ahead. Jupiter's JUP and Raydium's RAY also run buybacks on Solana, so PUMP's edge over them is the burn itself, and its handicap is the insider pay still to come.
 
 ## What to watch in the next 90 days
 
-**Dec 12 2026**: the next monthly team and investor payout. Most of it lands in personal vesting wallets that are not counted; the part that reaches counted wallets is already inside the **9.53B** estimate.
+Jan 11 2027 brings the next monthly team and investor unlock, about **4.79B PUMP** by our count. Watch whether the team payout wallets start sending coins on, because they now sit outside the circulating count and every coin they release adds to supply.
 
-**December 2026 to January 2027**: the Block0 fee. Pump.fun says it will raise the fee from **1%** over the coming weeks; its first week brought in a little over **$114K**, half of which buys and burns PUMP.
+Feb 10 and Mar 13 2027 repeat the same unlock. Watch the treasury vault too: it last paid out on Sep 13 2026, and a lump like September's **54B** would add more PUMP than half a year of burning.
 
-**Every month**: the buyback's dollar size. It fell from about **$29.6M** in October 2026 to about **$15.0M** in the last 30 days; another drop would cut the burn below the **29.12B** estimate.
-
-**Any day**: the main vesting wallet's **229.26B** balance. A release that reaches counted wallets would be the biggest new supply event.
-
-**Apr 28 2027**, just after this window: the end of the one-year buyback pledge. Any word on what comes after it matters for the next update.
+Watch how many dollars the buyback spends each day. If revenue keeps falling, the burn shrinks; Pump.fun has said the first-block fee will rise over time, and the half-of-revenue pledge runs until about Apr 28 2027.
 
 ## Summary
 
-PUMP cannot be printed, and Pump.fun burns half of its revenue in PUMP every day.
+PUMP supply fell about **4.45%** from Sep 22 to Dec 21 2026, because Pump.fun burned **16.75B PUMP** while only **1.25B** of insider coins reached the market.
 
-In the 90 days to Dec 11 2026 the buyback burned **16.84B** PUMP, team and investor pay added close to nothing, and the count fell about **4.82%**.
+No new PUMP can ever be created, so the buyback burn is the main force on supply.
 
-In the next 90 days about **9.53B** of monthly pay should reach counted wallets, against a buyback worth about **29.12B** at today's price, for a fall of about **5.60%**.
+For the next 90 days we expect about **14.38B PUMP** of team and investor pay against about **24.77B** burned, a net fall of about **2.99%**.
 
-Other trackers show a bigger drop, **−15.66%**, because on Nov 21 2026 they stopped counting about **104B** PUMP in team and investor vesting wallets, a change of labels rather than of coins.
+Other trackers show a much larger drop of **25.6%** only because they changed which wallets they count on Nov 21 2026, and the treasury vault's **229.26B PUMP** is the risk to watch.
 
-*Checked Dec 11 2026.*
+*Checked Dec 21 2026.*

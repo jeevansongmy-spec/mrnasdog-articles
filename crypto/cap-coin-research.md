@@ -1,6 +1,6 @@
 ---
 title:         "CAP Inflation Rate: 0.00% Supply in 90 Days"
-description:   "Cap's lending-app token: no minting, but a lock contract let out 23.13M CAP in 90 days, supply up 1.48%, with nothing queued next."
+description:   "Cap's lending-app token: no minting, but the lock let out 23.13M CAP in 90 days, supply up 1.48%, with nothing queued next."
 canonical_url: "https://mrnasdog.com/research/cap"
 content_type:  "coin_hub"
 tags:          ["crypto", "cap", "cap", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # CAP Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/cap — numbers checked Dec 19 2026*
+*Source: https://mrnasdog.com/research/cap — numbers checked Dec 21 2026*
 
-**0.00%** in 90 days, **+98.27%** in a year: that is how fast CAP supply changes as of Dec 11 2026.
+**0.00%** in 90 days, **+98.27%** in a year: that is how fast CAP supply changes as of Dec 21 2026.
 
 - **Signal today:** negative — CAP, read by supply and demand
 - **MrNasDog score:** 4.5/10 — supply 4.5/5, demand 0/5
@@ -20,9 +20,9 @@ published:     true
 
 ## Supply — new CAP in the next 90 days
 
-Cap's lending-app token: no minting, but a lock contract let out 23.13M CAP in 90 days, supply up 1.48%, with nothing queued next.
+Cap's lending-app token: no minting, but the lock let out 23.13M CAP in 90 days, supply up 1.48%, with nothing queued next.
 
-Expect 0.00% more CAP in 90 days (+98.27% over the year). On supply alone Cap gets 4.5/5 — flat (place 79 of 102).
+Expect 0.00% more CAP in 90 days (+98.27% over the year). On supply alone Cap gets 4.5/5 — flat (place 78 of 102).
 
 ## CAP demand
 
@@ -45,13 +45,13 @@ More dollars deposited → price up · Dollars keep leaving → price down. Righ
 | Sep 30 2026 | $87.1M |
 | Oct 31 2026 | $64.7M |
 | Nov 30 2026 | $53.8M |
-| Dec 19 2026 | $50.8M |
+| Dec 22 2026 | $51.6M |
 
-*Checked Dec 11 2026*
+*Checked Dec 21 2026*
 
 ### • Founder trust
 
-Trust fell after the promised airdrop was cut by two thirds.
+Trust still low after airdrop cut; V2 upgrade due Jan 2027.
 
 Good for the price: Team keeps its promises. Bad for it: More broken promises.
 
@@ -61,38 +61,40 @@ Good for the price: Team keeps its promises. Bad for it: More broken promises.
 | Jun 26 2026 | CAP starts trading |
 | Jul 13 2026 | Airdrop cut; apology |
 | Jul 14 2026 | $23M leaves cUSD |
+| Dec 15 2026 | V2 plan announced |
+| Jan 2027 | V2 upgrade goes live (coming) |
 
-*Checked Dec 11 2026*
+*Checked Dec 21 2026*
 
 ## CAP supply: questions people ask
 
 ### Is CAP inflationary or deflationary?
 
-As of Dec 11 2026, CAP supply moves 0.00% in 90 days and +98.27% in a year, so CAP is about flat. What is created and what is removed roughly match.
+As of Dec 21 2026, CAP supply moves 0.00% in 90 days and +98.27% in a year, so CAP is about flat. What is created and what is removed roughly match.
 
 ### What is the CAP inflation rate in 2026?
 
-CAP supply grows +98.27% over the next 12 months and 0.00% over the next 90 days (checked Dec 11 2026). That puts CAP #79 of 102 coins we track for new supply (#1 = the most new supply).
+CAP supply grows +98.27% over the next 12 months and 0.00% over the next 90 days (checked Dec 21 2026). That puts CAP #78 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next CAP token unlock?
 
-No dated CAP unlock is scheduled in the next 90 days (checked Dec 11 2026).
+No dated CAP unlock is scheduled in the next 90 days (checked Dec 21 2026).
 
 ### Is any CAP burned or bought back?
 
-Not in a way that removes CAP today: nothing takes CAP off the market over the next 90 days (checked Dec 11 2026). Nothing burns or buys back CAP. The project says revenue may fund buybacks someday, but none has happened, and lending fees go to stcUSD holders.
+Not in a way that removes CAP today: nothing takes CAP off the market over the next 90 days (checked Dec 21 2026). Nothing burns CAP and no buyback has happened. Cap says revenue may fund buybacks one day; today lending fees go to cUSD stakers.
 
 ### Where does new CAP supply come from?
 
-Almost no new CAP reaches the market over the next 90 days (checked Dec 11 2026). No CAP is ever minted; a lock contract holds 8.43B of the 10B supply. It released 23.13M CAP on Oct 1 and Nov 1 2026, and up to 1.08B unlocks for investors, the team and the Echo sale on Jun 26 2027.
+Almost no new CAP reaches the market over the next 90 days (checked Dec 21 2026). No CAP is minted; a lock contract holds 8.43B of the 10B. It let out 23.13M CAP on Oct 1 and Nov 1 2026, nothing is queued, and up to 1.08B unlocks for investors, the team and the Echo sale on Jun 26 2027.
 
 ### How much CAP is in circulation?
 
-CAP has about 1.56B coins in circulation as of Dec 11 2026; the next 90 days change that by 0.00% (+98.27% over a year).
+CAP has about 1.56B coins in circulation as of Dec 21 2026; the next 90 days change that by 0.00% (+98.27% over a year).
 
-### Does CAP have more new supply than XTZ, SENT or BEAM?
+### Does CAP have more new supply than FLOKI, PENDLE or KITE?
 
-Over the next 90 days (checked Dec 11 2026): CAP 0.00%, XTZ +0.69%, SENT +48.06%, BEAM 0.00%. CAP sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): CAP 0.00%, FLOKI −0.03%, PENDLE +2.66%, KITE +10.87%. CAP sits in the middle of these 4 coins.
 
 ## Go deeper on Cap
 
