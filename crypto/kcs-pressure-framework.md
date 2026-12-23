@@ -1,75 +1,59 @@
 ---
 title: "KCS Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description: "KCS supply over 90 days: no new coins, no burn since Dec 31 2025, and a 47.5M KCS lock wallet that has not sent a coin since 2022. Net 0.00%, same next."
+description: "KCS supply was flat over 90 days: no new coins, no burn since Dec 31 2025, and a 47.5M KCS lock wallet unmoved since 2022. Net 0.00%, and the same next."
 canonical_url: "https://mrnasdog.com/research/kcs/inflation"
 tags: ["crypto", "kcs", "kucoin", "exchange"]
 published: true
 ---
-*Originally published at [https://mrnasdog.com/research/kcs/inflation](https://mrnasdog.com/research/kcs/inflation)*
+*Originally published at [https://mrnasdog.com/research/kcs/inflation](https://mrnasdog.com/research/kcs/inflation).*
 
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the KCS coin page, with demand and price drivers: [mrnasdog.com/research/kcs](https://mrnasdog.com/research/kcs)
 
 # KCS Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-*Checked Dec 13 2026*
-
-KuCoin Token is **flat**: between Sep 14 and Dec 13 2026 no new KCS reached the market and none was burned, so the net change is **0.00%**, with the same expected for the next 90 days. KuCoin Community Chain makes no new coins, and of the **142.16M** KCS that exist, all but a last **2.5M** slice already count as unlocked.
-
-Sell side **0 KCS**, buy side **0 KCS**, net **0.00%**. Other trackers show **+1.85%**, because they count a **2.5M** slice that was marked unlocked on Oct 1 2026 but never left its wallet.
+KuCoin Token (KCS) supply did not move between Sep 24 and Dec 23 2026: **0 KCS** of new supply reached the market and **0 KCS** was burned, so the net change is **0.00%**, and the next 90 days look the same. KuCoin Community Chain prints no new KCS, the KuCoin buyback-and-burn has been silent since Dec 31 2025, and the 2022 lock wallet still holds **47.5M KCS** it has not moved since Mar 31 2022. Other trackers show **+2.02%**, because a **2.5M KCS** paper unlock was counted on Oct 1 2026 without a single coin moving.
 
 ## The verdict, in one paragraph
 
-KCS supply that reached the market did not change in the last 90 days: **0.00%**, and the next 90 days should read the same. Other trackers show **+1.85%**, a gap of about **1.85 points**, so the coin page carries a warning note. The whole gap is one slice of the 2022 lock plan. On Oct 1 2026 another **2.5M** KCS was counted as unlocked, but the wallet that holds those coins had exactly the same balance on Sep 14 and on Dec 13 2026. The label for KCS today is "steady on paper, with a large overhang": nothing new is being made, nothing is being burned, and a big pile of already-unlocked coins sits still.
+Over the 90 days to Dec 23 2026 the KCS supply that can actually trade changed by **0.00%**, and the forecast for the next 90 days is also **0.00%**. Other trackers put the same 90 days at **+2.02%**, a gap of **2.02 percentage points**, so the KCS coin page carries a warning note. The gap has one dated cause: on Oct 1 2026 one more **2.5M KCS** slice of the 2022 lock plan was counted as unlocked, while the KuCoin lock wallet held **47.5M KCS** on both Sep 24 and Dec 23 2026 and sent nothing. KCS is a frozen exchange token: no printing, no burning, and a large team pile that stays put.
 
 ## Sell pressure: where new KCS comes from
 
-**Protocol inflation: 0.** KuCoin Community Chain does not mint KCS for the nodes that produce its blocks. They are paid from fees and from a reward pot that KuCoin fills with coins already in circulation, and the total supply has stayed near **142.16M** KCS for a full year.
+Protocol inflation is **0 KCS**. KuCoin Community Chain, the chain where KCS is the gas coin, pays its validators out of the transaction fees people already spend; the chain code moves that fee pot to the validators and creates no new KCS. The KCS maximum supply is **200M**, and burns since 2017 have brought the total down to about **142.16M KCS**.
 
-**Vesting unlocks: 0.** The 2022 plan put **50M** KCS from the founders and early investors on a five-year schedule of **2.5M** every quarter. A slice was counted as unlocked on Oct 1 2026, yet the lock wallet held **47.5M** KCS on both Sep 14 and Dec 13 2026 and has sent nothing since Mar 31 2022, so no coin from it reached a buyer.
+Vesting unlocks are **0 KCS** on the coins that reached the market. In March 2022 KuCoin re-locked **90M KCS**: **20M** were burned, **20M** went to a holder-rewards wallet, and the rest was set to count as unlocked in **2.5M KCS** quarterly slices. The KCS supply figure most trackers use stepped up by **2.5M** on Jan 1, Apr 1, Jul 1 and Oct 1 2026. But the KuCoin lock wallet made all four of its transfers on Mar 31 2022 and none since; its balance read **47,499,999.99 KCS** at the start of 2026, at every quarter start, and at both ends of this window. A slice that never leaves the wallet is not sold, so the Oct 1 2026 slice books zero.
 
-**Foundation and unscheduled unlocks: 0.** None of the wallets tied to the 2022 plan moved a coin in the 90 days, so there is no release to count, only an overhang, covered below.
-
-**Long-term locked or bankruptcy: 0.** No court case or collapsed company holds KCS for a later payout.
+Foundation and unscheduled unlocks are **0 KCS**: none of the team-controlled KCS wallets sent coins in the window. Long-term locked or bankruptcy supply is **0 KCS**, because no court case or bankruptcy estate holds KCS.
 
 ## Buy pressure: where new KCS goes
 
-**Programmatic buyback: 0.** For 66 months in a row KuCoin bought back KCS and burned it. The last burn was **20,240 KCS** on Dec 31 2025. Since then KuCoin has posted no burn at all, and the burn address on KuCoin Community Chain received no new KCS between Sep 14 and Dec 13 2026. With no notice and no schedule, the next 90 days are booked at zero too.
+The programmatic buyback is **0 KCS** in the window. KuCoin says it uses part of its profit to buy back KCS and burn it, with a long-term goal of **100M KCS** total supply. The last burn, the 66th, destroyed **20,240 KCS** on Dec 31 2025. The KCS burn address held **26.78M KCS** on both Sep 24 and Dec 23 2026, and KuCoin posted no KCS burn notice in all of 2026, so the KCS buyback-and-burn is sporadic with no public date for the next one.
 
-**Protocol fee burn: 0.** KuCoin Community Chain does not destroy any part of its fees; the nodes that run it keep them.
-
-**Foundation buy: 0.** KuCoin still buys KCS to pay holder rewards and staking interest, but it hands those coins straight back to users, so none of them leave circulation.
-
-**New long-term lock: 0.** About **55.5M** KCS is staked on KuCoin Community Chain, and staked KCS still counts as circulating. No new lock has been announced.
+The protocol fee burn is **0 KCS**: KuCoin Community Chain has no base-fee burn, and every fee goes to validators and the people who stake with them. The foundation buy is **0 KCS**; holder rewards and staking rewards are paid in KCS that already circulates. New long-term lock is **0 KCS**: on-chain staking held about **55.41M KCS** on Sep 24 and about **49M KCS** on Dec 23 2026, and staked KCS still counts as circulating, so neither the stake nor its drop changes the float.
 
 ## Foundation and overhang
 
-The biggest fact about KCS supply is one wallet. The 2022 lock wallet holds **47.5M** KCS, about a third of the **139.66M** in circulation. Of that, **45M** already counts as unlocked and the last **2.5M** is due to follow around Jan 1 2027. The wallet has not sent a coin since Mar 31 2022, but nothing stops its owners from moving coins at any time.
+Four team-controlled KCS wallets sit on KuCoin Community Chain. The 2022 lock wallet holds about **47.50M KCS** and has not sent a coin since Mar 31 2022; about **2.5M** of it is still counted as locked on paper, and the rest is already counted as circulating even though it has never moved. The holder-rewards wallet holds about **19.90M KCS** and did not move in the window. Two smaller plan wallets hold **1.60M KCS** and **0.90M KCS** and have never sent anything.
 
-In March 2022 that wallet also paid three other wallets, which still hold **19.9M**, **1.6M** and **0.9M** KCS. None of them moved between Sep 14 and Dec 13 2026. Together these four wallets hold close to **70M** KCS. If even a small part of them came to market, it would outweigh years of the old monthly burns.
+Together that is about **69.9M KCS**, half of the circulating supply, under one company's control. KuCoin also runs exchange hot wallets, which hold customer coins and are not counted here. We read these wallets at every rebuild: if the lock wallet, the rewards wallet or either plan wallet sends KCS out, that outflow enters the KCS sell side as a foundation release at the next refresh.
 
-## How KCS compares to other exchange tokens
+## How KCS compares to other exchange-token chains
 
-BNB is the closest model: like KCS it aims to shrink to 100M coins, but BNB Chain runs its burn automatically every quarter, whatever the exchange decides. KCS has the same target with nothing automatic behind it; its burn was a monthly choice by KuCoin, and that choice has not been made since Dec 31 2025.
+BNB is the closest match, and the difference is clear. BNB burns every quarter on a set plan, plus a gas-fee burn on its own chain; its 37th quarterly auto-burn on Oct 19 2026 destroyed about **1.65M BNB**. KCS has neither: no KCS burn has fired since Dec 31 2025, and KuCoin Community Chain burns no fees. Where BNB supply shrinks every quarter, KCS supply has stood still for a year.
 
-OKB went the other way. In August 2025 OKX burned its spare tokens in one go and fixed the supply at 21M, so there is no lock left to open. KCS still has an unmoved lock wallet of **47.5M** coins counted as tradable, which makes its supply picture depend far more on what a few insiders do than on any rule.
+Exchange tokens share one risk: the issuer holds a big pile of its own coin. For KCS that pile is unusually readable. One wallet holds **47.5M KCS**, it has a public address, and it has not moved in more than four years. That makes a release easy to spot, but it also means the paper schedule and the real market can drift far apart, as they did when trackers added **10M KCS** of paper unlocks in 2026 while no coin left the wallet.
+
+Compared with proof-of-stake chains that pay validators in new coins, KCS is fully fee-funded, so it has no built-in inflation at all. Its supply can only fall, through KuCoin burns, or grow in the float, through team wallets selling.
 
 ## What to watch in the next 90 days
 
-**Around Dec 31 2026 to Jan 1 2027:** the last **2.5M** slice of the 2022 plan is counted as unlocked. After it, every KCS counts as unlocked, but it only matters if the lock wallet starts sending coins.
-
-**Dec 31 2026:** the date a December burn would have been posted under the old monthly habit. A burn notice would mean the program has restarted; another quiet month makes a full year with none.
-
-**The EU sanctions package:** on Dec 8 2026 the European Commission proposed banning transactions with KuCoin in its next Russia sanctions package; member states must agree unanimously. Austria separately ordered KuCoin's EU arm to stop operating, an order KuCoin appealed on Dec 3 2026. Neither changes how many KCS exist, but both bear on KuCoin's profits, which once paid for the burns.
-
-**Any move from the 47.5M lock wallet:** the first outgoing transfer since Mar 31 2022 would be the clearest sign of new selling.
+Around Dec 31 2026 the last **2.5M KCS** slice of the 2022 lock plan is due to be counted as unlocked; it books zero unless the KuCoin lock wallet actually sends coins. Jan 7 2027 is the date KuCoin gave EU users to withdraw after the EU added KuCoin Global to its Russia sanctions list on Dec 17 2026; heavy outflows from the exchange do not change supply, but they test KuCoin's profit and its ability to burn. Any KuCoin notice of a 67th KCS burn would restart the buy side, since the burn address has not grown since Dec 31 2025. A move of the **47.5M KCS** lock wallet or the **19.90M KCS** rewards wallet would be the largest supply event KCS could have.
 
 ## Summary
 
-KCS supply that reached the market was flat from Sep 14 to Dec 13 2026, at **0.00%**, and the next 90 days should be the same.
+KuCoin Token (KCS) supply was flat over the 90 days to Dec 23 2026: **0.00%**, with the same forecast for the next 90 days. KuCoin Community Chain creates no new KCS, and the KuCoin buyback-and-burn has not fired since Dec 31 2025. The key risk is about **69.9M KCS** in team-controlled wallets, led by a **47.5M KCS** lock wallet untouched since Mar 31 2022, which other trackers already count mostly as circulating. KCS supply is capped at **200M** and stands at about **142.16M**, so the only way it can shrink is if KuCoin starts burning again.
 
-KuCoin Community Chain makes no new KCS, and KuCoin has burned none since **20,240** KCS on Dec 31 2025.
+---
 
-Other trackers show **+1.85%** because a **2.5M** slice of the 2022 lock plan was counted as unlocked on Oct 1 2026, though the lock wallet did not send a single coin.
-
-The real risk for KCS supply is the **47.5M** KCS in that unmoved wallet and the **22.4M** in the three wallets it paid in 2022, not new coins or missing burns.
+*MrNasDog Pressure Framework analysis of KCS, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*

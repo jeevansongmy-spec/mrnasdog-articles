@@ -1,71 +1,73 @@
 ---
 title:         "ARB Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "ARB supply rose 5.99% in 90 days: 277.94M ARB of monthly unlocks, 43.09M from the Foundation and a 100M DAO grant, with no burn or buyback against it."
+description:   "Arbitrum unlocks 92.65M ARB a month to March 2027: 278M in 90 days, plus 40M Foundation vesting and a 100M DAO payout. Supply +5.77%, no burn, no buyback."
 canonical_url: "https://mrnasdog.com/research/arb/inflation"
 tags:          ["crypto", "arb", "arbitrum", "layer-2"]
 published:     true
 ---
 # ARB Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-*Originally published at [https://mrnasdog.com/research/arb/inflation](https://mrnasdog.com/research/arb/inflation)*
+*Originally published at [mrnasdog.com/research/arb/inflation](https://mrnasdog.com/research/arb/inflation).*
 
 <!-- main-page -->
 ➜ Start with the Arbitrum coin page for the short answer (should you buy ARB?) and its price drivers: [mrnasdog.com/research/arb](https://mrnasdog.com/research/arb)
 
-ARB supply is growing, and it will keep growing until the last locked coins open in March 2027. Arbitrum never mints new ARB; instead, coins leave locks and the DAO treasury and reach the market. From Sep 13 to Dec 12 2026 that came to **421.03M ARB** out and only **1.94M ARB** back, so the circulating supply rose **+5.99%**, while other trackers show **+4.82%**. The next 90 days add about **+4.59%**.
+**ARB** supply is growing: between Sep 24 and Dec 23 2026 about **417.67M ARB** reached the market and only **1.94M ARB** left it, a net rise of **+5.77%** of the circulating supply. ARB is the governance token of Arbitrum, an Ethereum Layer 2 that charges gas in ETH, so nothing burns ARB and nothing buys it back; new supply comes from the monthly team and investor unlocks, the Arbitrum Foundation's vesting and votes that spend the DAO treasury. The total is capped at **10B ARB**, and the last three monthly unlocks put the next 90 days at about **+4.46%**, against **+6.20%** on the inflation monitor for the past 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 12 2026, the ARB that can be traded grew by **+5.99%**. Other trackers put the same stretch at **+4.82%**, a gap of **1.16 points**, so the coin page carries a warning note. The gap has one clear cause: on Nov 19 2026 the DAO treasury sent **100M ARB** to its DRIP rewards budget, and their supply count had not added it by Dec 12. Leave that grant out and the two readings land close together. The next 90 days bring three more monthly unlocks and the Foundation's steady stream, about **+4.59%**, with no burn or buyback on the other side. In one label: ARB is inflationary by unlock, a governance coin whose supply grows on a calendar rather than by minting.
+Over the 90 days to Dec 23 2026 ARB shows **+5.77%** net new supply, and the inflation monitor reads **+6.20%** for the same stretch. The two are **0.43 points** apart, close enough that the coin page carries no warning note. Both see the same three things: a team and investor unlock in the middle of each month, the Foundation's monthly claim, and the **100M ARB** the DAO treasury sent to its DRIP rewards budget on Nov 19 2026. For the next 90 days we expect about **+4.46%**: the treasury payout is not repeated, but the unlocks and the Foundation keep going. Arbitrum is an **unlock-driven Layer 2 token**: its supply grows on a calendar, not with chain use.
 
 ## Sell pressure: where new ARB comes from
 
-Protocol inflation is **0**. The ARB contract allows the DAO to mint up to 2% more a year, but only through a vote, and no such vote has ever passed. Total supply sat just under 10B ARB at both ends of the window.
+**Protocol inflation is zero.** Arbitrum does not pay sequencers or validators in new ARB; gas is paid in ETH. The ARB token does let the Arbitrum DAO vote to mint up to 2% more each year, but no such vote has ever been held, and the total supply on-chain did not rise in the 90 days. It stayed just under 10B ARB, a few coins short because users have sent some to dead addresses.
 
-Vesting unlocks are the biggest source. Team, contributor and investor coins, 4.447B ARB in all, open on the 16th of every month at about **92.65M ARB** a time. The unlocks on Sep 16, Oct 16 and Nov 16 2026 freed **277.94M ARB** in the window. Three more fall in the next 90 days, on Dec 16 2026, Jan 16 2027 and Feb 16 2027, another **277.94M**. The very last one, on Mar 16 2027, closes the schedule with about 370.58M ARB still locked until then.
+**Vesting unlocks added 277.94M ARB.** Team, contributors and investors were given 4.447B ARB at launch. A quarter unlocked on Mar 16 2024, and the rest unlocks in 36 equal monthly parts of about **92.65M ARB**. Three of them fell between Sep 24 and Dec 23 2026, around Oct 15, Nov 15 and Dec 15. The last three are due around Jan 14, Feb 14 and Mar 16 2027, so the next 90 days carry the same **277.94M ARB**, and then this schedule is finished.
 
-The Arbitrum Foundation's allocation is the second source. Its 700M ARB opens second by second from Apr 17 2023 to Apr 17 2027, which works out to **43.09M ARB** every 90 days, the same again in the next window. The Foundation actually took out 39.74M ARB from its vesting contract in three monthly pulls, close to that figure.
+**The Arbitrum Foundation claimed 39.74M ARB.** The Foundation's 700M ARB sit in a vesting wallet that releases coins every second until Apr 17 2027. The Foundation claims them at the end of each month: 10.47M on Sep 30, 14.43M on Oct 30 and 14.83M on Nov 30 2026. About **43.09M ARB** more vests in the next 90 days, and the vesting wallet still holds **66.14M ARB**.
 
-Nothing is locked for a court or a failed company, so the long-term locked row is **0**. About 74.6M ARB frozen after the October 2026 Binance hack is due to go back to Binance after a Dec 4 2026 vote, but those coins were already circulating when they were frozen, so sending them back adds nothing.
+**Long-term locked or bankruptcy coins add nothing.** No bankruptcy estate holds ARB. The 74.56M ARB that the Arbitrum Security Council froze after the Binance hack on Oct 30 2026 went back to Binance on Dec 21 2026 after a DAO vote. Those coins were already circulating before the freeze, so their return is not new supply.
 
-DAO treasury grants are the third source. On Nov 19 2026, after a vote that passed on Nov 12, the treasury moved **100M ARB** to DRIP, the program that pays rewards to grow the USDG stablecoin on Arbitrum. Treasury coins only count as circulating once a vote spends them, and this was the only ARB grant out of the treasury in the window. No further payout is queued, so the next 90 days carry **0** here until a new vote passes.
+**DAO treasury releases added 100M ARB.** The Arbitrum DAO treasury holds coins that only reach the market after a vote. On Nov 19 2026, a week after the USDG Growth Strategy vote passed on Nov 12 2026, the treasury sent **100M ARB** to the DRIP rewards budget, which pays ARB to users of the Paxos USDG stablecoin and other programs on Arbitrum. Treasury payouts come in lumps: before this one, the last was 230M ARB to the Foundation on Jun 28 2026. No new payout is scheduled for the next 90 days, so this row books zero going forward.
 
 ## Buy pressure: where new ARB goes
 
-Very little ARB leaves the market. There is **no buyback**: network fees are paid in ETH and flow to the DAO, so a busier Arbitrum does not buy any ARB by itself. There is **no burn** either; only about 7 ARB landed in a dead address in 90 days.
+**There is no buyback.** Arbitrum's chain fees and Timeboost income are earned in ETH and go to the DAO treasury; none of it is used to buy ARB on the market.
 
-Offchain Labs, the company that builds Arbitrum, said in March 2025 that it would buy ARB over time. It has never said how much, and the coins it buys already circulate, so its buying removes nothing from the count. No new lock takes ARB away either: delegating votes leaves the coins in the holder's own wallet.
+**There is no fee burn.** Because gas is paid in ETH, using Arbitrum destroys no ARB. Only a handful of ARB was sent to dead addresses by users in the 90 days, too little to count.
 
-The one real outflow was small. About **1.94M ARB** of unused grant money came back to the DAO treasury on Nov 12 and Nov 13 2026. Returns like this are irregular, so none is counted for the next 90 days.
+**The Foundation buy row is zero.** Offchain Labs, the company that builds Arbitrum, has had an open plan to buy ARB over time since March 2025, but it has never said how much, when, or into which wallet. Any coins it buys come from the circulating supply and stay there, and we found no new purchase in the 90 days.
+
+**There is no new long-term lock.** ARB has no staking contract that takes coins out of circulation. Coins handed to delegates or held by funds stay in the circulating supply.
+
+**Unspent grants returned took back 1.94M ARB.** On Nov 12 and Nov 13 2026 a grant wallet sent **1.94M ARB** it had not spent back to the DAO treasury. Once back in the treasury those coins no longer count as circulating. Nothing else is due back on a set date, so this row is zero for the next 90 days.
 
 ## Foundation and overhang
 
-The largest pile is the DAO treasury, with **2.46B ARB** on Dec 12 2026. It has no release schedule; coins leave only when a vote spends them, as with the 230M ARB granted to the Foundation in June 2026 and the 100M ARB sent to DRIP in November.
+The largest pool that could still reach the market is the **Arbitrum DAO treasury, with 2.46B ARB**. It is not counted as circulating and moves only by vote, so its balance is read on-chain at every check. Next come the **277.94M ARB** of team and investor coins still locked, which unlock in the three dates above, and the **66.14M ARB** left in the Foundation's vesting wallet, which empties by Apr 17 2027.
 
-The Foundation's vesting contract still holds **66.14M ARB**, and the Foundation's main wallet holds **333.86M ARB**. The DRIP rewards wallet holds **151.14M ARB** and paid out 14.2M ARB in the window. The DAO's venture arm, which is winding down, still owes about **57.5M ARB** back to the treasury with no date set. The team and investors have about **370.58M ARB** left to unlock, all of it by Mar 16 2027.
+Two large wallets already count as circulating. The Arbitrum Foundation's main wallet holds **333.86M ARB**, filled by its monthly claims and by the 230M ARB the DAO voted it in June 2026 to run another year. The DRIP rewards budget holds **147.64M ARB** and pays it out to users over time. When these two wallets spend, the coins move between holders, not into the market for the first time. The DAO's closing venture program also promised to send back 143.7M ARB; 86.18M came back on Jul 7 2026 and the rest has no public date. If the treasury's balance falls between refreshes, the outflow enters the treasury row at the next refresh, and the same goes for the Foundation's vesting wallet.
 
-We keep watch on every one of these wallets. If any of them falls between checks, the coins that left show up in the sell rows at the next check.
+## How ARB compares to other Ethereum Layer 2 tokens
 
-## How ARB compares to other Layer 2 tokens
+ARB belongs to the group of Ethereum Layer 2 governance tokens whose chains charge gas in ETH. In that group the token is not needed to use the chain, so the chain's fees never turn into burns or buybacks of the token. Supply is set by a fixed launch split, with insiders unlocking monthly and a large DAO treasury spending by vote. Optimism's OP and Starknet's STRK follow the same pattern, while Layer 1 chains such as Ethereum pay stakers in new coins and burn part of every fee.
 
-Most Layer 2 tokens share ARB's basic shape: a governance coin with no gas role, a large treasury, and team and investor coins that open on a monthly calendar. Starknet's STRK also unlocks a fixed batch every month into 2027. Optimism's OP also gives its governance the option of yearly inflation. What sets ARB apart is the size of its DAO treasury, more than a third of all coins, which makes votes on grants a real source of new supply.
-
-The contrast with Ethereum itself is sharp. ETH is paid to validators as new coins, and part of every fee is destroyed, so heavy use takes ETH off the market. ARB has neither: no new coins for anyone who secures the chain, and no fee burn, because Arbitrum's fees are paid in ETH. Its supply only moves one way, and the pace is set by the unlock calendar and by DAO votes.
-
-That shape changes in March 2027. Once the last team and investor unlock clears and the Foundation's stream ends in April, ARB's new supply will come only from treasury grants and any inflation the DAO chooses to vote in.
+What sets Arbitrum apart is its calendar. The team and investor schedule ends with the Mar 16 2027 unlock and the Foundation's vesting with Apr 17 2027. After that, ARB's new supply will come almost only from DAO votes that spend the treasury, plus the 2% yearly mint the DAO has never used. A Layer 1 with staking pay keeps printing forever; ARB's printing has a known end, but its treasury still holds about a quarter of all coins.
 
 ## What to watch in the next 90 days
 
-Dec 16 2026: the monthly unlock frees about **92.65M ARB** for the team, contributors and investors. Around the same date, other trackers are likely to add the Nov 19 2026 treasury grant, which should bring their reading close to ours.
+**Jan 14 2027:** the 34th monthly team and investor unlock, about 92.65M ARB.
 
-Jan 16 2027 and Feb 16 2027: two more unlocks of about **92.65M ARB** each.
+**Feb 14 2027:** the 35th monthly unlock, about 92.65M ARB.
 
-The DAO's venture arm returning its last 57.5M ARB to the treasury would take coins off the market, but no date has been set. The return of the 74.6M frozen ARB to Binance waits on a court approval and changes nothing in the count either way.
+**Mar 16 2027:** the 36th and last monthly unlock, about 92.65M ARB. After this date no team or investor coins are left to unlock.
 
-Any new treasury vote that sends ARB to a program, a grant or the Foundation would add supply on the day it is carried out. None is queued as of Dec 12 2026.
+**Treasury votes after January 2027:** the Foundation's payments to Offchain Labs run through January 2027, after which Offchain Labs may ask the DAO for its own funding. Any vote that pays out ARB from the treasury would add to new supply on the date it is carried out.
 
 ## Summary
 
-ARB's circulating supply grew **+5.99%** in the 90 days to Dec 12 2026, and about **+4.59%** more is due in the next 90 days. Arbitrum mints no new ARB; the growth comes from monthly team and investor unlocks, the Foundation's steady stream and DAO treasury grants. Nothing burns or buys ARB back, because the network's fees are paid in ETH. The last scheduled unlock lands on Mar 16 2027, after which only DAO votes can add supply, from a treasury that still holds 2.46B ARB.
+ARB supply grew about **+5.77%** in the 90 days to Dec 23 2026, close to the inflation monitor's **+6.20%**, and we expect about **+4.46%** in the next 90 days. Arbitrum has no burn and no buyback because its gas is paid in ETH, so every new ARB comes from team and investor unlocks, the Arbitrum Foundation's vesting or DAO treasury votes. The team and investor unlocks end on Mar 16 2027 and the Foundation's vesting on Apr 17 2027. The main risk after that is the 2.46B ARB DAO treasury, which can spend any time a vote passes, within a fixed 10B ARB supply.
 
-*MrNasDog Pressure Framework analysis of ARB, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 12 2026.*
+---
+
+*MrNasDog Pressure Framework analysis of ARB, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*

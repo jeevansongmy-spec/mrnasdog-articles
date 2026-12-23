@@ -1,8 +1,8 @@
 ---
 title:         "NIGHT Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "NIGHT supply is flat: 0 new NIGHT in 90 days, 0.00% net. All 24B exist, 16.61B circulate, and a locked 6B Reserve opens for block rewards in early 2027."
+description:   "Midnight NIGHT supply held flat at 0.00% over 90 days: no block rewards yet, no burn. All 24B are minted; 6B NIGHT of rewards wait locked in the Reserve."
 canonical_url: "https://mrnasdog.com/research/night/inflation"
-tags:          ["crypto", "night", "midnight", "cardano"]
+tags:          ["crypto", "night", "midnight", "privacy"]
 published:     true
 ---
 *Originally published at [https://mrnasdog.com/research/night/inflation](https://mrnasdog.com/research/night/inflation)*
@@ -12,60 +12,54 @@ Looking for the buy-or-sell answer? It is on the NIGHT coin page, with demand an
 
 # NIGHT Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-Midnight's **NIGHT** printed no new coins in the 90 days from Sep 14 to Dec 13 2026: sell pressure **0 NIGHT**, buy pressure **0 NIGHT**, net **0.00%**, and the market-wide supply reading shows **−0.03%**. All **24B** NIGHT were created at launch, **16.61B** of them count as circulating, and the only door to new supply is a locked **6B** NIGHT Reserve that pays block rewards once outside operators are allowed to make blocks, which Midnight plans for early 2027.
+NIGHT supply did not move. From Sep 24 to Dec 23 2026 Midnight created **0 NIGHT** and burned **0 NIGHT**, so the circulating supply of **16.61B NIGHT** stayed flat at **0.00%**, against **−0.07%** on our inflation monitor. All **24B NIGHT** were minted at launch and the cap is fixed; the only new coins still to come are **6.00B NIGHT** of block rewards, and those are still locked.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days NIGHT's circulating supply changed by **0.00%**, and the next 90 days project the same **0.00%**. The market-wide supply reading for NIGHT shows **−0.03%** over the same window, a gap of just **0.03 percentage points**, so the coin page carries no warning note. Every NIGHT that reached new hands in the window, from the last airdrop unlock on Dec 4 2026 to exchange payouts and team wallet moves, was already part of the circulating count. NIGHT is a quiet coin for now: a fully created supply with a locked reward pool that has not opened yet.
+Over the 90 days to Dec 23 2026, NIGHT supply changed by a net **0.00%**: no NIGHT came out of the locked pools and no NIGHT was destroyed, on a circulating supply of **16.61B NIGHT**. Our inflation monitor reads the same window at **−0.07%**, a gap of **0.07 percentage points**, small enough that the NIGHT coin page carries no warning note. The next 90 days should also read **0.00%**, because Midnight has set no date for block rewards to begin. The label that fits Midnight today: a **fixed-supply chain waiting for its first block rewards**, where the real supply question is when the Reserve opens, not what happened last quarter.
 
 ## Sell pressure: where new NIGHT comes from
 
-Protocol inflation booked **0 NIGHT**. Midnight never creates new NIGHT; block rewards are paid out of the **6B** NIGHT Reserve set aside at launch. Today a small group of approved companies makes every Midnight block, and under Midnight's rules these launch producers earn no rewards. The Reserve has not moved since Mar 13 2026, so not one reward coin entered the market between Sep 14 and Dec 13 2026.
+Protocol inflation is zero for now. On Midnight, new circulating NIGHT can only come from the Reserve, a pool of **6.00B NIGHT** that the protocol pays out as block rewards. Today's blocks are made by a fixed launch group of operators, and Midnight's own rules say that group earns no rewards. The Reserve has not sent out a single NIGHT since Mar 13 2026. A draft plan would pay Cardano stake pool operators about **8.4%** of what is left in the Reserve each year, roughly **504M NIGHT** in the first year, but it is still a draft with no start date.
 
-Vesting unlocks booked **0 NIGHT** as new supply. The **4.55B** NIGHT that people claimed in the Glacier Drop and Scavenger Mine unlocked in four 25% slices, one every 90 days, and the last slice opened on Dec 4 2026. Those coins were counted as circulating from the day they were claimed, so the unlock moved them from a waiting contract to their owners without adding to the count. About **861M** NIGHT still sit in the claim contract because their owners have not collected them yet.
+Vesting unlocks are also zero in new supply. The Glacier Drop and Scavenger Mine airdrop coins unlocked in four quarter-steps over a year, and the last step landed on Dec 4 2026. Those coins already counted as circulating while they waited, so the final unlock moved coins from one owner's locked slot to the same owner's free slot and added nothing to the market count. About **818.28M NIGHT** still sits unredeemed in the claim contract, waiting for owners to collect it.
 
-Foundation and unscheduled unlocks booked **0 NIGHT**. The Midnight Foundation and its company Midnight TGE have been free to move their coins since Dec 10 2025, and those coins are already counted, so a sale or a payout to an exchange shifts coins that circulate rather than adding new ones. The 1.2B NIGHT Treasury and the 192.6M NIGHT Lost-and-Found pool are the two locked pools that could add supply later, and neither moved in the window.
-
-Long-term locked or bankruptcy supply booked **0 NIGHT**: no court case or failed company holds NIGHT for a later payout. One extra line is tracked. On Jul 21 2026 a thief drained a third-party bridge that links Cardano to BNB Chain, leaving about **514.63M** NIGHT copies on BNB Chain with nothing behind them. That happened before the window, the copies did not grow between Sep 14 and Dec 13 2026, and the bridge is paused, so the unbacked-copies line also books **0 NIGHT**.
+Foundation and unscheduled unlocks are zero: the two other locked pools, the on-chain Treasury and the Lost-and-Found pool, did not move in the 90 days. Long-term locked or bankruptcy supply is zero, because no court or bankruptcy estate holds NIGHT. One extra line watches the BNB Chain copies left behind by the Jul 21 2026 hack of a third-party bridge: about **526.46M** copies exist against only **11.84M NIGHT** of backing, so about **514.63M** copies have nothing behind them. They are not real NIGHT, they are not counted, and their number did not grow in the window.
 
 ## Buy pressure: where new NIGHT goes
 
-Programmatic buyback booked **0 NIGHT**. Midnight has no buyback; nothing in its design spends income on taking NIGHT off the market.
+Nothing removes NIGHT from the market. Midnight has no programmatic buyback, so the buyback line is zero. The fee burn is zero too, and that is by design: fees on Midnight are paid in DUST, a resource that holding NIGHT produces over time. DUST is burned when it is used; NIGHT is not. All **24B NIGHT** minted on Nov 25 2025 still exist, and none has ever been burned.
 
-Protocol fee burn booked **0 NIGHT**. Midnight fees are paid in DUST, a private resource that holding NIGHT produces over time, so using the chain never destroys NIGHT. Since launch not a single NIGHT has been burned, and all **24B** still exist.
-
-Foundation buy booked **0 NIGHT**. Midnight TGE has said that tokens it does not use for its partners will go back to the Reserve at a later date, which would take them out of the circulating count, but no date or amount has been set and the Reserve has not grown.
-
-New long-term lock booked **0 NIGHT**. NIGHT staking exists only as a draft proposal, planned for early 2027, so no lock pulled NIGHT out of circulation in the window.
+A Foundation buy is zero: the Midnight Foundation does not buy NIGHT. Midnight TGE Ltd., which holds a pool for business partners, plans to return unused coins to the Reserve one day, which would take them out of circulation, but no date or amount has been set. A new long-term lock is zero as well, because NIGHT staking is planned for 2027 and is still a draft, so no NIGHT is locked away from the market yet.
 
 ## Foundation and overhang
 
-Five holdings could add NIGHT to the market or move the price later. The Reserve holds **6.00B** NIGHT, locked until block production opens to outside operators and then released only as rewards. The Treasury holds **1.2B** NIGHT, locked until holders can vote on how to spend it. The Lost-and-Found pool holds **192.6M** NIGHT for people who missed the first claim; that second round has no start date. None of these three has moved since Mar 13 2026, and we read all three on-chain at every rebuild.
+Three locked pools sit outside the circulating count, and together they explain the whole gap between **24B** minted and **16.61B** circulating. The Reserve holds **6.00B NIGHT** for block rewards. The on-chain Treasury holds **1.20B NIGHT** and stays locked until NIGHT holders can vote on-chain. The Lost-and-Found pool holds **192.60M NIGHT** for people who missed the airdrop, with no opening date yet; once it opens, claims run for four years and whatever is left goes to the Treasury.
 
-The Midnight Foundation was given **8.4B** NIGHT and Midnight TGE **3.66B**, together just over half of all NIGHT. Both are free to sell and both already count as circulating, so a sale would not change the supply count but could weigh on the price; the ten wallets that first received these coins still hold about **4.07B**. If any of the locked pools shrinks between rebuilds, that outflow enters the sell side of the ledger at the next rebuild.
+The large team holdings are already inside the circulating count. The Midnight Foundation received **8.4B NIGHT** and Midnight TGE Ltd. **3.66B NIGHT** at launch, both with no lockup, and their launch wallets still hold about **3.89B NIGHT**. If they sell, the coins change hands but the circulating count stays the same. The three locked pools are watched on-chain: if any of their balances falls between checks, the outflow enters the Foundation and unscheduled unlocks line at the next check.
 
-## How NIGHT compares to other pre-minted proof-of-stake chains
+## How NIGHT compares to other privacy chains
 
-Most proof-of-stake Layer 1 chains, such as Ethereum or Cardano, pay validators with brand-new coins from day one, so their supply grows every block. NIGHT works more like a fixed-cap chain with a reward pot: Midnight's rules cap NIGHT at **24B**, and rewards come out of a pre-made Reserve rather than fresh issuance. The draft reward plan pays out a fixed share of what is left in the Reserve each block, about **8.4%** of it in the first year, so payouts shrink every year and the Reserve lasts for centuries.
+Most privacy coins pay for security with steady new supply. Zcash mints new ZEC to miners on a halving schedule under a 21M cap, and Monero mints a permanent tail emission of new XMR every block with no cap at all. Both inflate every day. NIGHT took the opposite route: the full **24B** cap was minted on day one, most of it was handed out through free airdrops, and the only future supply is a fixed Reserve that pays out a shrinking share of what is left each year, so the inflation rate falls over time until the Reserve is empty.
 
-The other big difference is fees. On Ethereum the base fee is burned, so heavy use takes ETH away. On Midnight, users pay with DUST that their NIGHT produces, which keeps NIGHT out of the fee path entirely: busy blocks neither burn NIGHT nor force anyone to sell it for gas. That means NIGHT will never be deflationary from use, but it also means there is no steady sell pressure from fee payers.
-
-What sets NIGHT apart from fair-launch coins is concentration. Many proof-of-work coins and some airdropped chains have no single holder of size, while the Midnight Foundation and Midnight TGE together were given just over half of all NIGHT, unlocked from the first day. Supply on paper is flat; how those two holders use their coins is the larger swing factor.
+The closest relative is Cardano itself. ADA also pays stakers out of a finite reserve and also uses a fixed maximum supply, but Cardano's rewards have run since 2020, while Midnight's have not started. That makes NIGHT unusual: a chain whose 90-day inflation reads **0.00%** today, yet still carries a planned issuance of about **504M NIGHT** in its first reward year. Another difference is the fee design. On most chains, fees either burn the coin or pay validators in it; on Midnight, fees burn DUST, so heavy use of the network never shrinks the NIGHT supply.
 
 ## What to watch in the next 90 days
 
-**Dec 15 2026:** Charles Hoskinson plans a Midnight year-in-review with plans for 2027 and surprise announcements; a firm date for staking or block rewards would change the outlook.
+**Block rewards by Dec 31 2026 or in early 2027:** Midnight's roadmap lists block production rewards for stake pool operators in the last quarter of 2026; at the drafted rate that would add about **124M NIGHT** per 90 days, about **0.75%** of the circulating supply.
 
-**Early 2027:** Midnight's roadmap opens block production and NIGHT staking to the community and to Cardano pool operators. At the draft rate, rewards at full speed would add roughly **124M** NIGHT every 90 days, about **0.75%** of the circulating supply.
+**NIGHT staking and open block production by Mar 31 2027:** both sit on the roadmap for the first quarter of 2027; staking would be the first thing to lock NIGHT away from the market.
 
-**Early Mar 2027:** the 90-day grace period for collecting airdrop coins through the claim website ends; the about **861M** NIGHT still waiting are already counted, but late collectors could sell.
+**The claim portal closing around Mar 4 2027:** the 90-day window after the final unlock ends then. Unredeemed coins stay claimable directly on-chain, so the circulating count does not change.
 
-**Any day:** the start of the Lost-and-Found claim round (**192.6M** NIGHT), a vote that unlocks the Treasury, or Midnight TGE returning unused coins to the Reserve would each move the ledger.
+**The Lost-and-Found opening, date not set:** the **192.60M NIGHT** pool would start flowing into circulation as late claimants collect.
+
+**The Midnight 2027 livestream in January 2027:** the likeliest place for dates on rewards, staking or the Treasury vote to be announced.
 
 ## Summary
 
-Midnight's NIGHT added no new supply between Sep 14 and Dec 13 2026, a net change of **0.00%**, against a market-wide reading of **−0.03%**. All 24B NIGHT already exist and 16.61B circulate; the rest sits in a 6B Reserve for block rewards, a 1.2B Treasury and a 192.6M second-claim pool, all locked and untouched. The main supply risk is the opening of block rewards, planned for early 2027, which would add roughly 124M NIGHT every 90 days at full speed. The main price risk is the 12.06B NIGHT given to the Midnight Foundation and Midnight TGE, which is free to sell at any time.
+NIGHT supply was flat over the 90 days to Dec 23 2026, at **0.00%**, with no new coins and no burn, and our inflation monitor agrees within **0.07 percentage points**. Midnight minted its full **24B NIGHT** cap at launch, and **16.61B** count as circulating; the rest sits in the Reserve, the Treasury and the Lost-and-Found pool. The key risk is the day block rewards switch on: the drafted rate would release about **504M NIGHT** in the first year from the **6.00B NIGHT** Reserve. Until that happens, NIGHT is one of the few large coins with no new supply at all.
 
 ---
 
-*MrNasdog Pressure Framework analysis of NIGHT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 13 2026.*
+*MrNasdog Pressure Framework analysis of NIGHT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*

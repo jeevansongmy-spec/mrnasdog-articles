@@ -1,32 +1,32 @@
 ---
-title:         "World Liberty Financial (WLFI) Inflation Rate: −2.71% Supply in 90 Days"
-description:   "World Liberty Financial's vote token: no minting, and 4.99B WLFI of loan collateral back in the treasury plus a 100M buyback burn cut the float 19.14% in 90 days."
+title:         "World Liberty Financial (WLFI) Inflation Rate: +0.01% New Supply in 90 Days"
+description:   "WLFI supply fell about 19.14% in 90 days, almost all from 4.99B WLFI of loan collateral returning to the treasury. No unlock is due before May 2028."
 canonical_url: "https://mrnasdog.com/research/wlfi"
 content_type:  "coin_hub"
 tags:          ["crypto", "wlfi", "worldlibertyfinancia", "should-i-buy"]
 published:     true
 ---
-# World Liberty Financial (WLFI) Inflation Rate: −2.71% Supply in 90 Days
+# World Liberty Financial (WLFI) Inflation Rate: +0.01% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 19 2026*
+*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 23 2026*
 
-**−2.71%** in 90 days, **−10.82%** in a year: that is how fast World Liberty Financial (WLFI) supply changes as of Dec 12 2026.
+**+0.01%** in 90 days, **−19.10%** in a year: that is how fast World Liberty Financial (WLFI) supply changes as of Dec 23 2026.
 
 - **Long-run signal:** mixed — WLFI, read by supply and demand
-- **Score:** 9/10 — supply 5/5, demand 4/5
-- **New supply:** −2.71% in 90 days · −10.82% in a year
+- **Score:** 7.5/10 — supply 3.5/5, demand 4/5
+- **New supply:** +0.01% in 90 days · −19.10% in a year
 - **Demand:** strong (4/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## Supply — new WLFI in the next 90 days
 
-World Liberty Financial's vote token: no minting, and 4.99B WLFI of loan collateral back in the treasury plus a 100M buyback burn cut the float 19.14% in 90 days.
+WLFI supply fell about 19.14% in 90 days, almost all from 4.99B WLFI of loan collateral returning to the treasury. No unlock is due before May 2028.
 
-Expect −2.71% more WLFI in 90 days (−10.82% over the year). On supply alone World Liberty Financial gets 5/5 — shrinking, #109 of 102 for new supply.
+Expect +0.01% more WLFI in 90 days (−19.10% over the year). On supply alone World Liberty Financial gets 3.5/5 — steady, #75 of 102 for new supply.
 
 ## Demand today
 
-How much do people want WLFI? **strong** — 4 out of 5, #9 of 111.
+How much do people want WLFI? **strong** — 4 out of 5, #11 of 111.
 
 The members-only part of WLFI's demand section is not included.
 
@@ -45,13 +45,13 @@ USD1 keeps shrinking after its Nov 28 depeg.
 | Sep 30 2026 | $4.43B |
 | Oct 31 2026 | $3.89B |
 | Nov 30 2026 | $2.59B |
-| Dec 19 2026 | $2B |
+| Dec 24 2026 | $1.97B |
 
-*Checked Dec 12 2026*
+*Checked Dec 23 2026*
 
 ### • Bank charter fight
 
-OCC now probing the USD1 dip; Democrats want charter denied.
+Still no final OCC OK; UAE backer quit Dec 23.
 
 Trust bank opens → price up · Charter blocked → price down.
 
@@ -60,43 +60,43 @@ Trust bank opens → price up · Charter blocked → price down.
 | Aug 14 2026 | OCC: early bank OK |
 | Oct 2 2026 | Banks sue OCC charters |
 | Nov 3 2026 | Democrats win Congress |
-| Dec 1 2026 | Casten presses OCC |
 | Dec 2 2026 | OCC to probe USD1 dip |
 | Dec 4 2026 | 4 Dems: deny charter |
-| Soon (no date) | WLFI app launch (coming) |
+| Dec 15 2026 | OCC chief grilled |
+| Dec 23 2026 | UAE backer exits stake |
 | No date yet | Bank opens, issues USD1 (coming) |
 
-*Checked Dec 12 2026*
+*Checked Dec 23 2026*
 
 ## World Liberty Financial supply questions, answered
 
 ### Is World Liberty Financial (WLFI) inflationary or deflationary?
 
-As of Dec 12 2026, World Liberty Financial (WLFI) supply moves −2.71% in 90 days and −10.82% in a year, so WLFI is deflationary. Burns or buybacks take out more WLFI than is created.
+As of Dec 23 2026, World Liberty Financial (WLFI) supply moves +0.01% in 90 days and −19.10% in a year, so WLFI is inflationary. New WLFI outweighs what is burned or bought back.
 
 ### What is the WLFI inflation rate in 2026?
 
-World Liberty Financial (WLFI) supply shrinks −10.82% over the next 12 months and −2.71% over the next 90 days (checked Dec 12 2026).
+World Liberty Financial (WLFI) supply shrinks −19.10% over the next 12 months and +0.01% over the next 90 days (checked Dec 23 2026). That puts WLFI #75 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next WLFI token unlock?
 
-No dated World Liberty Financial (WLFI) unlock is scheduled in the next 90 days (checked Dec 12 2026). New WLFI still arrives: about 4.07M WLFI in 90 days.
+No dated World Liberty Financial (WLFI) unlock is scheduled in the next 90 days (checked Dec 23 2026). New WLFI still arrives: about 3.49M WLFI in 90 days.
 
 ### Does World Liberty Financial burn or buy back WLFI?
 
-Yes. In our count, about 726M WLFI is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 12 2026). How it works: On Dec 1 2026 World Liberty took 4.99B WLFI of loan collateral back into its treasury, and its buyback burned 100M WLFI on Nov 20. The buyback has no budget; the same dollars at today's price would burn about 725.89M WLFI in the next 90 days.
+Not in a way that removes WLFI today: nothing takes WLFI off the market over the next 90 days (checked Dec 23 2026). On Dec 1 2026 World Liberty moved 4.99B WLFI of loan collateral back to its treasury; it also burned 100M bought-back WLFI on Nov 20 2026.
 
 ### Where does new WLFI supply come from?
 
-In our count, about 4.07M new WLFI reaches the market over the next 90 days (checked Dec 12 2026). How it works: No WLFI is ever minted. Early buyers claiming their first 20% let out 4.07M WLFI in 90 days, and about the same is next. The other 46.11B locked WLFI wait for one cliff on May 6 2028.
+In our count, about 3.49M new WLFI reaches the market over the next 90 days (checked Dec 23 2026). How it works: No mint. About 3.49M WLFI left the unlock contract in 90 days; the 46.11B locked WLFI wait for a May 6 2028 cliff, and the 17.63B treasury has no timetable.
 
 ### How much WLFI is in circulation?
 
-World Liberty Financial (WLFI) has about 26.7B coins in circulation as of Dec 12 2026; the next 90 days change that by −2.71% (−10.82% over a year).
+World Liberty Financial (WLFI) has about 26.7B coins in circulation as of Dec 23 2026; the next 90 days change that by +0.01% (−19.10% over a year).
 
-### Does WLFI have more new supply than BONK, VIRTUAL or CFX?
+### Does WLFI have more new supply than KAIA, BONK or VIRTUAL?
 
-Over the next 90 days (checked Dec 12 2026): WLFI −2.71%, BONK 0.00%, VIRTUAL +0.04%, CFX +0.42%. WLFI has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): WLFI +0.01%, KAIA +1.04%, BONK 0.00%, VIRTUAL +0.04%. WLFI sits in the middle of these 4 coins.
 
 ## Go deeper on World Liberty Financial
 

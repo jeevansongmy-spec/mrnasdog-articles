@@ -1,6 +1,6 @@
 ---
 title:         "IMX Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "IMX cannot mint new coins, yet the company treasury paid 25M IMX into the market in 90 days. Supply up 2.76%, about 2.04% next. No burn and no buyback."
+description:   "No new IMX can be made, yet the company treasury paid 25M IMX into the market in 90 days: supply up 2.76%, about 1.86% next. There is no burn or buyback."
 canonical_url: "https://mrnasdog.com/research/imx/inflation"
 tags:          ["crypto", "imx", "immutable", "gaming"]
 published:     true
@@ -10,62 +10,56 @@ published:     true
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Immutable, see [mrnasdog.com/research/imx](https://mrnasdog.com/research/imx).
 
-Checked Dec 12 2026.
+Checked Dec 23 2026.
 
-IMX is **inflationary in practice**, even though no new IMX can ever be made. All **2B** coins already exist, but **1.10B** of them sit in two company wallets that do not count as circulating, and one of those wallets keeps paying coins out. Between Sep 13 and Dec 12 2026 it released **25M IMX**, nothing was burned or bought back, and circulating supply rose about **+2.76%**, with about **+2.04%** expected in the next 90 days.
+IMX supply is growing, even though no new IMX can ever be made. From Sep 24 to Dec 23 2026 the Immutable Foundation Treasury paid **25M IMX** into circulation in a single transfer, while nothing was burned or bought back, so circulating supply rose **+2.76%** in 90 days. All **2B IMX** already exist and the cap is full; an independent tracker reads the same 90 days at **+2.78%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 12 2026, **25M** new IMX reached the market and **0** left it, so the circulating count grew by **+2.76%**. Other trackers show **+2.85%** for the same stretch, a difference of only **0.08** percentage points, so the coin page carries no warning note. For the next 90 days we expect about **18.48M** more IMX, or **+2.04%**, if the Foundation Treasury keeps the pace it has held for the past year. The label is **supply growing, projected to keep growing**: not from printing, but from a large company stash that is slowly being spent.
+Over the 90 days to Dec 23 2026, IMX circulating supply grew by a net **+2.76%**, from about 879.47M to **904.47M IMX**. All of it came from one decision by the company: on Sep 29 2026 the Foundation Treasury sent **25M IMX** to the wallet it uses for payouts. An independent tracker reads the 90 days at **+2.78%**, a gap of about **0.02 points**, so the coin page carries no warning note. For the next 90 days we expect about **16.81M IMX** more, or about **+1.86%**, because the treasury has paid out 11 times in the last 12 months even though it has no published plan. The label is simple: supply growing, and projected to keep growing, driven by a treasury rather than by a mint.
 
 ## Sell pressure: where new IMX comes from
 
-**Protocol inflation is zero.** The IMX token contract on Ethereum has a cap of 2B written into its code, and the full 2B were created long ago. The mint function checks that cap on every call, so no wallet, not even Immutable, can add a single coin. Nobody earns freshly made IMX for running Immutable Chain.
+**Protocol inflation: 0.** The IMX token has a hard cap of 2B coins written into its code, and all 2B were made long ago. Asking the token to mint more fails, so no new IMX can appear. Staking rewards on Immutable Chain are paid from coins that already exist, not from fresh issuance.
 
-**Vesting unlocks are zero.** Immutable said every IMX finished its unlock schedule on Oct 31 2025. The two contracts that used to send the monthly team and ecosystem batches into the company wallets are empty now, and nothing else is locked on a timer.
+**Vesting unlocks: 0.** The four-year vesting plan for the team, investors and ecosystem ended on Oct 31 2025. The two wallets that used to drip unlocked coins to the company were empty at both ends of the 90 days, so there is no cliff and no monthly unlock left.
 
-**Foundation releases are the whole story: 25M IMX.** The Foundation Treasury holds **721.51M IMX** outside the circulating count. On Sep 29 2026 it sent **25M IMX** to its payout wallet, and from that moment those coins count as circulating. The payout wallet funds rewards on Immutable Chain and other costs: it moved about 5M IMX onto the chain in the window, and on Dec 3 2026 it sent **5M IMX** to an exchange. The treasury has paid out in every month from Dec 2025 to Sep 2026, about **74.94M IMX** in a year. There is no published calendar, so the next 90 days are counted at that yearly pace: about **18.48M IMX**.
+**Foundation and unscheduled releases: 25M IMX.** This is the only row that moved. On Sep 29 2026 the Foundation Treasury sent **25M IMX** to its payout wallet. The treasury itself is not counted as circulating, but the payout wallet is, so the moment the coins crossed over they became new supply on the market. That one transfer is the whole 90-day increase. Before that, the treasury paid out smaller sums of 3M to 10M IMX almost every month of 2026, which is why we project about **16.81M IMX** more over the next 90 days.
 
-**Long-term locks and court cases add nothing.** No bankruptcy estate or frozen fund is holding IMX back for a later payout.
+**Long-term locks or bankruptcy: 0.** No court estate or long lock holds IMX outside the circulating supply.
 
 ## Buy pressure: where new IMX goes
 
-**There is no buyback.** Immutable has never announced one, and no contract buys IMX from the market.
+**Programmatic buyback: 0.** Immutable does not buy IMX back to take it off the market. Part of the network's trading fees is turned into IMX and handed to stakers, so those coins go straight back into circulation and remove nothing.
 
-**The fee burn is close to zero.** IMX pays for gas on Immutable Chain, but the part of each fee that is destroyed is set at a tiny fraction of a cent. The burn addresses on both chains gained **less than 1 IMX** between Sep 13 and Dec 12 2026, and the total on Ethereum stayed at exactly 2B.
+**Fee burn: 0.** Gas on Immutable Chain is paid in IMX and the base fee is burned, but the base fee stayed at a tiny fixed level for all 90 days and blocks were almost empty, so less than **0.001 IMX** was destroyed. Tips go to the block producer, which Immutable runs.
 
-**No foundation buying.** Neither company wallet took any IMX back in during the window; both balances only went down or stayed flat.
+**Foundation buy: 0.** Neither company treasury received a single IMX in the 90 days.
 
-**No new long-term lock.** Staked IMX and IMX moved to Immutable Chain still count as circulating, so staking more does not shrink the count.
+**New long-term lock: 0.** IMX staked on Immutable Chain and IMX held by the bridge to that chain still count as circulating, so neither shrinks the float.
 
 ## Foundation and overhang
 
-The overhang is large next to the float. The **Foundation Treasury** holds **721.51M IMX** and the **Project Development Treasury** holds **374.01M IMX**. Together that is **1.10B IMX**, more than the **904.47M** that circulate today. The Project Development Treasury has not sent anything since Feb 10 2026. The Foundation Treasury is the active one, and any coin it sends out is new supply the day it leaves.
+More than half of all IMX sits in two company wallets that do not count as circulating. The Foundation Treasury holds about **721.51M IMX**; it is the wallet that paid out the 25M IMX in September and has paid out regularly through 2026. Project Development Treasury 2 holds about **374.01M IMX** and has not moved since Feb 10 2026. Together they hold about **1.10B IMX**, more than the whole circulating supply of 904.47M IMX. There is no published schedule for either one, so every release is a company decision.
 
-Two more company wallets already count as circulating. The **payout wallet** holds **17.36M IMX** after the Dec 3 2026 exchange transfer, and a company wallet that was filled from the development treasury in 2023 holds **45.47M IMX** and has not moved since Aug 2023. Their coins add nothing new when they move, but a large send from either one to an exchange is worth watching.
+The payout wallet that received the September transfer already counts as circulating and still holds about **15.96M IMX**. Since Sep 29 2026 it sent 5M IMX toward an exchange on Dec 3 2026 and moved smaller lots of 0.39M to 2M IMX onto Immutable Chain. These moves change who holds IMX, not how much circulates, but a large send to an exchange is worth watching as a sign of selling.
 
-## How IMX compares to other gaming and Layer 2 tokens
+## How IMX compares to other gaming chains
 
-Most gaming and Layer 2 tokens still carry open vesting: investor and team batches that unlock on a fixed calendar, often with a cliff that is easy to see coming. IMX has none of that left. Its supply risk is of a different shape: a fixed number of coins, but a company stash bigger than the float, spent at the company's own pace.
+Most gaming chain coins add supply in one of two ways: they mint new coins to pay validators or stakers, or they still have years of vesting to run. IMX does neither. Its cap is already full and its vesting is over, which removes two common sources of new supply for good. Ronin, the chain behind Axie Infinity, has a 1B RON cap but still releases coins on a schedule that runs for years.
 
-That makes IMX harder to read than a calendar unlock. A calendar unlock is known months ahead, while Immutable decides each payout itself, so a quiet quarter or a large lump are both possible. And unlike chains such as Ethereum, where gas fees destroy coins, Immutable Chain burns almost nothing, so there is no built-in buyer to soak up the treasury's payouts.
+The catch is the treasury. A finished cap only means the coins exist; it does not mean they circulate. With about 1.10B IMX still in company hands and no release calendar, IMX supply behaves less like a fixed coin and more like a company paying its bills in its own token. That makes the pace of new supply harder to predict than a chain that mints by a fixed rule, and IMX also lacks the fee burn or buyback that some chains use to offset new coins.
 
 ## What to watch in the next 90 days
 
-**The next Foundation Treasury payout.** No payout has left the treasury since Sep 29 2026. The payout wallet still holds 17.36M IMX, so a refill could come later than the yearly pace suggests, or arrive as one large lump, as it did in September. Either way, the day it moves is the day new supply arrives.
+**Treasury payouts, any day.** The Foundation Treasury paid out on 11 days between Jan 21 and Sep 29 2026, and nothing since. A new transfer from it to the payout wallet is new supply the same day. If none comes by Mar 23 2027, the next-90-day estimate of 16.81M IMX was too high.
 
-**More exchange transfers from the payout wallet.** The 5M IMX sent to an exchange on Dec 3 2026 came two days before IMX hit a new all-time low near **$0.068** on Dec 5 2026. Another send of that size would be a sign of more selling.
+**The payout wallet's balance.** It held about 15.96M IMX on Dec 23 2026. Large sends to exchanges, like the 5M IMX on Dec 3 2026, point to selling of coins already in the float.
 
-**The Project Development Treasury.** It has sat still since Feb 10 2026 with **374.01M IMX**. Any outflow would add to the count at once.
+**Project Development Treasury 2.** It has not moved since Feb 10 2026. Any transfer out of its 374.01M IMX would add new supply.
 
-**The move to the OP Stack.** On Nov 6 2026 Immutable said Immutable Chain will become an OP Stack rollup on Ethereum, targeting mid-2027. Reports say balances and addresses carry over with no token swap, so it should not change the supply, but any change to how gas fees are handled would be worth reading closely.
+**The OP Stack move, set for mid-2027.** On Nov 6 2026 Immutable said Immutable Chain will become an OP Stack rollup on Ethereum with one-second blocks. Reports say no token swap is needed, so it should not change supply, but any change to how gas fees are handled would show up in the burn row.
 
 ## Summary
 
-IMX has a hard cap of 2B, all of which already exist, so no new IMX can ever be minted.
-
-Even so, IMX supply grew **+2.76%** in the 90 days to Dec 12 2026, because the Foundation Treasury released **25M IMX** and nothing was burned or bought back.
-
-Two company wallets still hold **1.10B IMX** outside the circulating count, more than the whole float, and at the past year's pace about **18.48M** more, or **+2.04%**, should reach the market in the next 90 days.
-
-For IMX holders, the number to watch is not a mint or an unlock date but the balance of the Foundation Treasury.
+IMX supply grew **+2.76%** in the 90 days to Dec 23 2026, and all of it came from one Foundation Treasury payout of 25M IMX on Sep 29 2026. No new IMX can be made, the vesting plan is over, and the burn and buyback take nothing off the market. Two company wallets still hold about 1.10B IMX with no release schedule, and the treasury's pace in 2026 points to about 16.81M IMX more, or **+1.86%**, in the next 90 days. For IMX, the company treasury, not the code, decides how fast supply grows.

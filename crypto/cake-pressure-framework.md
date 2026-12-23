@@ -1,6 +1,6 @@
 ---
 title: "CAKE Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking"
-description: "CAKE supply is shrinking: PancakeSwap's weekly fee burn destroyed 4.45M CAKE in 90 days against 747K new or released CAKE. Net −1.17%, about −1.16% next."
+description: "CAKE supply is shrinking: Pancake's weekly fee burn destroyed 4.48M CAKE in 90 days while 699K reached the market. Net −1.20%, about −1.07% in the next 90."
 canonical_url: "https://mrnasdog.com/research/cake/inflation"
 tags: ["crypto", "cake", "pancakeswap", "defi"]
 published: true
@@ -12,62 +12,58 @@ This is the long supply read. For the signal, the price drivers and the question
 
 # CAKE Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking
 
-**CAKE** supply is shrinking. Between Sep 15 and Dec 14 2026 the weekly PancakeSwap buyback and burn destroyed **4.45M CAKE**, while only **747,400 CAKE** of new or released coins reached the market, so net supply fell **1.17%** in 90 days and is on course to fall about **1.16%** in the next 90. The hard cap is **400M CAKE**, and the supply monitor's **−1.26%** agrees.
+**CAKE** supply is shrinking. Between Sep 24 and Dec 23 2026 the weekly Pancake buyback and burn destroyed **4.48M CAKE**, while only **698,808 CAKE** reached the market from farm rewards, old veCAKE withdrawals and one small team payment, so net CAKE supply fell **1.20%** in 90 days, close to our supply monitor's **−1.17%**. CAKE has no vesting and a hard cap of **400M CAKE**, far above today's total of about 327.76M; the next 90 days should shrink supply about **1.07%**, a little less because the buyback budget fell after The Flip.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 14 2026, CAKE's circulating supply of about **316.57M** shrank by **1.17%**. The supply monitor shows **−1.26%** over the same 90 days, a gap of only **0.09 percentage points**, so the coin page carries no warning note. Looking ahead, the next 90 days point to about **−1.16%** for the next 90 days: the PancakeSwap burn is smaller in dollars since The Flip, but the new CAKE paid to farmers fell even faster. CAKE is a deflationary DEX token whose weekly fee burn destroys roughly six times the new supply that reaches the market.
+Over the 90 days to Dec 23 2026, CAKE supply moved **−1.20%**: about **698,808 CAKE** entered the circulating supply of **316.45M CAKE** and **4.48M CAKE** was burned. Our supply monitor, which follows the same circulating supply day by day, reads **−1.17%** for the same 90 days, a gap of only **0.03 points**, so the CAKE page carries no warning note. For the next 90 days the CAKE ledger projects about **553,871 CAKE** released against about **3.93M CAKE** burned, or **−1.07%**. CAKE is a deflationary DEX token: fees buy and burn more CAKE every week than the farms hand out.
 
 ## Sell pressure: where new CAKE comes from
 
-Protocol inflation added **460,800 CAKE** to the float. PancakeSwap still prints CAKE every block and burns most of it again within a week; of the roughly **1.51M CAKE** kept between Sep 15 and Dec 14 2026, the part paid to farmers, campaigns and old CAKE pool stakers is what entered the market. The rest went into two team-run safes that the market does not count as circulating, so it is tracked below as overhang, not as new supply.
+Protocol inflation is the farm emission. The CAKE contract is still minted by the old MasterChef, which prints far more CAKE than Pancake keeps; the excess goes straight to the burn collector and to the dead address every Monday, so it never reaches anyone's wallet. What Pancake keeps is the real emission, and from Sep 24 to Dec 23 2026 about **428,020 CAKE** of it reached holders: **324,061 CAKE** to the v3 farms, **89,964 CAKE** to farms on other chains, and about 14,000 CAKE from old pools. The other-chain farm feed stopped by Nov 10 2026, and since a farm-rate cut on Nov 27 2026 the farms receive about **3,150 CAKE a day**, which puts the next 90 days near **286,083 CAKE**.
 
-The pace of new CAKE changed inside the window. The Flip, a PancakeSwap governance vote that closed on Oct 24 2026 with about 3.04M votes for and 1.25M against, moves CAKE emission toward **7,000 CAKE a day** for the new Pantry fund. Since late November the CAKE paid to farmers has run near **21,700 CAKE a week**, down from about 45,000 a week in September, so the next 90 days should add about **279,400 CAKE**.
+Vesting unlocks are **zero**. CAKE started in September 2020 as a pure farm token, with no team, investor or foundation allocation, so there is no vesting calendar and no cliff waiting in the next 90 days.
 
-Vesting unlocks are **zero**. CAKE launched in September 2020 through farming alone, with no team or investor allocation, so there is no vesting calendar and no CAKE cliff to wait for.
+Foundation and unscheduled unlocks add **3,000 CAKE**. Two team-run growth funds sit outside the circulating supply, and in October 2026 the older one sent 1,000 CAKE and then 2,000 CAKE to the team's operations wallet, which counts as circulating. Nothing else left either fund, so the next 90 days carry zero until a new payment appears.
 
-Foundation and unscheduled unlocks came to **3,000 CAKE**: the ecosystem safe sent 1,000 CAKE on Oct 14 2026 and 2,000 CAKE on Oct 19 2026 to the PancakeSwap operations safe, which counts as circulating. Those payments are rare, so the next 90 days books zero.
-
-The long-term locked row booked **283,600 CAKE**. veCAKE, the old vote-locking system, was retired on Apr 23 2025 and every lock opened that day, yet about **4.95M CAKE** still waits in the old veCAKE contract. Owners withdrew 283,600 CAKE in the window, one of them 180,600 CAKE in a single withdrawal. We project the same amount again, since the remaining CAKE can leave at any time.
+The long-term lock row is the old veCAKE contract. veCAKE locks were all opened on Apr 23 2025, but many holders never collected; in the 90 days **267,788 CAKE** left the contract, including one withdrawal of 180,638 CAKE. About **4.94M CAKE** is still waiting there, and the CAKE ledger assumes the same pace of withdrawals next. There is no bankruptcy estate holding CAKE.
 
 ## Buy pressure: where new CAKE goes
 
-The programmatic buyback is the heart of CAKE's supply story. A share of PancakeSwap swap fees buys CAKE on the open market, and every week the bought CAKE is sent to the dead address. Eleven weekly burns from Sep 20 to Dec 7 2026 destroyed **4,439,500 CAKE**, worth about **$9.36M** on the days they burned. The Nov 9 2026 burn was moved one week, to Nov 16 2026, while the buyback contracts got a security upgrade, and that week then burned the carried-over amount in full.
+The programmatic buyback is the CAKE burn that matters. A share of swap fees, perpetual trading profits and other product fees buys CAKE on the market, and the bought CAKE is sent to the dead address every Monday. From Sep 24 to Dec 23 2026 the buyback burned **4,476,077 CAKE** in 12 weekly rounds; the Nov 9 2026 round was postponed for a security upgrade and bought in full on Nov 16 2026. The Flip, the fee vote that closed on Oct 24 2026 and started rolling out on Nov 5 2026, gives liquidity providers 88% of v3 and Infinity fees and leaves 12% to the treasury, and the buyback's weekly dollar budget fell from about **$928K** before it to about **$444K** after it. At today's price of about $1.46 that budget burns about **3.92M CAKE** in the next 90 days.
 
-The Flip shrinks the budget for this buyback. Liquidity providers on PancakeSwap v3 and Infinity pools now keep **88%** of swap fees on most chains, and only the treasury's 12% share, minus its stablecoin part, still buys back CAKE. In the three full weeks after the switch the burn spent about **$455,000 a week**, half the pace of September and October. At today's CAKE price of about $1.38 that buys and burns roughly **4.24M CAKE** over the next 90 days.
+The protocol fee burn row holds the small product burns that do not run through the buyback: **5,786 CAKE** from side-product burners and about 4 CAKE sent to the dead address by users, **5,790 CAKE** in all. The Pancake Lottery, one of those burners, held its final draw on Dec 23 2026, so this row can only get smaller.
 
-The protocol fee burn from smaller products added **5,790 CAKE**. Prediction games and other side products burn part of their fees once a month, and we expect a similar amount next.
-
-A foundation buy is **zero**: the PancakeSwap team buys CAKE only through the weekly fee buyback. A new long-term lock is also **zero**, because veCAKE is gone and CAKE staked in the CAKE pool still counts as circulating.
+The foundation buy row is **zero**: the Pancake team does not buy CAKE to hold, and every CAKE the buyback takes is destroyed. The new long-term lock row is also **zero**: veCAKE locking ended in April 2025 and nothing replaced it. About 5.93M CAKE locked forever in the old CAKE pool is already outside the circulating supply, so it removes nothing new.
 
 ## Foundation and overhang
 
-Two team-run safes hold the CAKE that is kept from new printing but not yet spent. The ecosystem safe, a three-of-seven multisig, holds about **6.24M CAKE** and grew by about 921,600 CAKE in 90 days. The Pantry safe, a three-of-six multisig that started filling on Nov 16 2026, holds about **174,000 CAKE** and now receives close to 49,000 CAKE a week. Neither safe has a published spending plan, and the market does not count either one as circulating.
+The largest CAKE overhang is the ecosystem growth fund, a team-run multisig holding about **6.29M CAKE**. It took in **955,905 CAKE** of new emission in the 90 days and paid out only 3,000 CAKE. The second is the Pantry, the growth fund The Flip created: it has received about 7,000 CAKE a day since Nov 10 2026 and holds about **224,240 CAKE**, none of it spent yet. Together the two funds took in about 1.18M CAKE in the window, more than the farms paid out, and both sit outside the circulating supply until the team spends them.
 
-The old veCAKE contract still holds about **4.95M CAKE** that owners can withdraw at any time. The three buyback contracts held about 538,700 CAKE waiting for the next burn at the end of the window; that CAKE was already bought on the market and was burned on Dec 14 2026. If the ecosystem safe, the Pantry safe or the buyback contracts fall between refreshes, the outflow enters the foundation row at the next refresh.
+The third overhang is the **4.94M CAKE** still unclaimed in the old veCAKE contract, which already drips into the market through the long-term lock row. The bought-back CAKE does not pile up: it waits a few days in the buyback contracts and is then burned. We read these balances on-chain at every rebuild, and if either growth fund's balance falls between refreshes, the outflow is counted as new CAKE supply at the next refresh.
 
 ## How CAKE compares to other DEX tokens
 
-Most decentralized exchange tokens fall into two groups. Governance tokens with a vesting schedule, such as many newer DEX tokens, add supply every month as team and investor cliffs open, and their fee switch, if any, sends income to stakers rather than burning tokens. CAKE sits in the other group: there is no vesting at all, the only new supply is farm emission, and a fixed share of trading fees is turned into a weekly burn.
+Most DEX tokens fall into two groups. The first pays out fees or buys back tokens and keeps them in a treasury, so the bought coins stay countable and can come back. CAKE belongs to the second group: Pancake destroys what it buys, every week, and it has done so long enough that CAKE supply has fallen for more than three years in a row. A burn like this is only as strong as the trading behind it; when volume and price fall, the dollar budget falls with them.
 
-Against tokens that pay fees out as rewards, CAKE's buyback and burn removes coins instead of moving them, so the effect shows directly in the supply count. Against vote-escrow DEX tokens, where emissions are large and locking takes coins off the market, CAKE has walked the other way: veCAKE is retired, and the old locks are slowly returning to the float.
+The CAKE burn is also unusual because it sits next to a live mint. Pancake can still print CAKE, but a hard cap of 400M CAKE, set by a vote in January 2026, limits how far the supply can ever go. Uncapped emission tokens have no such ceiling. For CAKE, the bigger question is how much of the new emission the team parks in its growth funds and when it spends it, because those coins are outside the circulating supply today.
 
-The Flip is the new test. Paying liquidity providers 88% of fees should keep trading on PancakeSwap, but it leaves a smaller slice for the CAKE burn. So far the cut in emissions has more than offset the smaller buyback, and CAKE remains one of the few large DEX tokens whose supply falls every month.
+Against rivals, the Pancake burn now competes with lower fees for itself. The Flip moved fee income toward liquidity providers to win back volume, and in December 2026 Aero passed Pancake in 30-day spot volume. A DEX token that burns from fees gets stronger when its DEX wins trading, and weaker when it loses it.
 
 ## What to watch in the next 90 days
 
-**The weekly burns.** PancakeSwap burns every weekend; the Dec 14 2026 burn destroyed about 367,100 CAKE, and each burn of roughly 320,000 CAKE or more keeps the 90-day projection on track.
+First, the weekly CAKE burn every Monday, starting Dec 28 2026: rounds near 300,000 CAKE keep the next 90 days on track for about 3.92M CAKE burned, and smaller rounds mean the fee share is shrinking further.
 
-**The last chains of The Flip.** The fee switch rolls out chain by chain and finishes when CAKE reaches the 20% supply cut set in Tokenomics 3.0. If BNB Chain, the largest PancakeSwap market, moves to the 88% share before Mar 14 2027, the weekly buyback could shrink again.
+Second, The Flip rollout. One chain switches each week until about the end of January 2027, and BNB Chain, the chain behind most of the burn, switches last, only when CAKE supply is 20% below its April 2025 level. A faster BNB Chain switch would cut the burn sharply.
 
-**Pantry and ecosystem spending.** The two team safes now hold about 6.41M CAKE together. Any payment from them for marketing, partnerships or incentives would enter the market as new sell pressure.
+Third, the second emission step of The Flip. The plan cuts total CAKE emission toward 7,000 CAKE a day; any new farm-rate change on MasterChef would show up in the sell row within a week.
 
-**The December 2026 burn report.** PancakeSwap publishes its monthly mint and burn totals in the first days of each month; the January 2027 report will show whether the post-Flip balance held.
+Fourth, the two growth funds. A transfer out of the 6.29M CAKE ecosystem fund or the Pantry would be new supply for the market, and the Pantry grows by about 7,000 CAKE a day until it is used.
 
 ## Summary
 
-CAKE supply is shrinking: from Sep 15 to Dec 14 2026 PancakeSwap's weekly buyback and burn destroyed **4.45M CAKE** against **747,400 CAKE** of new or released supply, a net fall of **1.17%**, in line with the monitor's **−1.26%**. The mechanism is simple: no vesting, a falling farm emission, and a share of swap fees turned into a burn every week. The key risk is The Flip's smaller fee share for the burn, together with about 6.41M CAKE sitting in two team safes and 4.95M CAKE in the old veCAKE contract. The hard cap of 400M CAKE is far above today's total supply of about 327.89M, so the burn, not the cap, is what keeps CAKE supply falling.
+CAKE supply is shrinking: from Sep 24 to Dec 23 2026 the weekly Pancake buyback and burn destroyed **4.48M CAKE** while **698,808 CAKE** reached the market, a net fall of **1.20%** against the monitor's **−1.17%**. The mechanism is a farm emission that keeps falling, no vesting, and a share of trading fees turned into a burn every week. The key risk is a smaller burn budget after The Flip, together with about **6.51M CAKE** parked in two team growth funds and 4.94M CAKE still in the old veCAKE contract. The hard cap of 400M CAKE is far above today's total supply, so the burn, not the cap, is what keeps CAKE supply falling.
 
 ---
 
-*MrNasDog Pressure Framework analysis of CAKE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 14 2026.*
+*MrNasDog Pressure Framework analysis of CAKE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*

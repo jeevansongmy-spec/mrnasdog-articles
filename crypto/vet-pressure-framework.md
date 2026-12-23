@@ -1,6 +1,6 @@
 ---
 title:         "VET Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "VeChain VET supply in 90 days: no new VET, no VET burned, stakers and fees use VTHO, and 727.58M VET still frozen since 2020. Net change 0.00%, flat next."
+description:   "VET supply was flat in 90 days: 0 new VET, 0 burned, net 0%. Every VET was made in 2018, stakers earn VTHO, and 727.58M stolen VET stay frozen since 2020."
 canonical_url: "https://mrnasdog.com/research/vet/inflation"
 tags:          ["crypto", "vet", "vechain", "tokenomics"]
 published:     true
@@ -12,64 +12,60 @@ Originally published at [VET Inflation Analysis · December 2026 · Mixed flows 
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the VET coin page, with demand and price drivers: [mrnasdog.com/research/vet](https://mrnasdog.com/research/vet)
 
-VET supply did not move. Every VET was made when VeChain started in 2018, the network has no way to make more, and stakers are paid in a second token, VTHO. Between Sep 15 and Dec 14 2026 VeChain added **0 VET** and removed **0 VET**, so the net change was **0.00%**, with the same expected for the next 90 days. Our independent supply tracker read **−0.0037%** over the same days.
+VeChain's VET supply did not move at all between Sep 24 and Dec 23 2026: **0** new VET were created and **0** VET were removed, a net change of **0%** in 90 days, and the same is expected for the next 90. Every VET was created once, in the VeChainThor genesis block of June 2018, with a hard ceiling of **86.71B** VET; stakers are paid in the second coin, VTHO, so VET never grows. Our supply monitor showed **+0.05%** for the same window, a tiny difference with no new coins behind it.
 
 ## The verdict, in one paragraph
 
-VET is one of the few large coins whose count of coins simply stands still. The net change over the 90 days to Dec 14 2026 was **0.00%** of the **85.99B** VET in circulation, and the next 90 days should read the same. Our independent supply tracker showed **−0.0037%**, a gap of about **0.004** of a percentage point, which is only price rounding, so the coin page carries no warning note. We call it flat: nothing is printed, nothing vests and nothing is burned. That makes VET's price a question of demand alone, because supply adds no selling of its own.
+Over the 90 days to Dec 23 2026, VET's net supply change was **0%**: no sell pressure from new coins and no buy pressure from burns or buybacks. Our supply monitor read **+0.05%** for the same window, a gap of **0.05 points**, so the coin page carries no warning note. About **85.99B** VET circulate today, and that number cannot rise: the VeChainThor chain has no way to make new VET, and the only coins outside the float are about **727.58M** stolen VET that have been frozen since January 2020. In one line: VET is a fixed-supply coin with zero inflation, and all the chain's rewards and fees happen in VTHO.
 
 ## Sell pressure: where new VET comes from
 
-**Protocol inflation: 0 VET.** VeChain created all **86.71B** VET in its first block on Jun 30 2018. The network software we read this session only moves VET from one wallet to another; it has no step that creates VET. Since the Hayabusa upgrade in December 2025, validators and the people who stake with them earn VTHO, not VET.
+Protocol inflation is **0**. VeChain moved to delegated proof of stake with the Hayabusa upgrade in December 2025, but validators and delegators earn VTHO, not VET. The VeChainThor code only moves VET from one wallet to another; it has no step that adds VET to anyone, so staking, block production and fees leave the VET count untouched.
 
-**Vesting unlocks: 0 VET.** There is no team or investor schedule left. The old VEN token was swapped into VET in 2018, and the swap closed for good on Oct 10 2023.
+Vesting unlocks are **0**. VET has no team, investor or ecosystem vesting schedule. The old VEN token on Ethereum was swapped into VET at 100 VET for 1 VEN, and that swap closed for good on Oct 10 2023, so no swap reserve is waiting to be released.
 
-**Foundation and other unscheduled releases: 0 VET.** The VeChain Foundation holds VET, but those coins already count as circulating, so selling them would add no new VET. No release was announced for the next 90 days.
+Foundation and unscheduled unlocks are **0**. The VeChain Foundation holds a reserve of VET, bitcoin, ether and stablecoins to pay its costs, but those VET are already part of the circulating count, so when the VeChain Foundation sells, the coins simply change hands inside the float.
 
-**Long-term locked coins: 0 VET.** About **727.58M** VET sit in 469 frozen wallets. They did not move once between Sep 15 and Dec 14 2026.
+Long-term locked coins are **0** as a flow. About **727.58M** VET sit in 469 wallets that received coins stolen from the VeChain Foundation's buyback wallet on Dec 13 2019. A network fork on Jan 10 2020 blocked every one of those wallets, and their balance was the same on Sep 24 and on Dec 23 2026, so nothing left the lock.
 
 ## Buy pressure: where new VET goes
 
-**Programmatic buyback: 0 VET.** VeChain has no buyback. A community proposal to swap VTHO for VET and burn it was filed on Feb 12 2026, saw its last change on Mar 11 2026, and has never gone to a vote.
+Programmatic buyback is **0**. VeChain does not buy back VET. A community proposal filed in February 2026 would turn VTHO into VET and burn the VET, but it has not been adopted and has seen no change since March 2026.
 
-**Fee burn: 0 VET.** Every transaction fee on VeChain is paid in VTHO, and the base fee is burned in VTHO. Busy days on the chain shrink the VTHO supply, never the VET supply.
+Protocol fee burn is **0** for VET. Since the Galactica upgrade, every VeChainThor transaction burns its base fee in full, but that fee is paid in VTHO, so the VTHO supply shrinks while VET stays the same. Small hand-made sends of VET to dead addresses added about **9,870** VET in the window, far too little to count.
 
-**Foundation buying: 0 VET.** The Foundation's last market purchase of VET was the 2019 buyback, and no new purchase has been announced.
+Foundation buy is **0**. The VeChain Foundation announced no VET purchase in the 90 days.
 
-**New long-term locks: 0 VET.** Staked VET grew by about **239.14M** to **15.01B** over the window. Staked coins still count as circulating, and holders can take them back out, so staking does not shrink the count.
+New long-term lock is **0**. The VeChainThor staking contract held about **14.98B** VET on Dec 23 2026, up about **149.24M** VET from Sep 24 2026. Staked VET can be withdrawn and still counts as circulating, so the growth in staking shows interest in VTHO rewards but takes no VET out of the float.
 
 ## Foundation and overhang
 
-Two pools of VET sit with a single party. The first is the VeChain Foundation's own treasury. The Foundation has not published a treasury report since mid-2025, when all its assets, VET together with stablecoins, bitcoin and ether, came to about **$167M**. The VET part of that was never split out, and no Foundation wallet is publicly labelled, so the size of this pool is unknown. Because those coins already count as circulating, a Foundation sale would be selling, but not new supply.
+Two pools of VET are worth naming. The first is the VeChain Foundation's own reserve. Its last public treasury report put the whole reserve, across all coins, near **$167M** on Jun 30 2025, and it does not publish a VET wallet list, so the VET part cannot be tracked on-chain. Because those coins already circulate, a sale from the VeChain Foundation is a market event, not new supply.
 
-The second pool is the **727.58M** VET frozen in 469 wallets since Jan 10 2020. After about 1.1B VET was stolen from a Foundation wallet in December 2019, the network blocked the thief's wallets, and those coins have been left out of the circulating count ever since. Only a network upgrade could free them, and nobody has proposed one. If that ever changed, it would be the one way VET's counted supply could jump.
+The second pool is the frozen **727.58M** VET in the 469 blocked wallets. They are outside the circulating count and the chain refuses every transaction they sign. Only a new network fork could set them free, and none has been proposed. If any of these coins were ever released, they would count as new supply on this page.
 
-## How VET compares to other proof-of-stake Layer 1 chains
+## How VET compares to other two-token Layer 1 chains
 
-Most proof-of-stake chains pay their stakers by printing new coins of the same kind. Ethereum creates fresh ETH for validators and burns part of the fees to win some back, and Cosmos Hub prints new ATOM every year. VeChain splits the job between two tokens: VET is the coin you hold and stake, and VTHO is what the network prints, spends on fees and burns.
+VeChain splits its economy into two coins: VET is the fixed stake and store of value, and VTHO is the gas that is earned by staking and burned when people use the chain. NEO works the same way, with a fixed NEO supply and GAS paid to holders, and Theta pairs a fixed THETA supply with TFUEL rewards. In all three, the staking coin itself does not inflate; the reward coin carries the new issuance. That makes VET's supply line flat by design, while the inflation question moves to VTHO.
 
-The result is that VET behaves more like a coin with a hard cap that has already been reached than like a typical staking coin. The trade-off is that VeChain's activity does not shrink VET either: the burn that would make another chain's coin scarcer lands on VTHO instead. VET holders get no dilution, but they also get no automatic buying from network use.
+Single-token proof-of-stake chains look very different. Ethereum pays validators in new ETH and burns part of every fee in ETH, so ETH supply rises or falls with use. Solana and Cardano pay stakers new SOL and ADA each epoch. In those designs, every staking reward is new supply of the main coin; in VeChain, staking rewards never touch VET.
+
+XRP is the closest fixed-supply match: all XRP was created at launch, but Ripple keeps a large escrow that it releases on a set plan, so XRP still has a scheduled unlock flow. VET has no such escrow left; the VEN swap is closed and the only coins outside the float are frozen, not scheduled.
 
 ## What to watch in the next 90 days
 
-**Jan 8–15 2027: the Foundation support vote.** On Dec 14 2026 VeChain moved this vote from Dec 14–21 2026 to January. It decides whether the Foundation keeps paying for VeBetterDAO, the rewards app, or hands that job to the community. It moves no VET supply, but it shows how much of the ecosystem the Foundation still carries.
+From Jan 8 to Jan 15 2027, VeChain node holders vote on whether the VeChain Foundation stops funding VeBetterDAO and hands it over to its community. The vote changes who pays for the app and its rewards, not the VET count.
 
-**As early as Dec 31 2026: the Wanchain bridge shuts down.** The bridge that moved tokens between VeChain and other chains is closing, and holders of bridged tokens have until Jun 30 2027 to move them back. Native VET is not affected, and the VET count does not change.
+The open buyback-and-burn proposal for VET, filed on Feb 12 2026, has no vote date. If it were adopted, VTHO would buy VET and burn it, and that burn would become VeChain's first VET buy row.
 
-**The VET buyback-and-burn proposal.** It has sat untouched since Mar 11 2026. If it ever reaches a vote and passes, VET would gain its first built-in buyer. Nothing is scheduled.
+The VeChainThor staking contract held about **14.98B** VET on Dec 23 2026. A large exit from staking would not change supply, but it would put more VET within easy reach of the market.
 
-**Staked VET.** The stake stood at **15.01B** VET on Dec 14 2026. A sharp drop would mean holders are pulling coins out to sell; a rise means more holders are choosing VTHO rewards over trading.
+The frozen **727.58M** VET stay locked unless a network fork changes the block list. Any proposal to unfreeze or burn them would move this page.
+
+The VeChain Foundation has not published a treasury report newer than Jun 30 2025. A new report would show how much VET the VeChain Foundation still holds and how fast it spends it.
 
 ## Summary
 
-VET supply was flat at **0.00%** over the 90 days to Dec 14 2026, and it should stay flat over the next 90 days.
+VeChain's VET had zero inflation over the 90 days to Dec 23 2026: **0** VET created and **0** VET removed, with about **85.99B** VET in circulation. Every VET was made in the 2018 genesis block, staking pays VTHO instead, and fees burn VTHO, so the VET supply line is flat by design. The main supply risks are outside the protocol: sales from the VeChain Foundation's reserve, and the **727.58M** stolen VET that stay frozen unless a future fork frees them. The hard ceiling is **86.71B** VET, and nothing in the next 90 days is set to change that picture.
 
-VeChain pays its stakers and burns its fees in VTHO, so neither new VET nor a VET burn exists.
-
-The only coins outside the count are **727.58M** VET frozen since Jan 10 2020, and no plan exists to free them.
-
-With supply standing still, what happens to VET's price over the next 90 days depends entirely on whether people want to buy it.
-
----
-
-*MrNasDog Pressure Framework analysis of VET, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 14 2026.*
+*MrNasdog Pressure Framework analysis of VET, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*

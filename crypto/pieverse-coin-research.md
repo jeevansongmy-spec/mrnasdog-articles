@@ -1,28 +1,28 @@
 ---
-title:         "Is PIEVERSE Inflationary? +21.84% New Supply in 90 Days"
-description:   "How much new PIEVERSE is coming? +21.84% in the next 90 days, +87.35% in the next year — checked Dec 13 2026."
+title:         "Is PIEVERSE Inflationary? +23.25% New Supply in 90 Days"
+description:   "How much new PIEVERSE is coming? +23.25% in the next 90 days, +121.55% in the next year — checked Dec 23 2026."
 canonical_url: "https://mrnasdog.com/research/pieverse"
 content_type:  "coin_hub"
 tags:          ["crypto", "pieverse", "pieverse", "should-i-buy"]
 published:     true
 ---
-# Is PIEVERSE Inflationary? +21.84% New Supply in 90 Days
+# Is PIEVERSE Inflationary? +23.25% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pieverse, updated Dec 19 2026*
+*From https://mrnasdog.com/research/pieverse, updated Dec 23 2026*
 
-How much new PIEVERSE is coming? **+21.84%** in the next 90 days, **+87.35%** in the next year — checked Dec 13 2026.
+How much new PIEVERSE is coming? **+23.25%** in the next 90 days, **+121.55%** in the next year — checked Dec 23 2026.
 
 - **Signal:** negative for Pieverse
 - **Score:** 1/10 — supply 0/5, demand 1/5
-- **Supply growth:** +21.84% in 90 days · +87.35% in a year
+- **Supply growth:** +23.25% in 90 days · +121.55% in a year
 - **How much people want it:** low (1/5)
 - **Price drivers:** 0 ▲ price up · 0 ▼ price down
 
 ## New PIEVERSE hitting the market
 
-Pieverse has a hard 1B cap, but about 724M PIEVERSE still sits in team wallets. 10M came out in 90 days; team and investor unlocks start Dec 14 2026.
+Pieverse has a fixed 1B supply, but 723.65M PIEVERSE still sits in project wallets. Only 5M came out in the last 90 days; the delayed insider unlocks start on Feb 14 2027.
 
-Pieverse adds +21.84% new supply in the next 90 days and +87.35% over a year — supply scores 0/5 (extreme).
+Pieverse adds +23.25% new supply in the next 90 days and +121.55% over a year — supply scores 0/5 (extreme).
 
 ## The things that move Pieverse
 
@@ -43,7 +43,7 @@ Good for the price: Bigger exchanges list it. Bad for it: Delistings.
 | Apr 20 2026 | Upbit KRW market opens |
 | May 20 2026 | Kraken spot listed |
 
-*Checked Dec 13 2026*
+*Checked Dec 23 2026*
 
 ### • Product rollout
 
@@ -61,11 +61,11 @@ Real users and payments → price up · Products stay unused → price down.
 | Nov 2026 | Confidential Agents beta |
 | Q4 2026 | Global compliance push (coming) |
 
-*Checked Dec 13 2026*
+*Checked Dec 23 2026*
 
 ## Demand: how much people want PIEVERSE
 
-Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want PIEVERSE now and how much buying could still come.
+Demand reads **low** (1/5), #91 of 111 coins we track — that is how much people want PIEVERSE now and how much buying could still come.
 
 The members-only part of PIEVERSE's demand section is not included.
 
@@ -73,31 +73,31 @@ The members-only part of PIEVERSE's demand section is not included.
 
 ### Is PIEVERSE inflationary or deflationary?
 
-PIEVERSE is inflationary right now: its supply changes +21.84% over the next 90 days and +87.35% over the next year (checked Dec 13 2026). More PIEVERSE is added than removed.
+PIEVERSE is inflationary right now: its supply changes +23.25% over the next 90 days and +121.55% over the next year (checked Dec 23 2026). More PIEVERSE is added than removed.
 
 ### What is the PIEVERSE inflation rate in 2026?
 
-About +87.35% a year: that is how much PIEVERSE supply changes over the next 12 months, with +21.84% in the next 90 days (checked Dec 13 2026). That puts PIEVERSE #3 of 102 coins we track for new supply (#1 = the most new supply).
+About +121.55% a year: that is how much PIEVERSE supply changes over the next 12 months, with +23.25% in the next 90 days (checked Dec 23 2026). That puts PIEVERSE #3 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next PIEVERSE token unlock?
 
-The next PIEVERSE unlock we track is on Jan 14 2027: about 16.7M PIEVERSE, 6.07% of the PIEVERSE in circulation (Monthly unlock (team + investors)). Checked Dec 13 2026.
+The next PIEVERSE unlock we track is on Feb 14 2027: about 29.6M PIEVERSE, 10.72% of the PIEVERSE in circulation (First delayed unlock: investors, team, Foundation, ecosystem). Checked Dec 23 2026.
 
 ### Is any PIEVERSE burned or bought back?
 
-Not in a way that removes PIEVERSE today: nothing takes PIEVERSE off the market over the next 90 days (checked Dec 13 2026). Nothing takes PIEVERSE back: no buyback, no burn, and staked coins still count as circulating.
+Not in a way that removes PIEVERSE today: nothing takes PIEVERSE off the market over the next 90 days (checked Dec 23 2026). Nothing takes coins back: no buyback, no burn, and staked coins still count as circulating.
 
 ### Where does new PIEVERSE supply come from?
 
-In our count, about 60M new PIEVERSE reaches the market over the next 90 days (checked Dec 13 2026). How it works: Team wallets paid out 10M PIEVERSE in 90 days, and from Dec 14 2026 about 16.67M a month opens for the team and investors.
+In our count, about 64.3M new PIEVERSE reaches the market over the next 90 days (checked Dec 23 2026). How it works: No new PIEVERSE is minted. One project wallet released 5.00M PIEVERSE on Oct 20 2026. Team, investor and Foundation unlocks were pushed back to Feb 14 2027; about 59.25M is due on Feb 14 and Mar 14 2027.
 
 ### How much PIEVERSE is in circulation?
 
-About 275M PIEVERSE is in circulation (checked Dec 13 2026). Over the next 90 days that changes +21.84%, and over a year +87.35%.
+About 276M PIEVERSE is in circulation (checked Dec 23 2026). Over the next 90 days that changes +23.25%, and over a year +121.55%.
 
-### Does PIEVERSE have more new supply than AAVE, ENA or M?
+### Does PIEVERSE have more new supply than MORPHO, SKY or ALGO?
 
-Over the next 90 days (checked Dec 13 2026): PIEVERSE +21.84%, AAVE +0.12%, ENA +2.07%, M +1.44%. PIEVERSE has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): PIEVERSE +23.25%, MORPHO +5.32%, SKY −0.67%, ALGO +0.35%. PIEVERSE has the most new supply of these 4 coins.
 
 ## Next steps for PIEVERSE
 
