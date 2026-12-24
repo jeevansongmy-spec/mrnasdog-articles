@@ -8,7 +8,7 @@ published:     true
 ---
 # World Liberty Financial (WLFI) Inflation Rate: +0.01% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 23 2026*
+*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 24 2026*
 
 **+0.01%** in 90 days, **−19.10%** in a year: that is how fast World Liberty Financial (WLFI) supply changes as of Dec 23 2026.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Sentient (SENT) Inflation Rate: +48.06% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/sent — numbers checked Dec 19 2026*
+*Source: https://mrnasdog.com/research/sent — numbers checked Dec 24 2026*
 
 **+48.06%** in 90 days, **+111.80%** in a year: that is how fast Sentient (SENT) supply changes as of Dec 17 2026.
 
@@ -61,7 +61,7 @@ Expect +48.06% more SENT in 90 days (+111.80% over the year). On supply alone Se
 
 ## Who wants Sentient right now
 
-How much do people want SENT? **minimal** — 0 out of 5, #108 of 111.
+How much do people want SENT? **minimal** — 0 out of 5, #106 of 111.
 
 A deeper SENT demand breakdown is on the page for members.
 
@@ -91,9 +91,9 @@ In our count, about 3.48B new SENT reaches the market over the next 90 days (che
 
 Sentient (SENT) has about 7.24B coins in circulation as of Dec 17 2026; the next 90 days change that by +48.06% (+111.80% over a year).
 
-### Does SENT have more new supply than CAP, BEAM or SEI?
+### Does SENT have more new supply than BEAM, SEI or CRV?
 
-Over the next 90 days (checked Dec 17 2026): SENT +48.06%, CAP 0.00%, BEAM 0.00%, SEI +5.61%. SENT has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 17 2026): SENT +48.06%, BEAM 0.00%, SEI +5.61%, CRV +1.92%. SENT has the most new supply of these 4 coins.
 
 ## Where to read the rest of SENT
 

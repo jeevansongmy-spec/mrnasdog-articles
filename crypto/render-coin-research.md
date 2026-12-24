@@ -8,7 +8,7 @@ published:     true
 ---
 # Render Network (RENDER) Supply & Demand: +0.02% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/render · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/render · checked Dec 24 2026*
 
 Render Network (RENDER) supply changes **+0.02%** over the next 90 days and **+0.08%** over a year (checked Dec 19 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days RENDER supply changes +0.02%; across a full year, +0.08%. 
 
 ## Demand today
 
-People's appetite for Render Network is **strong**: 4/5, ranked #9 of 111.
+People's appetite for Render Network is **strong**: 4/5, ranked #11 of 111.
 
 Members get the rest of the Render Network demand read on mrnasdog.com.
 
@@ -45,7 +45,7 @@ Good for the price: OTOY holds, no selling. Bad for it: OTOY moves more out.
 | Sep 30 2026 | 81.9 M RENDER |
 | Oct 31 2026 | 81.9 M RENDER |
 | Nov 30 2026 | 81.9 M RENDER |
-| Dec 20 2026 | 81.9 M RENDER |
+| Dec 24 2026 | 81.9 M RENDER |
 
 *Checked Dec 19 2026*
 
@@ -94,9 +94,9 @@ In our count, about 1.65M new RENDER reaches the market over the next 90 days (c
 
 Render Network (RENDER) has about 557M coins in circulation as of Dec 19 2026; the next 90 days change that by +0.02% (+0.08% over a year).
 
-### Does RENDER have more new supply than NIGHT, KCS or ATOM?
+### Does RENDER have more new supply than NIGHT, POL or LIT?
 
-Over the next 90 days (checked Dec 19 2026): RENDER +0.02%, NIGHT 0.00%, KCS 0.00%, ATOM +2.45%. RENDER sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 19 2026): RENDER +0.02%, NIGHT 0.00%, POL +0.18%, LIT +16.66%. RENDER sits in the middle of these 4 coins.
 
 ## Where to read the rest of RENDER
 

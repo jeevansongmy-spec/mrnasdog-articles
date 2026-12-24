@@ -8,7 +8,7 @@ published:     true
 ---
 # NEXO Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/nexo · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/nexo · checked Dec 24 2026*
 
 NEXO supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 15 2026).
 
@@ -62,11 +62,11 @@ Tribunal met both sides Dec 14 2026 to plan the hearing.
 
 A fixed 1B NEXO since 2018: no new coins, no burn, no buyback from Sep 16 to Dec 15 2026. Supply flat at 0.00%; Nexo itself holds about 768M.
 
-Over the next 90 days NEXO supply changes 0.00%; across a full year, 0.00%. That puts supply at 4.5/5 (flat) (place 85 of 102).
+Over the next 90 days NEXO supply changes 0.00%; across a full year, 0.00%. That puts supply at 4.5/5 (flat) (place 86 of 102).
 
 ## Demand today
 
-People's appetite for Nexo is **very weak**: 1.5/5, ranked #80 of 111.
+People's appetite for Nexo is **very weak**: 1.5/5, ranked #78 of 111.
 
 A deeper NEXO demand breakdown is on the page for members.
 
@@ -78,7 +78,7 @@ As of Dec 15 2026, NEXO supply moves 0.00% in 90 days and 0.00% in a year, so NE
 
 ### What is the NEXO inflation rate in 2026?
 
-NEXO supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 15 2026). That puts NEXO #85 of 102 coins we track for new supply (#1 = the most new supply).
+NEXO supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 15 2026). That puts NEXO #86 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NEXO token unlock?
 
@@ -96,9 +96,9 @@ Almost no new NEXO reaches the market over the next 90 days (checked Dec 15 2026
 
 NEXO has about 1B coins in circulation as of Dec 15 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does NEXO have more new supply than LIT, XDC or BLIFE?
+### Does NEXO have more new supply than ATOM, INJ or BLIFE?
 
-Over the next 90 days (checked Dec 15 2026): NEXO 0.00%, LIT +16.67%, XDC +4.30%, BLIFE 0.00%. NEXO sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): NEXO 0.00%, ATOM +2.50%, INJ +0.79%, BLIFE 0.00%. NEXO sits in the middle of these 4 coins.
 
 ## Next steps for NEXO
 

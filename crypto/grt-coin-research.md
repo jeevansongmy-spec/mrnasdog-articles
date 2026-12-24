@@ -8,25 +8,25 @@ published:     true
 ---
 # The Graph (GRT) Tokenomics: +1.06% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/grt (checked Dec 19 2026)*
+*Originally published at https://mrnasdog.com/research/grt (checked Dec 24 2026)*
 
 As of Dec 17 2026, new The Graph supply runs at **+1.06%** over 90 days and **+4.30%** over 12 months.
 
-- **Long-run signal:** negative (Dec 19 2026)
-- **Score:** 4/10 — supply 2/5, demand 2/5
+- **Long-run signal:** negative (Dec 24 2026)
+- **Score:** 3.5/10 — supply 2/5, demand 1.5/5
 - **New supply:** +1.06% in 90 days · +4.30% in a year
-- **Demand:** weak (2/5)
+- **Demand:** very weak (1.5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## Where new The Graph comes from
 
 The Graph mints 120.73 GRT every block and a Foundation lock opens 12.92M a month, while burns barely register: supply up about 1.10% in 90 days.
 
-New GRT: +1.06% in 90 days, +4.30% in a year. Supply score 2/5, "growing" (place 43 of 102).
+New GRT: +1.06% in 90 days, +4.30% in a year. Supply score 2/5, "growing" (place 41 of 102).
 
 ## How strong is The Graph demand?
 
-The Graph demand: 2/5 (**weak**), place #62 among 111 coins — interest today plus the buying that could come later.
+The Graph demand: 1.5/5 (**very weak**), place #78 among 111 coins — interest today plus the buying that could come later.
 
 A deeper GRT demand breakdown is on the page for members.
 
@@ -76,7 +76,7 @@ The Graph (GRT) is inflationary right now: its supply changes +1.06% over the ne
 
 ### What is the GRT inflation rate in 2026?
 
-About +4.30% a year: that is how much The Graph (GRT) supply changes over the next 12 months, with +1.06% in the next 90 days (checked Dec 17 2026). That puts GRT #43 of 102 coins we track for new supply (#1 = the most new supply).
+About +4.30% a year: that is how much The Graph (GRT) supply changes over the next 12 months, with +1.06% in the next 90 days (checked Dec 17 2026). That puts GRT #41 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next GRT token unlock?
 

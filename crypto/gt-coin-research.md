@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Gate (GT) Inflationary? −2.03% Supply in 90 Days
 
-*From https://mrnasdog.com/research/gt, updated Dec 23 2026*
+*From https://mrnasdog.com/research/gt, updated Dec 24 2026*
 
 How much new GT is coming? **−2.03%** in the next 90 days, **−8.12%** in the next year — checked Dec 23 2026.
 

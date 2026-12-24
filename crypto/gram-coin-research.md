@@ -8,7 +8,7 @@ published:     true
 ---
 # Is GRAM Inflationary? +3.85% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/gram, updated Dec 20 2026*
+*From https://mrnasdog.com/research/gram, updated Dec 24 2026*
 
 How much new GRAM is coming? **+3.85%** in the next 90 days, **+10.49%** in the next year — checked Dec 20 2026.
 
@@ -64,7 +64,7 @@ Gram adds +3.85% new supply in the next 90 days and +10.49% over a year — supp
 
 ## Demand: how much people want GRAM
 
-Demand reads **modest** (2.5/5), #47 of 111 coins we track — that is how much people want GRAM now and how much buying could still come.
+Demand reads **modest** (2.5/5), #46 of 111 coins we track — that is how much people want GRAM now and how much buying could still come.
 
 (Members see more GRAM demand detail on the page; it is not repeated here.)
 

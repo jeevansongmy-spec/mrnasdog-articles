@@ -8,11 +8,11 @@ published:     true
 ---
 # Arbitrum (ARB) Tokenomics: +4.46% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/arb (checked Dec 23 2026)*
+*Originally published at https://mrnasdog.com/research/arb (checked Dec 24 2026)*
 
 As of Dec 23 2026, new Arbitrum supply runs at **+4.46%** over 90 days and **+4.78%** over 12 months.
 
-- **Signal:** negative (Dec 23 2026)
+- **Signal:** negative (Dec 24 2026)
 - **Score:** 5/10 — supply 0.5/5, demand 4.5/5
 - **Supply growth:** +4.46% in 90 days · +4.78% in a year
 - **How much people want it:** very strong (4.5/5)
@@ -26,7 +26,7 @@ New ARB: +4.46% in 90 days, +4.78% in a year. Supply score 0.5/5, "flooding".
 
 ## ARB demand
 
-Arbitrum demand: 4.5/5 (**very strong**), place #6 among 111 coins — interest today plus the buying that could come later.
+Arbitrum demand: 4.5/5 (**very strong**), place #5 among 111 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Arbitrum demand read on mrnasdog.com.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Venice Token (VVV) Supply & Demand: +2.10% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/vvv · checked Dec 21 2026*
+*Live page: https://mrnasdog.com/research/vvv · checked Dec 24 2026*
 
 Venice Token (VVV) supply changes **+2.10%** over the next 90 days and **+6.22%** over a year (checked Dec 21 2026).
 
@@ -63,7 +63,7 @@ Over the next 90 days VVV supply changes +2.10%; across a full year, +6.22%. Tha
 
 ## Who wants Venice Token right now
 
-People's appetite for Venice Token is **strong**: 4/5, ranked #12 of 111.
+People's appetite for Venice Token is **strong**: 4/5, ranked #11 of 111.
 
 The members-only part of VVV's demand section is not included.
 
@@ -93,9 +93,9 @@ In our count, about 1.16M new VVV reaches the market over the next 90 days (chec
 
 Venice Token (VVV) has about 49.7M coins in circulation as of Dec 21 2026; the next 90 days change that by +2.10% (+6.22% over a year).
 
-### Does VVV have more new supply than AAVE, PIEVERSE or M?
+### Does VVV have more new supply than AAVE, M or JST?
 
-Over the next 90 days (checked Dec 21 2026): VVV +2.10%, AAVE +0.12%, PIEVERSE +21.84%, M +1.44%. VVV sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): VVV +2.10%, AAVE +0.12%, M +1.44%, JST −1.12%. VVV has the most new supply of these 4 coins.
 
 ## More on Venice Token
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Internet Computer (ICP) Inflation Rate: +0.58% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/icp — numbers checked Dec 23 2026*
+*Source: https://mrnasdog.com/research/icp — numbers checked Dec 24 2026*
 
 **+0.58%** in 90 days, **+2.31%** in a year: that is how fast Internet Computer (ICP) supply changes as of Dec 23 2026.
 
-- **Signal:** mixed — ICP, read by supply and demand
-- **Score:** 5.5/10 — supply 2.5/5, demand 3/5
+- **Signal:** negative — ICP, read by supply and demand
+- **Score:** 5/10 — supply 2.5/5, demand 2.5/5
 - **Supply growth:** +0.58% in 90 days · +2.31% in a year
-- **How much people want it:** moderate (3/5)
+- **How much people want it:** modest (2.5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## Supply: how much new ICP is coming
@@ -26,7 +26,7 @@ Expect +0.58% more ICP in 90 days (+2.31% over the year). On supply alone Intern
 
 ## Demand: how much people want ICP
 
-How much do people want ICP? **moderate** — 3 out of 5, #32 of 111.
+How much do people want ICP? **modest** — 2.5 out of 5, #46 of 111.
 
 (Members see more ICP demand detail on the page; it is not repeated here.)
 

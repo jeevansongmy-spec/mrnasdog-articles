@@ -8,7 +8,7 @@ published:     true
 ---
 # BinanceLife (BLIFE) Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/binancelife — numbers checked Dec 19 2026*
+*Source: https://mrnasdog.com/research/binancelife — numbers checked Dec 24 2026*
 
 **0.00%** in 90 days, **0.00%** in a year: that is how fast BinanceLife (BLIFE) supply changes as of Dec 15 2026.
 
@@ -26,7 +26,7 @@ Expect 0.00% more BLIFE in 90 days (0.00% over the year). On supply alone Binanc
 
 ## Who wants BinanceLife right now
 
-How much do people want BLIFE? **weak** — 2 out of 5, #62 of 111.
+How much do people want BLIFE? **weak** — 2 out of 5, #61 of 111.
 
 Extra BinanceLife demand detail for members stays on the live page.
 
@@ -93,9 +93,9 @@ Almost no new BLIFE reaches the market over the next 90 days (checked Dec 15 202
 
 BinanceLife (BLIFE) has about 1B coins in circulation as of Dec 15 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does BLIFE have more new supply than XDC, INJ or CAKE?
+### Does BLIFE have more new supply than INJ, CAKE or ZRO?
 
-Over the next 90 days (checked Dec 15 2026): BLIFE 0.00%, XDC +4.30%, INJ +0.76%, CAKE −1.16%. BLIFE sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): BLIFE 0.00%, INJ +0.79%, CAKE −1.07%, ZRO +11.03%. BLIFE sits in the middle of these 4 coins.
 
 ## Next steps for BLIFE
 

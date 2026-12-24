@@ -8,14 +8,14 @@ published:     true
 ---
 # Aerodrome (AERO) Tokenomics: +9.01% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aero (checked Dec 19 2026)*
+*Originally published at https://mrnasdog.com/research/aero (checked Dec 24 2026)*
 
 As of Dec 14 2026, new Aerodrome supply runs at **+9.01%** over 90 days and **+33.43%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 19 2026)
-- **Score:** 4.5/10 — supply 0.5/5, demand 4/5
+- **Long-run signal:** mixed (Dec 24 2026)
+- **Score:** 4/10 — supply 0.5/5, demand 3.5/5
 - **New supply:** +9.01% in 90 days · +33.43% in a year
-- **Demand:** strong (4/5)
+- **Demand:** strong (3.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## The things that move Aerodrome
@@ -64,7 +64,7 @@ New AERO: +9.01% in 90 days, +33.43% in a year. Supply score 0.5/5, "flooding" (
 
 ## How strong is Aerodrome demand?
 
-Aerodrome demand: 4/5 (**strong**), place #9 among 111 coins — interest today plus the buying that could come later.
+Aerodrome demand: 3.5/5 (**strong**), place #23 among 111 coins — interest today plus the buying that could come later.
 
 A deeper AERO demand breakdown is on the page for members.
 
@@ -94,9 +94,9 @@ In our count, about 89.6M new AERO reaches the market over the next 90 days (che
 
 About 965M AERO is in circulation (checked Dec 14 2026). Over the next 90 days that changes +9.01%, and over a year +33.43%.
 
-### Does AERO have more new supply than RAY, PYTH or APT?
+### Does AERO have more new supply than ETHFI, PYTH or APT?
 
-Over the next 90 days (checked Dec 14 2026): AERO +9.01%, RAY +0.14%, PYTH 0.00%, APT +2.00%. AERO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 14 2026): AERO +9.01%, ETHFI 0.00%, PYTH 0.00%, APT +2.00%. AERO has the most new supply of these 4 coins.
 
 ## More on Aerodrome
 

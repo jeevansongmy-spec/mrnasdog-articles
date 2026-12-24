@@ -8,11 +8,11 @@ published:     true
 ---
 # Ethereum (ETH) Tokenomics: +0.21% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/eth (checked Dec 23 2026)*
+*Originally published at https://mrnasdog.com/research/eth (checked Dec 24 2026)*
 
 As of Dec 23 2026, new Ethereum supply runs at **+0.21%** over 90 days and **+0.86%** over 12 months.
 
-- **Signal today:** mixed (Dec 23 2026)
+- **Signal today:** mixed (Dec 24 2026)
 - **MrNasDog score:** 6.5/10 — supply 3/5, demand 3.5/5
 - **New coins:** +0.21% in 90 days · +0.86% in a year
 - **Demand:** strong (3.5/5)
@@ -26,7 +26,7 @@ New ETH: +0.21% in 90 days, +0.86% in a year. Supply score 3/5, "light" (place 6
 
 ## Demand today
 
-Ethereum demand: 3.5/5 (**strong**), place #22 among 111 coins — interest today plus the buying that could come later.
+Ethereum demand: 3.5/5 (**strong**), place #23 among 111 coins — interest today plus the buying that could come later.
 
 Extra Ethereum demand detail for members stays on the live page.
 

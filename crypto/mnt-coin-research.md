@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Mantle (MNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/mnt, updated Dec 21 2026*
+*From https://mrnasdog.com/research/mnt, updated Dec 24 2026*
 
 How much new MNT is coming? **0.00%** in the next 90 days, **+1.78%** in the next year — checked Dec 21 2026.
 
@@ -45,7 +45,7 @@ Good for the price: More dollars on Mantle. Bad for it: Dollars leave Mantle. Ri
 | Sep 30 2026 | $549M |
 | Oct 31 2026 | $546M |
 | Nov 30 2026 | $504M |
-| Dec 22 2026 | $481M |
+| Dec 24 2026 | $486M |
 
 *Checked Dec 21 2026*
 
@@ -53,11 +53,11 @@ Good for the price: More dollars on Mantle. Bad for it: Dollars leave Mantle. Ri
 
 Mantle mints no MNT, burns none and runs no buyback. One 10M MNT treasury release lifted supply about 0.29% in 90 days; nothing is scheduled next.
 
-Mantle adds 0.00% new supply in the next 90 days and +1.78% over a year — supply scores 4.5/5 (flat) (place 83 of 102).
+Mantle adds 0.00% new supply in the next 90 days and +1.78% over a year — supply scores 4.5/5 (flat) (place 85 of 102).
 
 ## How strong is Mantle demand?
 
-Demand reads **very low** (0.5/5), #99 of 111 coins we track — that is how much people want MNT now and how much buying could still come.
+Demand reads **very low** (0.5/5), #100 of 111 coins we track — that is how much people want MNT now and how much buying could still come.
 
 Extra Mantle demand detail for members stays on the live page.
 
@@ -69,7 +69,7 @@ Mantle (MNT) is flat, neither inflationary nor deflationary right now: its suppl
 
 ### What is the MNT inflation rate in 2026?
 
-About +1.78% a year: that is how much Mantle (MNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 21 2026). That puts MNT #83 of 102 coins we track for new supply (#1 = the most new supply).
+About +1.78% a year: that is how much Mantle (MNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 21 2026). That puts MNT #85 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next MNT token unlock?
 
@@ -87,9 +87,9 @@ Almost no new MNT reaches the market over the next 90 days (checked Dec 21 2026)
 
 About 3.31B MNT is in circulation (checked Dec 21 2026). Over the next 90 days that changes 0.00%, and over a year +1.78%.
 
-### Does MNT have more new supply than NIGHT, RENDER or KCS?
+### Does MNT have more new supply than KAS, PI or NIGHT?
 
-Over the next 90 days (checked Dec 21 2026): MNT 0.00%, NIGHT 0.00%, RENDER +0.02%, KCS 0.00%. MNT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): MNT 0.00%, KAS +0.47%, PI +3.94%, NIGHT 0.00%. MNT sits in the middle of these 4 coins.
 
 ## Next steps for MNT
 

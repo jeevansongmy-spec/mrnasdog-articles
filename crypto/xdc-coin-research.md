@@ -8,7 +8,7 @@ published:     true
 ---
 # Is XDC Network (XDC) Inflationary? +3.80% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/xdc, updated Dec 23 2026*
+*From https://mrnasdog.com/research/xdc, updated Dec 24 2026*
 
 How much new XDC is coming? **+3.80%** in the next 90 days, **+4.04%** in the next year — checked Dec 23 2026.
 

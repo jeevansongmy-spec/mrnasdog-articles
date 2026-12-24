@@ -8,11 +8,11 @@ published:     true
 ---
 # ASTER Tokenomics: +0.18% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aster (checked Dec 21 2026)*
+*Originally published at https://mrnasdog.com/research/aster (checked Dec 24 2026)*
 
 As of Dec 21 2026, new Aster supply runs at **+0.18%** over 90 days and **+2.11%** over 12 months.
 
-- **Signal:** mixed (Dec 21 2026)
+- **Signal:** mixed (Dec 24 2026)
 - **Score:** 6.5/10 — supply 3.5/5, demand 3/5
 - **Supply growth:** +0.18% in 90 days · +2.11% in a year
 - **How much people want it:** moderate (3/5)
@@ -39,7 +39,7 @@ Open bets fell in the last 30 days, near their launch low.
 | Sep 30 2026 | $1.41B |
 | Oct 31 2026 | $1.37B |
 | Nov 30 2026 | $1.08B |
-| Dec 22 2026 | $0.792B |
+| Dec 24 2026 | $0.806B |
 
 *Checked Dec 21 2026*
 
@@ -64,7 +64,7 @@ Good for the price: US opens to Aster. Bad for it: Only rivals get US. Today: th
 
 ## Demand: how much people want ASTER
 
-Aster demand: 3/5 (**moderate**), place #31 among 111 coins — interest today plus the buying that could come later.
+Aster demand: 3/5 (**moderate**), place #33 among 111 coins — interest today plus the buying that could come later.
 
 Extra Aster demand detail for members stays on the live page.
 
@@ -94,9 +94,9 @@ In our count, about 4.5M new ASTER reaches the market over the next 90 days (che
 
 About 2.53B ASTER is in circulation (checked Dec 21 2026). Over the next 90 days that changes +0.18%, and over a year +2.11%.
 
-### Does ASTER have more new supply than SKY, DOT or PUMP?
+### Does ASTER have more new supply than ALGO, DOT or PUMP?
 
-Over the next 90 days (checked Dec 21 2026): ASTER +0.18%, SKY −0.67%, DOT +0.80%, PUMP −2.99%. ASTER sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): ASTER +0.18%, ALGO +0.35%, DOT +0.80%, PUMP −2.99%. ASTER sits in the middle of these 4 coins.
 
 ## Where to read the rest of ASTER
 

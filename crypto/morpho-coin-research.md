@@ -8,7 +8,7 @@ published:     true
 ---
 # Is MORPHO Inflationary? +5.32% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/morpho, updated Dec 21 2026*
+*From https://mrnasdog.com/research/morpho, updated Dec 24 2026*
 
 How much new MORPHO is coming? **+5.32%** in the next 90 days, **+21.56%** in the next year — checked Dec 21 2026.
 
@@ -26,7 +26,7 @@ Morpho adds +5.32% new supply in the next 90 days and +21.56% over a year — su
 
 ## MORPHO demand
 
-Demand reads **very weak** (1.5/5), #81 of 111 coins we track — that is how much people want MORPHO now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #78 of 111 coins we track — that is how much people want MORPHO now and how much buying could still come.
 
 Extra Morpho demand detail for members stays on the live page.
 
@@ -45,7 +45,7 @@ More Coinbase loans → price up · Coinbase pulls back → price down. Now: ▼
 | Sep 30 2026 | $1,496M |
 | Oct 31 2026 | $1,616M |
 | Nov 30 2026 | $1,414M |
-| Dec 22 2026 | $983M |
+| Dec 24 2026 | $985M |
 
 *Checked Dec 21 2026*
 
@@ -94,9 +94,9 @@ In our count, about 37.7M new MORPHO reaches the market over the next 90 days (c
 
 About 710M MORPHO is in circulation (checked Dec 21 2026). Over the next 90 days that changes +5.32%, and over a year +21.56%.
 
-### Does MORPHO have more new supply than JST, SKY or ASTER?
+### Does MORPHO have more new supply than JST, PIEVERSE or SKY?
 
-Over the next 90 days (checked Dec 21 2026): MORPHO +5.32%, JST −1.12%, SKY −0.67%, ASTER +0.18%. MORPHO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): MORPHO +5.32%, JST −1.12%, PIEVERSE +23.25%, SKY −0.67%. MORPHO sits in the middle of these 4 coins.
 
 ## Where to read the rest of MORPHO
 

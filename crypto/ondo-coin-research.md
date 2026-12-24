@@ -8,14 +8,14 @@ published:     true
 ---
 # Ondo Finance (ONDO) Supply & Demand: +35.12% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ondo · checked Dec 21 2026*
+*Live page: https://mrnasdog.com/research/ondo · checked Dec 24 2026*
 
 Ondo Finance (ONDO) supply changes **+35.12%** over the next 90 days and **+35.12%** over a year (checked Dec 21 2026).
 
 - **Long-run signal:** negative (by the law of supply and demand)
-- **Score:** 2.5/10 — supply 0/5, demand 2.5/5
+- **Score:** 3.5/10 — supply 0/5, demand 3.5/5
 - **New supply:** +35.12% in 90 days · +35.12% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## ONDO price drivers
@@ -64,7 +64,7 @@ Over the next 90 days ONDO supply changes +35.12%; across a full year, +35.12%. 
 
 ## How strong is Ondo Finance demand?
 
-People's appetite for Ondo Finance is **modest**: 2.5/5, ranked #45 of 111.
+People's appetite for Ondo Finance is **strong**: 3.5/5, ranked #23 of 111.
 
 Extra Ondo Finance demand detail for members stays on the live page.
 
@@ -94,9 +94,9 @@ In our count, about 1.71B new ONDO reaches the market over the next 90 days (che
 
 Ondo Finance (ONDO) has about 4.87B coins in circulation as of Dec 21 2026; the next 90 days change that by +35.12% (+35.12% over a year).
 
-### Does ONDO have more new supply than BGB, ETC or PI?
+### Does ONDO have more new supply than ARB, GT or JUP?
 
-Over the next 90 days (checked Dec 21 2026): ONDO +35.12%, BGB 0.00%, ETC +0.59%, PI +3.63%. ONDO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): ONDO +35.12%, ARB +4.46%, GT −2.03%, JUP −0.01%. ONDO has the most new supply of these 4 coins.
 
 ## More on Ondo Finance
 

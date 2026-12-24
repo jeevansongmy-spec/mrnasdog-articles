@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Pi Network (PI) Inflationary? +3.94% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pi, updated Dec 23 2026*
+*From https://mrnasdog.com/research/pi, updated Dec 24 2026*
 
 How much new PI is coming? **+3.94%** in the next 90 days, **+15.98%** in the next year — checked Dec 23 2026.
 
@@ -68,7 +68,7 @@ Good for the price: Real uses go live. Bad for it: Upgrades bring no use.
 
 ## Who wants Pi Network right now
 
-Demand reads **modest** (2.5/5), #47 of 111 coins we track — that is how much people want PI now and how much buying could still come.
+Demand reads **modest** (2.5/5), #46 of 111 coins we track — that is how much people want PI now and how much buying could still come.
 
 (Members see more PI demand detail on the page; it is not repeated here.)
 

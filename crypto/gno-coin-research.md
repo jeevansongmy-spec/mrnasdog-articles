@@ -8,14 +8,14 @@ published:     true
 ---
 # Gnosis (GNO) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/gno · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/gno · checked Dec 24 2026*
 
 Gnosis (GNO) supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 17 2026).
 
 - **Long-run signal:** mixed (by the law of supply and demand)
-- **Score:** 5/10 — supply 4.5/5, demand 0.5/5
+- **Score:** 5.5/10 — supply 4.5/5, demand 1/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** very low (0.5/5)
+- **Demand:** low (1/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Gnosis supply questions, answered
@@ -26,7 +26,7 @@ As of Dec 17 2026, Gnosis (GNO) supply moves 0.00% in 90 days and 0.00% in a yea
 
 ### What is the GNO inflation rate in 2026?
 
-Gnosis (GNO) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 17 2026). That puts GNO #81 of 102 coins we track for new supply (#1 = the most new supply).
+Gnosis (GNO) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 17 2026). That puts GNO #82 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next GNO token unlock?
 
@@ -44,9 +44,9 @@ Almost no new GNO reaches the market over the next 90 days (checked Dec 17 2026)
 
 Gnosis (GNO) has about 2.64M coins in circulation as of Dec 17 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does GNO have more new supply than FET, KAIA or BONK?
+### Does GNO have more new supply than FET, KAIA or WLFI?
 
-Over the next 90 days (checked Dec 17 2026): GNO 0.00%, FET +3.12%, KAIA +1.04%, BONK 0.00%. GNO sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 17 2026): GNO 0.00%, FET +3.12%, KAIA +1.04%, WLFI +0.01%. GNO has the least new supply of these 4 coins.
 
 ## Supply — new GNO in the next 90 days
 
@@ -56,7 +56,7 @@ Over the next 90 days GNO supply changes 0.00%; across a full year, 0.00%. That 
 
 ## GNO demand
 
-People's appetite for Gnosis is **very low**: 0.5/5, ranked #99 of 111.
+People's appetite for Gnosis is **low**: 1/5, ranked #91 of 111.
 
 Extra Gnosis demand detail for members stays on the live page.
 
@@ -75,7 +75,7 @@ Good for the price: Backing per GNO grows. Bad for it: Backing shrinks. Right no
 | Sep 30 2026 | 118 USD | — |
 | Oct 31 2026 | 105 USD | 123 USD |
 | Nov 30 2026 | 86.2 USD | 105 USD |
-| Dec 19 2026 | 67.1 USD | 92.4 USD |
+| Dec 24 2026 | 68.8 USD | 93.2 USD |
 
 *Checked Dec 17 2026*
 

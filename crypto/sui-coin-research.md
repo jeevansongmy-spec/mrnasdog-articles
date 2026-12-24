@@ -8,14 +8,14 @@ published:     true
 ---
 # Sui Network (SUI) Tokenomics: +1.42% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/sui (checked Dec 20 2026)*
+*Originally published at https://mrnasdog.com/research/sui (checked Dec 24 2026)*
 
 As of Dec 20 2026, new Sui Network supply runs at **+1.42%** over 90 days and **+5.11%** over 12 months.
 
-- **Signal today:** mixed (Dec 20 2026)
-- **MrNasDog score:** 4.5/10 — supply 1.5/5, demand 3/5
+- **Signal today:** mixed (Dec 24 2026)
+- **MrNasDog score:** 4/10 — supply 1.5/5, demand 2.5/5
 - **New coins:** +1.42% in 90 days · +5.11% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** modest (2.5/5)
 - **Drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## What could move Sui Network's price
@@ -61,7 +61,7 @@ New SUI: +1.42% in 90 days, +5.11% in a year. Supply score 1.5/5, "heavy", #37 o
 
 ## SUI demand
 
-Sui Network demand: 3/5 (**moderate**), place #31 among 111 coins — interest today plus the buying that could come later.
+Sui Network demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
 
 Extra Sui Network demand detail for members stays on the live page.
 

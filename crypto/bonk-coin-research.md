@@ -8,14 +8,14 @@ published:     true
 ---
 # BONK Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/bonk · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/bonk · checked Dec 24 2026*
 
 BONK supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 17 2026).
 
 - **Signal today:** negative (by the law of supply and demand)
-- **MrNasDog score:** 3.5/10 — supply 1.5/5, demand 2/5
+- **MrNasDog score:** 4/10 — supply 1.5/5, demand 2.5/5
 - **New coins:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** weak (2/5)
+- **Demand:** modest (2.5/5)
 - **Drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## BONK price drivers
@@ -59,7 +59,7 @@ Over the next 90 days BONK supply changes 0.00%; across a full year, 0.00%. That
 
 ## Who wants Bonk right now
 
-People's appetite for Bonk is **weak**: 2/5, ranked #62 of 111.
+People's appetite for Bonk is **modest**: 2.5/5, ranked #46 of 111.
 
 The members-only part of BONK's demand section is not included.
 
@@ -89,9 +89,9 @@ Almost no new BONK reaches the market over the next 90 days (checked Dec 17 2026
 
 BONK has about 88T coins in circulation as of Dec 17 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does BONK have more new supply than KAIA, WLFI or VIRTUAL?
+### Does BONK have more new supply than WLFI, VIRTUAL or CFX?
 
-Over the next 90 days (checked Dec 17 2026): BONK 0.00%, KAIA +1.04%, WLFI −2.71%, VIRTUAL +0.04%. BONK sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 17 2026): BONK 0.00%, WLFI +0.01%, VIRTUAL +0.04%, CFX +0.42%. BONK has the least new supply of these 4 coins.
 
 ## Go deeper on Bonk
 

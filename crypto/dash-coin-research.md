@@ -8,7 +8,7 @@ published:     true
 ---
 # DASH Supply & Demand: +0.59% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/dash · checked Dec 23 2026*
+*Live page: https://mrnasdog.com/research/dash · checked Dec 24 2026*
 
 DASH supply changes **+0.59%** over the next 90 days and **+2.33%** over a year (checked Dec 23 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days DASH supply changes +0.59%; across a full year, +2.33%. Th
 
 ## DASH demand
 
-People's appetite for Dash is **weak**: 2/5, ranked #59 of 111.
+People's appetite for Dash is **weak**: 2/5, ranked #61 of 111.
 
 The members-only part of DASH's demand section is not included.
 

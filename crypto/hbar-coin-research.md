@@ -8,11 +8,11 @@ published:     true
 ---
 # Hedera (HBAR) Tokenomics: +0.87% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/hbar (checked Dec 20 2026)*
+*Originally published at https://mrnasdog.com/research/hbar (checked Dec 24 2026)*
 
 As of Dec 20 2026, new Hedera supply runs at **+0.87%** over 90 days and **+3.55%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 20 2026)
+- **Long-run signal:** mixed (Dec 24 2026)
 - **Score:** 4.5/10 — supply 2/5, demand 2.5/5
 - **New supply:** +0.87% in 90 days · +3.55% in a year
 - **Demand:** modest (2.5/5)
@@ -64,7 +64,7 @@ Council plans to buy Hashgraph; Apex joined, Hitachi left.
 
 ## HBAR demand
 
-Hedera demand: 2.5/5 (**modest**), place #47 among 111 coins — interest today plus the buying that could come later.
+Hedera demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Hedera demand read on mrnasdog.com.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is JUST (JST) Inflationary? −1.12% Supply in 90 Days
 
-*From https://mrnasdog.com/research/jst, updated Dec 21 2026*
+*From https://mrnasdog.com/research/jst, updated Dec 24 2026*
 
 How much new JST is coming? **−1.12%** in the next 90 days, **−4.48%** in the next year — checked Dec 21 2026.
 
@@ -33,7 +33,7 @@ More money deposited → price up · Deposits leave → price down. Now: ▼ dow
 | Sep 30 2026 | $3.87B |
 | Oct 31 2026 | $3.59B |
 | Nov 30 2026 | $2.88B |
-| Dec 22 2026 | $2.55B |
+| Dec 24 2026 | $2.58B |
 
 *Checked Dec 21 2026*
 
@@ -60,11 +60,11 @@ Federal WLFI suit ends with $36.5K fee deal; state case goes on.
 
 JST makes no new coins, and JUST DAO burns the coins it buys with its income. Supply fell 2.13% in 90 days, with about 1.12% more expected by March 2027.
 
-JUST adds −1.12% new supply in the next 90 days and −4.48% over a year — supply scores 5/5 (shrinking) (place 103 of 102).
+JUST adds −1.12% new supply in the next 90 days and −4.48% over a year — supply scores 5/5 (shrinking) (place 105 of 102).
 
 ## Demand: how much people want JST
 
-Demand reads **modest** (2.5/5), #45 of 111 coins we track — that is how much people want JST now and how much buying could still come.
+Demand reads **modest** (2.5/5), #46 of 111 coins we track — that is how much people want JST now and how much buying could still come.
 
 A deeper JST demand breakdown is on the page for members.
 
@@ -94,9 +94,9 @@ Almost no new JST reaches the market over the next 90 days (checked Dec 21 2026)
 
 About 8.02B JST is in circulation (checked Dec 21 2026). Over the next 90 days that changes −1.12%, and over a year −4.48%.
 
-### Does JST have more new supply than M, MORPHO or SKY?
+### Does JST have more new supply than M, MORPHO or PIEVERSE?
 
-Over the next 90 days (checked Dec 21 2026): JST −1.12%, M +1.44%, MORPHO +5.32%, SKY −0.67%. JST has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): JST −1.12%, M +1.44%, MORPHO +5.32%, PIEVERSE +23.25%. JST has the least new supply of these 4 coins.
 
 ## More on JUST
 

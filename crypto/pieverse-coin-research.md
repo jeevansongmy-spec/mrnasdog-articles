@@ -8,7 +8,7 @@ published:     true
 ---
 # Is PIEVERSE Inflationary? +23.25% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pieverse, updated Dec 23 2026*
+*From https://mrnasdog.com/research/pieverse, updated Dec 24 2026*
 
 How much new PIEVERSE is coming? **+23.25%** in the next 90 days, **+121.55%** in the next year — checked Dec 23 2026.
 

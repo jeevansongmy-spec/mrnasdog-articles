@@ -8,7 +8,7 @@ published:     true
 ---
 # CAP Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/cap — numbers checked Dec 21 2026*
+*Source: https://mrnasdog.com/research/cap — numbers checked Dec 24 2026*
 
 **0.00%** in 90 days, **+98.27%** in a year: that is how fast CAP supply changes as of Dec 21 2026.
 
@@ -22,11 +22,11 @@ published:     true
 
 Cap's lending-app token: no minting, but the lock let out 23.13M CAP in 90 days, supply up 1.48%, with nothing queued next.
 
-Expect 0.00% more CAP in 90 days (+98.27% over the year). On supply alone Cap gets 4.5/5 — flat (place 78 of 102).
+Expect 0.00% more CAP in 90 days (+98.27% over the year). On supply alone Cap gets 4.5/5 — flat (place 80 of 102).
 
 ## CAP demand
 
-How much do people want CAP? **minimal** — 0 out of 5, #108 of 111.
+How much do people want CAP? **minimal** — 0 out of 5, #106 of 111.
 
 (Members see more CAP demand detail on the page; it is not repeated here.)
 
@@ -45,7 +45,7 @@ More dollars deposited → price up · Dollars keep leaving → price down. Righ
 | Sep 30 2026 | $87.1M |
 | Oct 31 2026 | $64.7M |
 | Nov 30 2026 | $53.8M |
-| Dec 22 2026 | $51.6M |
+| Dec 24 2026 | $47.5M |
 
 *Checked Dec 21 2026*
 
@@ -74,7 +74,7 @@ As of Dec 21 2026, CAP supply moves 0.00% in 90 days and +98.27% in a year, so C
 
 ### What is the CAP inflation rate in 2026?
 
-CAP supply grows +98.27% over the next 12 months and 0.00% over the next 90 days (checked Dec 21 2026). That puts CAP #78 of 102 coins we track for new supply (#1 = the most new supply).
+CAP supply grows +98.27% over the next 12 months and 0.00% over the next 90 days (checked Dec 21 2026). That puts CAP #80 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next CAP token unlock?
 

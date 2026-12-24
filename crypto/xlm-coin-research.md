@@ -8,12 +8,12 @@ published:     true
 ---
 # Stellar (XLM) Tokenomics: +2.25% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/xlm (checked Dec 19 2026)*
+*Originally published at https://mrnasdog.com/research/xlm (checked Dec 24 2026)*
 
 As of Dec 19 2026, new Stellar supply runs at **+2.25%** over 90 days and **+9.12%** over 12 months.
 
-- **Signal today:** negative (Dec 19 2026)
-- **MrNasDog score:** 3.5/10 — supply 1.5/5, demand 2/5
+- **Signal today:** negative (Dec 24 2026)
+- **MrNasDog score:** 3/10 — supply 1/5, demand 2/5
 - **New coins:** +2.25% in 90 days · +9.12% in a year
 - **Demand:** weak (2/5)
 - **Drivers:** 1 ▲ price up · 0 ▼ price down
@@ -22,11 +22,11 @@ As of Dec 19 2026, new Stellar supply runs at **+2.25%** over 90 days and **+9.1
 
 Stellar mints no new XLM, but the Stellar Development Foundation released 803.00M XLM in 90 days from its 14.06B XLM treasury, so supply grew about 2.25%.
 
-New XLM: +2.25% in 90 days, +9.12% in a year. Supply score 1.5/5, "heavy".
+New XLM: +2.25% in 90 days, +9.12% in a year. Supply score 1/5, "very heavy".
 
 ## Demand today
 
-Stellar demand: 2/5 (**weak**), place #62 among 111 coins — interest today plus the buying that could come later.
+Stellar demand: 2/5 (**weak**), place #61 among 111 coins — interest today plus the buying that could come later.
 
 The members-only part of XLM's demand section is not included.
 
@@ -76,7 +76,7 @@ Stellar (XLM) is inflationary right now: its supply changes +2.25% over the next
 
 ### What is the XLM inflation rate in 2026?
 
-About +9.12% a year: that is how much Stellar (XLM) supply changes over the next 12 months, with +2.25% in the next 90 days (checked Dec 19 2026). That puts XLM #29 of 102 coins we track for new supply (#1 = the most new supply).
+About +9.12% a year: that is how much Stellar (XLM) supply changes over the next 12 months, with +2.25% in the next 90 days (checked Dec 19 2026). That puts XLM #26 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XLM token unlock?
 

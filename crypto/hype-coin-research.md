@@ -8,12 +8,12 @@ published:     true
 ---
 # Hyperliquid (HYPE) Supply & Demand: −0.46% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/hype · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/hype · checked Dec 24 2026*
 
 Hyperliquid (HYPE) supply changes **−0.46%** over the next 90 days and **−1.84%** over a year (checked Dec 18 2026).
 
 - **Long-run signal:** positive (by the law of supply and demand)
-- **Score:** 9/10 — supply 4.5/5, demand 4.5/5
+- **Score:** 9.5/10 — supply 5/5, demand 4.5/5
 - **New supply:** −0.46% in 90 days · −1.84% in a year
 - **Demand:** very strong (4.5/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
@@ -26,7 +26,7 @@ As of Dec 18 2026, Hyperliquid (HYPE) supply moves −0.46% in 90 days and −1.
 
 ### What is the HYPE inflation rate in 2026?
 
-Hyperliquid (HYPE) supply shrinks −1.84% over the next 12 months and −0.46% over the next 90 days (checked Dec 18 2026). That puts HYPE #101 of 102 coins we track for new supply (#1 = the most new supply).
+Hyperliquid (HYPE) supply shrinks −1.84% over the next 12 months and −0.46% over the next 90 days (checked Dec 18 2026). That puts HYPE #102 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next HYPE token unlock?
 
@@ -52,7 +52,7 @@ Over the next 90 days (checked Dec 18 2026): HYPE −0.46%, TRX +0.14%, ZEC +0.6
 
 Hyperliquid's team released 3.99M HYPE in 90 days, mostly in one private sale, while fee buybacks and burns removed 3.53M. Supply rose 0.53%, and with smaller team payouts it should shrink about 0.46% next.
 
-Over the next 90 days HYPE supply changes −0.46%; across a full year, −1.84%. That puts supply at 4.5/5 (shrinking), #101 of 102 for new supply.
+Over the next 90 days HYPE supply changes −0.46%; across a full year, −1.84%. That puts supply at 5/5 (shrinking), #102 of 102 for new supply.
 
 ## Who wants Hyperliquid right now
 
@@ -75,9 +75,9 @@ Company buys → price up · Company sells → price down. Right now it points u
 | Sep 24 2026 | 37 M HYPE |
 | Oct 31 2026 | 38.9 M HYPE |
 | Nov 30 2026 | 38.9 M HYPE |
-| Dec 19 2026 | 39 M HYPE |
+| Dec 24 2026 | 39 M HYPE |
 
-*Checked Dec 19 2026*
+*Checked Dec 24 2026*
 
 ### ▲ Foundation votes
 
@@ -88,9 +88,9 @@ Good for the price: Power spread out. Bad for it: One group in control. Now: ▲
 | When | Who holds what |
 |---|---|
 | Jan 2025 | Hyper Foundation 81% · Others 19% |
-| Dec 2026 | Hyper Foundation 47.8% · Hyperliquid Strategies x Unit 8.9% · Others 43.3% |
+| Dec 2026 | Hyper Foundation 47.6% · Hyperliquid Strategies x Unit 8.7% · Others 43.7% |
 
-*Checked Dec 19 2026*
+*Checked Dec 24 2026*
 
 ## Where to read the rest of HYPE
 

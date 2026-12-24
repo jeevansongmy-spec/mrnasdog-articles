@@ -8,14 +8,14 @@ published:     true
 ---
 # Is MemeCore (M) Inflationary? +1.44% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/memecore, updated Dec 20 2026*
+*From https://mrnasdog.com/research/memecore, updated Dec 24 2026*
 
 How much new M is coming? **+1.44%** in the next 90 days, **+5.85%** in the next year — checked Dec 20 2026.
 
 - **Signal:** negative for MemeCore
-- **Score:** 2.5/10 — supply 1.5/5, demand 1/5
+- **Score:** 2/10 — supply 1.5/5, demand 0.5/5
 - **Supply growth:** +1.44% in 90 days · +5.85% in a year
-- **How much people want it:** low (1/5)
+- **How much people want it:** very low (0.5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## Where new MemeCore comes from
@@ -26,7 +26,7 @@ MemeCore adds +1.44% new supply in the next 90 days and +5.85% over a year — s
 
 ## Demand today
 
-Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want M now and how much buying could still come.
+Demand reads **very low** (0.5/5), #100 of 111 coins we track — that is how much people want M now and how much buying could still come.
 
 The members-only part of M's demand section is not included.
 
@@ -87,9 +87,9 @@ In our count, about 33.3M new M reaches the market over the next 90 days (checke
 
 About 2.31B M is in circulation (checked Dec 20 2026). Over the next 90 days that changes +1.44%, and over a year +5.85%.
 
-### Does M have more new supply than PIEVERSE, JST or VVV?
+### Does M have more new supply than VVV, JST or MORPHO?
 
-Over the next 90 days (checked Dec 20 2026): M +1.44%, PIEVERSE +21.84%, JST −1.21%, VVV +2.45%. M sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): M +1.44%, VVV +2.10%, JST −1.12%, MORPHO +5.32%. M sits in the middle of these 4 coins.
 
 ## Where to read the rest of M
 

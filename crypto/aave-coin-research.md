@@ -8,14 +8,14 @@ published:     true
 ---
 # Is AAVE Inflationary? +0.12% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/aave, updated Dec 20 2026*
+*From https://mrnasdog.com/research/aave, updated Dec 24 2026*
 
 How much new AAVE is coming? **+0.12%** in the next 90 days, **+0.45%** in the next year — checked Dec 20 2026.
 
 - **Signal:** mixed for Aave
-- **Score:** 7.5/10 — supply 3.5/5, demand 4/5
+- **Score:** 8/10 — supply 3.5/5, demand 4.5/5
 - **Supply growth:** +0.12% in 90 days · +0.45% in a year
-- **How much people want it:** strong (4/5)
+- **How much people want it:** very strong (4.5/5)
 - **Price drivers:** 1 ▲ price up · 2 ▼ price down
 
 ## Big wallets, votes and dates behind AAVE
@@ -33,7 +33,7 @@ Deposits hit their lowest level since Jul 10 on Dec 17.
 | Sep 30 2026 | $19.1B |
 | Oct 31 2026 | $16B |
 | Nov 30 2026 | $16.7B |
-| Dec 21 2026 | $13.9B |
+| Dec 24 2026 | $13.8B |
 
 *Checked Dec 20 2026*
 
@@ -82,7 +82,7 @@ Aave adds +0.12% new supply in the next 90 days and +0.45% over a year — suppl
 
 ## Demand today
 
-Demand reads **strong** (4/5), #10 of 111 coins we track — that is how much people want AAVE now and how much buying could still come.
+Demand reads **very strong** (4.5/5), #5 of 111 coins we track — that is how much people want AAVE now and how much buying could still come.
 
 Members get the rest of the Aave demand read on mrnasdog.com.
 
@@ -94,7 +94,7 @@ AAVE is inflationary right now: its supply changes +0.12% over the next 90 days 
 
 ### What is the AAVE inflation rate in 2026?
 
-About +0.45% a year: that is how much AAVE supply changes over the next 12 months, with +0.12% in the next 90 days (checked Dec 20 2026). That puts AAVE #71 of 102 coins we track for new supply (#1 = the most new supply).
+About +0.45% a year: that is how much AAVE supply changes over the next 12 months, with +0.12% in the next 90 days (checked Dec 20 2026). That puts AAVE #72 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next AAVE token unlock?
 
@@ -112,9 +112,9 @@ In our count, about 17.9K new AAVE reaches the market over the next 90 days (che
 
 About 15.4M AAVE is in circulation (checked Dec 20 2026). Over the next 90 days that changes +0.12%, and over a year +0.45%.
 
-### Does AAVE have more new supply than ENA, PIEVERSE or M?
+### Does AAVE have more new supply than ENA, VVV or M?
 
-Over the next 90 days (checked Dec 20 2026): AAVE +0.12%, ENA +2.07%, PIEVERSE +21.84%, M +1.44%. AAVE has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): AAVE +0.12%, ENA +2.07%, VVV +2.10%, M +1.44%. AAVE has the least new supply of these 4 coins.
 
 ## Read more on AAVE
 

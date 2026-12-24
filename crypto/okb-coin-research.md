@@ -8,14 +8,14 @@ published:     true
 ---
 # OKB Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/okb — numbers checked Dec 19 2026*
+*Source: https://mrnasdog.com/research/okb — numbers checked Dec 24 2026*
 
 **0.00%** in 90 days, **0.00%** in a year: that is how fast OKB supply changes as of Dec 19 2026.
 
-- **Signal today:** positive — OKB, read by supply and demand
-- **MrNasDog score:** 7/10 — supply 4.5/5, demand 2.5/5
+- **Signal today:** mixed — OKB, read by supply and demand
+- **MrNasDog score:** 6/10 — supply 4.5/5, demand 1.5/5
 - **New coins:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** very weak (1.5/5)
 - **Drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Is OKB inflationary? Questions about OKB supply
@@ -26,7 +26,7 @@ As of Dec 19 2026, OKB supply moves 0.00% in 90 days and 0.00% in a year, so OKB
 
 ### What is the OKB inflation rate in 2026?
 
-OKB supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 19 2026). That puts OKB #87 of 102 coins we track for new supply (#1 = the most new supply).
+OKB supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 19 2026). That puts OKB #88 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next OKB token unlock?
 
@@ -44,19 +44,19 @@ Almost no new OKB reaches the market over the next 90 days (checked Dec 19 2026)
 
 OKB has about 21M coins in circulation as of Dec 19 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does OKB have more new supply than QNT, PEPE or AAVE?
+### Does OKB have more new supply than PEPE, ENA or AAVE?
 
-Over the next 90 days (checked Dec 19 2026): OKB 0.00%, QNT 0.00%, PEPE 0.00%, AAVE +0.12%. OKB sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 19 2026): OKB 0.00%, PEPE 0.00%, ENA +2.07%, AAVE +0.12%. OKB sits in the middle of these 4 coins.
 
 ## OKB supply
 
 OKB is fixed at 21M and every coin already circulates. In the 90 days to Dec 19 2026 no OKB was created and none was burned; the buyback ended in 2025.
 
-Expect 0.00% more OKB in 90 days (0.00% over the year). On supply alone OKB gets 4.5/5 — flat, #87 of 102 for new supply.
+Expect 0.00% more OKB in 90 days (0.00% over the year). On supply alone OKB gets 4.5/5 — flat, #88 of 102 for new supply.
 
 ## Demand today
 
-How much do people want OKB? **modest** — 2.5 out of 5, #47 of 111.
+How much do people want OKB? **very weak** — 1.5 out of 5, #78 of 111.
 
 A deeper OKB demand breakdown is on the page for members.
 

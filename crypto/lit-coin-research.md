@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Lighter (LIT) Inflationary? +16.66% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/lit, updated Dec 23 2026*
+*From https://mrnasdog.com/research/lit, updated Dec 24 2026*
 
 How much new LIT is coming? **+16.66%** in the next 90 days, **+66.64%** in the next year — checked Dec 23 2026.
 
@@ -56,7 +56,7 @@ Lighter adds +16.66% new supply in the next 90 days and +66.64% over a year — 
 
 ## How strong is Lighter demand?
 
-Demand reads **moderate** (3/5), #32 of 111 coins we track — that is how much people want LIT now and how much buying could still come.
+Demand reads **moderate** (3/5), #33 of 111 coins we track — that is how much people want LIT now and how much buying could still come.
 
 A deeper LIT demand breakdown is on the page for members.
 

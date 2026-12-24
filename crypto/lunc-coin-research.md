@@ -8,7 +8,7 @@ published:     true
 ---
 # Terra Luna Classic (LUNC) Supply & Demand: +0.23% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/lunc · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/lunc · checked Dec 24 2026*
 
 Terra Luna Classic (LUNC) supply changes **+0.23%** over the next 90 days and **+0.90%** over a year (checked Dec 17 2026).
 
@@ -58,11 +58,11 @@ Good for the price: Upgrades pass, USTC revives. Bad for it: Votes stall or fail
 
 Terra Classic mints nothing and burns part of every transfer, yet LUNC's trading supply rose 0.22% in 90 days as holders unstaked.
 
-Over the next 90 days LUNC supply changes +0.23%; across a full year, +0.90%. That puts supply at 3/5 (light) (place 62 of 102).
+Over the next 90 days LUNC supply changes +0.23%; across a full year, +0.90%. That puts supply at 3/5 (light) (place 61 of 102).
 
 ## LUNC demand
 
-People's appetite for Terra Luna Classic is **weak**: 2/5, ranked #62 of 111.
+People's appetite for Terra Luna Classic is **weak**: 2/5, ranked #61 of 111.
 
 Members get the rest of the Terra Luna Classic demand read on mrnasdog.com.
 
@@ -74,7 +74,7 @@ As of Dec 17 2026, Terra Luna Classic (LUNC) supply moves +0.23% in 90 days and 
 
 ### What is the LUNC inflation rate in 2026?
 
-Terra Luna Classic (LUNC) supply grows +0.90% over the next 12 months and +0.23% over the next 90 days (checked Dec 17 2026). That puts LUNC #62 of 102 coins we track for new supply (#1 = the most new supply).
+Terra Luna Classic (LUNC) supply grows +0.90% over the next 12 months and +0.23% over the next 90 days (checked Dec 17 2026). That puts LUNC #61 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LUNC token unlock?
 
@@ -92,9 +92,9 @@ In our count, about 26.3B new LUNC reaches the market over the next 90 days (che
 
 Terra Luna Classic (LUNC) has about 5.52T coins in circulation as of Dec 17 2026; the next 90 days change that by +0.23% (+0.90% over a year).
 
-### Does LUNC have more new supply than MON, XTZ or CAP?
+### Does LUNC have more new supply than MON, XTZ or BEAM?
 
-Over the next 90 days (checked Dec 17 2026): LUNC +0.23%, MON +11.60%, XTZ +0.69%, CAP 0.00%. LUNC sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 17 2026): LUNC +0.23%, MON +11.60%, XTZ +0.69%, BEAM 0.00%. LUNC sits in the middle of these 4 coins.
 
 ## Read more on LUNC
 

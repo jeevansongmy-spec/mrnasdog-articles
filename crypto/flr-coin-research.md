@@ -8,14 +8,14 @@ published:     true
 ---
 # Flare (FLR) Inflation Rate: +1.00% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/flr — numbers checked Dec 19 2026*
+*Source: https://mrnasdog.com/research/flr — numbers checked Dec 24 2026*
 
 **+1.00%** in 90 days, **+4.04%** in a year: that is how fast Flare (FLR) supply changes as of Dec 15 2026.
 
 - **Signal:** negative — FLR, read by supply and demand
-- **Score:** 4/10 — supply 2/5, demand 2/5
+- **Score:** 4.5/10 — supply 2/5, demand 2.5/5
 - **Supply growth:** +1.00% in 90 days · +4.04% in a year
-- **How much people want it:** weak (2/5)
+- **How much people want it:** modest (2.5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## Questions about FLR supply
@@ -26,7 +26,7 @@ As of Dec 15 2026, Flare (FLR) supply moves +1.00% in 90 days and +4.04% in a ye
 
 ### What is the FLR inflation rate in 2026?
 
-Flare (FLR) supply grows +4.04% over the next 12 months and +1.00% over the next 90 days (checked Dec 15 2026). That puts FLR #45 of 102 coins we track for new supply (#1 = the most new supply).
+Flare (FLR) supply grows +4.04% over the next 12 months and +1.00% over the next 90 days (checked Dec 15 2026). That puts FLR #43 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FLR token unlock?
 
@@ -44,19 +44,19 @@ In our count, about 909M new FLR reaches the market over the next 90 days (check
 
 Flare (FLR) has about 88.1B coins in circulation as of Dec 15 2026; the next 90 days change that by +1.00% (+4.04% over a year).
 
-### Does FLR have more new supply than DASH, STRK or ETHFI?
+### Does FLR have more new supply than BTT, KCS or STRK?
 
-Over the next 90 days (checked Dec 15 2026): FLR +1.00%, DASH +0.66%, STRK +9.03%, ETHFI 0.00%. FLR sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): FLR +1.00%, BTT −2.12%, KCS 0.00%, STRK +9.03%. FLR sits in the middle of these 4 coins.
 
 ## Supply: how much new FLR is coming
 
 Flare mints 3% a year and pays out rFLR from a big incentive pool, while burns take back only about one coin in thirty. Supply grows about 1% a quarter.
 
-Expect +1.00% more FLR in 90 days (+4.04% over the year). On supply alone Flare gets 2/5 — growing, #45 of 102 for new supply.
+Expect +1.00% more FLR in 90 days (+4.04% over the year). On supply alone Flare gets 2/5 — growing, #43 of 102 for new supply.
 
 ## Demand today
 
-How much do people want FLR? **weak** — 2 out of 5, #62 of 111.
+How much do people want FLR? **modest** — 2.5 out of 5, #46 of 111.
 
 (Members see more FLR demand detail on the page; it is not repeated here.)
 
@@ -75,7 +75,7 @@ More XRP comes in → price up · XRP leaves Flare → price down. Now: ▼ down
 | Sep 30 2026 | 144 M FXRP |
 | Oct 31 2026 | 144 M FXRP |
 | Nov 30 2026 | 145 M FXRP |
-| Dec 19 2026 | 146 M FXRP |
+| Dec 24 2026 | 152 M FXRP |
 
 *Checked Dec 15 2026*
 

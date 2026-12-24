@@ -8,14 +8,14 @@ published:     true
 ---
 # Starknet (STRK) Supply & Demand: +9.03% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/strk · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/strk · checked Dec 24 2026*
 
 Starknet (STRK) supply changes **+9.03%** over the next 90 days and **+19.17%** over a year (checked Dec 15 2026).
 
 - **Signal today:** negative (by the law of supply and demand)
-- **MrNasDog score:** 3/10 — supply 0/5, demand 3/5
+- **MrNasDog score:** 2.5/10 — supply 0/5, demand 2.5/5
 - **New coins:** +9.03% in 90 days · +19.17% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** modest (2.5/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Questions about STRK supply
@@ -44,9 +44,9 @@ In our count, about 714M new STRK reaches the market over the next 90 days (chec
 
 Starknet (STRK) has about 7.91B coins in circulation as of Dec 15 2026; the next 90 days change that by +9.03% (+19.17% over a year).
 
-### Does STRK have more new supply than FLR, ETHFI or FIL?
+### Does STRK have more new supply than KCS, RAY or ETHFI?
 
-Over the next 90 days (checked Dec 15 2026): STRK +9.03%, FLR +1.00%, ETHFI 0.00%, FIL +2.62%. STRK has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 15 2026): STRK +9.03%, KCS 0.00%, RAY +0.12%, ETHFI 0.00%. STRK has the most new supply of these 4 coins.
 
 ## Supply: how much new STRK is coming
 
@@ -56,7 +56,7 @@ Over the next 90 days STRK supply changes +9.03%; across a full year, +19.17%. T
 
 ## How strong is Starknet demand?
 
-People's appetite for Starknet is **moderate**: 3/5, ranked #31 of 111.
+People's appetite for Starknet is **modest**: 2.5/5, ranked #46 of 111.
 
 (Members see more STRK demand detail on the page; it is not repeated here.)
 

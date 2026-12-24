@@ -8,14 +8,14 @@ published:     true
 ---
 # BitTorrent (BTT) Supply & Demand: −2.12% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/btt · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/btt · checked Dec 24 2026*
 
 BitTorrent (BTT) supply changes **−2.12%** over the next 90 days and **−8.48%** over a year (checked Dec 16 2026).
 
 - **Signal today:** mixed (by the law of supply and demand)
-- **MrNasDog score:** 7/10 — supply 5/5, demand 2/5
+- **MrNasDog score:** 7.5/10 — supply 5/5, demand 2.5/5
 - **New coins:** −2.12% in 90 days · −8.48% in a year
-- **Demand:** weak (2/5)
+- **Demand:** modest (2.5/5)
 - **Drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## BitTorrent (BTT) supply: questions people ask
@@ -44,9 +44,9 @@ Almost no new BTT reaches the market over the next 90 days (checked Dec 16 2026)
 
 BitTorrent (BTT) has about 968T coins in circulation as of Dec 16 2026; the next 90 days change that by −2.12% (−8.48% over a year).
 
-### Does BTT have more new supply than STX, DASH or FLR?
+### Does BTT have more new supply than VET, FLR or KCS?
 
-Over the next 90 days (checked Dec 16 2026): BTT −2.12%, STX +1.24%, DASH +0.66%, FLR +1.00%. BTT has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 16 2026): BTT −2.12%, VET 0.00%, FLR +1.00%, KCS 0.00%. BTT has the least new supply of these 4 coins.
 
 ## BTT supply
 
@@ -56,7 +56,7 @@ Over the next 90 days BTT supply changes −2.12%; across a full year, −8.48%.
 
 ## BTT demand
 
-People's appetite for BitTorrent is **weak**: 2/5, ranked #62 of 111.
+People's appetite for BitTorrent is **modest**: 2.5/5, ranked #46 of 111.
 
 A deeper BTT demand breakdown is on the page for members.
 

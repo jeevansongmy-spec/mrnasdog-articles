@@ -8,7 +8,7 @@ published:     true
 ---
 # Pump.fun (PUMP) Inflation Rate: −2.99% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pump — numbers checked Dec 21 2026*
+*Source: https://mrnasdog.com/research/pump — numbers checked Dec 24 2026*
 
 **−2.99%** in 90 days, **+6.40%** in a year: that is how fast Pump.fun (PUMP) supply changes as of Dec 21 2026.
 
@@ -91,9 +91,9 @@ In our count, about 14.4B new PUMP reaches the market over the next 90 days (che
 
 Pump.fun (PUMP) has about 348B coins in circulation as of Dec 21 2026; the next 90 days change that by −2.99% (+6.40% over a year).
 
-### Does PUMP have more new supply than DOT, WLD or ALGO?
+### Does PUMP have more new supply than DOT, WLD or BGB?
 
-Over the next 90 days (checked Dec 21 2026): PUMP −2.99%, DOT +0.80%, WLD +3.18%, ALGO +0.35%. PUMP has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): PUMP −2.99%, DOT +0.80%, WLD +3.18%, BGB 0.00%. PUMP has the least new supply of these 4 coins.
 
 ## Go deeper on Pump.fun
 

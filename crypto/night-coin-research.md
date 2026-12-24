@@ -8,7 +8,7 @@ published:     true
 ---
 # Midnight (NIGHT) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/night · checked Dec 23 2026*
+*Live page: https://mrnasdog.com/research/night · checked Dec 24 2026*
 
 Midnight (NIGHT) supply changes **0.00%** over the next 90 days and **+2.04%** over a year (checked Dec 23 2026).
 
@@ -68,7 +68,7 @@ Big promises come true → price up · Hype fades, goals slip → price down. To
 
 ## Who wants Midnight right now
 
-People's appetite for Midnight is **weak**: 2/5, ranked #59 of 111.
+People's appetite for Midnight is **weak**: 2/5, ranked #61 of 111.
 
 Members get the rest of the Midnight demand read on mrnasdog.com.
 

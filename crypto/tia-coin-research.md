@@ -8,14 +8,14 @@ published:     true
 ---
 # Celestia (TIA) Supply & Demand: +2.28% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/tia · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/tia · checked Dec 24 2026*
 
 Celestia (TIA) supply changes **+2.28%** over the next 90 days and **+8.40%** over a year (checked Dec 15 2026).
 
 - **Signal:** negative (by the law of supply and demand)
-- **Score:** 3/10 — supply 1/5, demand 2/5
+- **Score:** 2/10 — supply 1/5, demand 1/5
 - **Supply growth:** +2.28% in 90 days · +8.40% in a year
-- **How much people want it:** weak (2/5)
+- **How much people want it:** low (1/5)
 - **Price drivers:** 1 ▲ price up · 0 ▼ price down
 
 ## Celestia (TIA) supply: questions people ask
@@ -26,7 +26,7 @@ As of Dec 15 2026, Celestia (TIA) supply moves +2.28% in 90 days and +8.40% in a
 
 ### What is the TIA inflation rate in 2026?
 
-Celestia (TIA) supply grows +8.40% over the next 12 months and +2.28% over the next 90 days (checked Dec 15 2026). That puts TIA #28 of 102 coins we track for new supply (#1 = the most new supply).
+Celestia (TIA) supply grows +8.40% over the next 12 months and +2.28% over the next 90 days (checked Dec 15 2026). That puts TIA #25 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next TIA token unlock?
 
@@ -56,7 +56,7 @@ Over the next 90 days TIA supply changes +2.28%; across a full year, +8.40%. Tha
 
 ## Who wants Celestia right now
 
-People's appetite for Celestia is **weak**: 2/5, ranked #62 of 111.
+People's appetite for Celestia is **low**: 1/5, ranked #91 of 111.
 
 (Members see more TIA demand detail on the page; it is not repeated here.)
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Ethena (ENA) Supply & Demand: +2.07% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ena · checked Dec 20 2026*
+*Live page: https://mrnasdog.com/research/ena · checked Dec 24 2026*
 
 Ethena (ENA) supply changes **+2.07%** over the next 90 days and **+8.28%** over a year (checked Dec 20 2026).
 
 - **Long-run signal:** negative (by the law of supply and demand)
-- **Score:** 3.5/10 — supply 1/5, demand 2.5/5
+- **Score:** 3/10 — supply 1/5, demand 2/5
 - **New supply:** +2.07% in 90 days · +8.28% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** weak (2/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Supply: how much new ENA is coming
@@ -26,7 +26,7 @@ Over the next 90 days ENA supply changes +2.07%; across a full year, +8.28%. Tha
 
 ## How strong is Ethena demand?
 
-People's appetite for Ethena is **modest**: 2.5/5, ranked #47 of 111.
+People's appetite for Ethena is **weak**: 2/5, ranked #61 of 111.
 
 The members-only part of ENA's demand section is not included.
 
@@ -45,7 +45,7 @@ Good for the price: More USDe in use. Bad for it: USDe shrinks. Now: ▲ up side
 | Sep 30 2026 | 4.9 B USDe |
 | Oct 31 2026 | 4.53 B USDe |
 | Nov 30 2026 | 4.94 B USDe |
-| Dec 21 2026 | 4.83 B USDe |
+| Dec 24 2026 | 5.01 B USDe |
 
 *Checked Dec 20 2026*
 
@@ -92,9 +92,9 @@ In our count, about 281M new ENA reaches the market over the next 90 days (check
 
 Ethena (ENA) has about 13.6B coins in circulation as of Dec 20 2026; the next 90 days change that by +2.07% (+8.28% over a year).
 
-### Does ENA have more new supply than OKB, AAVE or PIEVERSE?
+### Does ENA have more new supply than OKB, AAVE or VVV?
 
-Over the next 90 days (checked Dec 20 2026): ENA +2.07%, OKB 0.00%, AAVE +0.12%, PIEVERSE +21.84%. ENA sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): ENA +2.07%, OKB 0.00%, AAVE +0.12%, VVV +2.10%. ENA sits in the middle of these 4 coins.
 
 ## Where to read the rest of ENA
 

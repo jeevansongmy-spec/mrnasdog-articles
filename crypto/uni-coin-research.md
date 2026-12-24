@@ -8,7 +8,7 @@ published:     true
 ---
 # Uniswap (UNI) Supply & Demand: −0.13% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/uni · checked Dec 19 2026*
+*Live page: https://mrnasdog.com/research/uni · checked Dec 24 2026*
 
 Uniswap (UNI) supply changes **−0.13%** over the next 90 days and **−0.59%** over a year (checked Dec 19 2026).
 
@@ -45,7 +45,7 @@ Treasury keeps its UNI → price up · Treasury pays out UNI → price down. Now
 | Sep 30 2026 | 267 M UNI |
 | Oct 31 2026 | 262 M UNI |
 | Nov 30 2026 | 262 M UNI |
-| Dec 20 2026 | 262 M UNI |
+| Dec 24 2026 | 262 M UNI |
 
 *Checked Dec 19 2026*
 
@@ -92,7 +92,7 @@ As of Dec 19 2026, Uniswap (UNI) supply moves −0.13% in 90 days and −0.59% i
 
 ### What is the UNI inflation rate in 2026?
 
-Uniswap (UNI) supply shrinks −0.59% over the next 12 months and −0.13% over the next 90 days (checked Dec 19 2026). That puts UNI #100 of 102 coins we track for new supply (#1 = the most new supply).
+Uniswap (UNI) supply shrinks −0.59% over the next 12 months and −0.13% over the next 90 days (checked Dec 19 2026). That puts UNI #101 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next UNI token unlock?
 
@@ -112,7 +112,7 @@ Uniswap (UNI) has about 606M coins in circulation as of Dec 19 2026; the next 90
 
 ### Does UNI have more new supply than AVAX, SUI or GRAM?
 
-Over the next 90 days (checked Dec 19 2026): UNI −0.13%, AVAX +0.88%, SUI +1.43%, GRAM +3.85%. UNI has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 19 2026): UNI −0.13%, AVAX +0.88%, SUI +1.42%, GRAM +3.85%. UNI has the least new supply of these 4 coins.
 
 ## Read more on UNI
 

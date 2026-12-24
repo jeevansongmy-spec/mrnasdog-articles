@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Pyth Network (PYTH) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/pyth, updated Dec 19 2026*
+*From https://mrnasdog.com/research/pyth, updated Dec 24 2026*
 
 How much new PYTH is coming? **0.00%** in the next 90 days, **+26.98%** in the next year — checked Dec 15 2026.
 
 - **Signal today:** mixed for Pyth Network
-- **MrNasDog score:** 5.5/10 — supply 4.5/5, demand 1/5
+- **MrNasDog score:** 6/10 — supply 4.5/5, demand 1.5/5
 - **New coins:** 0.00% in 90 days · +26.98% in a year
-- **Demand:** low (1/5)
+- **Demand:** very weak (1.5/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Pyth Network (PYTH) supply: questions people ask
@@ -26,7 +26,7 @@ Pyth Network (PYTH) is flat, neither inflationary nor deflationary right now: it
 
 ### What is the PYTH inflation rate in 2026?
 
-About +26.98% a year: that is how much Pyth Network (PYTH) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 15 2026). That puts PYTH #89 of 102 coins we track for new supply (#1 = the most new supply).
+About +26.98% a year: that is how much Pyth Network (PYTH) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 15 2026). That puts PYTH #90 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next PYTH token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 15 2026): PYTH 0.00%, AERO +9.01%, APT +2.00%
 
 Pyth Network has a fixed 10B PYTH supply and no new coins until the final 2.125B unlock around May 20 2027. The DAO buys PYTH with its revenue and keeps it, so supply stays flat for now.
 
-Pyth Network adds 0.00% new supply in the next 90 days and +26.98% over a year — supply scores 4.5/5 (flat), #89 of 102 for new supply.
+Pyth Network adds 0.00% new supply in the next 90 days and +26.98% over a year — supply scores 4.5/5 (flat), #90 of 102 for new supply.
 
 ## Demand: how much people want PYTH
 
-Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want PYTH now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #78 of 111 coins we track — that is how much people want PYTH now and how much buying could still come.
 
 Members get the rest of the Pyth Network demand read on mrnasdog.com.
 

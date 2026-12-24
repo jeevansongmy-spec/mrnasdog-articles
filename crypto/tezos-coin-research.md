@@ -8,12 +8,12 @@ published:     true
 ---
 # Is Tezos (XTZ) Inflationary? +0.69% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/tezos, updated Dec 19 2026*
+*From https://mrnasdog.com/research/tezos, updated Dec 24 2026*
 
 How much new XTZ is coming? **+0.69%** in the next 90 days, **+2.78%** in the next year — checked Dec 17 2026.
 
 - **Signal today:** negative for Tezos
-- **MrNasDog score:** 5/10 — supply 2.5/5, demand 2.5/5
+- **MrNasDog score:** 4.5/10 — supply 2/5, demand 2.5/5
 - **New coins:** +0.69% in 90 days · +2.78% in a year
 - **Demand:** modest (2.5/5)
 - **Drivers:** 1 ▲ price up · 2 ▼ price down
@@ -33,7 +33,7 @@ Good for the price: More money on Etherlink. Bad for it: Money leaves Etherlink.
 | Sep 30 2026 | $16.1M |
 | Oct 31 2026 | $17.4M |
 | Nov 30 2026 | $14.9M |
-| Dec 19 2026 | $12.6M |
+| Dec 24 2026 | $12.8M |
 
 *Checked Dec 17 2026*
 
@@ -75,11 +75,11 @@ Treasury fell from $767M to $530M in about 640 days.
 
 Tezos creates about 85,300 new XTZ a day for bakers and stakers, at a rate near 2.85% a year that eases as more is staked. Burns take back only about 0.5%, so supply grows about 0.70% every 90 days. No vesting, no cap.
 
-Tezos adds +0.69% new supply in the next 90 days and +2.78% over a year — supply scores 2.5/5 (moderate).
+Tezos adds +0.69% new supply in the next 90 days and +2.78% over a year — supply scores 2/5 (growing).
 
 ## How strong is Tezos demand?
 
-Demand reads **modest** (2.5/5), #47 of 111 coins we track — that is how much people want XTZ now and how much buying could still come.
+Demand reads **modest** (2.5/5), #46 of 111 coins we track — that is how much people want XTZ now and how much buying could still come.
 
 Extra Tezos demand detail for members stays on the live page.
 
@@ -91,7 +91,7 @@ Tezos (XTZ) is inflationary right now: its supply changes +0.69% over the next 9
 
 ### What is the XTZ inflation rate in 2026?
 
-About +2.78% a year: that is how much Tezos (XTZ) supply changes over the next 12 months, with +0.69% in the next 90 days (checked Dec 17 2026). That puts XTZ #50 of 102 coins we track for new supply (#1 = the most new supply).
+About +2.78% a year: that is how much Tezos (XTZ) supply changes over the next 12 months, with +0.69% in the next 90 days (checked Dec 17 2026). That puts XTZ #49 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XTZ token unlock?
 
@@ -109,9 +109,9 @@ In our count, about 7.71M new XTZ reaches the market over the next 90 days (chec
 
 About 1.1B XTZ is in circulation (checked Dec 17 2026). Over the next 90 days that changes +0.69%, and over a year +2.78%.
 
-### Does XTZ have more new supply than LUNC, CAP or SENT?
+### Does XTZ have more new supply than LUNC, BEAM or SENT?
 
-Over the next 90 days (checked Dec 17 2026): XTZ +0.69%, LUNC +0.23%, CAP 0.00%, SENT +48.06%. XTZ sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 17 2026): XTZ +0.69%, LUNC +0.23%, BEAM 0.00%, SENT +48.06%. XTZ sits in the middle of these 4 coins.
 
 ## Where to read the rest of XTZ
 

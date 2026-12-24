@@ -8,25 +8,25 @@ published:     true
 ---
 # KAIA Inflation Rate: +1.04% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 19 2026*
+*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 24 2026*
 
 **+1.04%** in 90 days, **+4.20%** in a year: that is how fast KAIA supply changes as of Dec 18 2026.
 
 - **Signal today:** negative — KAIA, read by supply and demand
-- **MrNasDog score:** 2.5/10 — supply 2/5, demand 0.5/5
+- **MrNasDog score:** 2/10 — supply 2/5, demand 0/5
 - **New coins:** +1.04% in 90 days · +4.20% in a year
-- **Demand:** very low (0.5/5)
+- **Demand:** minimal (0/5)
 - **Drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Supply: how much new KAIA is coming
 
 Kaia, the LINE-linked Layer 1, mints 9.6 KAIA a block with no cap. Monthly burns of unpaid rewards cancel under a tenth of it, so supply grows about 1.07% every 90 days.
 
-Expect +1.04% more KAIA in 90 days (+4.20% over the year). On supply alone Kaia gets 2/5 — growing (place 44 of 102).
+Expect +1.04% more KAIA in 90 days (+4.20% over the year). On supply alone Kaia gets 2/5 — growing (place 42 of 102).
 
 ## Demand: how much people want KAIA
 
-How much do people want KAIA? **very low** — 0.5 out of 5, #99 of 111.
+How much do people want KAIA? **minimal** — 0 out of 5, #106 of 111.
 
 Extra Kaia demand detail for members stays on the live page.
 
@@ -45,7 +45,7 @@ More dollar coins on Kaia → price up · Dollar coins leave → price down. Tod
 | Sep 30 2026 | $242M |
 | Oct 31 2026 | $201M |
 | Nov 30 2026 | $196M |
-| Dec 19 2026 | $152M |
+| Dec 24 2026 | $152M |
 
 *Checked Dec 18 2026*
 
@@ -93,7 +93,7 @@ As of Dec 18 2026, KAIA supply moves +1.04% in 90 days and +4.20% in a year, so 
 
 ### What is the KAIA inflation rate in 2026?
 
-KAIA supply grows +4.20% over the next 12 months and +1.04% over the next 90 days (checked Dec 18 2026). That puts KAIA #44 of 102 coins we track for new supply (#1 = the most new supply).
+KAIA supply grows +4.20% over the next 12 months and +1.04% over the next 90 days (checked Dec 18 2026). That puts KAIA #42 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KAIA token unlock?
 
@@ -111,9 +111,9 @@ In our count, about 74.6M new KAIA reaches the market over the next 90 days (che
 
 KAIA has about 6.49B coins in circulation as of Dec 18 2026; the next 90 days change that by +1.04% (+4.20% over a year).
 
-### Does KAIA have more new supply than GNO, BONK or WLFI?
+### Does KAIA have more new supply than GNO, WLFI or BONK?
 
-Over the next 90 days (checked Dec 18 2026): KAIA +1.04%, GNO 0.00%, BONK 0.00%, WLFI −2.71%. KAIA has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 18 2026): KAIA +1.04%, GNO 0.00%, WLFI +0.01%, BONK 0.00%. KAIA has the most new supply of these 4 coins.
 
 ## Next steps for KAIA
 

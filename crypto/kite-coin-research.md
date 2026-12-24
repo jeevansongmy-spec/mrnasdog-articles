@@ -8,7 +8,7 @@ published:     true
 ---
 # Is KITE Inflationary? +10.87% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kite, updated Dec 19 2026*
+*From https://mrnasdog.com/research/kite, updated Dec 24 2026*
 
 How much new KITE is coming? **+10.87%** in the next 90 days, **+51.86%** in the next year — checked Dec 16 2026.
 
@@ -26,7 +26,7 @@ Kite adds +10.87% new supply in the next 90 days and +51.86% over a year — sup
 
 ## Demand today
 
-Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want KITE now and how much buying could still come.
+Demand reads **low** (1/5), #91 of 111 coins we track — that is how much people want KITE now and how much buying could still come.
 
 A deeper KITE demand breakdown is on the page for members.
 
@@ -45,7 +45,7 @@ Use eased from the Dec 3 2026 peak, above late-Nov lows.
 | Dec 12 2026 | 56,983 txs |
 | Dec 13 2026 | 56,294 txs |
 | Dec 14 2026 | 55,564 txs |
-| Dec 19 2026 | 51,193 txs |
+| Dec 24 2026 | 19,454 txs |
 
 *Checked Dec 16 2026*
 
@@ -96,7 +96,7 @@ About 2.39B KITE is in circulation (checked Dec 16 2026). Over the next 90 days 
 
 ### Does KITE have more new supply than PENDLE, PONS or JTO?
 
-Over the next 90 days (checked Dec 16 2026): KITE +10.87%, PENDLE +2.66%, PONS −2.92%, JTO −0.02%. KITE has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 16 2026): KITE +10.87%, PENDLE +2.66%, PONS −1.90%, JTO −0.02%. KITE has the most new supply of these 4 coins.
 
 ## More on Kite
 

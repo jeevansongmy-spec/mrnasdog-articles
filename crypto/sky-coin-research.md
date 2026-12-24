@@ -8,7 +8,7 @@ published:     true
 ---
 # Is SKY Inflationary? −0.67% Supply in 90 Days
 
-*From https://mrnasdog.com/research/sky, updated Dec 21 2026*
+*From https://mrnasdog.com/research/sky, updated Dec 24 2026*
 
 How much new SKY is coming? **−0.67%** in the next 90 days, **−2.73%** in the next year — checked Dec 21 2026.
 
@@ -33,7 +33,7 @@ More USDS in use → price up · USDS shrinks → price down. Right now it point
 | Dec 2 2026 | — | $4.32B |
 | Dec 12 2026 | — | $4.22B |
 | Dec 21 2026 | — | $4.22B |
-| Dec 22 2026 | $4.49B | — |
+| Dec 24 2026 | $4.5B | — |
 
 *Checked Dec 21 2026*
 
@@ -60,7 +60,7 @@ Sky adds −0.67% new supply in the next 90 days and −2.73% over a year — su
 
 ## SKY demand
 
-Demand reads **moderate** (3/5), #31 of 111 coins we track — that is how much people want SKY now and how much buying could still come.
+Demand reads **moderate** (3/5), #33 of 111 coins we track — that is how much people want SKY now and how much buying could still come.
 
 (Members see more SKY demand detail on the page; it is not repeated here.)
 
@@ -72,7 +72,7 @@ SKY is deflationary right now: its supply changes −0.67% over the next 90 days
 
 ### What is the SKY inflation rate in 2026?
 
-About −2.73% a year: that is how much SKY supply changes over the next 12 months, with −0.67% in the next 90 days (checked Dec 21 2026). That puts SKY #102 of 102 coins we track for new supply (#1 = the most new supply).
+About −2.73% a year: that is how much SKY supply changes over the next 12 months, with −0.67% in the next 90 days (checked Dec 21 2026).
 
 ### When is the next SKY token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 105M new SKY reaches the market over the next 90 days (check
 
 About 23.2B SKY is in circulation (checked Dec 21 2026). Over the next 90 days that changes −0.67%, and over a year −2.73%.
 
-### Does SKY have more new supply than MORPHO, ASTER or DOT?
+### Does SKY have more new supply than PIEVERSE, ALGO or ASTER?
 
-Over the next 90 days (checked Dec 21 2026): SKY −0.67%, MORPHO +5.32%, ASTER +0.18%, DOT +0.80%. SKY has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): SKY −0.67%, PIEVERSE +23.25%, ALGO +0.35%, ASTER +0.18%. SKY has the least new supply of these 4 coins.
 
 ## More on Sky
 
