@@ -1,6 +1,6 @@
 ---
 title: "FLR Inflation Analysis · December 2026 · Supply growing · about 1% a quarter"
-description: "FLR supply grew 1.00% in 90 days: 611M FLR of rewards and 298M vested rFLR beat 30M burned or set aside by fees, FIRE and a staking wallet. Same pace next."
+description: "FLR supply grew 1.43% in 90 days: 617M FLR of rewards, 281M vested rFLR and 390M from launch-era wallets beat 31M burned or set aside. About 0.98% next."
 canonical_url: "https://mrnasdog.com/research/flr/inflation"
 tags: ["crypto", "flr", "flare", "oracles"]
 published: true
@@ -12,56 +12,60 @@ The Flare coin page has the score, the price drivers and every question answered
 
 # FLR Inflation Analysis · December 2026 · Supply growing · about 1% a quarter
 
-FLR supply is growing. Flare mints new FLR at **3%** a year, with a ceiling of **3B FLR** a year, and it also pays out ecosystem rewards from a large incentive pool. Between Sep 16 and Dec 15 2026 holders received **913.06M FLR**, while burns and the FIRE fee wallet took back **30.42M**. Net, supply rose **+1.00%**, and the next 90 days look about the same at **+1.00%**. The market-wide supply count shows **+1.29%** for the same stretch.
+FLR supply is growing. From Sep 25 to Dec 24 2026, holders received **1,288.24M FLR** while **31.24M** was burned or set aside, so supply rose **+1.43%**. The market-wide count shows **+1.45%**. Flare mints **3%** a year, with a ceiling of **3B FLR** a year, and we expect a slower **+0.98%** in the next 90 days, because the wallets behind this quarter's extra sales are now nearly empty.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days FLR added a net **882.64M FLR** to a circulating supply of about **88.11B**, which is **+1.00%**. The market-wide supply count for Flare rose **+1.29%** over the same days, a difference of **0.29 points**, and the coin page carries no warning note. For the next 90 days we expect **+1.00%**, because the reward rate and the rFLR payouts have no scheduled change. The label is simple: FLR is an inflationary coin, adding roughly one percent of new supply every quarter, and its burns remove only about one coin for every thirty that arrive.
+Over the 90 days to Dec 24 2026, FLR added a net **1,257.00M FLR** to a circulating supply of **88.18B**, which is **+1.43%**. The market-wide reading for the same days is **+1.45%**, a gap of **0.03 percentage points**, so the two agree and the coin page carries no warning note. For the next 90 days we expect **+0.98%**. The label that fits FLR today is **inflationary, and slowing**: new coins still arrive every day, but nearly a third of this quarter's supply came from a few large wallets that cannot repeat it.
 
 ## Sell pressure: where new FLR comes from
 
-**Protocol inflation, 610.56M FLR.** Flare pays validators, stakers and the data providers behind its price feeds in new FLR. A vote that closed on Apr 24 2026 cut the yearly rate from 5% to **3%** and the yearly ceiling from 5B to **3B FLR**, live since May 2026. From Sep 16 to Dec 15 2026 holders collected about **610.56M FLR** of these rewards, roughly **6.78M** a day. Rewards nobody earned or claimed in time are burned before they reach anyone, so they are not part of this figure.
+**Protocol inflation: 617.38M FLR.** Flare pays the validators, stakers and data providers who run its price feeds in freshly made FLR. The Apr 24 2026 vote cut the yearly rate from 5% to **3%**. In the 90 days these people collected about **6.86M FLR a day**. Rewards that nobody earned or claimed in time, another **33.34M**, were burned before they reached anyone, so they are not in this figure.
 
-**Vesting unlocks, 298.06M FLR.** Flare funds apps on its chain with rFLR, a reward token that turns into FLR over 12 months. In the 90 days holders converted about **298.06M** vested rFLR into ordinary FLR. The rFLR program is fed by a 20B FLR incentive pool, which released **430.74M FLR** into the program over the same period. People who cash out early lose half of what has not vested yet, and that half is burned: about **15.94M FLR** in the 90 days. Those coins never reached the market, so they are left out of both sides.
+**Vesting unlocks: 281.07M FLR.** People who use apps on Flare are rewarded in rFLR, a locked form of FLR that opens up over 12 months. About **281.07M** became normal FLR in the 90 days, and the monthly amount has been falling. Anyone who leaves early gives up half of the unvested part. That half, **15.37M FLR**, was burned and never reached the market.
 
-**Foundation and unscheduled unlocks, 4.44M FLR.** The original locked allocation from Flare's launch finished vesting in August 2026. Its owners claimed about **4.44M FLR** late, on Sep 27 and Oct 7 2026. We book nothing for the next 90 days, because such claims come without a schedule.
+**Foundation and unscheduled unlocks: 389.78M FLR.** This is the surprise of the quarter. Three wallets that took part in Flare's launch escrow, and were not counted as circulating, sent out **385.34M FLR**. The two big moves were **250M** on Oct 15 2026 and **200M** on Oct 23 2026. About 123M of that 200M was already counted as circulating before it moved, so the two moves add up to more than the 385.34M. Two days later that 200M went on to a very busy wallet that looks like an exchange's. One late claim from the launch escrow added **4.44M** on Oct 7 2026.
 
-**Long-term locked or bankruptcy, 0.** No court estate or long lock is releasing FLR.
+**Long-term locked or bankruptcy: 0.** No court estate or long lock is releasing FLR.
 
 ## Buy pressure: where new FLR goes
 
-**Programmatic buyback, 0.** FIRE, the fee fund Flare set up in 2026, is allowed to buy FLR on the market and burn it, but it has not bought any yet.
+**Programmatic buyback: 0.** The April vote also created FIRE, a pool run by the Flare Foundation that collects network fees and may use them to buy and burn FLR. We found no FLR purchase by FIRE so far.
 
-**Protocol fee burn, 15.54M FLR.** Every transaction fee on Flare is burned, and the base fee has been **500 gwei** since the Jul 14 2026 fork. From Sep 16 to Dec 15 2026 fees burned about **15.54M FLR**. Most of it came after mid-November, when use picked up, and the single busiest day was Dec 4 2026, during the market crash. We expect about the same in the next 90 days.
+**Protocol fee burn: 16.40M FLR.** Every fee paid on Flare is burned. A quiet day burns less than **0.1M FLR**. Dec 4 2026 was different: the market was crashing, trading bots paid huge fees to be first in line, and about **6.45M FLR** burned in one day. Without that day the quarter's fee burn would have been closer to **10M**.
 
-**Foundation buy, 0.** The Flare Foundation does not buy FLR on the market.
+**Foundation buy: 0.** There is no public sign that the Flare Foundation buys FLR on the market.
 
-**New long-term lock, 3.89M FLR.** Fees from Flare's data services flow into the FIRE fee wallet, which the Foundation lists as not circulating. That wallet grew from about **2.51M** to **6.39M FLR** in the 90 days, taking about **3.89M FLR** out of circulation until FIRE spends or burns it.
+**New long-term lock: 3.84M FLR.** The FIRE fee wallet grew from 2.81M to **6.64M FLR**. Flare's own supply contract leaves this wallet out of circulation, so the coins it collects count as set aside.
 
-**Reward burns by a staking wallet, 11.00M FLR.** One multisig wallet that collects staking rewards burned **11.00M FLR** on Nov 3 2026. It has burned five times since June 2026, every 26 to 55 days, and it already holds about **10.61M FLR** again, so we expect one more burn of a similar size before mid-March 2027.
+**Reward wallet burn: 11.00M FLR.** A shared wallet that collects staking and data rewards burned exactly **11.00M FLR** on Nov 3 2026. It has done this **thirteen times** since August 2025, on no fixed dates. It holds **14.07M FLR** now, so we expect about one more burn of that size.
 
 ## Foundation and overhang
 
-The largest overhang is the incentive pool itself: about **16.94B FLR** of its 20B is still unreleased. It flows out through the rFLR program at roughly **430M FLR** a quarter, so it is a slow, steady source of new supply, not a cliff.
+The largest store of FLR still waiting is the **incentive pool**, with **16.90B FLR**. It sent out **429.66M** in the 90 days, all of it to the rFLR program, where coins wait before users can take them. That program holds **965.74M FLR** set aside for apps, and another **453.80M** is in users' hands but still vesting.
 
-The rFLR program holds about **942.97M FLR** that has been handed to it but not yet paid out to users. The original locked allocation still has about **200.07M FLR** that its owners can claim at any time. Foundation-listed wallets hold about **6.47M FLR**, almost all of it in the FIRE fee wallet. None of these coins counts as circulating today, and each could reach the market later.
+The launch escrow still has **200.07M FLR** that its owners have not claimed. The three wallets that sent coins out this quarter are down to **2.22M FLR**. A much larger linked wallet holds **3.91B FLR** and sent 200M to the same payout wallet on Dec 8 2026; its coins already count as circulating, so its sales add selling but no new supply. None of these has a public release calendar.
 
 ## How FLR compares to other proof-of-stake Layer 1 chains
 
-Flare is built on the same technology as Avalanche, and both chains burn every transaction fee. The difference is the source of staking pay: Avalanche pays stakers from a supply with a hard cap, while Flare mints new FLR every year with no final cap, only a yearly ceiling. Ethereum is closer in shape, since it pays validators in new coins and burns part of every fee, but its burn is a larger share of its new supply than Flare's.
+**Ethereum** also pays validators in new coins and burns part of every fee, but it has no reward pool or launch escrow left to open. Its supply grows only through validator pay. FLR has that same daily pay plus a large pool behind it.
 
-What sets Flare apart is the second stream on top of staking pay: an ecosystem incentive pool that adds new FLR every month through rFLR. Most proof-of-stake chains pay for ecosystem growth from coins that already circulate. On Flare, those payouts add to supply, and they made up about a third of the new FLR in the last 90 days.
+**Avalanche**, whose software Flare is built on, burns fees too, and it has a hard limit on how many coins can ever exist. FLR has no lifetime limit. It has a yearly ceiling of 3B FLR instead, so its growth in percent shrinks slowly as the total gets bigger.
+
+What sets FLR apart is who gets paid. A large part of the new coins goes to the data providers behind its price feeds and to the people who delegate to them, not only to validators. That makes a wide group of holders with fresh coins to sell every few days.
 
 ## What to watch in the next 90 days
 
-**The first FIRE buy or burn.** FIRE has collected fees since mid-2026 but has not yet bought or burned FLR. A first purchase before mid-March 2027 would add a new buy row; today the fund holds about **6.39M FLR**.
+**Dec 31 2026: the old way to mint FXRP ends.** Flare says it will remove the older route at the end of 2026. FXRP is the version of XRP that works on Flare, and more use of it means more fees burned.
 
-**More fees into FIRE.** Flare holders approved private computing on the main chain in a vote that ran Dec 1 to Dec 7 2026. Its fees are split 90% to FIRE and 10% to the providers, so FIRE's intake could grow from here.
+**Jan 9 2027: the monthly reward amount is set again.** The current 30-day amount is about **220.75M FLR**. It rises a little each time, because 3% is taken from a growing base.
 
-**The next staking-wallet burn.** The multisig that burned **11.00M FLR** on Nov 3 2026 has fired every 26 to 55 days and holds about 10.61M FLR again. A burn by late January 2027 would match its pattern.
+**The next reward wallet burn.** Past burns came 18 to 58 days apart. The last one was on Nov 3 2026, so another could come at any time.
 
-**The rFLR payout pace.** About 298M FLR of vested rFLR turned into FLR in the last quarter. If the Foundation sends more of the incentive pool to apps, this number rises.
+**FIRE's first purchase.** A new source of fees opened in December 2026, when Flare's private computing service went live after a vote. If FIRE starts to buy FLR, the buy side changes for the first time.
+
+**Large wallets.** Another 200M-sized send from a wallet outside the count would push supply growth back above 1%.
 
 ## Summary
 
-FLR grew **+1.00%** from Sep 16 to Dec 15 2026, and the next 90 days should add about the same. Most new FLR comes from the 3% yearly reward rate, about **610.56M** in the quarter, with another **298.06M** from vested rFLR. Fee burns, the FIRE fee wallet and one staking wallet's burn took back only **30.42M FLR**, about one coin for every thirty that arrived. The biggest thing still waiting is the incentive pool, with about **16.94B FLR** left to release over the coming years.
+FLR supply grew **+1.43%** from Sep 25 to Dec 24 2026, and we expect about **+0.98%** in the next 90 days. Staking and data rewards added **617.38M FLR**, vested rFLR added **281.07M**, and launch-era wallets added **389.78M** that has no schedule to repeat. Fees, one reward wallet and the FIRE fee wallet took back **31.24M FLR**, about one coin for every 41 that arrived. The **16.90B FLR** incentive pool is the biggest supply still waiting.

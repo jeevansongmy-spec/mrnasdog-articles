@@ -1,6 +1,6 @@
 ---
 title: "BLIFE Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description: "BinanceLife (BLIFE, 币安人生) supply over 90 days: 0%. All 1B coins were made at launch; no owner, no mint, no unlocks, no burn. Flat again to Mar 15 2027."
+description: "BinanceLife (BLIFE, 币安人生) supply over 90 days: 0%. All 1B coins exist since launch, with no mint, unlocks or burn. Ten addresses hold about 82% of them."
 canonical_url: "https://mrnasdog.com/research/binancelife/inflation"
 tags: ["crypto", "blife", "binancelife", "memecoin"]
 published: true
@@ -12,56 +12,62 @@ Originally published at [BLIFE Inflation Analysis · December 2026 · Mixed flow
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the BLIFE coin page, with demand and price drivers: [mrnasdog.com/research/binancelife](https://mrnasdog.com/research/binancelife)
 
-BLIFE supply did not move. Between Sep 16 and Dec 15 2026 BinanceLife (币安人生) added **0 BLIFE** and removed **0 BLIFE**, a net change of **0%**, while other trackers read the same 90 days at about **−0.008%**. Every one of the **1B** BLIFE was made on launch day, Oct 4 2025, and the BinanceLife contract has no owner and no working way to make more.
+BLIFE supply stood still again. From Sep 25 to Dec 24 2026 BinanceLife (币安人生) gained **0 BLIFE** and lost **0 BLIFE**, so the net change is **0%**; other trackers put the same 90 days at about **−0.006%**. All **1B** BLIFE were created on Oct 4 2025, and nobody, not even the wallet that launched the coin, can create one more.
 
 ## The verdict, in one paragraph
 
-BLIFE closes the 90 days to Dec 15 2026 with a net supply change of **0%**, and the 90 days to Mar 15 2027 read the same **0%**. Other trackers show about **−0.008%** for the same window, a difference of **0.008** percentage points, which is too small to matter, so the BLIFE coin page carries no warning note. No coin was minted, none unlocked, none was bought back and the burn was a rounding error. The cite-able label for BinanceLife is **fixed supply, fully in the market**.
+BLIFE ends the 90 days to Dec 24 2026 at a net supply change of **0%**, and we expect the same **0%** for the 90 days to Mar 24 2027. Other trackers show about **−0.006%**, a difference of **0.006** percentage points, so the two readings agree and the BLIFE coin page carries no warning note. Nothing was minted, nothing unlocked, nothing was bought back, and holders threw away fewer than five coins. In four words, BinanceLife is a **fixed, fully released supply**.
 
 ## Sell pressure: where new BLIFE comes from
 
-Protocol inflation is **0**. BinanceLife pays no miners, validators or stakers, and the contract cannot create coins: its one minting function ran once at launch, now refuses every caller, and the owner role was given up, so the supply of **1B** BLIFE is final.
+Protocol inflation is **0**. There are no miners, validators or stakers to pay in BLIFE. The contract made its **1B** coins once, at launch, and that function now rejects every call. The contract also has no owner and cannot be swapped for a new version, so this door stays shut.
 
-Vesting unlocks are **0**. BLIFE started on a BNB Chain meme launchpad as a fair launch: buyers took coins from a price curve, the rest went into a PancakeSwap pool, and no share was kept for a team, investors or a treasury. With nothing held back, nothing is waiting to unlock.
+Vesting unlocks are **0**. BinanceLife was sold to the public from the first minute on a BNB Chain meme launchpad. No slice was set aside for founders, investors or advisers, so there is no unlock calendar to follow.
 
-Foundation and unscheduled unlocks are **0**. BinanceLife has no foundation, company or team wallet, and the wallet that created BLIFE holds **0 BLIFE**. All **1B** coins already count as circulating, so no hidden pool can be released into the market.
+Foundation and unscheduled unlocks are **0**. No foundation, company or named team stands behind BLIFE, and the wallet that created the coin holds **0 BLIFE** today. Since all **1B** coins already count as circulating, no hidden reserve can add to that number.
 
-Long-term locks and bankruptcy distributions are **0**. No escrow, lock contract or court estate holds BLIFE outside the circulating supply.
+Long-term locked or bankruptcy coins are **0**. We found no court estate, escrow or time lock that keeps BLIFE out of circulation.
 
 ## Buy pressure: where new BLIFE goes
 
-A programmatic buyback books **0**. BinanceLife earns no fees and keeps no treasury, so there is no money to buy BLIFE back.
+The programmatic buyback is **0**. BinanceLife has no product, charges no fee and has no treasury, so there is no income that could buy coins back.
 
-A protocol fee burn books **0**. The BLIFE contract has no burn function. Holders can still send coins to a dead address, and between Sep 16 and Dec 15 2026 they sent only about **4.5 BLIFE** there. The dead address now holds about **433.08K BLIFE**, nearly all of it sent before this window, including **4,444 BLIFE** in August 2026. Those coins still sit inside the 1B count, so they do not change the supply figure.
+The protocol fee burn is **0**. The contract has no burn function at all. People can still send BLIFE to a dead address, but only about **4.5 BLIFE** went there from Sep 25 to Dec 24 2026. That address holds about **433.08K BLIFE** in total, around 0.04% of the supply, and those coins are still included in the 1B count.
 
-A foundation buy books **0**, because no foundation or team exists to buy BLIFE.
+The foundation buy is **0**, for the simple reason that BLIFE has no foundation.
 
-A new long-term lock books **0**. BLIFE has no staking. About **666.70M BLIFE**, two thirds of the supply, sit in Binance custody wallets on behalf of Binance users, and about **6.31M BLIFE** sit in the PancakeSwap pool. Both can move at any time, so both stay inside the circulating supply.
+The new long-term lock is **0**. BLIFE cannot be staked. The coins in Binance's wallets and in the PancakeSwap pool can be bought or withdrawn at any hour, so they stay part of the circulating supply.
 
 ## Foundation and overhang
 
-BLIFE has no team-controlled overhang. There is no foundation, company, DAO or reserve, the creator wallet holds **0 BLIFE**, and the launchpad contract keeps only about **696 BLIFE** of dust. The largest holder by far is Binance, with about **666.70M BLIFE** in custody for its users; those coins belong to many traders, not to a single seller, and they trade freely already. We re-read these wallets at every rebuild. If a wallet tied to a team or insider group is ever found and its balance falls between refreshes, the outflow enters Sell #3 at the next refresh.
+BLIFE has no team-controlled overhang that we can identify. The creator wallet is empty, and the launchpad contract holds a few hundred coins of dust. What BLIFE does have is concentration, and it is heavy.
+
+Two Binance wallets hold about **670.38M BLIFE**, or 67% of all coins, on behalf of the exchange's customers. That is about **14.39M BLIFE** more than on Sep 25 2026, so coins kept flowing into Binance even though the exchange lost about $6.3 billion in the Oct 29 2026 hack. These coins belong to many people and can already be sold.
+
+Eight private wallets hold another **154.04M BLIFE**, about 15% of the supply. They filled up between February and July 2026, their balances are exactly what they were 90 days ago, and none of them has ever sent a transaction. We do not know who owns them, or whether one person owns them all. If these holders sell, supply stays at 1B, but the market would have far more coins to absorb than it is used to.
+
+The PancakeSwap pool holds about **6.14M BLIFE**, down from **8.15M** on Sep 25 2026. Nearly all ownership shares of that pool sit in a dead address, so nobody can pull this trading money out in one go. If a wallet is ever tied to a team and starts to pay coins out, that outflow enters Sell #3 at the next refresh, although it would only change who holds BLIFE and not how many exist.
 
 ## How BLIFE compares to other meme coins
 
-BLIFE sits in the simplest group of meme coins: one fixed supply, all of it trading from day one. Dogecoin is the opposite design, with no cap and new coins paid to miners every block, so Dogecoin supply grows every quarter while BLIFE supply cannot. Coins such as Pudgy Penguins' PENGU or the TRUMP meme coin keep large team and partner shares that unlock over years, which adds new coins to the market month after month; BLIFE has no such share at all.
+Dogecoin has no supply cap: its miners receive about 5 billion new DOGE every year, for ever. A BLIFE holder is never diluted that way. The TRUMP meme coin works differently again, because companies linked to the president were given 80% of the coins, and those are released in steps over years. BinanceLife never had an insider share to release.
 
-Some meme coins add a tax or a burn to shrink supply over time, as Shiba Inu does with its community burns. BinanceLife has neither, so BLIFE supply also cannot fall in any meaningful way. That leaves BLIFE with a flat line in both directions: no seller is created by the code, and no buyer is created by the code either.
+Pepe is the closest match. Like BLIFE, it has a fixed supply that has been in the market since launch, no yield and no real income. Shiba Inu and Bonk also circulate almost in full, but their communities run burns that remove some coins. BLIFE has no such habit, so its supply line is flat in both directions.
 
-The one feature that sets BLIFE apart from most launchpad meme coins is where the coins sit. With about two thirds of all BLIFE in Binance custody, the coin trades mostly as an exchange asset, and the number that moves its price is how many people want to hold it, not how many coins exist.
+Where BLIFE stands apart is who holds the coins. With **670.38M BLIFE** inside one exchange and **154.04M BLIFE** in eight silent wallets, about 82% of the supply sits in ten addresses. A fixed supply protects BLIFE holders from new coins, but it does not protect them from one large holder who decides to leave.
 
 ## What to watch in the next 90 days
 
-First, the supply line itself: on Mar 15 2027, the end of the next window, BLIFE supply should still read exactly **1B**, because the contract cannot mint.
+First, Jan 7 2027 is one year since Binance opened spot trading in BLIFE with a Seed Tag, its label for young and risky coins. If that label or the listing changed, most BLIFE trading would feel it, while the supply would stay at **1B**.
 
-Second, Jan 7 2027 marks one year since Binance moved BLIFE to its main spot market with a Seed Tag, a label for young, high-risk coins; any change to that listing would change where the coins trade, not how many exist.
+Second, the eight silent wallets with **154.04M BLIFE**. A first transfer out of any of them, above all to an exchange, would be the clearest early sign of a large sale.
 
-Third, the Binance custody balance of about **666.70M BLIFE**: large withdrawals to private wallets would show holders moving coins off the exchange, but they would not add a single new coin.
+Third, the **670.38M BLIFE** on Binance. If customers move coins out to their own wallets, fewer are ready to sell at once; if the pile keeps growing, more are.
 
-Fourth, any burn campaign or buyback announced by the community: one would enter the buy side at the next refresh, and only if the coins truly leave the 1B count.
+Fourth, Mar 24 2027, when the next 90 days end. BLIFE supply should still read exactly **1B**. A community burn would only matter if it destroyed millions of coins, not four or five.
 
 ## Summary
 
-BinanceLife (BLIFE, 币安人生) is a BNB Chain meme coin with a fixed supply of **1B** coins, all made on Oct 4 2025 and all already circulating. Between Sep 16 and Dec 15 2026 BLIFE supply changed by **0%**, and the next 90 days to Mar 15 2027 also read **0%**, because the contract has no owner, no working mint, no vesting, no buyback and no burn function. The main risk for BLIFE holders is not new coins but concentration, with about **666.70M BLIFE** held in Binance custody for its users. Whatever moves the BLIFE price comes from demand alone.
+BinanceLife (BLIFE, 币安人生) is a BNB Chain meme coin with **1B** coins, all created on Oct 4 2025 and all in circulation. BLIFE supply changed by **0%** from Sep 25 to Dec 24 2026 and should change by **0%** again by Mar 24 2027, because BinanceLife has no mint, no unlocks, no buyback and no burn function. The real supply risk of BLIFE is concentration: Binance wallets hold about **670.38M BLIFE** for customers, and eight private wallets that have never moved a coin hold **154.04M BLIFE**. With supply fixed, the BLIFE price depends only on how many people want the coin and how patient the big holders are.
 
-*MrNasDog Pressure Framework analysis of BLIFE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 15 2026.*
+*MrNasDog Pressure Framework analysis of BLIFE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 24 2026.*

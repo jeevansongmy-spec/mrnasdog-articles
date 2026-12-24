@@ -1,6 +1,6 @@
 ---
 title:         "PYTH Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "PYTH supply is flat: 0 new PYTH in 90 days and none due in the next 90. The last 2.125B unlock is May 2027; the DAO buys PYTH with revenue and keeps it."
+description:   "PYTH supply is flat at 0.00%: nothing minted or unlocked in 90 days, and nothing due before the last 2.125B unlock in May 2027. The DAO bought 45.08M PYTH."
 canonical_url: "https://mrnasdog.com/research/pyth/inflation"
 tags:          ["crypto", "pyth", "solana", "oracle"]
 published:     true
@@ -10,50 +10,54 @@ published:     true
 <!-- main-page -->
 The Pyth Network coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/pyth](https://mrnasdog.com/research/pyth). Below: supply, line by line.
 
-**TL;DR.** PYTH supply was flat over the last 90 days and stays flat for the next 90: net **0.00%** both ways. Pyth Network has a hard cap of **10B PYTH**, no one can mint more, and the last locked **2.125B PYTH** does not open until about May 20 2027. From Sep 16 to Dec 15 2026 new supply was **0 PYTH**, the Pyth DAO bought **28.48M PYTH** into a treasury that still counts as circulating, and the market-wide supply reading moved **−0.02%**.
+**TL;DR.** PYTH supply did not grow in the last 90 days and should not grow in the next 90: net **0.00%** both ways. Pyth Network can never mint more than its **10B PYTH**, and the only coins still locked, **2.125B PYTH**, open around May 20 2027. From Sep 25 to Dec 24 2026 sell-side supply was **0 PYTH**. The Pyth DAO bought **45.08M PYTH** with its revenue, but it keeps those coins, so the buy side also books **0 PYTH**. The market-wide supply reading agrees, at **0.00%**.
 
 ## The verdict, in one paragraph
 
-Pyth Network's circulating PYTH did not grow between Sep 16 and Dec 15 2026: the net change was **0.00%** of the **7.87B PYTH** in circulation, and the next 90 days, to Mar 15 2027, also come to **0.00%**. The market-wide supply reading for PYTH moved **−0.02%** over the same window, a gap of **0.02 percentage points**, which is small enough that the coin page carries no warning note. PYTH is a quiet, fixed-supply oracle token between unlocks: nothing is printed, nothing is unlocked in this stretch, and the DAO buyback keeps the coins it buys rather than destroying them.
+PYTH is flat. About **7.87B PYTH** circulated on Sep 25 2026 and about the same on Dec 24 2026, a net change of **0.00%**, and the 90 days to Mar 24 2027 also come to **0.00%**. The market-wide reading for PYTH over the same period is **0.00%** too, a gap of **0.00 percentage points**, so the coin page carries no warning note. In one line: PYTH is a fixed-supply oracle token in a quiet stretch, with one large unlock still ahead.
 
 ## Sell pressure: where new PYTH comes from
 
-Protocol inflation is **0 PYTH**. PYTH is a token on Solana with a cap of 10B, and its mint authority has been removed on-chain, so the Pyth Network cannot create a single new PYTH. Rewards for staking PYTH on price publishers are paid out of coins that already exist, not from new issuance.
+Protocol inflation is **0 PYTH**. PYTH is a token on Solana, and the right to mint it was given up on-chain for good. That makes the 10B cap a fact of the token itself, not a promise. Staking is not a hidden source of new coins either: the reward rate for Oracle Integrity Staking was set to zero on Apr 22 2026, and the 849K PYTH left in that reward pool went back to the DAO treasury in July.
 
-Vesting unlocks are **0 PYTH** in both windows. At launch on Nov 20 2023 the Pyth Network made 1.5B PYTH liquid and locked the other 8.5B, which opens in four equal parts of 2.125B at 6, 18, 30 and 42 months. Three parts have opened, the third on May 20 2026, before this window began. The fourth and last part of **2.125B PYTH** opens around May 20 2027, two months after the forward window ends, so it books nothing here.
+Vesting unlocks are **0 PYTH**. When PYTH launched on Nov 20 2023, 1.5B coins were free to trade and 8.5B were locked. The locked coins open in four equal parts of 2.125B, at 6, 18, 30 and 42 months. The third part opened on May 20 2026 and lifted the circulating supply from 5.75B to 7.87B PYTH in one day. The fourth and last part comes around May 20 2027, about two months after the next 90 days end.
 
-Foundation and unscheduled unlocks are **0 PYTH**. The Pyth DAO treasury did pay out **4.68M PYTH** on Nov 4 2026, for council pay and the community council budget, but those coins were bought back earlier and already counted as circulating, so moving them adds no new supply. The long-term locked or bankruptcy row is **0 PYTH**: no estate or trustee holds PYTH.
+Foundation and unscheduled unlocks are **0 PYTH**. The Pyth DAO treasury did send out **4.75M PYTH**: 4.68M on Nov 4 2026, mostly the six-month budget of the Community Council, and 75K on Dec 17 2026 to pay members of the Pythian Council. Those coins already counted as circulating, so spending them can add selling but not supply. Long-term locked or bankruptcy coins are **0 PYTH**, because no estate holds any PYTH.
 
 ## Buy pressure: where new PYTH goes
 
-The programmatic buyback books **0 PYTH**, even though it is real and growing. Since Sep 24 2026 the Pyth DAO turns its whole share of product revenue into PYTH, a programme called the Pyth Strategic Reserve. The Pythian Council buys PYTH on the open market and sends it to the DAO treasury. From Sep 16 to Dec 15 2026 the treasury received **28.48M PYTH** from three batches: **2.58M** bought in mid-September, **15.11M** bought from Oct 1 to Oct 15 and **10.79M** bought on Nov 4 2026. By Dec 15 2026 the council had bought about **11.46M PYTH** more for December. The DAO keeps these coins and may not sell them without a separate vote, but the treasury counts as circulating supply, so the Pyth buyback takes buying pressure off the market without shrinking the count.
+The programmatic buyback books **0 PYTH**, and this is the row people most often get wrong. The buying itself is real. Since a vote in September 2026, the Pyth DAO turns its whole share of product revenue into PYTH through a programme called the Pyth Strategic Reserve. It bought **15.11M PYTH** in October, **10.79M PYTH** in November and **19.18M PYTH** in December 2026. That is **45.08M PYTH** in all, paid for with about $2.45M in USDC plus small amounts of SOL and INJ.
 
-The protocol fee burn is **0 PYTH**. The Pyth Network burns no fees; holders have destroyed about **42.28K PYTH** by hand since launch, far too little to show. Foundation buying is **0 PYTH**, because no one buys PYTH outside the DAO reserve. New long-term locks are **0 PYTH**: staked PYTH, for oracle staking and governance, stays inside the circulating supply.
+December was the biggest month so far by number of coins, partly because PYTH was cheaper: the DAO paid about 4.2 cents a coin, against about 7.8 cents in October. The money comes from customers. Pyth's paid data products brought in $1.21M in the November report, and the DAO's part of that was $734,980.
+
+So why zero? Because the coins are not destroyed. They go to the DAO treasury, which counts as part of the circulating supply. The purchases took about 0.57% of all circulating PYTH off the open market, which can help the price, but the supply count does not move.
+
+The protocol fee burn is **0 PYTH**: Pyth Network burns none of its fees, and holders have destroyed only about **42.33K PYTH** of their own since launch. Foundation buying is **0 PYTH**, since the DAO programme is the only organized buyer. New long-term locks are **0 PYTH**, because staked PYTH stays in the circulating count.
 
 ## Foundation and overhang
 
-The largest PYTH overhang is the final vesting part of **2.125B PYTH**, about 27% of today's circulating supply, due around May 20 2027. It is split across ecosystem growth, publisher rewards, protocol development and the early private sale.
+The big overhang is the last locked part, **2.125B PYTH**. That is about 27% of all PYTH circulating today. Of it, 1.125B is for ecosystem growth, 537.5M for the firms that publish prices, 212.5M for protocol development and 250M for early private buyers.
 
-The Pyth DAO treasury holds about **62.31M PYTH**, all of it bought back with revenue, and the Pythian Council's buying wallet holds about **11.46M PYTH** from December purchases, waiting to be sent to the treasury. Both are read on-chain at each rebuild. The Pyth Data Association's unlocked allocations have no published wallets. Publisher rewards paid since May 2026 sit in lock accounts that release 75% after one year, but those coins came from parts that already unlocked. If the treasury's balance falls between rebuilds, the outflow is reviewed at the next rebuild; because every one of these wallets already counts as circulating, a sale would add selling pressure but not new supply.
+The Pyth DAO treasury holds about **81.42M PYTH**, worth about $3.3M. It held 38.51M on Sep 25 2026, so it more than doubled in 90 days. The Pythian Council, which does the buying, may not sell, lend or hand out these coins unless the DAO votes for it. The council's own buying wallet held **0 PYTH** on Dec 24 2026, after it sent all of December's coins to the treasury. The Pyth Data Association has not published which wallets hold its unlocked coins, so we cannot show a balance for it. If the treasury balance falls before our next check, we will report where the coins went.
 
 ## How PYTH compares to other oracle tokens
 
-Among oracle tokens, PYTH and Chainlink's LINK share the same basic shape: a fixed supply with no ongoing issuance, where the real supply risk is coins that sit outside the market and are released by a schedule or by a team. PYTH's release is public and dated, four equal parts ending in May 2027, while LINK's non-circulating coins are released by Chainlink at its own pace. Both projects now run a reserve that buys the token with revenue and holds it rather than burning it.
+Chainlink's LINK is the closest match. Both tokens have a fixed cap, and both projects run a reserve that buys the token with revenue and holds it. The difference is how locked coins come out. LINK still leaves Chainlink's own wallets in batches through the year, while PYTH comes out in one dated step each May, and only one step is left.
 
-Oracle tokens built on proof-of-stake chains, such as Band Protocol's BAND, pay stakers in new coins, so their supply grows a little every day. PYTH has no such stream. That makes the PYTH supply count very steady between unlocks and very jumpy on unlock day: the coin page reads flat now, and the last 2.125B PYTH will show as a single step in May 2027.
+Band's BAND works another way. It pays stakers in newly made coins, by design between 7% and 20% a year, so BAND supply grows every day with no end date. RedStone's RED sits between the two: a fixed 1B supply that opens in many small steps over about four years. PYTH is the calmest of the group between unlocks and the most sudden on unlock day.
 
 ## What to watch in the next 90 days
 
-**Early January 2027:** the December Strategic Reserve report, which should confirm the **11.46M PYTH** bought so far this month and its arrival in the DAO treasury.
+**Early January 2027:** the next revenue payment to the Pyth DAO. The last two were $621,330 on Nov 3 2026 and $734,980 on Dec 3 2026. The size sets how much PYTH the council can buy in January.
 
-**Early January 2027:** the next monthly revenue payment to the DAO, which sets the size of January's buying; the payment on Dec 3 2026 was $734,980.
+**Late January 2027:** the next Strategic Reserve report, which shows how many PYTH were bought and whether all of them reached the treasury.
 
-**Dec 31 2026:** one unlock calendar lists a small PYTH release of about 43.75M on this date. Pyth's published schedule shows no release before May 2027, so we book nothing and will check the chain after the date.
+**Any DAO vote on the May 2027 unlock.** Holders asked on the forum to delay the May 2026 unlock, but it opened on time. A new plan would have to pass well before May 20 2027 to matter.
 
-**Any time:** a DAO vote to sell, lend or hand out reserve PYTH, or to change the May 2027 unlock. None is open on Dec 15 2026.
+**Any DAO vote to burn, sell or spend the reserve.** A burn would cut PYTH supply for the first time in a way you could see. No such vote was open on Dec 24 2026.
 
 ## Summary
 
-PYTH supply is flat: **0.00%** over the 90 days to Dec 15 2026 and **0.00%** for the 90 days to Mar 15 2027. Pyth Network cannot mint new PYTH, its 10B cap is fixed, and the Pyth DAO buys PYTH with its revenue and keeps it. The key risk is the last unlock of **2.125B PYTH** around May 20 2027, about 27% of today's circulating supply. Until then, PYTH's supply should stay where it is.
+PYTH supply is flat at **0.00%** for the 90 days to Dec 24 2026, and **0.00%** is expected to Mar 24 2027. Pyth Network cannot mint new PYTH, and its 10B cap is fixed. The Pyth DAO bought **45.08M PYTH** with its revenue in this period and keeps the coins, so the buying helps demand but does not cut supply. The main risk is the last unlock of **2.125B PYTH** around May 20 2027, about 27% of the PYTH circulating today.
 
-*MrNasdog Pressure Framework analysis of PYTH, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 15 2026.*
+*MrNasdog Pressure Framework analysis of PYTH, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 24 2026.*

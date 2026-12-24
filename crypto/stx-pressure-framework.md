@@ -1,6 +1,6 @@
 ---
 title:         "STX Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "STX inflation in 90 days: 12.92M new STX to Stacks miners and 10.59M to the Endowment fund, no burn or buyback, supply up +1.24% and about the same next."
+description:   "STX inflation in 90 days: 12.78M new STX to Stacks miners and 10.48M to the Endowment fund, a tiny burn, no buyback, supply up +1.23%, the same next."
 canonical_url: "https://mrnasdog.com/research/stx/inflation"
 tags:          ["crypto", "stx", "stacks", "bitcoin"]
 published:     true
@@ -12,54 +12,58 @@ This is the long supply read. For the signal, the price drivers and the question
 
 # STX Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-STX is inflationary, and the pace is steady. Stacks makes new STX in two ways at once: every Bitcoin block pays the Stacks miner **1,000 STX**, and every new miner turn adds **1,140 STX** for the Stacks Endowment, a fund that pays for the network's growth. STX has no supply cap. Between Sep 15 and Dec 14 2026 that came to **23.51M** new STX against **0** taken out, so the supply grew **+1.24%**; the market-wide supply reading for the same 90 days shows **+1.20%**.
+STX is inflationary at a steady pace. Stacks creates new STX in two ways: each Bitcoin block pays a Stacks miner **1,000 STX**, and each new miner turn adds **1,140 STX** for the Stacks Endowment, a fund that pays for the network's growth. There is no supply cap. From Sep 25 to Dec 24 2026 that made **23.26M** new STX, while only **4.93K** STX was burned, so supply grew **+1.23%**; the market-wide supply reading for the same 90 days shows **+1.25%**.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days STX supply grew by about **+1.24%**, and the next 90 days should look the same, because both mints run at fixed rates and no change is scheduled before July 2027. The market-wide supply reading for the same window shows **+1.20%**, a difference of **0.04** points, so the two readings agree and the coin page carries no warning note. The label is simple: **supply growing, and projected to keep growing**. Nothing on the other side of the ledger slows it down. Stacks has no fee burn and no buyback, and STX that people stake still counts as supply.
+Supply growing, and projected to keep growing. STX supply rose about **+1.23%** in the last 90 days, and the next 90 days should look the same, because both mints run at fixed rates and neither has a dated change before the end of July 2027. The market-wide supply reading shows **+1.25%**, only **0.02** points away, so the coin page carries no warning note. The burn is real but tiny: for every STX destroyed, about **4,700** new ones were created. Stacks has no buyback, and staked STX still counts as supply.
 
 ## Sell pressure: where new STX comes from
 
-The first source is the miner reward. Stacks miners compete by sending Bitcoin, and the winner of each Bitcoin block earns **1,000 STX** made fresh for the purpose. This rate was cut in half to 500 STX in April 2026, then put back to **1,000 STX** on Jul 30 2026 when the Stacks 4.0 upgrade went live. That upgrade also removed every planned future cut. The rate is called provisional: the next big staking upgrade is meant to look at it again, but no date or proposal exists yet. From Sep 15 to Dec 14 2026 the miner reward added **12,919,875 STX** over **13,017** Bitcoin blocks. When a Bitcoin block has no Stacks winner, its reward is handed to a later miner, so almost every block pays out in the end.
+The larger source is the miner reward. Stacks miners spend Bitcoin to compete for each block, and the winner is paid **1,000 STX** that did not exist before. Holders have seen this number move twice in 2026. It was cut to 500 STX in April, then put back to **1,000 STX** on Jul 30 2026, when the Stacks 4.0 upgrade went live. That upgrade also removed the cuts planned for later years. From Sep 25 to Dec 24 2026 miners received **12,781,000 STX**, over a stretch of **12,893** Bitcoin blocks.
 
-The second source is the Endowment mint, approved by STX holders in 2025. Each time a new miner turn starts, the network mints **1,140 STX** into a contract that belongs to the Stacks Endowment. In the 90 days there were **9,289** such turns, so the Endowment received **10,589,460 STX**. The rate is fixed until about July 2027, when it steps up to **1,705 STX** per turn; after that it falls to 1,305 and then 1,155, and the Endowment mint stops for good in 2029.
+The second source is the Endowment mint, which STX holders approved in 2025. Whenever a new miner turn begins, **1,140 STX** is created and sent to a contract that belongs to the Stacks Endowment. There were **9,189** turns in the 90 days, which gave the fund **10,475,460 STX**. Some Bitcoin blocks pass without a new Stacks turn, and those blocks add nothing for the Endowment.
 
-The other sell rows are empty. There is no vesting left: every STX in the count is already free to move. No court case or failed company is holding STX for a later payout. The Endowment does move and sell large amounts, but those coins were counted the moment they were minted, so the next section covers them as overhang rather than as new supply.
+Vesting adds zero. One batch of Endowment coins still opens every month, but the whole batch joined the supply count when it was minted in 2025. Foundation and unscheduled unlocks also add zero, because every Endowment coin is already counted. No bankruptcy estate or long-term lock is holding STX for a later payout.
 
 ## Buy pressure: where new STX goes
 
-Nothing removes STX from the supply. The fees people pay to use Stacks go to miners, so they are moved, not destroyed. The two burn addresses on the chain gained only about **3 STX** in the whole window. There is no buyback: no contract, company or fund buys STX back for the network. The Endowment funds its work by selling and spending STX, not by buying it. The 2025 Endowment plan says a burn of later Endowment coins could be set up if the fund ends up with more than it needs, but that would take a new community vote, and none is planned.
+A small burn exists, and it comes from names. When someone claims, registers or renews a Stacks name, such as a .btc name, the STX they pay is destroyed. That took **4,930 STX** out of the supply from Sep 25 to Dec 24 2026. Normal network fees are different: they go to miners, so they change hands and stay in the supply.
 
-Staking takes nothing out either. STX locked for staking, and STX paired with Bitcoin in the new Bitcoin staking bonds, stays in the circulating count. Bond 3 paired about **13.8M STX** with 1,005 BTC in its first month, and Bond 4 sold out at 1,045 BTC on Dec 3 2026. Those bonds create real demand for STX, because each Bitcoin needs STX beside it, but they do not shrink the supply.
+There is no buyback. We found no contract, company or fund that buys STX back for the network. The Endowment spends STX to pay for its work. The 2025 plan says a burn of later Endowment coins could be considered if the fund does very well, but that would need a new community vote, and none is scheduled.
+
+Staking does not reduce supply either, though it has grown fast. About **503M STX** is staked now, up from **388M** on Sep 25 2026. Bitcoin staking bonds also ask for STX to be locked beside the Bitcoin: Bond 3 alone paired **13.8M STX**. Those coins are off the market for a while, but they remain in the circulating count.
 
 ## Foundation and overhang
 
-The Stacks Endowment is the one large holder to watch. Its mint contract holds **71.43M STX**. Part of that is a batch of 100M STX that was minted locked in 2025 and opens in 24 equal slices: 16 slices are open, and **33.33M STX** are still waiting, about **4.17M** every month or so. The rest is the per-turn mint, which the Endowment can claim at any time. It last claimed on Jul 2 2026.
+The Stacks Endowment is the holder to watch, and it moved this month. On Dec 19 2026 it took **38.61M STX** out of its mint contract, its first claim since Jul 2 2026. Most of it, **36.01M STX**, went to its working wallet the same day, and on Dec 21 2026 that wallet sent **8.5M STX** on to a payout wallet.
 
-From the contract, coins go to the Endowment's main wallet, then to a working wallet and a payout wallet, and from there to buyers and partners. Between Sep 15 and Dec 14 2026 the main wallet sent **45.58M STX** onward in two transfers, on Sep 24 and Nov 5 2026, and the payout wallet alone passed on about **34.47M STX**. The three wallets now hold about **1.00M STX**. Every one of these coins is already part of the circulating count, so they add no new STX; what they add is selling, which shows up in the price rather than the supply.
+The mint contract now holds **33.80M STX**. Of that, **33.33M STX** is still locked and opens in eight monthly steps of about **4.17M**. The three spending wallets hold **32.57M STX**: **28.06M** in the working wallet, **2.96M** in the main wallet and **1.55M** in the payout wallet. A further **9.63M STX** from the working wallet was moved on Nov 3 2026 to a wallet that locked it for a Bitcoin staking bond.
+
+None of this creates new STX, because all of these coins already circulate. It can still add selling. The payout wallet alone passed on about **42.63M STX** in the 90 days. The Endowment says it does not sell STX on the open market, and its past sales were private deals with long-term buyers. We cannot see what each buyer does afterwards.
 
 ## How STX compares to other Bitcoin layer-2 chains
 
-Most networks that build on Bitcoin pay for security with their own token, and STX is no different. What sets Stacks apart is the mix. The miner reward on its own would add about **0.68%** to the supply every 90 days. The Endowment mint, a growth budget paid in new coins, nearly doubles that to **1.24%**. Many proof-of-stake chains pay stakers from new coins too, but they often burn part of their fees in return; Stacks burns nothing.
+Many newer Bitcoin networks launched with a large locked share for teams and investors, so their supply jumps on unlock dates. STX is older and works in another way. Its circulating supply equals its total supply, so there is no unlock cliff ahead. The cost is a constant drip that never stops.
 
-The trade Stacks is making is clear. It pays miners in STX so that miners send Bitcoin, and that Bitcoin now goes to people who stake Bitcoin through the bonds, rather than being destroyed. If the bonds keep growing, more STX is needed beside each new Bitcoin. If they stall, the new STX has fewer natural buyers.
+The mix also matters. The miner reward by itself adds about **0.68%** every 90 days, and the Endowment mint adds about **0.55%** on top. The first pays for the network's link to Bitcoin: miners send Bitcoin, and that Bitcoin pays the people who stake. The second is a growth budget paid with new coins. A chain that burns its normal fees gets some supply back when it is busy; Stacks does not, because its burn depends on names, not on network use.
 
 ## What to watch in the next 90 days
 
-**Dec 29 2026, Jan 28 2027 and Feb 28 2027 (about):** the next three slices of the locked Endowment coins open, about **4.17M STX** each. They are already in the count, so they add no supply, but a claim and a move to the Endowment's wallets would be the first since July.
+**Dec 30 2026, Jan 29 2027 and Mar 1 2027 (about):** the next three steps of the locked Endowment batch open, about **4.17M STX** each. They add no supply, but they give the Endowment more coins to spend.
 
-**Bond 4, open since Dec 3 2026:** how much STX it pairs in its first month. Bond 3 paired about 13.8M STX in its first month; a bigger number means more STX held beside Bitcoin.
+**Early January 2027:** Stacks plans its fifth Bitcoin staking bond. Bond 4 filled at 1,045 BTC on Dec 3 2026, and four bonds now hold 2,780 BTC. A bigger bond asks for more STX beside it.
 
-**The next staking upgrade:** Stacks has said the 1,000 STX miner reward will be looked at again when the next staking design is proposed. No proposal has been filed as of Dec 14 2026; a filed proposal with a lower rate would be the first sign of slower supply growth.
+**The next staking upgrade, targeted for 2027:** it is meant to open Bitcoin staking to anyone through an auction, and to review the **1,000 STX** miner reward. We found no filed proposal as of Dec 24 2026. A lower reward would be the first real brake on supply.
 
-**Stacks 4.1, live since Dec 10 2026:** it changed how contracts are written and how Bitcoin moves into Stacks, but not how STX is minted. Watch for any follow-up fix, which should leave the supply alone too.
+**Mar 31 2027:** the target date for the quantum-safe network upgrade. The announced plan covers signatures and accounts and does not mention a change to how STX is created.
 
 ## Summary
 
-STX supply grows about **1.24%** every 90 days, and that pace should hold into early 2027.
+STX supply grew about **1.23%** from Sep 25 to Dec 24 2026, and the next 90 days should be about the same.
 
-Two mints do all of it: **12.92M STX** to Stacks miners and **10.59M STX** to the Stacks Endowment between Sep 15 and Dec 14 2026.
+Stacks miners received **12.78M STX** and the Stacks Endowment received **10.48M STX**, and both mints run at fixed rates.
 
-Nothing takes STX out of the supply, because Stacks has no fee burn, no buyback, and staked STX still counts.
+The only STX burn comes from Stacks name fees, about **4.93K STX** in 90 days, and Stacks has no buyback.
 
-The Endowment is the holder to watch: it moved **45.58M STX** out of its main wallet in the window and still has **71.43M STX** in its mint contract.
+The Stacks Endowment claimed **38.61M STX** on Dec 19 2026; those coins already counted as supply, but they can add selling.

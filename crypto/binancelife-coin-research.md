@@ -1,6 +1,6 @@
 ---
 title:         "BinanceLife (BLIFE) Inflation Rate: 0.00% Supply in 90 Days"
-description:   "BinanceLife (币安人生) is a BNB Chain meme coin with a fixed 1B supply, all trading since launch: no mint, no unlocks, no burn, so supply stays flat."
+description:   "BinanceLife (币安人生) is a BNB Chain meme coin with a fixed 1B supply, all in the market since launch. No mint, unlocks or burn, so supply stays flat."
 canonical_url: "https://mrnasdog.com/research/binancelife"
 content_type:  "coin_hub"
 tags:          ["crypto", "blife", "binancelife", "should-i-buy"]
@@ -10,17 +10,17 @@ published:     true
 
 *Source: https://mrnasdog.com/research/binancelife — numbers checked Dec 24 2026*
 
-**0.00%** in 90 days, **0.00%** in a year: that is how fast BinanceLife (BLIFE) supply changes as of Dec 15 2026.
+**0.00%** in 90 days, **0.00%** in a year: that is how fast BinanceLife (BLIFE) supply changes as of Dec 24 2026.
 
 - **Signal today:** negative — BLIFE, read by supply and demand
 - **MrNasDog score:** 3.5/10 — supply 1.5/5, demand 2/5
 - **New coins:** 0.00% in 90 days · 0.00% in a year
 - **Demand:** weak (2/5)
-- **Drivers:** 1 ▲ price up · 0 ▼ price down
+- **Drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## BLIFE supply
 
-BinanceLife (币安人生) is a BNB Chain meme coin with a fixed 1B supply, all trading since launch: no mint, no unlocks, no burn, so supply stays flat.
+BinanceLife (币安人生) is a BNB Chain meme coin with a fixed 1B supply, all in the market since launch. No mint, unlocks or burn, so supply stays flat.
 
 Expect 0.00% more BLIFE in 90 days (0.00% over the year). On supply alone BinanceLife gets 1.5/5 — meme coin.
 
@@ -32,22 +32,22 @@ Extra BinanceLife demand detail for members stays on the live page.
 
 ## BLIFE price drivers
 
-BinanceLife has 2 price drivers. Right now: 1 up, 0 down.
+BinanceLife has 2 price drivers. Right now: 0 up, 1 down.
 
-### ▲ Binance's pile
+### ▼ Binance's pile
 
-Binance wallets hold about two-thirds of all BLIFE.
+Binance wallets hold about two-thirds of all BLIFE, slowly rising.
 
-▲ Price up if: Fewer coins on exchange. ▼ Price down if: More coins on exchange. Right now it points up.
+▲ Price up if: Fewer coins on exchange. ▼ Price down if: More coins on exchange. Right now it points down.
 
 | Date | In 4 Binance wallets |
 |---|---|
-| Nov 15 2026 | 66.3% |
 | Nov 25 2026 | 66.6% |
 | Dec 5 2026 | 66.6% |
 | Dec 15 2026 | 66.7% |
+| Dec 24 2026 | 67% |
 
-*Checked Dec 15 2026*
+*Checked Dec 24 2026*
 
 ### • Binance listing path
 
@@ -65,37 +65,37 @@ Binance lifts Seed Tag → price up · Monitoring tag or delist → price down.
 | Oct 30 2026 | One margin pair removed |
 | Nov 12 2026 | Hack losses all covered |
 
-*Checked Dec 15 2026*
+*Checked Dec 24 2026*
 
 ## BinanceLife supply questions, answered
 
 ### Is BinanceLife (BLIFE) inflationary or deflationary?
 
-As of Dec 15 2026, BinanceLife (BLIFE) supply moves 0.00% in 90 days and 0.00% in a year, so BLIFE is about flat. What is created and what is removed roughly match.
+As of Dec 24 2026, BinanceLife (BLIFE) supply moves 0.00% in 90 days and 0.00% in a year, so BLIFE is about flat. What is created and what is removed roughly match.
 
 ### What is the BLIFE inflation rate in 2026?
 
-BinanceLife (BLIFE) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 15 2026).
+BinanceLife (BLIFE) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 24 2026).
 
 ### When is the next BLIFE token unlock?
 
-No dated BinanceLife (BLIFE) unlock is scheduled in the next 90 days (checked Dec 15 2026).
+No dated BinanceLife (BLIFE) unlock is scheduled in the next 90 days (checked Dec 24 2026).
 
 ### Does BinanceLife burn or buy back BLIFE?
 
-Not in a way that removes BLIFE today: nothing takes BLIFE off the market over the next 90 days (checked Dec 15 2026). No buyback and no burn function; only about 4.5 BLIFE were sent to a dead address in 90 days.
+Not in a way that removes BLIFE today: nothing takes BLIFE off the market over the next 90 days (checked Dec 24 2026). No buyback and no burn function. Holders sent only about 4.5 BLIFE to a dead address in 90 days.
 
 ### Where does new BLIFE supply come from?
 
-Almost no new BLIFE reaches the market over the next 90 days (checked Dec 15 2026). No new BLIFE: all 1B coins were made at launch, the contract has no owner and cannot mint, and nothing vests.
+Almost no new BLIFE reaches the market over the next 90 days (checked Dec 24 2026). No new BLIFE: all 1B coins were made at launch, the contract can never make more, and nothing is left to unlock.
 
 ### How much BLIFE is in circulation?
 
-BinanceLife (BLIFE) has about 1B coins in circulation as of Dec 15 2026; the next 90 days change that by 0.00% (0.00% over a year).
+BinanceLife (BLIFE) has about 1B coins in circulation as of Dec 24 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does BLIFE have more new supply than INJ, CAKE or ZRO?
+### Does BLIFE have more new supply than XDC, ATOM or STRK?
 
-Over the next 90 days (checked Dec 15 2026): BLIFE 0.00%, INJ +0.79%, CAKE −1.07%, ZRO +11.03%. BLIFE sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 24 2026): BLIFE 0.00%, XDC +3.80%, ATOM +2.50%, STRK +8.92%. BLIFE has the least new supply of these 4 coins.
 
 ## Next steps for BLIFE
 

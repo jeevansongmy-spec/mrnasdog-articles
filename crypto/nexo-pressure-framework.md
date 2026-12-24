@@ -1,6 +1,6 @@
 ---
 title:         "NEXO Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "NEXO supply from Sep 16 to Dec 15 2026: no new coins, no burn, no buyback, so 0.00% net. A fixed 1B NEXO since 2018; Nexo itself still holds about 768M."
+description:   "NEXO supply from Sep 25 to Dec 24 2026: no new coins, no burn, no buyback, so 0.00% net. All 1B NEXO date from 2018, and Nexo still controls about 768M."
 canonical_url: "https://mrnasdog.com/research/nexo/inflation"
 tags:          ["crypto", "nexo", "cefi", "lending"]
 published:     true
@@ -12,62 +12,64 @@ Looking for the buy-or-sell answer? It is on the NEXO coin page, with demand and
 
 # NEXO Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-NEXO supply did not change at all. From Sep 16 to Dec 15 2026 no new NEXO was created, none was burned and none was bought back, so supply moved a net **0.00%** in 90 days, and it should stay at **0.00%** for the next 90. All **1,000,000,000 NEXO** were made once, when the contract was created in April 2018, and the contract has no way to make more; an independent tracker reads the same 90 days at **−0.08%**, a small wobble in its own reading.
+NEXO supply was flat from Sep 25 to Dec 24 2026: **0** new coins, **0** burned and **0** bought back, for a net change of **0.00%**. The next 90 days should also read **0.00%**. All **1,000,000,000 NEXO** were created in one step in April 2018 and the contract cannot make more; an independent tracker puts the same period at **−0.03%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 15 2026 the NEXO supply changed by **0.00%**: zero new coins on the sell side and zero coins removed on the buy side. The independent tracker shows **−0.08%**, a difference of **0.08 points**, which is small enough that the coin page carries no warning note. The total on the Ethereum contract read exactly 1,000,000,000 NEXO on Sep 16 2026, on Dec 15 2026 and again at this check. NEXO is a fixed-supply company token: what matters for it is who holds the coins and when the holders sell, not how many exist.
+The NEXO supply is steady. Sell pressure from new coins was zero and buy pressure from burns or buybacks was zero, so the net is **0.00%** over the 90 days to Dec 24 2026. The independent tracker reads **−0.03%**, a difference of **0.03 points**, so the coin page carries no warning note. On the Ethereum contract the total was exactly one billion on Sep 25, on Dec 24 and at this check. The open question for NEXO is ownership: Nexo, the company behind the token, still controls about **768M NEXO**.
 
 ## Sell pressure: where new NEXO comes from
 
-Protocol inflation is **0**. NEXO is a plain token on Ethereum, not a blockchain of its own, so there are no block rewards and no staking emission. The total of one billion was written into the contract once, at creation in April 2018, and the published contract code has no function that can add to it. The total stood at the same one billion on Sep 16 and on Dec 15 2026.
+Protocol inflation is **0**. NEXO is a token that lives on Ethereum. It has no miners and no validators to pay, so there is no block reward and no staking emission. The one billion total was set when the contract was created, and nothing in the published contract code can raise it.
 
-Vesting unlocks are **0**. The contract carried its own release timetable for the team, the advisers, the community fund and a large reserve. The longest of those timers, the team's, ran sixteen quarterly steps and finished in 2022. Nothing is left on a timer, and no new cliff falls between now and Mar 15 2027.
+Vesting unlocks are **0**. In 2018 the contract gave the team, advisers, community fund and lending reserve their own release timers. The slowest one, for the team, paid out in quarterly steps over four years and ran out in 2022. No unlock is dated between now and Mar 24 2027.
 
-Foundation and unscheduled unlocks are **0**. Nexo, the company, still controls about **768M NEXO** across several wallets, and not one of them sent coins out during the 90 days. Every one of those coins is already counted in the circulating supply of one billion, so if Nexo sold some, the owners would change but the number of NEXO in the market would not grow.
+Foundation and unscheduled unlocks are **0**. The company-controlled coins, about 768M NEXO, sat still for the full 90 days. They are already part of the one billion that counts as circulating. If Nexo sold some of them, buyers would have to absorb those coins, but the supply figure would not change.
 
-Long-term locked or bankruptcy supply is **0**. No court estate, no trustee and no long-term lock holds NEXO outside the circulating supply.
+Long-term locked or bankruptcy supply is **0**. No court, trustee or long-term lock is holding NEXO back from the circulating supply.
 
 ## Buy pressure: where new NEXO goes
 
-The programmatic buyback is **0**. Nexo says it puts part of its profit into NEXO buybacks and payouts, but it gives no amount and no date. Its announced rounds were $12M in December 2020, $100M in November 2021 and $50M on Aug 30 2022; nothing newer has been published. Bought coins are not burned. They go to a public reserve wallet, which held **114.80M NEXO** at both ends of the 90 days, and that wallet already counts as circulating, so a new purchase into it would not shrink supply either.
+The programmatic buyback is **0**. Nexo says a part of its profit goes to buybacks and payouts, without giving an amount or a date. It has announced three rounds: $12M in December 2020, $100M in November 2021 and $50M on Aug 30 2022. The last one bought about **63.24M NEXO** at an average of $0.79 and ended in March 2023. We found no newer round.
 
-The protocol fee burn is **0**. NEXO has no burn of any kind. The common dead address held about 10.71 NEXO on Sep 16 and on Dec 15 2026, and the empty address held nothing at both dates.
+The coins from those rounds were not destroyed. They went to a public reserve wallet, which has received no buyback coins since Mar 1 2023 and held **114.80M NEXO** at both ends of the 90 days. Nexo's rules let it use these coins after twelve months, for customer interest or for deals. The wallet already counts as circulating, so a new buyback would not lower the supply figure.
 
-A Foundation buy is **0**: Nexo announced no purchase of its own token in the window.
+The protocol fee burn is **0**. NEXO has no burn. The usual dead address held about 10.71 NEXO on Sep 25 and the same on Dec 24 2026.
 
-New long-term locks are **0**. Customers who keep NEXO on the platform to reach a higher loyalty tier, or who put it in fixed-term savings, still own coins that count as circulating, so their choice takes nothing out of the float.
+The Foundation buy is **0**. Nexo announced no purchase of its own token during the 90 days.
+
+New long-term locks are **0**. Customers keep NEXO on the platform to reach a better loyalty tier or to earn interest. Those coins still belong to them and still count as circulating.
 
 ## Foundation and overhang
 
-Nexo's holdings are large next to the market. The biggest part, **353.85M NEXO**, has never left the token contract itself: it sits in four release slots from 2018, of which the reserve slot holds 208.33M, the team slot 98.44M, the community slot 33.33M and the adviser slot 13.75M. These coins finished vesting years ago, and only the contract owner can withdraw them.
+The largest block is **353.85M NEXO** that never left the token contract. It sits in four release slots: 208.33M in the lending reserve, 98.44M for the team, 33.33M for the community and 13.75M for advisers. Every one of these coins is past its timer, and the contract owner can withdraw all of them at any time.
 
-Next comes the Nexo corporate treasury wallet with **213.23M NEXO**, then the buyback reserve with **114.80M NEXO**, and then the contract owner's own wallet with **86.15M NEXO**. Together these come to about 768M NEXO, more than three quarters of all NEXO, and every balance was identical on Sep 16 and Dec 15 2026.
+Three company wallets hold the rest. The corporate treasury has **213.23M NEXO**, the buyback reserve has **114.80M NEXO** and the contract owner's wallet has **86.15M NEXO**. With the four slots that makes about 768M NEXO, a little over three quarters of all coins. None of these balances changed between Sep 25 and Dec 24 2026.
 
-Nexo's own token page counts only about 646.15M NEXO as circulating, because it leaves out the four contract slots. On that count supply was flat too. Every one of these wallets is checked again at each rebuild: if a balance falls between two checks, the coins that left are booked as a Foundation release at the next rebuild.
+Nexo's own token page shows a smaller circulating number, about 646.15M NEXO, because it leaves out the four slots. Supply is flat on that count as well. If any of these balances falls before our next rebuild, the coins that left will appear as a Foundation release.
 
 ## How NEXO compares to other company-issued platform tokens
 
-NEXO belongs to the family of tokens issued by a crypto company to reward its own customers, next to exchange tokens such as BNB, OKB, CRO and LEO. Most of those use a buyback that ends in a burn, so their supply keeps falling over time: BNB burns coins every quarter, and LEO burns the coins it buys back. NEXO does neither. Its buybacks, when they happen, park the coins in a company wallet, and nothing is ever destroyed, so its supply stays at exactly one billion.
+NEXO is closest to exchange tokens: a company issues the coin, and customers hold it for better rates and lower fees. The big difference is what happens after a buyback or a good quarter. BNB, for example, destroys coins every quarter, so its supply shrinks. NEXO has never had a burn, so its total has stayed at one billion since the first day.
 
-Against tokens of open blockchains, such as Ethereum or Solana, the gap is even wider. Those chains pay validators in new coins every day, and their supply grows unless a fee burn keeps up. NEXO has no validators and no fee burn, so the usual reasons for supply to move are simply absent.
+Compared with a proof-of-stake chain such as Ethereum or Solana, NEXO is simpler. Those chains create new coins every day to pay validators and burn a part of their fees. NEXO does neither, so there is no steady flow to follow in either direction.
 
-The real NEXO question is therefore about holders, not supply. With Nexo holding more than three quarters of all coins, the company's choices about selling, paying customer interest in NEXO, or buying back weigh much more than any change in the coin count.
+That leaves concentration as the main NEXO risk. In many tokens the insiders' share is released on a public calendar. At Nexo the calendar is finished, but almost half of the company's coins were never taken out, and nothing says when they will be.
 
 ## What to watch in the next 90 days
 
-By Dec 31 2026, Nexo says it hopes to close the purchase of two crypto exchanges through Nexo Ventures; watch whether any deal is paid partly in NEXO from the company's wallets.
+By Dec 31 2026: Nexo said on Dec 8 2026 that it wants to buy two crypto exchanges before the year ends. No deal had been announced at this check. If one comes, see whether any part is paid in NEXO.
 
-Through Mar 15 2027, watch for a new buyback round; the last one was announced on Aug 30 2022, and a new round would move coins into the reserve wallet, not destroy them.
+Through Mar 24 2027: any new buyback round. None has been announced since Aug 30 2022, and Nexo publishes no timetable.
 
-At each rebuild before Mar 15 2027, the four contract release slots, holding 353.85M NEXO, are the largest pile that can be withdrawn with a single call; any fall in their balance is the clearest sign of new selling.
+Through Mar 24 2027: the four release slots with 353.85M NEXO. A withdrawal needs only the contract owner, with no notice period.
 
-Also through Mar 15 2027, watch the Nexo corporate treasury and the owner wallet, which together hold about 299M NEXO and did not move from Sep 16 to Dec 15 2026.
+Through Mar 24 2027: the buyback reserve with 114.80M NEXO. Coins coming in would point to a new buyback, and coins leaving would show that Nexo has started to use them.
 
 ## Summary
 
-NEXO supply was flat at **0.00%** from Sep 16 to Dec 15 2026, with no new coins, no burn and no buyback, and it should stay flat for the next 90 days. All one billion NEXO were created in April 2018 and the contract cannot make more. The main risk is not new supply but the roughly 768M NEXO that Nexo itself still holds, none of which moved in the window. Any NEXO buyback goes into a company wallet rather than being burned, so supply can never fall below one billion either.
+NEXO supply changed by **0.00%** from Sep 25 to Dec 24 2026, and the next 90 days should be flat too. No NEXO can be created beyond the one billion made in April 2018, and NEXO has no burn. Nexo still controls about 768M NEXO, a little over three quarters of the supply, and none of it moved in the 90 days. For NEXO holders, a decision by the company to sell, spend or buy coins matters more than any change in the supply count.
 
 ---
 
-*MrNasDog Pressure Framework analysis of NEXO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 15 2026.*
+*MrNasDog Pressure Framework analysis of NEXO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 24 2026.*
