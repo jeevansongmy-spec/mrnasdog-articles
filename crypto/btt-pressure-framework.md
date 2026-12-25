@@ -1,6 +1,6 @@
 ---
 title: "BTT Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking"
-description: "BTT supply is shrinking: no new BTT can be made, and a revenue buyback burned 21.62T BTT on Oct 16 2026, -2.23% in 90 days, with a mid-January burn next."
+description: "BTT supply is falling: no new BTT can be made, and a revenue buyback burned 21.62T BTT on Oct 16 2026, -2.23% in 90 days. The next burn is due mid-January."
 canonical_url: "https://mrnasdog.com/research/btt/inflation"
 tags: ["crypto", "btt", "bittorrent", "tron"]
 published: true
@@ -12,56 +12,56 @@ The BitTorrent coin page has the score, the price drivers and every question ans
 
 # BTT Inflation Analysis · December 2026 · Supply shrinking · projected to keep shrinking
 
-BTT is deflationary right now: the BitTorrent token cannot be minted, and BitTorrent burns the BTT it buys with its revenue every quarter. From Sep 17 to Dec 16 2026 no new BTT reached the market, while a buyback burn removed about **21.62T BTT**, so supply fell about **2.23%** in 90 days. If the next quarterly burn spends the same amount of money, about **20.53T BTT** more is destroyed by mid-March 2027, a further drop of about **2.12%**; our supply monitor reads **−1.83%** for the same 90 days.
+BTT supply is falling: BitTorrent cannot create new coins, and it burns the BTT it buys with its revenue each quarter. From Sep 26 to Dec 25 2026 the sell side added **0 BTT** and the buyback burn removed **21.62T BTT**, a net change of **−2.23%**; our supply monitor shows **−1.89%**. If the next burn spends the same amount of money, about **19.33T BTT** goes in mid-January, or **2.00%** more. The supply can never pass 990T BTT.
 
 ## The verdict, in one paragraph
 
-BitTorrent's BTT supply shrank by about **2.23%** over the 90 days to Dec 16 2026, against **−1.83%** on our supply monitor, a gap of **0.40 points**. That gap is small enough that the BTT coin page carries no warning note. All of the movement came from one event: on Oct 16 2026 BitTorrent sent the BTT it had bought with its third-quarter revenue to the TRON burn address, where no one can ever spend it. Nothing was added on the other side of the ledger. The forward view repeats the pattern, with the fourth-quarter batch expected around mid-January 2027. In one line, BTT is deflationary by a quarterly revenue buyback on a fixed supply.
+BTT is deflationary by one quarterly event. Supply fell **2.23%** in the 90 days to Dec 25 2026, compared with **−1.89%** on our supply monitor, a gap of **0.34 points**, and the BTT coin page carries no warning note. Almost all of the drop happened in a single transaction on Oct 16 2026, when BitTorrent sent its first buyback batch to an address nobody can spend from. No new BTT came in to offset it. The next 90 days look similar, because the second batch is expected in the middle of January 2027.
 
 ## Sell pressure: where new BTT comes from
 
-Protocol inflation is **zero**. All 990T BTT were created once, in December 2021, when the old BitTorrent token was swapped for the new one at 1,000 to 1. The BTT token code on TRON has no function that can create more, and the total held by the contract still reads exactly 990T. People who stake BTT on BitTorrent Chain earn about **6.9%** a year, but that pay comes out of a staking pot of coins that already exist, about **22.36T BTT** today, so it moves coins between holders rather than adding to supply.
+Protocol inflation is **zero**. BitTorrent created all 990T BTT in December 2021, when 1 old BTT became 1,000 new ones, and the token code has no function for making more. Staking does not change that. People who stake on BitTorrent Chain earn about **6.9%** a year, but a contract holding about **22.37T BTT** pays them with coins that already exist.
 
-Vesting unlocks are **zero**. No vesting schedule is running for BTT. The original allocation is almost fully spent; the last **3.94T BTT** of the old reserve sits in one wallet that has not moved since Jan 30 2025, and those coins already count as circulating.
+Vesting unlocks are **zero**, and this needs a short explanation. The team, foundation, seed and private-sale coins finished unlocking by the end of 2021. BitTorrent's October 2026 whitepaper still shows three pots with releases until January 2029: the BitTorrent user airdrop (10.0% of the original supply), ecosystem building (19.9%) and partnerships (4.0%). Every BTT that has not been burned already counts as circulating, so a release from those pots can add selling, but not new supply.
 
-Foundation and unscheduled unlocks are **zero**. A large project wallet and the reserve wallet stayed still during the 90 days, and because both already count as circulating, a future sale from either would change who holds BTT, not how many BTT exist on the market. Long-term locks and bankruptcy releases are also **zero**: no court estate or long lock holds BTT outside the circulating supply.
+Foundation and unscheduled unlocks are **zero**. The two project-linked wallets we follow sent nothing out in the 90 days, and their coins already count as circulating. Long-term locked coins and bankruptcy releases are **zero** too, because no court estate or long lock keeps BTT outside the circulating supply.
 
 ## Buy pressure: where new BTT goes
 
-The programmatic buyback is the whole story at **21.62T BTT**. On Jul 6 2026 BitTorrent said it would spend all the revenue from its decentralized services on buying BTT every quarter and burn what it buys. The first batch, bought with third-quarter revenue and worth about **$7.60M**, went to the TRON burn address on Oct 16 2026. The BTT came from wallets that had been collecting it in the weeks before, so these were coins already in the market, and the circulating count dropped by the same amount the next day. A wallet that had fed that batch burned another **21.72M BTT** on Dec 5 2026, a rounding error next to the main burn. The next batch, from fourth-quarter revenue, is expected around Jan 15 2027; at today's price the same $7.60M would buy and burn about **20.53T BTT**.
+The programmatic buyback removed **21.62T BTT**. BitTorrent announced it on Jul 6 2026: all revenue from its decentralized services buys BTT on the open market each quarter, and the coins are burned. The first batch was worth about **$7.60M** and was burned on Oct 16 2026. It was 2.18% of the original 990T. The circulating count fell by exactly the same amount, so these were coins from the market. A much smaller burn of **21.72M BTT** followed on Dec 5 2026.
 
-The protocol fee burn is **zero**: BitTorrent Chain pays its fees to validators, and sending BTT on TRON costs TRX, so no BTT is destroyed by ordinary use. Foundation buying is **zero** beyond the revenue buyback. New long-term locks are **zero** as well: about **44.26T BTT** is staked on BitTorrent Chain, but stakers can leave in about 40 hours, so staked BTT still counts as circulating.
+The next batch is expected around mid-January 2027. BitTorrent has not said how large it will be. The same $7.60M at today's price would buy about **19.33T BTT**, fewer coins than last time because BTT now costs more.
+
+The protocol fee burn is **zero**: fees on BitTorrent Chain go to validators, and moving BTT on TRON costs TRX. Foundation buying is **zero**, since the revenue buyback is the only program BitTorrent has announced. New long-term locks are **zero**: about **44.39T BTT** is staked, but stakers can leave after about 40 hours, so those coins still circulate.
 
 ## Foundation and overhang
 
-Two project-linked wallets are worth watching. The first is a project wallet holding about **52.46T BTT**; it sends out small amounts now and then, the last one about 212B BTT on Aug 19 2026, and nothing in the 90 days to Dec 16 2026. The second is the reserve wallet with **3.94T BTT**, the remainder of a reserve of about 21.75T BTT that BitTorrent said in late 2024 would be released between 2025 and 2029; it has not moved since Jan 30 2025.
+The largest project-linked wallet we follow holds about **52.46T BTT**. It last sent coins out on Aug 19 2026, 212B BTT, and was quiet through the 90 days to Dec 25 2026. A second one, a reserve wallet, holds **3.94T BTT** and has not moved since Jan 30 2025. The contract that swaps old BTT for new BTT still holds **16.86T BTT** for people who never swapped.
 
-Both wallets are tracked on-chain, together with the BitTorrent Chain staking pot of about 22.36T BTT and the buyback wallet that passes each quarter's batch to the burn address. Because all of these coins already count as circulating, an outflow from them would show up as selling, not as new supply. If either project wallet balance falls between checks, the outflow will be added to the foundation and unscheduled unlocks line at the next check.
+None of these balances is new supply, because all of them already count as circulating. They matter as possible selling: the 52.46T BTT wallet alone holds more than twice what the first buyback burned. Bought-back BTT does not add to this pile, since it goes straight to the burn address and stays there.
 
 ## How BTT compares to other buyback-and-burn tokens
 
-BTT belongs with the tokens whose supply is fixed and whose issuer burns coins on a calendar. BNB on BNB Chain runs a quarterly burn too, but there the amount is set by the BNB price and the number of blocks, and BNB Chain also burns part of every gas fee. BTT has no fee burn at all, and its quarterly amount depends only on how much revenue BitTorrent's services earned, which makes the size of each BTT burn harder to predict than a fixed recipe.
+BNB also has a quarterly burn, but BNB Chain destroys coins from a wallet that already holds them and buys nothing on the market. It also burns one tenth of gas fees every day. BitTorrent does the reverse: it spends revenue on market purchases, and ordinary use of BTT burns nothing.
 
-Inside the TRON family, JUST (JST) uses almost the same design: income from its products buys JST each quarter and the coins are burned, reported around the middle of the following month. TRX itself is different: TRON burns transaction fees continuously but also pays new TRX to block producers, so its supply can rise or fall. BTT sits at the simple end of that range, with no issuance on one side and one quarterly event on the other.
+JUST (JST), another token in the TRON family, is the closest match. JUST DAO uses its income to buy JST and burn it, and its next burn is also expected around mid-January 2027. JST has a cash reserve set aside for its buying, while BitTorrent's plan depends on what its services earn in each quarter.
 
-Compared with proof-of-stake chains that pay stakers in newly minted coins, BTT's staking pay is a transfer from an existing pot, not new supply. The trade-off is that the pot runs down over time, and the project will one day need another source to keep paying stakers.
+TRX works differently again. TRON pays new TRX for every block and burns TRX when people use the network, so its supply depends on activity every day. BTT supply stays flat between burns and then drops in one step.
 
 ## What to watch in the next 90 days
 
-Around Jan 15 2027, BitTorrent is due to burn and report the fourth-quarter BTT buyback; the size of that batch is the single number that decides whether the projected **2.12%** drop happens.
+Mid-January 2027: the second BTT burn. Its size decides whether the expected **2.00%** drop happens, and it will be the first sign of whether BitTorrent's revenue is growing or shrinking.
 
-Through the quarter, watch the buyback wallet and the wallets that fed the first batch: BTT collecting there ahead of mid-January is the earliest sign of how big the next burn will be.
+Before that burn: the wallets that supplied the first batch. On Dec 25 2026 they hold no BTT. Before the October burn, one of them collected coins for weeks, so new coins arriving there would be an early clue.
 
-Watch the **3.94T BTT** reserve wallet; it is meant to empty by 2029, and its first move since Jan 30 2025 would be a selling signal worth noting.
+Through March 2027: the project-linked wallet with **52.46T BTT** and the **3.94T BTT** reserve wallet. A large transfer to an exchange would point to selling.
 
-Watch the project wallet with **52.46T BTT** for larger outflows than its usual small payouts.
-
-Watch whether revenue from BitTorrent's AI compute service, BTTInferGrid, grows as the company hopes, since all of that revenue is meant to flow into future burns.
+Through March 2027: BTTInferGrid, BitTorrent's service for renting out AI computing power. BitTorrent says its income will also go to the buyback, so real customers there would mean bigger burns.
 
 ## Summary
 
-BTT supply fell about **2.23%** in the 90 days to Dec 16 2026, because BitTorrent burned **21.62T BTT** bought with its third-quarter revenue and no new BTT can be created. The next quarterly burn, expected around Jan 15 2027, would take out about **20.53T BTT** more if it spends the same amount of money. The main risk to that outlook is the size of BitTorrent's revenue, which is not audited and could shrink, and the large project-linked wallets that could sell coins already counted as circulating. With a fixed ceiling of 990T BTT and no issuance, every quarterly burn lowers BTT supply for good.
+BTT supply fell **2.23%** in the 90 days to Dec 25 2026. BitTorrent burned **21.62T BTT** bought with one quarter of revenue, and no new BTT can be created. The next burn, expected in mid-January 2027, would remove about **19.33T BTT** if BitTorrent spends the same amount again. The main risks are a smaller revenue figure, which no outside auditor has confirmed, and selling from large project-linked wallets that already count as circulating.
 
 ---
 
-*MrNasDog Pressure Framework analysis of BTT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 16 2026.*
+*MrNasDog Pressure Framework analysis of BTT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 25 2026.*

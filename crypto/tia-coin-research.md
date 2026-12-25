@@ -1,6 +1,6 @@
 ---
 title:         "Celestia (TIA) Supply & Demand: +2.28% New Supply in 90 Days"
-description:   "Celestia (TIA) supply changes +2.28% over the next 90 days and +8.40% over a year (checked Dec 15 2026)."
+description:   "Celestia (TIA) supply changes +2.28% over the next 90 days and +8.20% over a year (checked Dec 25 2026)."
 canonical_url: "https://mrnasdog.com/research/tia"
 content_type:  "coin_hub"
 tags:          ["crypto", "tia", "celestia", "should-i-buy"]
@@ -8,55 +8,55 @@ published:     true
 ---
 # Celestia (TIA) Supply & Demand: +2.28% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/tia · checked Dec 24 2026*
+*Live page: https://mrnasdog.com/research/tia · checked Dec 25 2026*
 
-Celestia (TIA) supply changes **+2.28%** over the next 90 days and **+8.40%** over a year (checked Dec 15 2026).
+Celestia (TIA) supply changes **+2.28%** over the next 90 days and **+8.20%** over a year (checked Dec 25 2026).
 
 - **Signal:** negative (by the law of supply and demand)
-- **Score:** 2/10 — supply 1/5, demand 1/5
-- **Supply growth:** +2.28% in 90 days · +8.40% in a year
-- **How much people want it:** low (1/5)
+- **Score:** 1.5/10 — supply 1/5, demand 0.5/5
+- **Supply growth:** +2.28% in 90 days · +8.20% in a year
+- **How much people want it:** very low (0.5/5)
 - **Price drivers:** 1 ▲ price up · 0 ▼ price down
 
 ## Celestia (TIA) supply: questions people ask
 
 ### Is Celestia (TIA) inflationary or deflationary?
 
-As of Dec 15 2026, Celestia (TIA) supply moves +2.28% in 90 days and +8.40% in a year, so TIA is inflationary. New TIA outweighs what is burned or bought back.
+As of Dec 25 2026, Celestia (TIA) supply moves +2.28% in 90 days and +8.20% in a year, so TIA is inflationary. New TIA outweighs what is burned or bought back.
 
 ### What is the TIA inflation rate in 2026?
 
-Celestia (TIA) supply grows +8.40% over the next 12 months and +2.28% over the next 90 days (checked Dec 15 2026). That puts TIA #25 of 102 coins we track for new supply (#1 = the most new supply).
+Celestia (TIA) supply grows +8.20% over the next 12 months and +2.28% over the next 90 days (checked Dec 25 2026). That puts TIA #24 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next TIA token unlock?
 
-No dated Celestia (TIA) unlock is scheduled in the next 90 days (checked Dec 15 2026). New TIA still arrives: about 22.8M TIA in 90 days.
+No dated Celestia (TIA) unlock is scheduled in the next 90 days (checked Dec 25 2026). New TIA still arrives: about 22.8M TIA in 90 days.
 
 ### Does Celestia burn or buy back TIA?
 
-Not in a way that removes TIA today: nothing takes TIA off the market over the next 90 days (checked Dec 15 2026). No fee burn and no buyback; only 500 TIA burned from one cancelled vote on Oct 6 2026.
+Not in a way that removes TIA today: nothing takes TIA off the market over the next 90 days (checked Dec 25 2026). No fee burn and no buyback; the only burn was 500 TIA from one cancelled proposal on Oct 6 2026.
 
 ### Where does new TIA supply come from?
 
-In our count, about 22.8M new TIA reaches the market over the next 90 days (checked Dec 15 2026). How it works: Staking pay of about 25.6M TIA a year plus the R&D and ecosystem unlock of about 183,524 TIA a day until Oct 30 2027.
+In our count, about 22.8M new TIA reaches the market over the next 90 days (checked Dec 25 2026). How it works: The R&D and ecosystem share unlocks about 183,524 TIA a day until Oct 30 2027, and staking pay adds about 25.6M TIA a year.
 
 ### How much TIA is in circulation?
 
-Celestia (TIA) has about 999M coins in circulation as of Dec 15 2026; the next 90 days change that by +2.28% (+8.40% over a year).
+Celestia (TIA) has about 1B coins in circulation as of Dec 25 2026; the next 90 days change that by +2.28% (+8.20% over a year).
 
-### Does TIA have more new supply than SUN, STABLE or SPX?
+### Does TIA have more new supply than TRUMP, SUN or SPX?
 
-Over the next 90 days (checked Dec 15 2026): TIA +2.28%, SUN −0.05%, STABLE 0.00%, SPX 0.00%. TIA has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 25 2026): TIA +2.28%, TRUMP +23.52%, SUN −0.05%, SPX 0.00%. TIA sits in the middle of these 4 coins.
 
 ## Supply: how much new TIA is coming
 
-Celestia pays stakers in new TIA and keeps unlocking its ecosystem share, with nothing burned: supply up about 3.01% in 90 days.
+Unlocks bring over three times as much new TIA as staking pay does, and no fees are burned: supply rose about 2.84% in 90 days.
 
-Over the next 90 days TIA supply changes +2.28%; across a full year, +8.40%. That puts supply at 1/5 (very heavy).
+Over the next 90 days TIA supply changes +2.28%; across a full year, +8.20%. That puts supply at 1/5 (very heavy).
 
 ## Who wants Celestia right now
 
-People's appetite for Celestia is **low**: 1/5, ranked #91 of 111.
+People's appetite for Celestia is **very low**: 0.5/5, ranked #99 of 111.
 
 (Members see more TIA demand detail on the page; it is not repeated here.)
 
@@ -81,7 +81,7 @@ Good for the price: Fibre ships on time. Bad for it: Fibre delayed. Right now it
 | Oct 20 2026 | Fibre live on mainnet |
 | Nov 30 2026 | v11 fix live on mainnet |
 
-*Checked Dec 15 2026*
+*Checked Dec 25 2026*
 
 ### • Blob fee plan
 
@@ -97,7 +97,7 @@ The fee plan is still a forum post; no vote yet.
 | Sep 22 2026 | Fee plan v2.0 |
 | No date yet | First spend vote (coming) |
 
-*Checked Dec 15 2026*
+*Checked Dec 25 2026*
 
 ## Read more on TIA
 

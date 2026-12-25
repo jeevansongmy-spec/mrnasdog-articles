@@ -1,6 +1,6 @@
 ---
 title: "PENGU Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description: "PENGU supply is growing: no minting, but team and company wallets paid out 1.40B PENGU in 90 days, +2.23%, with no buyback or burn. Next 90 days: +2.18%."
+description: "PENGU supply is growing: no minting, but locked team wallets released 885.73M PENGU in 90 days, +1.52%, with no buyback or burn. Same pace likely next."
 canonical_url: "https://mrnasdog.com/research/pengu/inflation"
 tags: ["crypto", "pengu", "solana", "memecoin"]
 published: true
@@ -12,52 +12,52 @@ published: true
 <!-- main-page -->
 The Pudgy Penguins coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/pengu](https://mrnasdog.com/research/pengu). Below: supply, line by line.
 
-PENGU supply is growing, and it will keep growing for as long as the team share is being paid out. No new PENGU can ever be minted, but between Sep 16 and Dec 15 2026 the team and company wallets of Pudgy Penguins paid out **1.40B PENGU** against **0** taken back, a net **+2.23%** of the **62.86B PENGU** in circulation. The next 90 days hold three more monthly payouts, about **1.37B PENGU** or **+2.18%**, while other trackers show only **−0.01%**.
+PENGU supply is growing, and it will keep growing while the locked team share is released. No new PENGU can ever be minted, but between Sep 26 and Dec 25 2026 the locked team and company wallets of Pudgy Penguins released **885.73M PENGU** against **0** taken back, a net **+1.52%** of the **58.39B PENGU** in circulation. The next 90 days should look the same, about **+1.52%**. Other trackers show **−7.11%**, but that is a one-day correction of an old count, not coins leaving the market.
 
 ## The verdict, in one paragraph
 
-Over the last 90 days PENGU supply grew **+2.23%**, all of it from the team and company allocation reaching new hands. Other trackers put the same 90 days at **−0.01%**, a gap of **2.23 percentage points**, because the circulating figure they use has not moved since Jan 2026 while the team wallets kept paying out every month. The gap is large enough that the PENGU coin page carries a warning note. For the next 90 days the PENGU ledger projects **+2.18%** from three dated payouts. PENGU is a fixed-supply meme coin whose float still inflates on an insider payout calendar.
+Over the last 90 days PENGU supply grew **+1.52%**, all of it from the team and company share leaving locked wallets. Other trackers put the same 90 days at **−7.11%**, a gap of **8.63 percentage points**. The reason is a single day: on Dec 22 2026 the circulating figure they use was corrected from **62.86B** to **58.39B PENGU**. The new figure leaves out coins that were burned back in 2025 and counts coins the team wallets had already paid out. No PENGU was destroyed that day, so the PENGU coin page carries a warning note. PENGU is a meme coin with a hard cap and a float that still grows on an insider unlock calendar.
 
 ## Sell pressure: where new PENGU comes from
 
-Protocol inflation is **0** and always will be. The PENGU token lives on Solana, and its mint key was removed at launch in December 2024, so the full **88.89B PENGU** were created once and no program can ever add more. About 12.17B of them, the unclaimed part of the 2025 airdrop, were later burned, which leaves **76.72B PENGU** in existence today.
+Protocol inflation is **0** and stays there. PENGU lives on Solana and its mint key was removed, so the **88.89B PENGU** made in December 2024 is the most that will ever exist. About 12.17B of them, mostly unclaimed airdrop coins, were burned in 2025, which leaves **76.72B PENGU** today.
 
-Vesting unlocks are the whole story: **1.40B PENGU** in the last 90 days. The team (17.8%) and company (11.48%) share of Pudgy Penguins, **26.03B PENGU**, went into one reserve wallet at launch, sat behind a one-year cliff, and has been paid out around the 17th of each month since. In this window the main reserve paid **547.42M PENGU** on Sep 17, Oct 19 and Nov 17 2026, and six smaller grant wallets paid **853.95M PENGU**. The paper schedule says about 723M a month, so the real payouts ran at about 65% of the calendar. The next three payout dates, Dec 17 2026, Jan 17 2027 and Feb 17 2027, should add about **456M PENGU** each, or **1.37B PENGU** in total.
+Vesting unlocks are the whole story: **885.73M PENGU** in 90 days. The team (17.8%) and company (11.48%) share of Pudgy Penguins is **26.03B PENGU**. It was locked for one year and has been released month by month since December 2025. In this window the main reserve paid out **612.59M PENGU** on Oct 19, Nov 17 and Dec 18 2026. The grant wallets added **273.14M PENGU** on Oct 19 2026 and then nothing in November or December. The published calendar allows about 723M PENGU a month, so the wallets released only about 41% of what they could.
 
-Foundation and unscheduled unlocks book **0**. Igloo, the company behind Pudgy Penguins, also runs the launch wallet that paid **96.60M PENGU** in the window, but those coins already counted as circulating, so moving them adds no new supply. Long-term locks and bankruptcy book **0** as well: PENGU has no bankruptcy estate, and the small share for former FTX users was handed out at launch.
+Foundation and unscheduled unlocks add **0**. Igloo, the company behind Pudgy Penguins, sent **96.60M PENGU** out of the launch wallet in the window, but those coins already counted as circulating. Long-term locks and bankruptcy add **0** as well, because no bankruptcy estate holds PENGU.
 
 ## Buy pressure: where new PENGU goes
 
-Nothing takes PENGU back. A programmatic buyback is **0**: Igloo has never set up a PENGU buyback with a size, a date or a wallet, and Pudgy Penguins toy and candy sales do not buy the coin. A protocol fee burn is **0**: PENGU is a plain token with no fees to burn, and since the 2025 airdrop burn holders have destroyed only about 0.13M PENGU in total.
+Nothing takes PENGU back. A programmatic buyback is **0**: Igloo has not published one with a size, a date or a wallet, and the money from Pudgy Penguins toys and trading cards goes to the company. A protocol fee burn is **0**: PENGU is a plain token with no fees to burn, and holders have destroyed only about 33K PENGU since Oct 2 2026.
 
-A foundation buy is **0**, because Igloo's wallets only pay PENGU out and never buy it on the market. A new long-term lock is **0** too: PENGU has no staking. About **157.43M PENGU** sat on Abstract, Igloo's own chain, which shut down on Dec 15 2026. Any PENGU left there is stuck, but it still counts as circulating, so the Abstract shutdown does not change the PENGU ledger.
+A foundation buy is **0**, because the known Pudgy Penguins wallets only sent PENGU out in the 90 days. A new long-term lock is **0** too, because PENGU has no staking. About **150.12M PENGU** still sits on Abstract, the chain Igloo is closing. Those coins count as circulating whether or not their owners move them.
 
 ## Foundation and overhang
 
-About **15.84B PENGU** of the team and company share has not been paid out yet, a quarter of today's circulating supply. The main reserve holds **7.01B PENGU** and pays monthly. Eight grant wallets hold **6.21B PENGU** and have not moved since they were filled in Jan 2026. Five more grant wallets hold **2.34B PENGU** and release a fixed slice each month, and one small grant wallet holds **276.41M PENGU** and pays out now and then.
+About **18.33B PENGU** is still locked in team and company wallets, close to a third of the size of today's circulating supply. The main reserve holds **6.76B PENGU** and pays around the middle of each month. Another 27 grant wallets hold **11.57B PENGU**. Eighteen of them, with **8.61B PENGU**, have not paid out since they were filled in January 2026.
 
-Igloo also holds the launch wallet with **4.91B PENGU** and a company spending wallet with **608.26M PENGU**; both already count as circulating, so a sale from them shifts owners rather than adding supply. Every one of these PENGU wallets is tracked on-chain. If any of their balances falls between refreshes, the outflow enters the sell side at the next refresh.
+Igloo's launch wallet holds **4.91B PENGU**, a company spending wallet holds **475.84M PENGU**, and two small grants hold **365.30M PENGU**. All of these already count as circulating, so a sale from them changes the owner without adding supply. A sale would still be felt in the market. Every one of these PENGU wallets can be watched on-chain. If the balance of a locked wallet falls between refreshes, the outflow enters the sell side at the next refresh.
 
 ## How PENGU compares to other meme coins
 
-Most large meme coins have no insider payouts at all. Dogecoin has no cap and pays miners a fixed 10,000 DOGE a block, a steady inflation that never ends. Shiba Inu and Pepe have no team payout calendar, so their supply only moves through burns. PENGU sits in between: a hard cap that can never be raised, like Pepe, but with almost a third of the original supply set aside for the Pudgy Penguins team and company and released on a calendar, which is closer to a venture-backed token than to a fair-launch meme coin.
+The biggest meme coins have no team unlock calendar. Dogecoin has no cap, and miners earn a fixed 10,000 DOGE in every block, so its supply rises by a steady amount each year. Pepe and Shiba Inu have a fixed supply with no insider payouts left to come, so only burns change it. PENGU has the hard cap of Pepe, but 29% of the original supply was set aside for the Pudgy Penguins team and company.
 
-Against tokens with team vesting, PENGU's mechanism is simple and visible. There is no buyback or fee burn to offset the PENGU unlocks, unlike exchange tokens that buy back and burn on a schedule. Every payout comes from named wallets that anyone can watch on Solana. The PENGU float grows by roughly 2% every 90 days, and the brand behind it, Pudgy Penguins, earns its money from toys and licensing rather than from the coin itself.
+That makes PENGU closer to TRUMP, another Solana meme coin with a large insider share released over several years. In both cases the thing to follow is the wallet, not the calendar. A calendar says when coins may move; the PENGU wallets show that much less has moved so far.
 
-The PENGU payout calendar runs to late 2028. At the current pace of about 456M PENGU a month, the 15.84B still held would take close to three more years to drain, so the PENGU float will keep rising unless Igloo slows the payouts or locks part of the reserve.
+Exchange tokens such as BNB work the other way round. They have a burn that removes coins on a schedule. PENGU has no burn and no buyback to set against its unlocks, so each payout adds to the float in full.
 
 ## What to watch in the next 90 days
 
-On Dec 17 2026 the next monthly payout is due, about **456M PENGU**; the grant wallets skipped their Nov 2026 slice, so a double payment like the one on Sep 17 2026 is possible.
+Around Jan 17, Feb 17 and Mar 17 2027 the main reserve should make its monthly payouts. The last three averaged about **204M PENGU** each.
 
-On Jan 17 2027 and Feb 17 2027 two more monthly payouts follow, about **456M PENGU** each.
+The grant wallets have skipped two months in a row. They paid a double amount on Sep 17 2026 after an earlier pause, so a catch-up payout of more than the usual **273M PENGU** is possible.
 
-The eight grant wallets holding **6.21B PENGU** have not moved since Jan 2026; any first payout from them would add a large new block of PENGU to the float.
+The eighteen quiet grant wallets hold **8.61B PENGU**. A first payout from them would be new, and it would speed up the growth of the PENGU float.
 
-After the Dec 15 2026 Abstract shutdown, watch whether Igloo says anything about the roughly 157.43M PENGU that sat on that chain, and whether it changes its plans for the PENGU reserve now that it is putting its focus back on Pudgy Penguins.
+Abstract entered limited service on Dec 15 2026 and has not named its final cutoff. A planned recovery contract would cover ETH and PENGU, but it still needs a governance vote.
 
 ## Summary
 
-PENGU, the Pudgy Penguins coin on Solana, can never be minted again, yet its circulating supply grew **+2.23%** in the 90 days to Dec 15 2026 as team and company wallets paid out **1.40B PENGU**. Nothing on the buy side offsets it: PENGU has no buyback, no fee burn and no staking. The next 90 days hold three dated payouts worth about **1.37B PENGU**, or **+2.18%**, and about **15.84B PENGU** still waits in team wallets. The key risk is that this overhang keeps reaching the market every month through 2028, while the cap of 76.72B existing PENGU is the ceiling on how far the float can ever grow.
+PENGU, the Pudgy Penguins coin on Solana, can never be minted again, yet its circulating supply grew **+1.52%** in the 90 days to Dec 25 2026 as locked team and company wallets released **885.73M PENGU**. PENGU has no buyback, no fee burn and no staking to offset that. The next 90 days should add about the same again. The key risk is the **18.33B PENGU** still locked: the wallets are behind their calendar, so payouts could speed up at any time before late 2028. The ceiling is the 76.72B PENGU that exist today.
 
-*MrNasdog Pressure Framework analysis of PENGU, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 15 2026.*
+*MrNasDog Pressure Framework analysis of PENGU, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 25 2026.*
