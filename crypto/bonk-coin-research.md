@@ -1,6 +1,6 @@
 ---
 title:         "BONK Supply & Demand: 0.00% Supply in 90 Days"
-description:   "BONK supply changes 0.00% over the next 90 days and 0.00% over a year (checked Dec 17 2026)."
+description:   "BONK supply changes 0.00% over the next 90 days and 0.00% over a year (checked Dec 26 2026)."
 canonical_url: "https://mrnasdog.com/research/bonk"
 content_type:  "coin_hub"
 tags:          ["crypto", "bonk", "bonk", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # BONK Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/bonk · checked Dec 24 2026*
+*Live page: https://mrnasdog.com/research/bonk · checked Dec 26 2026*
 
-BONK supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 17 2026).
+BONK supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 26 2026).
 
 - **Signal today:** negative (by the law of supply and demand)
 - **MrNasDog score:** 4/10 — supply 1.5/5, demand 2.5/5
@@ -34,7 +34,7 @@ Besides supply and demand, we track 2 price drivers for Bonk: 0 ▲ and 2 ▼ ri
 | Jun 30 2026 | 2,469 B BONK | 2,469 B BONK |
 | Sep 30 2026 | 2,469 B BONK | 869 B BONK |
 
-*Checked Dec 17 2026*
+*Checked Dec 26 2026*
 
 ### ▼ Launchpad share
 
@@ -49,17 +49,17 @@ Share grows → price up · Share shrinks → price down. Today: the price-down 
 | Jun 2026 | 0.86% |
 | Sep 2026 | 0.38% |
 
-*Checked Dec 17 2026*
+*Checked Dec 26 2026*
 
 ## Supply — new BONK in the next 90 days
 
-No new BONK can be made, and burns take only a sliver out: 214.21M BONK burned in 90 days, supply down 0.0002%.
+No new BONK can be made, and burns take only a sliver out: 208.85M BONK burned in 90 days, supply down 0.0002%.
 
 Over the next 90 days BONK supply changes 0.00%; across a full year, 0.00%. That puts supply at 1.5/5 (meme coin).
 
 ## Who wants Bonk right now
 
-People's appetite for Bonk is **modest**: 2.5/5, ranked #46 of 111.
+People's appetite for Bonk is **modest**: 2.5/5, ranked #45 of 111.
 
 The members-only part of BONK's demand section is not included.
 
@@ -67,31 +67,31 @@ The members-only part of BONK's demand section is not included.
 
 ### Is BONK inflationary or deflationary?
 
-As of Dec 17 2026, BONK supply moves 0.00% in 90 days and 0.00% in a year, so BONK is about flat. What is created and what is removed roughly match.
+As of Dec 26 2026, BONK supply moves 0.00% in 90 days and 0.00% in a year, so BONK is about flat. What is created and what is removed roughly match.
 
 ### What is the BONK inflation rate in 2026?
 
-BONK supply shrinks 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 17 2026).
+BONK supply shrinks 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 26 2026).
 
 ### When is the next BONK token unlock?
 
-No dated BONK unlock is scheduled in the next 90 days (checked Dec 17 2026).
+No dated BONK unlock is scheduled in the next 90 days (checked Dec 26 2026).
 
 ### Is any BONK burned or bought back?
 
-Yes. In our count, about 167M BONK is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 17 2026). How it works: Burns removed 214.21M BONK from Sep 18 to Dec 17 2026, worth about $420 at today's price; one buy-and-burn wallet did 47.53M of it on Sep 21 2026.
+Yes. In our count, about 137M BONK is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 26 2026). How it works: Burns removed 208.85M BONK from Sep 27 to Dec 26 2026, worth about $400. A new launch site burned 71.99M of it on Dec 25 2026, then began saving its BONK instead.
 
 ### Where does new BONK supply come from?
 
-Almost no new BONK reaches the market over the next 90 days (checked Dec 17 2026). No new BONK can ever be made: the mint was switched off for good, vesting ended at the end of 2025, and coins held by Bonk, Inc. and BonkDAO already count as circulating.
+Almost no new BONK reaches the market over the next 90 days (checked Dec 26 2026). No new BONK can ever be made and nothing is left to unlock. Coins held by Bonk, Inc., including 1.60T BONK behind a $3M loan, already count as circulating.
 
 ### How much BONK is in circulation?
 
-BONK has about 88T coins in circulation as of Dec 17 2026; the next 90 days change that by 0.00% (0.00% over a year).
+BONK has about 88T coins in circulation as of Dec 26 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does BONK have more new supply than WLFI, VIRTUAL or CFX?
+### Does BONK have more new supply than WLFI, PENDLE or CFX?
 
-Over the next 90 days (checked Dec 17 2026): BONK 0.00%, WLFI +0.01%, VIRTUAL +0.04%, CFX +0.42%. BONK has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 26 2026): BONK 0.00%, WLFI +0.01%, PENDLE +1.60%, CFX +0.42%. BONK has the least new supply of these 4 coins.
 
 ## Go deeper on Bonk
 

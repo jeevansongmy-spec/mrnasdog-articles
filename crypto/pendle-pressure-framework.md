@@ -1,6 +1,6 @@
 ---
 title:         "PENDLE Inflation Analysis · December 2026 · Mixed last 90D · projected to grow"
-description:   "PENDLE supply rose +0.36% in 90 days with nothing minted, as old vePENDLE locks ended. Next 90 days: +2.66%, while the fee buyback goes only to stakers."
+description:   "PENDLE supply rose +0.35% in 90 days with nothing minted, as old vePENDLE locks ended. Next 90 days: about +1.60%, while the fee buyback burns no coins."
 canonical_url: "https://mrnasdog.com/research/pendle/inflation"
 tags:          ["crypto", "pendle", "defi", "inflation"]
 published:     true
@@ -12,56 +12,62 @@ Originally published at [PENDLE Inflation Analysis · December 2026 · Mixed las
 <!-- main-page -->
 ➜ Start with the Pendle coin page for the short answer (should you buy PENDLE?) and its price drivers: [mrnasdog.com/research/pendle](https://mrnasdog.com/research/pendle)
 
-PENDLE supply grew a little in the last 90 days and should grow faster in the next 90. Pendle minted no new PENDLE between Sep 17 and Dec 16 2026, yet **628,916 PENDLE** reached the market from ending vePENDLE locks and the team wallet, while the fee buyback of **577,984 PENDLE** went to stakers instead of a burn, so the net change was **+0.36%** against a market-wide reading of **+0.26%**. About **4.62M PENDLE** could reach the market in the next 90 days, **+2.66%**, mostly from vePENDLE locks that end in late December and January.
+PENDLE supply is growing slowly, and the growth comes from old locks, not from new coins. Between Sep 27 and Dec 26 2026 Pendle minted nothing, but **616,717 PENDLE** reached the market from ended vePENDLE locks and the team wallet. The fee buyback bought **695,715 PENDLE** and passed it to stakers without burning any, so supply rose **+0.35%**, against a market-wide reading of **+0.23%**. The next 90 days look faster, at about **+1.60%**, and PENDLE has no fixed supply cap.
 
 ## The verdict, in one paragraph
 
-From Sep 17 to Dec 16 2026, the PENDLE ledger shows **628,916 PENDLE** of new supply and nothing taken out, a net change of **+0.36%** of the **174.14M** PENDLE in circulation. The market-wide supply reading for the same stretch is **+0.26%**, a gap of **0.11 percentage points**, and the PENDLE coin page carries no warning note. The next 90 days look heavier: **4.62M PENDLE**, or **+2.66%**, because large vePENDLE locks taken two years ago now run out. The short label for Pendle today: no printing press running, but a slow unlock of coins that were locked away.
+In the 90 days to Dec 26 2026, **616,717 PENDLE** entered circulation and **0 PENDLE** left it for good. That is a net change of **+0.35%** on the **174.31M PENDLE** in circulation. The market-wide supply reading for the same stretch is **+0.23%**, a gap of **0.13 percentage points**, so the PENDLE coin page carries no warning note. For the next 90 days we count about **2.79M PENDLE**, or **+1.60%**. In one line: Pendle is a token with its mint resting and its old locks running out.
 
 ## Sell pressure: where new PENDLE comes from
 
-Protocol inflation was **0** in the window. The PENDLE token can mint new weekly rewards, but only when Pendle's incentives wallet claims them, and it last did so on Mar 24 2025. Total supply stayed at **281.53M PENDLE** from start to end. The unclaimed rewards keep building, though: about **10.84M PENDLE** could be minted in a single claim today, and the pile grows by about **107K PENDLE** a week at the token's built-in rate of about 2% a year.
+Protocol inflation was **0**. The PENDLE token has a built-in weekly reward, about 2% a year, but coins only appear when Pendle's incentives wallet claims them. The last claim was in March 2025. Total supply was **281.53M PENDLE** on Sep 27 2026 and exactly the same on Dec 26 2026.
 
-Vesting unlocks were **0**. Pendle's team and early investors finished vesting years ago, so no vesting calendar is left to drain.
+The rewards nobody has claimed do not disappear. About **10.95M PENDLE** is now waiting, and roughly **111K PENDLE** joins the pile every week. It is not in circulation and not in total supply, so it is easy to miss.
 
-Foundation and unscheduled unlocks came to **35,000 PENDLE**. The Pendle team wallet sent that amount to an exchange on Oct 26 2026, the latest in a batch it sends about every two months. Pendle's treasury wallet sent nothing during these 90 days, but in the year before it paid out **4.45M PENDLE**, mostly to the wallet that funds rewards for liquidity providers. At the pace of the past year, treasury and team payouts would add about **1.23M PENDLE** in the next 90 days.
+Vesting unlocks were **0**. Pendle's team and investor coins finished vesting by September 2024, so there is no cliff left on the calendar.
 
-The biggest source of new PENDLE is old locks ending. vePENDLE let holders lock PENDLE for up to two years for voting power and a share of fees; Pendle stopped new locks on Jan 29 2026, so the pool can only shrink. Holders took out **593,916 PENDLE** between Sep 17 and Dec 16 2026. Locks holding about **3.39M PENDLE** end between Dec 17 2026 and Mar 11 2027, and another **1.93M PENDLE** has already ended without being withdrawn.
+Foundation and unscheduled unlocks came to **93,000 PENDLE**, all from the Pendle team wallet: **35,000** on Oct 26 2026, which went on to an exchange the same day, and **58,000** on Dec 24 2026. This wallet has sent a batch about every two months through 2026, so we count one more, about **72K PENDLE**, around late February 2027. Pendle's treasury wallet sent nothing. It paid out **4.35M PENDLE** over the past year in 12 uneven steps, but the last one was on Sep 14 2026.
+
+Ended locks are the main source of new PENDLE. vePENDLE was Pendle's old system: holders locked PENDLE for up to two years to get votes and a share of fees. Pendle closed it to new locks on Jan 29 2026, so coins can only come out. Holders withdrew **523,717 PENDLE** in the window. Locks holding another **2.72M PENDLE** end between Dec 31 2026 and Mar 25 2027. On top of that, **2.55M PENDLE** has already unlocked and is still sitting in the contract, waiting for its owners.
 
 ## Buy pressure: where new PENDLE goes
 
-Pendle runs a real buyback: 80% of its main fees buy PENDLE on the open market every two weeks. Between Sep 17 and Dec 16 2026 it bought **577,984 PENDLE** for about **$1.03M**. The buyback still counts as **0** on the supply ledger, because the bought PENDLE is staked and handed to sPENDLE holders rather than burned. sPENDLE can be turned back into PENDLE after 14 days, so those coins stay in circulation.
+The programmatic buyback is real, but it counts as **0** here. Pendle spends 80% of its main fees on buying PENDLE in two-week rounds. Six rounds between Oct 6 and Dec 19 2026 bought **695,715 PENDLE** for about **$1.00M**. Every coin went into sPENDLE, the staking token, and on to stakers. A staker can turn sPENDLE back into PENDLE after 14 days, so the bought coins never leave circulation.
 
-The protocol fee burn is **0**: the PENDLE token has a burn switch, and it is off. A Foundation buy is **0**, because no Pendle treasury wallet bought PENDLE in the window. New long-term locks are **0** too, since vePENDLE takes no new deposits, and sPENDLE staking (about **30.50M PENDLE**, down from **35.12M** at the start of the window) is liquid enough to count as circulating.
+The protocol fee burn is **0**, because burning is switched off in the PENDLE token. A Foundation buy is **0** as well: the treasury, ecosystem and team wallets received no PENDLE in the window. New long-term locks are also **0**. vePENDLE is closed, and sPENDLE staking is too flexible to count as a lock. It also shrank, from **35.51M** to **29.24M PENDLE**, as large holders unstaked in October and December.
 
 ## Foundation and overhang
 
-Pendle's treasury wallet holds **19.75M PENDLE** and pays out to the rewards wallet about once a month in normal times. The ecosystem fund holds **16.12M PENDLE** and last paid out on Apr 30 2026. The team wallet holds **7.73M PENDLE** and sends a batch to an exchange about every two months. vePENDLE still holds **63.10M PENDLE**, with most of it ending around Jan 20 2028 (about **32.18M**) and Mar 2 2028 (about **12.76M**).
+Three Pendle wallets hold **43.55M PENDLE** outside circulation. The treasury wallet has **19.75M**, the ecosystem fund has **16.12M** and last paid out on Apr 30 2026, and the team wallet has **7.68M**. None of them has a public release schedule.
 
-The largest single risk is the unclaimed reward pile of about **10.84M PENDLE**. It is not in any wallet yet, but the incentives wallet can mint it in one transaction, which would add about 6% to circulating supply in a day. The staking contract that receives the buyback holds **30.50M PENDLE** and already counts as circulating. We read every one of these balances straight from the chain, and if any of them falls between our checks, the coins that left will show up as new supply on the PENDLE coin page.
+The vePENDLE contract holds far more, **63.03M PENDLE**. Most of that is not close: about **32.18M** unlocks on Jan 20 2028 and about **12.76M** on Mar 2 2028. That last block belongs to Penpie, a project built on Pendle. The staking contract, where the buyback ends up, holds **29.24M PENDLE** and already counts as circulating.
+
+The overhang to respect most is the unclaimed reward pile of **10.95M PENDLE**. Two of four signers on Pendle's incentives wallet could mint it in one transaction, and circulating supply could rise by about 6%. We re-read these balances at every check. If one of them falls, the coins that left are added to the sell side of the PENDLE page.
 
 ## How PENDLE compares to other DeFi tokens with buybacks
 
-Many DeFi tokens now buy themselves back from fees, but they differ in where the bought coins end up. Some burn them, which shrinks supply for good. Others park them in a treasury that the market data no longer counts. Pendle does neither: the bought PENDLE goes to stakers, so it rewards holders without taking coins out of circulation. For a supply ledger, that makes Pendle's buyback a transfer from sellers to stakers, not a cut in supply.
+A buyback can do three different things to supply. If the project burns the coins, supply falls for good. If it stores them in a locked treasury, supply falls for as long as they stay there. If it hands them to stakers, as Pendle does, supply does not change at all. PENDLE stakers earn more, but a holder looking for a shrinking token will not find one here.
 
-Pendle also differs from tokens that still pay rewards by printing. Its token code allows about 2% a year of new PENDLE, but the team has left that tap closed since March 2025 and funds rewards from coins it already holds. Compared with vote-locking designs that keep running, Pendle is in the middle of winding one down: the old vePENDLE locks drain on a fixed calendar into 2028, and each big lock end lands on the market as fresh supply.
+Rewards are the second difference. Many DeFi tokens still print coins every week to pay liquidity providers. Pendle could do the same under its token rules, yet it has paid from coins minted earlier and cut the size of those rewards sharply in 2026. That is why PENDLE inflation is low today, and also why the unclaimed pile exists.
+
+The third difference is the lock. Vote-locking tokens usually see new locks replace old ones, so the locked total holds up. vePENDLE has no new locks coming in. Its end dates are fixed on-chain through March 2028, which makes PENDLE supply growth unusually easy to see in advance.
 
 ## What to watch in the next 90 days
 
-Dec 24 2026: vePENDLE locks holding about **644,616 PENDLE** end.
+Dec 31 2026: the biggest lock end of the period, about **1.13M PENDLE**.
 
-Dec 31 2026: the largest lock end of the quarter, about **1.13M PENDLE**.
+Jan 28 2027: the second big one, about **1.10M PENDLE**. The other lock ends before Mar 26 2027 add up to about **0.48M PENDLE**.
 
-Jan 28 2027: another large lock end, about **1.10M PENDLE**.
+Late February 2027: the next team wallet batch, if the two-month rhythm holds.
 
-Any claim of the unclaimed weekly rewards, about **10.84M PENDLE** today, would be the biggest supply event on this page; nothing in Pendle's governance or token settings points to one yet.
+Mar 31 2027: the new date Penpie proposes for signing its settlement papers with Pendle, in a vote that ends on Dec 29 2026. The deal does not open Penpie's 12.76M PENDLE lock early; that lock still ends on Mar 2 2028.
 
-The next treasury payout to the rewards wallet: the last one was on Sep 13 2026, the longest pause in a year.
+Any day: a claim of the **10.95M PENDLE** reward pile, or a first treasury payout since Sep 14 2026. Either one would change this reading at once.
 
 ## Summary
 
-PENDLE supply grew **+0.36%** in the 90 days to Dec 16 2026 and is set to grow about **+2.66%** in the next 90, even though Pendle minted no new coins. The new supply comes from vePENDLE locks that are running out and from treasury and team payouts, while the fee buyback of **577,984 PENDLE** goes to stakers and does not take coins out of circulation. The key risk is an unclaimed reward pile of about **10.84M PENDLE** that one transaction could mint. There is no fixed cap on PENDLE: its token code allows about 2% new supply a year whenever rewards are claimed.
+PENDLE supply rose **+0.35%** in the 90 days to Dec 26 2026 and is on course for about **+1.60%** in the next 90, although Pendle minted no coins. The new supply is old vePENDLE locks ending, with a small part from the team wallet. Pendle's fee buyback bought **695,715 PENDLE**, but it pays stakers and burns nothing, so it does not offset that supply. The key risk is **10.95M PENDLE** of unclaimed rewards that Pendle can mint at any time, and PENDLE has no hard cap to stop it.
 
 ---
 
-*MrNasdog Pressure Framework analysis of PENDLE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 16 2026.*
+*MrNasdog Pressure Framework analysis of PENDLE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 26 2026.*

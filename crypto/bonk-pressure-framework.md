@@ -1,6 +1,6 @@
 ---
 title:         "BONK Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "BONK supply is flat: no new BONK can ever be made, nothing left to unlock, and 214.21M BONK burned from Sep 18 to Dec 17 2026, about −0.0002% in 90 days."
+description:   "BONK supply is flat: no new BONK can ever be made, nothing is left to unlock, and 208.85M BONK were burned from Sep 27 to Dec 26 2026, −0.0002% in 90 days."
 canonical_url: "https://mrnasdog.com/research/bonk/inflation"
 tags:          ["crypto", "bonk", "solana", "memecoin"]
 published:     true
@@ -12,56 +12,58 @@ published:     true
 
 # BONK Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-BONK supply is flat in practice. No new BONK can ever be made, nothing is left to unlock, and from Sep 18 to Dec 17 2026 burns destroyed **214.21M BONK** out of **87.99T**, a net change of about **−0.0002%** in 90 days. An independent tracker reads the same window at **−0.09%**; both say Bonk's supply is roughly steady, and the next 90 days should look the same.
+BONK supply is roughly steady, and it can never grow. Nobody can create new BONK, nothing is left to unlock, and burns took out **208.85M BONK** from Sep 27 to Dec 26 2026. Against **87.99T BONK** in circulation, that is a net change of about **−0.0002%** in 90 days; an independent market reading shows **−0.16%**, also close to zero.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 17 2026, BONK supply fell by a net **−0.0002%**: zero new BONK created, minus **214.21M BONK** burned, on a circulating supply of **87.99T BONK**. An independent market-data tracker puts the same window at **−0.09%**, a gap of about **0.09 percentage points**, so the BONK coin page carries no warning note. For the next 90 days we expect about **166.68M BONK** burned, or about **−0.0002%** again, because the one buy-and-burn wallet has no schedule and is not counted forward. The label that fits Bonk today: a **fixed-supply meme coin with a burn too small to matter**, where the price is set by demand alone.
+In the 90 days to Dec 26 2026, sell pressure from new BONK was **0** and burns were **208.85M BONK**, so the net change was about **−0.0002%**. The independent reading of the same period is **−0.16%**, a gap of about **0.16 percentage points**, and the BONK coin page carries no warning note. For the next 90 days we expect about **136.85M BONK** burned and again a change of about **−0.0002%**. The label that fits Bonk is a **fixed-supply meme coin**: the burn is real, but far too small to help a holder.
 
 ## Sell pressure: where new BONK comes from
 
-New BONK comes from nowhere. Protocol inflation is **0**: the BONK token on Solana has no mint authority, so nobody, not the team, not BonkDAO and not Bonk, Inc., can ever create another BONK. That is a hard rule written into the token itself, not a promise.
+Protocol inflation is **0**. BONK is a token on Solana, and the right to mint it was given up for good. The team, BonkDAO and Bonk, Inc. are all in the same position as any holder: they can buy BONK or sell BONK, but they cannot make it.
 
-Vesting unlocks are **0** as well. The early contributors' 3-year BONK vesting ended at the end of 2025, and every BONK that exists already counts as circulating, so no cliff or monthly release is waiting.
+Vesting unlocks are **0**, because BONK is fully unlocked. The coins that exist and the coins that circulate are the same **87.99T**, so there is no cliff on the calendar and no monthly release to plan around.
 
-Foundation and unscheduled unlocks are **0**. The wallets tied to Bonk, such as Bonk, Inc.'s treasury and the BonkDAO accounts, hold coins that are already part of the circulating supply, so even if they sell, no new BONK reaches the market. The last row, long-term locked or bankruptcy, is also **0**: no court estate or long lock holds BONK outside circulation.
+Foundation and unscheduled unlocks are **0**. Large BONK holders do exist, and a section below names them, but their coins are already counted as circulating. If they sell, the price can feel it, yet the supply does not change. Long-term locks and bankruptcy estates are also **0**: none holds BONK outside circulation.
 
 ## Buy pressure: where new BONK goes
 
-All of Bonk's buy side is burning. The programmatic buyback row is **47.53M BONK**: on Sep 21 2026 a buy-and-burn wallet received about **156 dollars** in stablecoins, bought 47.53M BONK and destroyed it the same day. That wallet fired only once before, on Jul 11 2026, and has not moved since Sep 21, so with no public schedule we count **0** for it in the next 90 days.
+The programmatic buyback row is **71.99M BONK**, and all of it happened on one afternoon. On Dec 25 2026 a new Solana launch site called bonkit opened for trading. It says half of its trading fees go to buying BONK. Its wallet burned **9.98M BONK** and then **62.01M BONK** about an hour apart.
 
-The fifth row, burns by holders and apps, is the larger part: **166.68M BONK** between Sep 18 and Dec 17 2026. Most of it is hundreds of tiny clean-ups a day, when wallets burn leftover BONK to close empty accounts, plus a few larger burns, the biggest about **30.9M BONK** on Oct 18 2026. At a BONK price near **$0.00000196**, the whole 90-day burn of **214.21M BONK** is worth about **$420**.
+Then the rule changed. Three hours later the same share of fees started going into a holding wallet instead of being burned. By Dec 26 2026 that wallet had collected about **3.99B BONK**, worth about **$7,800**, and nothing had left it. Saved BONK still counts as circulating, so the row for the next 90 days is **0**. The flow is also fading fast: the wallet took in about 1.19B BONK in its best hour on Dec 25 and about 13M in an hour a day later.
 
-The protocol fee burn row is **0**, because Solana fees are paid in SOL and BONK has no fee burn of its own. The foundation buy row is **0**: Bonk, Inc. says it wants to own 5% of all BONK, but coins it buys stay in circulation, and it had only **$90,507** in cash on Sep 30 2026. The Bonk apps, the trading bot, the casino and the launchpad, describe fee-funded buying and burning, yet the BONK supply fell by far less than those fee flows would suggest, so what they buy and keep stays in circulation. New long-term locks are **0**.
+The fifth row, burns by holders and apps, is **136.85M BONK**. Most of it is housekeeping: people burn a few leftover coins so they can close an empty account and get a little SOL back. On Dec 1 2026, for example, dozens of wallets did this within minutes of each other. The biggest day was Oct 18 2026, with about **30.9M BONK**. At a price near **$0.00000195**, all **208.85M BONK** burned in the 90 days is worth about **$400**.
+
+The protocol fee burn is **0**, since Solana fees are paid in SOL. The foundation buy row is **0** too. BONK.fun, the best-known Bonk launchpad, used to burn BONK with its fees, but that stopped on Dec 3 2025 and the money now goes to Bonk, Inc. to buy BONK, which stays in circulation. New long-term locks are **0**.
 
 ## Foundation and overhang
 
-Bonk has no foundation that sells on a timetable, but three Bonk-linked holders are worth watching. The first is Bonk, Inc., the Nasdaq-listed company that holds BONK: it reported **$3.37M** of digital assets on Sep 30 2026, down from **$17.98M** at the end of 2025, after a **$7.35M** loss on exchanging digital assets in the third quarter. We check its filings every two weeks.
+The holder to know is Bonk, Inc., a company listed on Nasdaq under BNKK. It owned **2.47T BONK** on Jun 30 2026, about 2.8% of all BONK. On Sep 9 2026 it handed **1.60T BONK** to a trading firm as security for a **$3M** loan that is due on Sep 9 2027, and the firm is allowed to use those coins. At today's BONK price the coins it handed over are worth about **$3.1M**, barely more than the loan. The company had **$90,507** in cash on Sep 30 2026 and told investors there is serious doubt it can keep going. We check its filings every two weeks.
 
-The second is BonkDAO. Its treasury holds just **6 BONK** after governance vote BIP #76 sent **4.43T BONK** to an outside wallet on Jul 6 2026; those coins have since left that wallet, and no recovery has been announced. Members' voting deposits hold about **263.89M BONK**. The third is the wallet that pays for the buy-and-burn, holding about **5.76M BONK** on Dec 17 2026. We read the on-chain wallets every day.
+BonkDAO, the community treasury, is empty: **6 BONK** are left after a hostile vote sent **4.43T BONK** to an outside wallet on Jul 6 2026. Members' voting deposits hold about **263.89M BONK**. Two smaller wallets matter for burns: the bonkit holding wallet with about **3.99B BONK**, and a wallet that has paid for earlier burns with about **5.76M BONK**. We read these wallets on the chain at every check.
 
-All of these coins already count as circulating, so none of them can add new supply. If any of these balances falls between our checks, the outflow goes into the BONK ledger at the next refresh, and the coin page will say so.
+None of these coins would be new supply, because all of them already circulate. If one of these balances falls between our checks, the outflow goes into the BONK ledger at the next check.
 
 ## How BONK compares to other meme coins
 
-Among the big dog meme coins, Bonk sits at the fixed-supply end. Dogecoin pays miners a fixed **10,000 DOGE** per block with no cap, so DOGE supply grows by billions of coins a year. BONK can never grow at all, because its mint authority is gone. On supply alone, BONK is the tighter of the two, though neither has anything like a business behind its price.
+Dogecoin is the opposite design. Every Dogecoin block pays a miner **10,000 DOGE**, forever, so DOGE holders are diluted a little each year. BONK holders are not diluted at all, because BONK cannot be minted.
 
-Shiba Inu and Pepe are closer cousins: fixed supplies with no new coins. Like Bonk, Shiba Inu relies on burns that are tiny next to its total, so its supply barely moves. Pepe has no burn programme at all. Bonk's difference is the cluster of apps around it, the trading bot, the launchpad and the casino, that talk about buying and burning BONK; on the chain, though, the burn in the last 90 days was a rounding error.
+Shiba Inu and Pepe sit closer to BONK: a fixed number of coins, all out from early on. Shiba Inu, like BONK, has a community that follows every burn, and in both cases the burns are tiny beside a supply counted in the trillions. The one BONK burn that really moved supply was in December 2024, when about **1.69T BONK** was destroyed in one go. That is about 8,000 times the last 90 days.
 
-The practical point for a BONK holder: dilution is not the risk here. With supply flat, BONK's price depends almost entirely on whether people want to buy it, and on whether large holders such as Bonk, Inc. decide to sell coins that already circulate.
+What sets BONK apart is the group of apps around it: a trading bot, launchpads, a casino, a card game. They create real BONK buying at times, but most of what they buy is kept or passed on, not destroyed. For BONK, watch who is buying and who is forced to sell, not the supply number.
 
 ## What to watch in the next 90 days
 
-**Dec 25 2026**: BONK turns four. In December 2024 the community marked the holiday with a burn of about 1.69T BONK; no burn has been announced for this year as of Dec 17 2026, but a large one would show up in the ledger at once.
+**The bonkit wallet**: about 3.99B BONK sat there on Dec 26 2026. Burning it would be the largest BONK burn in months, though still under 0.005% of supply; selling it would add pressure. The site is days old and unproven.
 
-**Bonk, Inc.'s court award**: a federal jury returned a **$95.8M** trade secret verdict, with judgment entered Dec 10 2026, and Bonk, Inc. says its share could be about **$28.74M**. Collection is uncertain and post-trial motions are coming; if money does arrive, watch whether any of it buys BONK.
+**Bonk, Inc.'s loan**: with 1.60T BONK standing behind $3M, a lower BONK price would leave the loan short of cover. Any change should show up in a company filing.
 
-**The buy-and-burn wallet**: it fired on Jul 11 2026 and Sep 21 2026. A third firing would add to the burn, though at recent sizes it would still be under one ten-thousandth of a percent of supply.
+**The $95.8M court case**: Bonk, Inc. said on Dec 17 2026 that it is entitled to 30% of a jury award over a drink formula. The money is not collected yet; if it comes, it could ease the company's need for cash.
 
-**The next quarterly holder report, likely late January 2027**: it should show the casino's first reported burns and whether Bonk, Inc. bought or sold BONK in the fourth quarter. Watch BonkDAO too, for any change to its 1% quorum and for news on the **4.43T BONK** taken in July.
+**Late January 2027**: the next quarterly BONK holder report is likely around then. It should show whether the casino, which promised up to 10% of its fees for buying and burning BONK, has burned anything yet.
 
 ## Summary
 
-BONK is a fixed-supply Solana meme coin: its mint authority is gone, so no new BONK can ever be created, and its vesting ended in 2025. Over the 90 days to Dec 17 2026, burns removed **214.21M BONK**, a net change of about **−0.0002%** on **87.99T** in circulation, so BONK supply is roughly steady. The main risk is not dilution but selling by holders whose coins already circulate, such as Bonk, Inc., which held **$3.37M** of digital assets on Sep 30 2026. The ceiling is hard: BONK supply can only stay where it is or shrink.
+BONK is a Solana meme coin with a supply that can only stay flat or shrink: no one can mint BONK and nothing is left to unlock. From Sep 27 to Dec 26 2026, burns removed **208.85M BONK**, about **0.0002%** of the **87.99T BONK** in circulation. The main risk for BONK is not new coins but large holders, above all Bonk, Inc., which has **1.60T BONK** tied to a $3M loan. The hard ceiling is today's supply.
 
-*MrNasDog Pressure Framework analysis of BONK, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 17 2026.*
+*MrNasDog Pressure Framework analysis of BONK, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 26 2026.*

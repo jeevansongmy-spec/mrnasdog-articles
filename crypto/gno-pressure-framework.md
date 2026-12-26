@@ -1,6 +1,6 @@
 ---
 title:         "GNO Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "GNO supply was flat over 90 days: no new GNO can be made, validators are paid from DAO coins, and the DAO kept the 29.8K GNO it bought. Net 0%, same next."
+description:   "GNO supply was flat at 0% over 90 days: the DAO bought 27.4K GNO but kept it, and 360K unlocked GNO held by the company stayed put. We expect 0% again."
 canonical_url: "https://mrnasdog.com/research/gno/inflation"
 tags:          ["crypto", "gno", "gnosis", "dao"]
 published:     true
@@ -11,60 +11,61 @@ Originally published at [GNO Inflation Analysis · December 2026 · Mixed flows 
 
 <!-- main-page -->
 The Gnosis coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/gno](https://mrnasdog.com/research/gno). Below: supply, line by line.
-GNO supply did not move in the 90 days from Sep 18 to Dec 17 2026: net change **0%**, and we expect **0%** again over the next 90 days. The token was created once, in 2017, and no new GNO can ever be made; the supply counted today is **3M**, of which about **2.64M** circulate. Sell side **0 GNO**, buy side **0 GNO**, and the market-wide supply reading for the same 90 days shows a change of about **−0.01%**, which agrees.
+
+GNO, the coin of Gnosis, had a flat supply from Sep 27 to Dec 26 2026: the net change was **0%**, with **0 GNO** on the sell side and **0 GNO** on the buy side. The market-wide reading for the same period, about **−0.004%**, agrees. GNO was made once, in 2017, no more can be made, and the counted total is **3M**, of which about **2.64M** circulate.
 
 ## The verdict, in one paragraph
 
-GNO is one of the rare coins where nothing was added and nothing was taken away. Over the 90 days to Dec 17 2026 our net figure is **0%**, the market-wide reading is about **−0.01%**, and the two sit less than a hundredth of a point apart, so the coin page carries no warning note. The label is “Mixed flows, supply roughly steady”. There is real activity around GNO: validators on Gnosis Chain were paid, the DAO bought GNO on the market almost every day, and about 295,300 GNO sits in staking. But every one of those coins already counted as circulating before it moved, so none of them changed how many GNO are out there.
+GNO supply changed by **0%** in 90 days, and we expect **0%** for the next 90. The market-wide reading is about **−0.004%**, a difference of only **0.004** points, so the coin page carries no warning note. That does not mean nothing happened. The DAO bought about **27,362 GNO**, sent 20,000 GNO to pay the people who stake, and moved coins between its own wallets. But all of those coins were already counted as circulating, before and after. GNO is a fixed-supply coin where the coins change hands and the count stays the same.
 
 ## Sell pressure: where new GNO comes from
 
-**Protocol inflation: 0 GNO.** The GNO token on Ethereum has no way to create new coins: all 10M were made when it launched in 2017, and the count still reads 10M. Gnosis Chain validators are paid in GNO, but that pay comes from the DAO treasury, which tops up the staking contract from coins it already holds. In the window the treasury sent **20,000 GNO** to the staking contract, on Oct 27 2026. The Gnosis team itself says this pay is funded by people who do not stake, and that cost is real for them, but it does not add a single coin to the supply.
+**Protocol inflation is 0 GNO.** The GNO token on Ethereum has no function that makes new coins. The 10M GNO made in 2017 are all there will ever be, and most of them are now burned or left out of the count. Gnosis Chain has its own copy of GNO, but each coin there is matched by one locked on Ethereum. Staking pays in GNO too, and that pay comes from the DAO, not from new coins. On Oct 27 2026 the DAO sent **20,000 GNO** to the staking contract for this.
 
-**Vesting unlocks: 0 GNO.** The DAO's 8-year vesting pot, running from November 2020 to November 2028, still holds **3.85M GNO**. Those coins sit outside the 3M supply: the DAO voted years ago to aim for a 3M total, and the last big claim from the pot, in January 2025, was burned rather than spent. Nothing left the pot between Sep 18 and Dec 17 2026.
+**Vesting unlocks are 0 GNO.** In November 2020 the DAO got an 8-year vesting contract. It still holds **3.85M GNO**, the same as 90 days ago. The DAO voted to bring the total supply down to 3M, so these coins are not part of the 3M. When the DAO last claimed from this contract, on Jan 30 2025, it burned what it took: about **3.15M GNO**.
 
-**Foundation and unscheduled unlocks: 0 GNO.** A second, smaller vesting contract from 2020 holds **360,411 GNO** for the team side. It finished vesting in November 2025, so it can be claimed any day, but its last claim was **50,000 GNO** on May 14 2025 and nothing moved in the window. With no public plan to claim, it books zero.
+**Foundation and unscheduled unlocks are 0 GNO.** The company behind Gnosis has its own contract from 2020, with **360,411 GNO** inside. The 5-year lock ended in November 2025, so the company can take the coins on any day. It took none in this window. Its last claim was **50,000 GNO** on May 14 2025, and it has shared no plan for the next one.
 
-**Long-term locked or bankruptcy: 0 GNO.** No court case or long-term lock holds GNO outside the circulating supply.
+**Long-term locked or bankruptcy coins are 0 GNO.** We found no court case and no other old lock that could release GNO.
 
 ## Buy pressure: where new GNO goes
 
-**Programmatic buyback: 0 GNO.** GNO has no automatic buyback. Fees on Gnosis Chain are paid in xDAI, a dollar coin, not in GNO. The team has said a fee share or a buyback tied to the coming rollup could follow later, but nothing has been voted.
+**The programmatic buyback is 0 GNO.** Gnosis has no rule that forces it to buy. When the DAO voted in August 2026 to turn Gnosis Chain into a rollup on Ethereum, the plan named a fee share or a buyback as ideas for later. Neither has gone to a vote.
 
-**Protocol fee burn: 0 GNO.** Nothing burns GNO automatically. The burn address held the same **3.15M GNO** on Sep 18 and on Dec 17 2026.
+**The protocol fee burn is 0 GNO.** People pay fees on Gnosis Chain in xDAI, a dollar coin, so a busy chain does not burn GNO. The company's own report counts 41.2M transactions from September to November 2026, up 36%, and the GNO burn address did not gain a single coin in our window.
 
-**Foundation buy: 0 GNO.** The DAO's treasury team did buy GNO: about **29,803 GNO** in the 90 days, most of it in small market orders through a buying wallet on Gnosis Chain that passes the coins to the treasury. The DAO keeps those coins rather than burning them, and the treasury already counts as circulating, so the buying supports the price without shrinking supply.
+**The foundation buy is 0 GNO on our count, even though the buying is real.** The DAO's treasury team bought about **27,362 GNO** in more than 6,000 small orders. Almost all of it was bought on Gnosis Chain, and about 427 GNO on Ethereum in early December. The coins then went to the DAO treasury. A burn would have cut supply by about 1%. A treasury wallet does not, because its coins still count as circulating.
 
-**New long-term lock: 0 GNO.** About **295,300 GNO** is staked on Gnosis Chain, down from about 311,800 at the start of the window. Staked GNO still counts as circulating, so staking takes nothing out.
+**New long-term locks are 0 GNO.** The staking contract holds about **295,300 GNO**, down from about 310,200 GNO on Sep 27 2026. Staked GNO is part of the circulating count, so it does not change supply in either direction.
 
 ## Foundation and overhang
 
-Three holders could change GNO supply or selling in the future. The first is the team-side vesting contract with **360,411 GNO**, fully vested and claimable at any time; if all of it were claimed at once, circulating supply would rise by about **13.7%**. It has not moved since May 2025.
+The company's **360,411 GNO** matters most. It is the only part of the 3M that does not circulate yet, and claiming all of it would raise the circulating supply by about **13.7%**. In April 2026 a co-founder said a meaningful part of the company's GNO is promised to staff, to be paid when the products reach user and revenue goals. If this balance falls, we count the coins as new supply at our next check.
 
-The second is the DAO's 8-year vesting pot with **3.85M GNO**, of which about **1.92M** could already be claimed. Those coins sit outside the 3M supply, and the DAO's own aim of a 3M total means a claim has so far been burned. A claim that was kept and spent instead would be new supply.
+The DAO's vesting contract comes second. Of its **3.85M GNO**, about **1.94M** can be claimed now if the DAO votes for it. It burned the last claim. If the DAO ever kept a claim and spent it, that would be new supply, and it would be larger than the company's share.
 
-The third is the DAO treasury itself, with about **1.25M GNO** on Ethereum and Gnosis Chain. Those coins already circulate: when the treasury pays validators or grants, the supply count does not change, though the coins can reach the market. The treasury has been a net buyer through this window, not a seller.
+The DAO's own wallets come third, with about **1.38M GNO**, more than half of all the GNO that counts as circulating. The pile grew in July 2026, when 92 holders gave back about 111,000 GNO, plus 48,000 of a staked version, for a share of the treasury. Those coins were not burned either. So the GNO that other people hold is much smaller than 2.64M suggests, and that may be one reason why a small amount of money can move the price a lot. If the DAO started to sell, supply would not change on paper, but buyers would feel it.
 
 ## How GNO compares to other proof-of-stake Layer 1 chains
 
-Most proof-of-stake chains pay validators with freshly created coins. Ethereum does it and burns part of each fee to offset some of it; Cardano pays stakers out of a reserve that was set aside at launch and is not yet counted as circulating. Both add real new supply every quarter.
+Ethereum and Solana pay the people who stake with new coins, and both burn part of their fees to win some of that back. Their supply moves every day. Gnosis Chain pays the same kind of reward from a treasury, so the bill does not show up as new GNO. It shows up as a treasury that gives coins away, and the plan the DAO approved in August 2026 says openly that people who do not stake are the ones who pay for it.
 
-Gnosis takes a different route. Its token cannot grow, so the DAO pays validators out of its own treasury, and that treasury is part of the circulating count. The cost of security therefore shows up as the DAO spending its reserve, not as a rising supply. That makes GNO look flat on supply while the DAO's pile slowly changes hands. It also ends soon: Gnosis Chain is set to give up its own validators and become a rollup that settles on Ethereum, and the staking pay stops with it.
+The buying side is different too. Some projects send every coin they buy to a burn address, and then the count really falls. GNO is bought and kept. That leaves the DAO free to use the coins again for staking pay or grants, so the buying is a support for the price today and not a promise about supply.
+
+GNO is also about to leave this group. Gnosis Chain plans to give up its own validators and settle on Ethereum. GNO would then look more like the coins of Ethereum rollups such as Arbitrum and Optimism: a voting coin that does not secure the chain. The staking pay would stop, and so would the need for the DAO to fund it.
 
 ## What to watch in the next 90 days
 
-**Dec 20 2026:** the old Gnosis Pay card stops working, as the company moves card users to partner programs. It touches no GNO supply, but it changes how much the chain is used.
+**The date of the relaunch.** The company says Gnosis Chain will relaunch in spring 2027, but no day is set. On that day about **295,300 GNO** in staking becomes free. It already counts as circulating, so our number stays at 0%, but some owners may want to sell.
 
-**Early 2027:** the next quarterly update from the DAO's treasury team, which reports how much GNO it bought. The last one, on Oct 13 2026, reported about 7,800 GNO bought in the July to September quarter.
+**The company's contract.** Any claim from the 360,411 GNO adds new supply on the same day. It is the only thing on this list that would change our supply number by itself.
 
-**Spring 2027:** Gnosis Chain is set to relaunch as a rollup on Ethereum, which retires its validators and frees about 295,300 staked GNO. Those coins already circulate, so the supply count does not change, but more liquid GNO could reach the market around that date.
+**The DAO's buying.** The treasury team said it bought about 7,800 GNO from July to September 2026. Our count for the last 90 days is far higher, so its next update, likely in January 2027, should show a bigger number.
 
-**Any day:** a claim from the team-side vesting contract (360,411 GNO) or a kept claim from the DAO's 8-year pot would be the one thing that adds real new supply. Neither has a public date.
+**A vote on what GNO is for.** Once staking ends, holders need a new reason to own GNO. A plan for a fee share or a buyback has been promised for later, and a plan with a burn would be the first thing to shrink the supply since January 2025.
 
 ## Summary
 
-GNO supply was flat over the 90 days to Dec 17 2026, at **0%**, and we expect the same for the next 90 days.
+GNO supply was flat at **0%** over the 90 days to Dec 26 2026, and we expect **0%** for the next 90 days. No new GNO can be made, and the counted total is 3M. The DAO bought about **27,362 GNO** but kept it, so the circulating supply stayed near 2.64M. The main supply risk is the **360,411 GNO** that the company behind Gnosis can claim on any day, which would raise circulating supply by about 13.7%.
 
-No new GNO can be created; validator pay and the DAO's buying of about 29,803 GNO only moved coins that already circulate.
-
-The risks to watch are two vesting pots, 360,411 GNO claimable today and 3.85M GNO kept outside the supply, and about 295,300 staked GNO that the rollup move in spring 2027 sets free.
+*MrNasDog Pressure Framework analysis of GNO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 26 2026.*
