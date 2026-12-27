@@ -1,6 +1,6 @@
 ---
 title:         "ZEC Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "Zcash made 161,491 new ZEC in 90 days, about 1,800 a day, and removed just 49 ZEC through fees. Supply up +0.94%; 50,000 ZEC must leave by Jan 16 2027."
+description:   "Zcash made 161,554 new ZEC in 90 days, about 1,800 a day, and removed just 57 ZEC in fees. Supply up +0.94%; a 50,000 ZEC removal is due by Jan 16 2027."
 canonical_url: "https://mrnasdog.com/research/zec/inflation"
 tags:          ["crypto", "zec", "zcash", "privacy"]
 published:     true
@@ -12,56 +12,60 @@ published:     true
 
 # ZEC Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-ZEC supply is still growing at a steady pace. From Sep 19 to Dec 18 2026 Zcash created **161,491 ZEC** in block rewards, while a new fee removal took out only **49 ZEC**, so supply rose a net **+0.94%** in 90 days. Zcash has a hard cap of **21M ZEC** and no vesting, and an independent tracker reads the same 90 days at **+0.80%**. The next 90 days should land lower, near **+0.65%**, because **50,000 ZEC** must leave the supply by Jan 16 2027.
+ZEC supply is growing slowly and steadily. From Sep 28 to Dec 27 2026 Zcash blocks created **161,554 ZEC**, while fee removals took out only **57 ZEC**, so supply rose a net **+0.94%** in 90 days; an independent tracker reads **+0.87%**. Zcash has no vesting and can never have more than **21M ZEC**. The next 90 days should be lower, near **+0.65%**, if the community grants fund takes **50,000 ZEC** out of the supply by Jan 16 2027 as planned.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 18 2026, ZEC supply grew by a net **+0.94%**: about **161,491 ZEC** of new block rewards, against **49 ZEC** taken out of the supply through fees, on a circulating supply of **17.10M ZEC**. An independent market-data tracker puts the same window at **+0.80%**, a gap of **0.14 percentage points**, so the ZEC coin page carries no warning note. For the next 90 days we expect the same flow of new coins, about **161,758 ZEC**, against about **50,104 ZEC** leaving the supply, for a net near **+0.65%**. The label that fits Zcash today: a **capped proof-of-work coin with steady miner issuance**, now starting to take small amounts back out of its own supply.
+In the 90 days to Dec 27 2026, ZEC supply grew by a net **+0.94%**. Blocks created about **161,554 ZEC** and fees removed about **57 ZEC**, on a circulating supply of **17.10M ZEC**. An independent market tracker shows **+0.87%** for the same period, a gap of **0.08 percentage points**, so the ZEC coin page carries no warning note. For the next 90 days we expect about **161,783 ZEC** of new coins and about **50,101 ZEC** leaving the supply, for a net near **+0.65%**. If the big January removal is delayed, the number is closer to **+0.95%**. A fair label for Zcash today: a **capped proof-of-work coin with steady new supply**.
 
 ## Sell pressure: where new ZEC comes from
 
-Protocol inflation is the only source of new ZEC. Every block pays a fixed reward in freshly created coins: 80% to the miner who found it and 20% to Zcash's own funding pots. Between Sep 19 and Dec 18 2026 that came to **161,491 ZEC**, close to **1,800 ZEC** a day.
+Protocol inflation is the only source of new ZEC. Each block creates a fixed number of coins: 80% goes to the miner, and 20% goes to Zcash's community funds. Between Sep 28 and Dec 27 2026 this came to **161,554 ZEC**, close to **1,800 ZEC** a day.
 
-The window held one big change. On Nov 6 2026 the NU7 upgrade made Zcash blocks three times faster, one every **25 seconds** instead of 75, and cut each block's reward to a third, from **1.5625 ZEC** to about **0.52 ZEC**. Payments confirm faster, but the number of new coins per day stays the same. Before the upgrade the chain made about **86,194 ZEC** in 48 days; after it, about **75,297 ZEC** in 42 days. Blocks have arrived almost exactly on time since then, so the next 90 days should bring about **161,758 ZEC**.
+The upgrade called NU7 changed the rhythm but not the amount. Since Nov 6 2026 a block arrives every **25 seconds** instead of 75, and each block creates about **0.52 ZEC** instead of **1.5625 ZEC**. Three times more blocks, each paying a third, gives the same number of coins per day. Before the switch the window saw about **70,070 ZEC** in 39 days; after it, about **91,484 ZEC** in 51 days. At the current pace the next 90 days bring about **161,783 ZEC**.
 
-Vesting unlocks are zero. Zcash never gave coins to investors or a team up front; every ZEC in existence came from mining. Long-term locked or bankruptcy supply is zero too: no estate or locked wallet holds ZEC outside the circulating supply.
+Vesting unlocks are zero, because no investor or team ever received locked ZEC. Unscheduled unlocks are zero too: the community funds hold plenty of ZEC, but those coins already count as circulating. No bankruptcy estate holds ZEC outside the supply either.
 
 ## Buy pressure: where new ZEC goes
 
-Zcash has no buyback, and no Zcash organization buys ZEC on the market, so both of those rows stay at zero. What Zcash does have, since Nov 6 2026, is a fee removal: **60%** of every transaction fee is taken out of the supply and saved in a reserve that will be paid back to miners slowly, starting in 2031. Fees on Zcash are tiny, a few cents per payment, so from Nov 6 to Dec 18 2026 this removed only about **49 ZEC**, around **1.2 ZEC** a day. At that pace the next 90 days take out about **104 ZEC**.
+Zcash has no buyback, and no Zcash organization buys ZEC on the market, so both of those rows are zero. The first real outflow is the fee removal. Since Nov 6 2026, **60%** of every transaction fee leaves the supply and goes into a reserve that will pay miners from 2031. People pay a few cents or less to send ZEC, so this took out about **57 ZEC** by Dec 27 2026, around **1.1 ZEC** a day. The next 90 days should remove about **101 ZEC**.
 
-The bigger item is new. The NU8 upgrade, live since Dec 17 2026, requires the Zcash Community Grants committee to remove **50,000 ZEC** from its treasury into the same reserve within 30 days, so by **Jan 16 2027**. Coinholders backed the plan with about **99.2%** of the coins that voted, in a poll that closed Nov 30 2026. Those coins leave the circulating supply on the day they move, and they come back only a little at a time over many years from 2031. The transfer is public on the chain; it had not happened yet on Dec 18 2026. We count it as a new long-term lock in the next 90 days.
+The second outflow is much bigger, but it has not happened yet. The rules that came with the NU8 upgrade on Dec 17 2026 tell Zcash Community Grants to move **50,000 ZEC** from its treasury into the same reserve within 30 days, so by **Jan 16 2027**. Holders who voted backed the plan with **99.2%** of their coins, and four of five community panels gave it a majority. We count it as a new long-term lock in the next 90 days, because the coins only return slowly from 2031.
 
-Two things look like locks but do not count. About **12,224 ZEC** still sits in Sprout, Zcash's oldest private pool, which NU7 froze on Nov 6 2026; those coins are still counted as circulating, so we book nothing for them. And companies holding ZEC, such as Cypherpunk with about **349,261 ZEC** at the end of November 2026, keep their coins inside the circulating supply, so their buying is demand, not a supply change.
+This step is still open to dispute. The upgrade itself does not force the transfer; people have to send it. By Dec 27 2026 the coins had not moved, and two community members had formally asked for a delay until their objections are answered. The organization that holds the money said in October 2026 that it needs both a yes vote and an accepted rule before it can act.
+
+Some large holdings look like locks but are not counted. About **12,224 ZEC** is stuck in Sprout, the oldest private pool, which stopped working on Nov 6 2026. Cypherpunk, a listed company, held about **349,261 ZEC** at the end of November 2026. Both amounts still count as circulating, so they do not change supply.
 
 ## Foundation and overhang
 
-Zcash has three community pots, and all of them already count as circulating. The largest is the coinholder-steered lockbox, which receives **12%** of every block reward and held about **83,474 ZEC** on Dec 18 2026; nothing has been paid out of it since its first payout in November 2025. That first payout, about **70,863 ZEC**, still sits in the coinholder grants wallet. Coinholders vote on grants from both, and grants paid out would move coins that are already counted.
+The biggest community fund is steered by votes of ZEC holders. It has two parts: a lockbox that receives **12%** of every block reward and held about **85,416 ZEC** on Dec 27 2026, and a grants wallet with about **70,863 ZEC**. Nothing has left the lockbox since its first payout in November 2025.
 
-The Zcash Community Grants treasury held about **96,625 ZEC** on Dec 2 2026, and **50,000 ZEC** of it is the amount due to leave the supply by Jan 16 2027. Its **8%** share of the block reward now goes into a new legal-defense lockbox instead. That lockbox opened on Dec 17 2026, held about **124 ZEC** at the end of the window and grows by about **144 ZEC** a day, with no way to spend it yet. Separately, the Zcash Foundation reported about **85,412 ZEC** on Mar 31 2026. Grants or sales from any of these can reach the market, but they do not add new ZEC to the circulating supply.
+Zcash Community Grants held about **98,357 ZEC** on Dec 23 2026, and the **50,000 ZEC** due to leave comes from this treasury. Its old **8%** share of block rewards stopped on Dec 17 2026 and now fills a new legal-defense lockbox, which held about **1,419 ZEC** on Dec 27 2026, gains about **144 ZEC** a day and has no way to pay out yet. The Zcash Foundation last reported about **$21M** worth of ZEC, at the end of March 2026.
+
+All of these coins already count as circulating. If one of these balances falls, more ZEC may be for sale, but the supply number stays the same.
 
 ## How ZEC compares to other proof-of-work chains
 
-Zcash copies Bitcoin's money rules: a **21M** cap, a reward that halves about every four years, and no coins handed out before launch. The next halving is set for block **6,132,390**, around November 2028. Like Bitcoin and Litecoin, Zcash pays miners only in new coins plus fees, with no staking and no team unlocks, so its supply line is smooth and easy to predict.
+Zcash follows Bitcoin's plan: a **21M** cap, rewards that halve about every four years, and no coins for insiders to unlock. The next halving comes at block **6,132,390**, expected around November 2028. Litecoin works the same way with a larger cap. On all three, new supply is easy to predict years ahead.
 
-Two things make Zcash different from those chains. First, 20% of each reward goes to funding pots run by the community, not to miners, which Bitcoin and Litecoin do not do. Second, since NU7 Zcash removes part of its fees and can take extra coins out of the supply on purpose, as with the 50,000 ZEC due in January. Monero, another private proof-of-work coin, has no cap and a small fixed reward forever, so its supply growth falls slowly but never stops; Zcash's growth halves in steps and ends at the cap.
+Zcash differs in where the coins go. Bitcoin and Litecoin pay the whole reward to miners, while Zcash gives 20% to community funds. Zcash also takes part of its fees out of the supply, which neither of the other two does. Monero, the other well-known private coin, has no cap and pays a small fixed reward forever, so its supply never stops growing. Zcash's supply growth halves in steps until it reaches the cap.
 
 ## What to watch in the next 90 days
 
-**By Jan 16 2027:** the Zcash Community Grants treasury must remove **50,000 ZEC** from the supply. If it is late or split into parts, the next-90-day number will land higher than **+0.65%**.
+**Dec 29 2026:** holders finish voting on 55 grant requests worth about **$5.87M**. Grants use coins that already circulate, but they can bring sleeping coins to the market.
 
-**Coinholder lockbox votes:** a new round of grant voting began on Dec 17 2026. Grants paid from the lockbox do not add supply, but they can bring coins that sat still for a year onto the market.
+**Jan 5 2027:** votes close on pausing Sapling, an older private pool with about **241,900 ZEC**. If approved, withdrawals would stop on **Jan 12 2027** until a safer exit is ready. That would hold coins still for a while, not remove them from the supply.
 
-**Voluntary removals:** since Dec 17 2026 anyone can send ZEC into the miner-reward reserve. None had been seen by Dec 18 2026; any that come would lower the supply a little more.
+**Jan 16 2027:** the deadline for the **50,000 ZEC** removal. This is the one date that can move our next-90-day number, from about **+0.65%** to about **+0.95%** if it is missed.
 
-**Early 2027:** the next upgrade is planned to bring quantum protection to the Ironwood private pool. It changes no reward numbers that we know of, but an upgrade that touches rewards would change this forecast.
+**Early 2027:** the next upgrade, NU9, is planned to help holders recover private coins if quantum computers become a threat. A move to 20-second blocks also has support; we expect each block to pay less in that case, as in November 2026, so the daily amount should not change.
 
 ## Summary
 
-ZEC supply grew **+0.94%** in the 90 days to Dec 18 2026, almost all of it from about **1,800 ZEC** a day in block rewards.
+ZEC supply grew **+0.94%** in the 90 days to Dec 27 2026, from about **1,800 ZEC** a day in block rewards.
 
-Zcash's fee removal is real but small, about **49 ZEC** so far, because Zcash fees are tiny.
+Zcash's fee removal took out only about **57 ZEC** between Nov 6 and Dec 27 2026.
 
-The next 90 days should be lower, near **+0.65%**, because **50,000 ZEC** from the community grants treasury must leave the supply by Jan 16 2027.
+Zcash Community Grants is due to take **50,000 ZEC** out of the supply by Jan 16 2027, which would bring the next 90 days to about **+0.65%**; without it, about **+0.95%**.
 
-Zcash has no vesting and a **21M ZEC** cap, so its supply growth will keep falling at each halving.
+Zcash has no vesting and a hard cap of **21M ZEC**, so its supply growth slows at every halving.

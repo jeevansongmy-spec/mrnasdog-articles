@@ -1,6 +1,6 @@
 ---
 title:         "DOGE Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "Is DOGE inflationary? Miners got 1.23B new DOGE in 90 days at a flat 10,000 per block, with no burn and no buyback: supply +0.78%, the same next, no cap."
+description:   "DOGE supply grew 0.78% in 90 days: miners got 1.23B new DOGE at a flat 10,000 per block, with no burn, no buyback and no cap. We expect the same next."
 canonical_url: "https://mrnasdog.com/research/doge/inflation"
 tags:          ["crypto", "doge", "dogecoin", "proof-of-work"]
 published:     true
@@ -12,44 +12,56 @@ Originally published at [https://mrnasdog.com/research/doge/inflation](https://m
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the DOGE coin page, with demand and price drivers: [mrnasdog.com/research/doge](https://mrnasdog.com/research/doge)
 
-Dogecoin supply keeps growing at a steady pace. From Sep 19 to Dec 18 2026 miners received **1,228,510,000 new DOGE** and nothing was burned or bought back, so supply rose **+0.78%** in 90 days, with the same pace due next. Dogecoin pays a flat **10,000 DOGE** for every block, forever, with no cap and no halving; an independent tracker reads the same 90 days at **+0.74%**.
+Dogecoin is an inflationary coin by design: supply grew **+0.78%** in the 90 days from Sep 28 to Dec 27 2026, and the next 90 days should look the same. Miners received **1,228,830,000 new DOGE** in that time, no coin was burned and nobody bought any back. The rule behind it has not changed since early 2015: **10,000 DOGE** for every block, with no halving and no cap. Market data for the same period shows **+0.68%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 18 2026, DOGE supply grew by **+0.78%**: about **1.23B DOGE** of new mining rewards on a circulating supply of **157.20B DOGE**, with nothing taken out. An independent market-data tracker puts the same window at **+0.74%**, a gap of **0.04 percentage points**, so the Dogecoin coin page carries no warning note. The reward is fixed and no change to it is scheduled, so the next 90 days should add about the same **1.23B DOGE**, again near **+0.78%**. Over a full year that is about **4.98B DOGE**, close to **3.2%** of today's supply. The label that fits Dogecoin today: an **inflationary proof-of-work coin with a fixed reward**, where the yearly rate falls slowly only because the same number of new coins lands on a bigger base each year.
+DOGE supply rose by **+0.78%** over the 90 days to Dec 27 2026. That is **1.23B DOGE** of new coins on a circulating supply of **157.20B DOGE**, with **0 DOGE** removed. Market data shows a rise of **+0.68%**, a gap of **0.10 percentage points**, and the Dogecoin coin page carries no warning note. The reward is flat and nothing is scheduled to change it, so we expect another **1.23B DOGE** in the next 90 days, or **+0.78%** again. Kept up for a year, that is about **4.98B DOGE**, near **3.2%** of supply. In one line: Dogecoin is a **steady printer with no off switch**, and its growth rate falls only because the pile it adds to keeps getting bigger.
 
 ## Sell pressure: where new DOGE comes from
 
-Protocol inflation is the only source of new DOGE. Every block on the Dogecoin chain pays its miner exactly **10,000 DOGE**, a rule in place since early 2015. Between Sep 19 and Dec 18 2026 the chain added **122,851 blocks**, about one every **63 seconds** instead of the 60-second target, so miners received **1,228,510,000 DOGE**, roughly **13.65M DOGE** a day. Because Dogecoin pays per block, a slightly slower chain means slightly fewer new coins; the count here is the real number of blocks, not the target.
+All new DOGE comes from mining. The miner who finds a block gets exactly **10,000 DOGE**, whether DOGE trades at five cents or fifty. From Sep 28 to Dec 27 2026 the Dogecoin chain produced **122,883 blocks**, which put **1,228,830,000 DOGE** in miners' hands, about **13.65M DOGE** a day. At the price on Dec 27 2026, just under $0.05, that is roughly **$670,000** of new coins every day.
 
-Vesting unlocks are zero. Dogecoin launched in December 2013 as a fair launch, with no presale and no share set aside for a team or investors, so no coins are waiting on a schedule. Foundation and unscheduled unlocks are also zero: the Dogecoin Foundation's development fund did not send a single coin during the 90 days. Long-term locked or bankruptcy supply is zero, since no court estate or lock holds DOGE outside the circulating supply.
+Dogecoin aims for one block a minute, but the real pace was one every **63 seconds**. The reward is paid per block, so a slower chain makes fewer coins: about **5%** less than a perfect one-minute pace would have made.
+
+The other three sources of new supply are all at zero. Vesting unlocks are zero because Dogecoin started in December 2013 without a presale, a team share or an investor share. Foundation releases are zero because the Dogecoin Foundation's development fund sent nothing out. Long-term locked or bankruptcy supply is zero because no court estate and no lock holds DOGE outside the market.
 
 ## Buy pressure: where new DOGE goes
 
-Nothing on the buy side takes DOGE off the market. There is no programmatic buyback: the Dogecoin network earns no revenue of its own, and the small fees people pay go straight to miners, who already hold existing coins. There is no protocol fee burn either. A well-known dead address holds about **1.85B DOGE**, sent there years ago, but it received under **5 DOGE** in these 90 days, which is nothing against **13.65M DOGE** of new coins a day.
+Nothing pulls DOGE back out of the market. Dogecoin has no buyback, because the network keeps no income that could pay for one. Users paid about **886,700 DOGE** in fees during the 90 days, and all of it went to miners. Those are old coins changing hands, so they are not new supply either.
 
-Foundation buying is zero. Neither the Dogecoin Foundation nor any project company is buying DOGE, and the listed company that built a large DOGE treasury in 2025 sold all of it on Jul 20 2026, before this window. New long-term locks are zero as well: Dogecoin has no staking, and coins held by funds, companies or large wallets still count as circulating, so their buying and selling moves price but not the supply count.
+Dogecoin has no fee burn. People sometimes send coins to a famous dead address, which now holds about **1.85B DOGE** that nobody has ever moved. Only about **6 DOGE** arrived there in the 90 days, so it does nothing against the coins miners receive.
+
+Foundation buying is zero too. The listed company that once built a large DOGE treasury sold nearly all of its 463M DOGE on Jul 20 2026, and no project company has taken its place. New long-term locks are zero because Dogecoin has no staking. When a fund, a company or a large wallet buys DOGE, the coins still count as circulating.
 
 ## Foundation and overhang
 
-Dogecoin has almost no coins held back from the market. The one team-controlled wallet that matters is the Dogecoin Foundation's development fund, a shared wallet holding **5,003,401.97 DOGE** that has not sent any coins since Dec 30 2022. It is small, about **0.003%** of supply, and it is checked again at every rebuild: if its balance falls between checks, the coins that leave it are booked as new supply at the next check.
+Very little DOGE sits outside the market waiting to come in. The wallet we watch is the Dogecoin Foundation's development fund. It holds **5,003,401.97 DOGE**, about **0.003%** of supply, and its last payment out was on Dec 30 2022. We read this balance at every rebuild. If the fund starts to spend, those coins go into the sell side of the Dogecoin ledger at the next check.
 
-House of Doge, the Foundation's former business arm, ended its exclusive brand deal with the Foundation in October 2026 and withdrew its Nasdaq appeal on Dec 11 2026, so its stock is leaving the exchange. Any DOGE it holds already counts as circulating, so a sale by it would move price but would not add new supply. The same is true for exchange wallets and the US spot DOGE funds.
+House of Doge, the Foundation's former business partner, is a different kind of risk. In December 2026 it gave up its Nasdaq appeal, and a lender asked for **$5.82M** back after missed payments. Any DOGE it owns already circulates. A forced sale could hurt the price for a while, but it would not add one new coin to supply. The same goes for DOGE held by exchanges and US funds.
 
 ## How DOGE compares to other proof-of-work chains
 
-Dogecoin is the odd one out among the big proof-of-work coins. Bitcoin and Litecoin both have a hard cap and cut their block reward in half every four years, so their new supply shrinks in steps toward zero. Dogecoin did the opposite: its reward stepped down during its first year and has been fixed at **10,000 DOGE** per block since early 2015, with no end date and no cap. Bitcoin's supply grows by under **0.2%** in a 90-day window today; Dogecoin's grows by about four times that.
+Bitcoin and Litecoin share Dogecoin's basic idea of paying miners in new coins, but they work toward an end point. Both have a hard cap and cut the block reward in half about every four years. Dogecoin has neither rule. Bitcoin's supply grew by about **0.16%** in the last 90 days; Dogecoin's grew almost five times as fast.
 
-The closer match is a tail-emission coin such as Monero, which also pays a small fixed reward forever so miners always have a reason to secure the chain. In both designs the yearly inflation rate falls slowly over time, not because fewer coins are made, but because the same number is added to a larger supply. For Dogecoin that rate is about **3.2%** a year now and will keep easing a little each year.
+Monero is the closer relative. Monero also pays its miners a small fixed reward forever, so the chain never has to live on fees alone. The difference is size: Dogecoin's fixed reward adds about **3.2%** a year, while Monero's tail emission adds under 1%. In both coins the yearly rate slips lower over time, because the same number of new coins joins a larger supply.
 
-Dogecoin also differs from fee-burning chains such as Ethereum, where part of every fee is destroyed. Dogecoin has no burn, so busy days do not offset any of the new coins. Its mining is shared with Litecoin through merged mining, which keeps the chain secure without a bigger reward.
+Dogecoin and Litecoin are also mined together, by the same machines in the same step. When Litecoin next cuts its own reward, expected in 2027, miners will lean more on DOGE for their income. Ethereum is the opposite case: it destroys part of every fee, so heavy use can offset some of its new coins. Heavy use of Dogecoin offsets nothing.
 
 ## What to watch in the next 90 days
 
-By Mar 18 2027, at the current block pace, Dogecoin should add roughly another **1.23B DOGE**, give or take a few percent if blocks come faster or slower. House of Doge is due to leave Nasdaq in late December 2026 and must drop "Doge" from its name by Dec 31 2026; neither changes supply, but news about its debts can stir selling. The Foundation's development fund wallet of **5.00M DOGE** is checked again at the next rebuild, and any outflow would count as new supply. The next Dogecoin Core release has no date, and no change to the **10,000 DOGE** reward is proposed for it. The DogeOS mainnet launch also has no set date; it would add apps on top of Dogecoin without changing how many coins are made.
+**New coins.** By Mar 27 2027 miners should have received about another **1.23B DOGE**. Only a change in block speed can move that number, and only by a few percent.
+
+**A smaller fund lineup.** A fund that pays double the move of DOGE stops trading after Jan 4 2027 and closes around Jan 8 2027. Its closing does not change the DOGE supply, but it shows how little fund money is chasing Dogecoin.
+
+**House of Doge.** The company has until Dec 31 2026 to take "Doge" out of its name, and its lender may act on the unpaid loan. Watch for forced sales, which would move price and not supply.
+
+**Safety against quantum computers.** A draft called DIP-360, posted on Dec 15 2026, asks Dogecoin to add new, stronger addresses. It is an early discussion with no launch date, and it leaves the **10,000 DOGE** reward alone.
+
+**The reward itself.** An idea to cut the block reward to 1,000 DOGE still gets press attention, but the developers' page for it was closed on Jan 27 2025. We found no live proposal to change the reward or add a cap.
 
 ## Summary
 
-Dogecoin supply grew **+0.78%** in the 90 days to Dec 18 2026, all of it from **1.23B DOGE** of new mining rewards, and the same pace is expected for the next 90 days. Dogecoin pays a flat **10,000 DOGE** per block with no cap, no halving, no burn and no buyback, so nothing on the supply side ever pulls coins back out. The main supply risk is simply the steady flow of about **13.65M DOGE** a day that buyers must absorb, since almost no coins are locked or held back. That rate, about **3.2%** a year, is the ceiling on supply growth and eases only slowly as the base gets bigger.
+Dogecoin supply grew **+0.78%** in the 90 days to Dec 27 2026 and is on track to grow **+0.78%** in the next 90. Every new coin comes from mining: **10,000 DOGE** a block, **1.23B DOGE** in the period, with no burn, no buyback and no lock to offset it. The main risk is that buyers must absorb about **13.65M DOGE** every day just to keep the price level. Dogecoin has no supply cap, but the fixed reward does limit growth to about **3.2%** a year, and that rate slowly falls.
 
-*MrNasDog Pressure Framework analysis of DOGE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 18 2026.*
+*MrNasDog Pressure Framework analysis of DOGE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 27 2026.*

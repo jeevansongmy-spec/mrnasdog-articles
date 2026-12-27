@@ -1,6 +1,6 @@
 ---
 title:         "KAIA Inflation Rate: +1.04% New Supply in 90 Days"
-description:   "Kaia, the LINE-linked Layer 1, mints 9.6 KAIA a block with no cap. Monthly burns of unpaid rewards cancel under a tenth of it, so supply grows about 1.07% every 90 days."
+description:   "Kaia, the chain born from Kakao and LINE, makes 9.6 KAIA a block with no cap. Burns of unpaid rewards take back about a tenth, so supply grows about 1.03% every 90 days."
 canonical_url: "https://mrnasdog.com/research/kaia"
 content_type:  "coin_hub"
 tags:          ["crypto", "kaia", "kaia", "should-i-buy"]
@@ -8,9 +8,9 @@ published:     true
 ---
 # KAIA Inflation Rate: +1.04% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 24 2026*
+*Source: https://mrnasdog.com/research/kaia — numbers checked Dec 27 2026*
 
-**+1.04%** in 90 days, **+4.20%** in a year: that is how fast KAIA supply changes as of Dec 18 2026.
+**+1.04%** in 90 days, **+4.20%** in a year: that is how fast KAIA supply changes as of Dec 27 2026.
 
 - **Signal today:** negative — KAIA, read by supply and demand
 - **MrNasDog score:** 2/10 — supply 2/5, demand 0/5
@@ -20,9 +20,9 @@ published:     true
 
 ## Supply: how much new KAIA is coming
 
-Kaia, the LINE-linked Layer 1, mints 9.6 KAIA a block with no cap. Monthly burns of unpaid rewards cancel under a tenth of it, so supply grows about 1.07% every 90 days.
+Kaia, the chain born from Kakao and LINE, makes 9.6 KAIA a block with no cap. Burns of unpaid rewards take back about a tenth, so supply grows about 1.03% every 90 days.
 
-Expect +1.04% more KAIA in 90 days (+4.20% over the year). On supply alone Kaia gets 2/5 — growing (place 42 of 102).
+Expect +1.04% more KAIA in 90 days (+4.20% over the year). On supply alone Kaia gets 2/5 — growing (place 41 of 102).
 
 ## Demand: how much people want KAIA
 
@@ -45,28 +45,28 @@ More dollar coins on Kaia → price up · Dollar coins leave → price down. Tod
 | Sep 30 2026 | $242M |
 | Oct 31 2026 | $201M |
 | Nov 30 2026 | $196M |
-| Dec 24 2026 | $152M |
+| Dec 28 2026 | $152M |
 
-*Checked Dec 18 2026*
+*Checked Dec 27 2026*
 
 ### ▼ Korea won-coin law
 
-Won-coin bill stalled after its Dec 3 2026 hearing.
+Kakao Pay teamed with Coinbase on a won coin; law still stalled.
 
 Good for the price: Law passes, banks use Kaia. Bad for it: Law stalls or skips Kaia. Right now it points down.
 
 | Date | What happened / what is coming |
 |---|---|
-| May 2026 | KB pilot on Kaia |
 | Jun 25 2026 | KakaoBank: no Kaia deal |
 | Jul 6 2026 | BNK pilot on Kaia |
 | Sep 28 2026 | BoK wants banks only |
 | Nov 24 2026 | Govt bill: banks lead |
 | Dec 3 2026 | Assembly hearing |
 | Dec 7 2026 | Bill stalls on 20% cap |
+| Dec 21 2026 | Kakao Pay + Coinbase |
 | H1 2027 | Kaia won coin launch (coming) |
 
-*Checked Dec 18 2026*
+*Checked Dec 27 2026*
 
 ### • LINE wallet push
 
@@ -83,37 +83,37 @@ LINE tested a bank top-up for its yen wallet Oct 21 2026.
 | Sep 30 2026 | Quantum guard for Unifi |
 | Oct 21 2026 | SBJ bank top-up test |
 
-*Checked Dec 18 2026*
+*Checked Dec 27 2026*
 
 ## Questions about KAIA supply
 
 ### Is KAIA inflationary or deflationary?
 
-As of Dec 18 2026, KAIA supply moves +1.04% in 90 days and +4.20% in a year, so KAIA is inflationary. New KAIA outweighs what is burned or bought back.
+As of Dec 27 2026, KAIA supply moves +1.04% in 90 days and +4.20% in a year, so KAIA is inflationary. New KAIA outweighs what is burned or bought back.
 
 ### What is the KAIA inflation rate in 2026?
 
-KAIA supply grows +4.20% over the next 12 months and +1.04% over the next 90 days (checked Dec 18 2026). That puts KAIA #42 of 102 coins we track for new supply (#1 = the most new supply).
+KAIA supply grows +4.20% over the next 12 months and +1.04% over the next 90 days (checked Dec 27 2026). That puts KAIA #41 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KAIA token unlock?
 
-No dated KAIA unlock is scheduled in the next 90 days (checked Dec 18 2026). New KAIA still arrives: about 74.6M KAIA in 90 days.
+No dated KAIA unlock is scheduled in the next 90 days (checked Dec 27 2026). New KAIA still arrives: about 74.6M KAIA in 90 days.
 
 ### Is any KAIA burned or bought back?
 
-Yes. In our count, about 7.37M KAIA is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 18 2026). How it works: Unpaid reward money is burned each month: 4.91M KAIA on Oct 21 and Nov 20 2026, with about 7.22M more due by Feb 18 2027. Fee burns add about 156K.
+Yes. In our count, about 7.35M KAIA is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 27 2026). How it works: Unpaid rewards are burned about once a month: 7.34M KAIA in three burns by Dec 21 2026, with about 7.20M more due by Mar 20 2027. Fee burns add about 157K.
 
 ### Where does new KAIA supply come from?
 
-In our count, about 74.6M new KAIA reaches the market over the next 90 days (checked Dec 18 2026). How it works: Kaia mints a fixed 9.6 KAIA every block: about 74.60M new KAIA in 90 days, 40% to stakers, half to two Kaia funds, 10% to a reward pool. No vesting, no cap.
+In our count, about 74.6M new KAIA reaches the market over the next 90 days (checked Dec 27 2026). How it works: Every block makes 9.6 new KAIA: about 74.58M in 90 days. Stakers get 40%, two Kaia funds share half, and 10% goes to a reward pool. No vesting, no cap.
 
 ### How much KAIA is in circulation?
 
-KAIA has about 6.49B coins in circulation as of Dec 18 2026; the next 90 days change that by +1.04% (+4.20% over a year).
+KAIA has about 6.49B coins in circulation as of Dec 27 2026; the next 90 days change that by +1.04% (+4.20% over a year).
 
-### Does KAIA have more new supply than GNO, WLFI or BONK?
+### Does KAIA have more new supply than CFX, GRT or FF?
 
-Over the next 90 days (checked Dec 18 2026): KAIA +1.04%, GNO 0.00%, WLFI +0.01%, BONK 0.00%. KAIA has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 27 2026): KAIA +1.04%, CFX +0.42%, GRT +1.03%, FF +16.25%. KAIA sits in the middle of these 4 coins.
 
 ## Next steps for KAIA
 
