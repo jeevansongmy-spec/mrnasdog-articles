@@ -1,6 +1,6 @@
 ---
 title:         "ADA Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "ADA supply grew +0.23% in 90 days: 109.88M new ADA paid to stakers, no burn, 23.18M ADA returned to the treasury. About +0.29% next, under the 45B cap."
+description:   "ADA supply rose 0.23% in 90 days: 109.65M new ADA went to stakers, 23.18M ADA returned to the treasury, none was burned. About +0.29% next, with a 45B cap."
 canonical_url: "https://mrnasdog.com/research/ada/inflation"
 tags:          ["crypto", "ada", "cardano", "layer1"]
 published:     true
@@ -12,58 +12,62 @@ Looking for the buy-or-sell answer? It is on the ADA coin page, with demand and 
 
 # ADA Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-**ADA** supply grew slowly over the 90 days from Sep 16 to Dec 15 2026: net **+0.23%**, with about **+0.29%** expected in the next 90 days. Cardano pays stakers new ADA from a shrinking protocol reserve every five days, about **109.88M ADA** in the window, burns nothing, and this time saw **23.18M ADA** sent back into the treasury. The hard cap is **45B ADA**, and about **37.61B** circulate today.
+**ADA** supply rose slowly: net **+0.23%** over the 90 days from Sep 26 to Dec 25 2026, and about **+0.29%** is expected in the next 90 days. The growth is staking pay, about **109.65M ADA**, which Cardano draws from a reserve every five days; there is no burn and no buyback. About **23.41M ADA** went the other way, into the Cardano treasury. Supply can never pass **45B ADA**, and about **37.62B** already circulate.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Sep 16 2026 to Dec 15 2026, Cardano's circulating ADA grew by a net **+0.23%**. Our supply monitor read **+0.24%** for the same stretch, a gap of only **0.01 percentage points**, so the ADA coin page carries no warning note. The next 90 days look a little higher, about **+0.29%**, because the one-off return of grant money to the treasury is not expected to repeat. ADA is a slow, steady staking-reward chain: new coins arrive on a fixed curve, nothing is destroyed, and the big swing factor is not the protocol but the votes on the Cardano treasury.
+From Sep 26 to Dec 25 2026, circulating ADA grew by a net **+0.23%**. Our supply monitor also reads **+0.23%** for the last 90 days, so the gap rounds to **0.00 percentage points** and the ADA coin page carries no warning note. The next 90 days come out higher, at about **+0.29%**, for one reason: the unused budget that flowed back into the treasury this autumn was a one-off. ADA is a low, steady inflation coin whose growth fades by design, with a voter-controlled treasury as the wild card.
 
 ## Sell pressure: where new ADA comes from
 
-Protocol inflation is the only real source of new ADA. Every five-day epoch, Cardano takes **0.3%** of the ADA still sitting in its reserve, adds the fees users paid, and splits the pot: one fifth goes to the treasury, and stakers are paid from the rest. Between Sep 16 and Dec 15 2026 that paid stakers about **109.88M ADA**, roughly **1.22M ADA** a day, all of which counts as circulating the moment it lands in a staking account. The reserve still holds about **5.94B ADA**, and because the protocol always takes a fixed share of what is left, the ADA staking reward shrinks a little every epoch.
+Protocol inflation is the whole story on the sell side. Cardano works in rounds of five days called epochs. In each epoch, **0.3%** of the remaining ADA reserve is set aside for rewards together with the fees users paid. One fifth of that pot goes to the treasury, stakers are paid from the rest, and whatever is not earned returns to the reserve. Over the 18 epochs from Sep 26 to Dec 25 2026, about **109.65M ADA** reached the market this way, close to **1.22M ADA** a day. The reserve now holds about **5.92B ADA**, down from about 6.10B at the start of the window, so each round of staking pay is a little smaller than the one before.
 
-Vesting unlocks add nothing. Cardano has no vesting schedule: every ADA from the 2017 launch has long been free, so no cliff or monthly unlock is waiting.
+Vesting unlocks are zero. The ADA handed out at the 2017 launch has been free for years, and Cardano has no team or investor schedule still running.
 
-Foundation and unscheduled unlocks add nothing in this window either. The only large pile of ADA outside the circulating supply, apart from the reserve, is the on-chain Cardano treasury, and no treasury payout happened between Sep 16 and Dec 15 2026. The last one was **120M ADA** for a DeFi liquidity programme on Aug 17 2026, before the window started.
+Foundation and unscheduled unlocks are zero too, which is unusual for 2026. The Cardano treasury paid out about **527M ADA** during the year, more than stakers received, but every one of those payouts came before this window. The last was **120M ADA** on Aug 17 2026 for a programme to grow lending and trading on Cardano. Nothing has been paid out since.
 
-Long-term locked or bankruptcy supply adds nothing. No bankruptcy estate or legal lock holds ADA outside the circulating count.
+Long-term locked or bankruptcy supply is zero. We found no estate, court case or legal lock holding ADA outside the circulating supply.
 
 ## Buy pressure: where new ADA goes
 
-Cardano has no programmatic buyback. Fees are never used to buy ADA on the market, and no Cardano company runs a buying programme.
+Programmatic buyback is zero. No rule in Cardano uses fees or treasury money to buy ADA on the market.
 
-Cardano has no fee burn either. Users paid about **1.14M ADA** in fees over the 90 days, and those fees are recycled, not destroyed: most of them come back to stakers as pay, and one fifth, about **227.93K ADA**, stays in the treasury, which takes it off the market. That fee share is small next to the **109.88M ADA** of new staking pay.
+The protocol fee burn is zero as well. Cardano users paid about **1.14M ADA** in fees during the 90 days, and all of it was passed on: four fifths towards staking pay and one fifth, about **227.72K ADA**, to the treasury. The treasury share does leave the market, but it covers only about 0.2% of the new staking pay.
 
-Foundation buying is zero. The Cardano Foundation does not buy ADA; its own reports show it slowly shifting its reserves from ADA toward bitcoin and cash.
+Foundation buying is zero. We found no Cardano organisation adding to its ADA. The Cardano Foundation reported about **561M ADA** at the end of 2025, against about 599M a year before.
 
-A new long-term lock is zero. Cardano staking never locks coins: about **21.50B ADA**, around **57%** of the circulating supply, is staked and can be moved at any time, so staked ADA still counts as circulating.
+A new long-term lock is zero, even though about **21.47B ADA**, or **57%** of the circulating supply, is staked. Staked ADA on Cardano stays in the owner's wallet and can be spent at any moment, so staking takes nothing out of circulation.
 
-The one large buy-side item this time was money sent back into the Cardano treasury: about **23.18M ADA**. Almost all of it was unused Catalyst grant money, **21M ADA** on Nov 6 2026 and **2.06M ADA** on Nov 10 2026, after the grant programme changed hands and two funding rounds were cancelled. Intersect also returned about **115K ADA** of unspent budget on Oct 20 and Oct 21 2026. Returns like these are one-offs with no public schedule, so none is counted for the next 90 days.
+What did take ADA off the market was money coming home. In November 2026, Intersect, the group that looks after Cardano's treasury budgets, sent back **21M ADA** on Nov 6 and about **2.06M ADA** on Nov 10. The money had been set aside for Project Catalyst, Cardano's grant programme, and was no longer needed once Catalyst moved from Input Output to the Cardano Foundation. With about **115K ADA** more on Oct 20 and Oct 21, the returns add up to about **23.18M ADA**. No further return is announced, so the next 90 days count none.
 
 ## Foundation and overhang
 
-The largest ADA overhang is the Cardano treasury, which held about **1.448B ADA** on Dec 15 2026 and does not count as circulating. Treasury ADA can only leave through an on-chain withdrawal that passes a vote of delegated representatives and the constitutional committee. Four withdrawal requests worth about **31.03M ADA** are open today, the largest being a Cardano Foundation request of about **25M ADA** for 2027 events, and none is close to the two-thirds vote it needs. A proposed 2027 spending cap of **520M ADA** has only about **11%** of the delegated vote in favour so far. We re-read the treasury balance at every rebuild.
+The pile to watch is the Cardano treasury. It held about **1.455B ADA** on Dec 25 2026, none of it in the circulating supply. ADA can leave only through a public request that wins **67%** of delegate voting power and the approval of the constitutional committee. Three requests are open, worth about **7.35M ADA** together. The best supported, about 2.32M ADA for the Mithril software, stood at only **29%** on Dec 28 2026; a cheaper version, about 1.92M ADA, was filed days ago and stood at 7%.
 
-The Cardano Foundation held about **561M ADA** at the end of 2025, down from about 599M a year earlier. Those coins already count as circulating, so a Foundation sale moves existing ADA rather than adding new supply; we follow its yearly report. Treasury money already paid out to builders and service providers sits in their own contracts and wallets, also inside the circulating count. If the treasury balance falls between our checks because a withdrawal was paid out, that payout is added to the foundation and unscheduled unlocks row at the next rebuild.
+Voters have become strict. A Cardano Foundation request for about **25M ADA** for 2027 events ran out on Dec 20 2026 with about 13% support, and a request for 600K ADA for developer tools failed in the same round because the committee did not approve it, although delegates did.
+
+The Cardano Foundation's own coins, about **561M ADA** at the end of 2025, are the other known holding. They already circulate, so a sale would move ADA between owners without adding any. We found no current ADA balance published by the two companies behind Cardano, Input Output and EMURGO. We read the treasury again at every rebuild: if a payout lowers its balance, that ADA is added to the foundation and unscheduled unlocks row.
 
 ## How ADA compares to other proof-of-stake Layer 1 chains
 
-Cardano sits between Bitcoin-style hard caps and open-ended staking chains. Like Bitcoin, ADA has a fixed maximum of 45B coins, and its new supply falls over time, but instead of halving on set dates, Cardano's staking reward shrinks a little every epoch as the reserve empties. Chains such as Ethereum, Solana and Avalanche pay stakers without a hard cap and lean on fee burns to offset part of the new supply; Cardano has the cap but no burn at all.
+Among large proof-of-stake chains, Cardano is one of the few with a hard cap. Ethereum and Solana can keep issuing new coins to validators without an end date, and both destroy part of their fees to soften that. Cardano does the reverse: it destroys nothing, but every new ADA has to come out of a fixed reserve, and with the treasury included about 87% of the 45B maximum has already been issued. That makes ADA inflation fall on its own, a bit like Bitcoin's, only in small steps every five days and not in one cut every four years.
 
-The other difference is the treasury. Most proof-of-stake chains keep their development money in a foundation wallet that already counts as circulating. Cardano keeps it in a protocol-level treasury outside the circulating supply, funded by one fifth of every epoch's rewards and fees, and only the holders' vote can release it. That makes ADA's real supply risk a governance question: a busy year of approved withdrawals can add far more ADA to the market than staking does, while a year of rejected requests and returned grants, like this quarter, keeps net growth near the staking rate alone.
+The treasury is the second difference. Many chains gave a foundation a large stack of coins at launch, and those coins often count as circulating from the start. Cardano's treasury is part of the protocol, fills itself every epoch, and stays outside the circulating supply until voters release it. In quiet times this slows ADA inflation, because a share of each reward round never reaches the market. In busy times it does the opposite, as the payouts of early and mid 2026 showed.
 
 ## What to watch in the next 90 days
 
-**Dec 20 2026:** the Cardano Foundation's request for about 25M ADA for 2027 events and a 600K ADA developer-toolkit request expire unless they pass first; neither has the votes it needs today.
+**Dec 30 2026:** voting ends on two treasury requests, about 2.32M ADA for Mithril and about 3.12M ADA for a wallet project. Both were far below the 67% they need on Dec 28 2026.
 
-**Dec 30 2026:** two more requests, about 2.32M ADA for Mithril development and 3.12M ADA for a wallet integration, expire if they do not pass.
+**Dec 31 2026:** the DJED stablecoin and its partner coin SHEN shut down at 23:59 UTC. The ADA that backs them already circulates, so ADA supply does not change.
 
-**Dec 31 2026:** the DJED stablecoin is due to shut down. Its ADA reserve already counts as circulating, so the shutdown moves coins between wallets without changing ADA supply.
+**Jan 9 2027:** voting ends on a 520M ADA spending limit for 2027. It had only about **13%** support on Dec 28 2026. A limit pays nobody by itself, but a new one makes larger payouts possible, and about 457M ADA of the current 500M limit is already used.
 
-**Jan 9 2027:** voting closes on the proposed 2027 treasury spending cap of 520M ADA, which would apply from Jan 29 2027. If it passes, larger treasury payouts become possible later in the window; each one would still need its own two-thirds vote.
+**Jan 24 2027:** voting ends on the smaller Mithril request and on the constitution change that prepares the Dijkstra upgrade. The constitution change sets rules for 15 new settings; it does not touch the staking pay rate or the 45B cap.
+
+**First quarter of 2027:** the Dijkstra upgrade itself is planned, with no fixed date yet, and it needs a vote of its own.
 
 ## Summary
 
-Cardano's ADA supply grew a net **+0.23%** from Sep 16 to Dec 15 2026, with about **+0.29%** expected over the next 90 days. The growth comes from about **109.88M ADA** of staking pay drawn from a shrinking reserve under a 45B hard cap, with no fee burn and no buyback. This quarter, a **23.18M ADA** return of unused grant money to the treasury pulled the net figure down. The main risk to the ADA supply is the treasury of about **1.448B ADA**, which can only reach the market through holder votes that have mostly said no in recent months.
+Cardano's circulating supply grew a net **+0.23%** between Sep 26 and Dec 25 2026, and about **+0.29%** is expected over the next 90 days. Stakers received about **109.65M ADA** from a reserve that shrinks every five days, while **23.18M ADA** of unused budget returned to the treasury. ADA has no fee burn, no buyback and no vesting, and its supply is capped at **45B**. The main risk is the **1.455B ADA** treasury: it released about 527M ADA in 2026, nothing in this window, and a change of mood among voters could open it again.
 
-*MrNasdog Pressure Framework analysis of ADA, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 19 2026.*
+*MrNasDog Pressure Framework analysis of ADA, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 28 2026.*

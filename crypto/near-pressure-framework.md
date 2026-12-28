@@ -1,6 +1,6 @@
 ---
 title:         "NEAR Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "NEAR supply grows +0.61% in 90 days: 8.06M new NEAR minted vs an 84.6K gas burn. Intents buybacks kept 1.70M NEAR, not burned. No cap; a 1.6% cut approved."
+description:   "NEAR supply grew +0.60% in 90 days: 8.03M new NEAR against an 80.9K gas burn. NEAR Intents fees added 1.68M NEAR, kept, not burned. A cut to 1.6% is voted."
 canonical_url: "https://mrnasdog.com/research/near/inflation"
 tags:          ["crypto", "near", "near-protocol", "layer1"]
 published:     true
@@ -10,54 +10,62 @@ published:     true
 <!-- main-page -->
 The NEAR Protocol coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/near](https://mrnasdog.com/research/near). Below: supply, line by line.
 
-NEAR supply is growing at about **+0.61%** every 90 days, and the next 90 days look the same. NEAR Protocol mints about **8.06M NEAR** per 90 days for stakers and the treasury at a 2.5% yearly ceiling with no supply cap, while the gas burn removed only **84,578 NEAR** from Sep 20 to Dec 19 2026. Our monitor reads **+0.50%** for the same 90 days, close to our **+0.61%**.
+NEAR supply grew by about **+0.60%** in the 90 days to Dec 28 2026, and the next 90 days look about the same. NEAR Protocol made about **8.03M new NEAR** for stakers and its treasury, while gas fees burned only about **80,900 NEAR**. NEAR has no supply cap, but new coins are limited to 2.5% of supply a year, and holders have voted to bring that down to 1.6%. The market-data reading for the same 90 days is **+0.59%**.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 19 2026, NEAR supply grew by **+0.61%** net: about **8.06M NEAR** created against **84,578 NEAR** burned, on a circulating supply of **1.31B NEAR**. The next 90 days project the same **+0.61%**. Our inflation monitor measured **+0.50%** for the same window, a gap of **0.11 percentage points**, so the NEAR coin page carries no warning note. NEAR is a steady-issuance proof-of-stake chain: new NEAR is printed on a fixed schedule, and the burn and the Intents buyback are both far too small to offset it today.
+From Sep 29 to Dec 28 2026, NEAR supply rose by **+0.60%**, or about **7.95M NEAR**, on a circulating supply of **1.32B NEAR**. The market-data reading is **+0.59%**, a gap of only **0.01 percentage points**, so the two agree and the NEAR coin page carries no warning note. At today's pace the next 90 days add about **+0.60%** again. The label that fits NEAR today is **steady inflation**: about 99 new coins are made for every one that is burned.
 
 ## Sell pressure: where new NEAR comes from
 
-**Protocol inflation** is the whole NEAR sell side. At the start of every epoch, about every 7.4 hours, NEAR Protocol creates new NEAR at up to **2.5%** of total supply a year, trimmed slightly when validators miss blocks. From Sep 20 to Dec 19 2026 that came to about **8,055,040 NEAR**, roughly **89,500 NEAR a day**. About 90% of it goes to validators and the people who stake with them, and about 10% goes to the protocol treasury, which received about **808K NEAR** in the window. The 2.5% rate itself has been in place since the cut from 5% in late 2025, and NEAR has no hard supply cap.
+**Protocol inflation: about 8.03M NEAR.** NEAR Protocol creates new coins about every seven hours, at the start of each new round of validators. The limit is **2.5%** of supply a year, and the real number is a little lower because validators that miss work are paid less. That came to about **89,200 NEAR a day**. About 90% goes to validators and the people who stake with them, and about 10% goes to the protocol treasury.
 
-**Vesting unlocks** add nothing. The NEAR genesis vesting schedules ended years ago, and every NEAR that exists already counts as circulating, so no unlock cliff is waiting in the next 90 days.
+**Vesting unlocks: 0.** Every NEAR that exists already counts as circulating. There is no team or investor cliff that can add new NEAR to the count.
 
-**Foundation and unscheduled unlocks** add nothing either. The protocol treasury, the NEAR Intents fee wallets and the NEAR Foundation all hold coins that are already part of the circulating supply, so when they spend or sell, coins change hands but the supply does not grow.
+**Foundation and unscheduled unlocks: 0.** The protocol treasury and the NEAR Foundation hold coins that already circulate. When they spend or sell, NEAR moves from one owner to another and the supply stays the same.
 
-**Long-term locked or bankruptcy** supply is zero. No bankruptcy estate holds NEAR. About **11.8M NEAR** stolen in the October 2026 Binance hack still sit in the hackers' wallets; those coins already count as circulating, so a sale would hurt the price but would not add new supply.
+**Long-term locked or bankruptcy: 0.** No bankruptcy estate holds NEAR outside the circulating supply. About **11.8M NEAR** from the October 2026 Binance hack had not moved in a report from Nov 9 2026. If those coins are sold it could hurt the price, but it would not add new supply.
 
 ## Buy pressure: where new NEAR goes
 
-The **protocol fee burn** is the only part of NEAR that removes coins for good. Gas paid for every transaction is destroyed, and from Sep 20 to Dec 19 2026 the burn took about **84,578 NEAR**, about one coin for every 95 new ones. Since Nov 4 2026 the whole gas fee is burned; before that date, 30% of it went to the app developers whose contracts used the gas. Even so, the burn fell to about **876 NEAR a day** after the change, because people used less gas. The next 90 days use that rate: about **78,840 NEAR**.
+**Programmatic buyback: 0 off the supply.** NEAR Intents is a service that swaps coins across chains, and part of its fees goes to buying NEAR. In the 90 days its fee wallets grew by about **1.68M NEAR**, about one coin for every five new ones. That is real buying. But the coins are kept in wallets and not burned, so they still count, and the row stays at zero.
 
-The **programmatic buyback** books zero, but it is real. Fees from NEAR Intents, the cross-chain swap service, buy NEAR, and the fee wallets grew from about **3.47M** to about **5.16M NEAR** in the 90 days, a gain of about **1.70M NEAR**. The main buyback wallet alone went from about 1.72M to 2.94M NEAR. These coins are kept, not burned, so they still count as circulating and take nothing out of the supply. If they were burned instead, the NEAR buy side would be about twenty times larger.
+**Protocol fee burn: about 80,900 NEAR.** Every gas fee on NEAR is destroyed. Until Nov 4 2026 about 30% of the gas fee went to app developers, and a network upgrade ended that, so now all of it is burned. Since then the burn has run at about **891 NEAR a day**, which gives **80,217 NEAR** for the next 90 days. It is still only about 1% of the new coins.
 
-A **Foundation buy** is zero: the NEAR Foundation runs no program to buy NEAR, and a co-founder's plan for a 30M NEAR protocol fund is still a discussion with no vote. **New long-term locks** are zero too. About **606M NEAR** is staked with 324 validators, about 46% of supply, and NEAR locked for governance votes and the spot NEAR fund that began trading on Sep 29 2026 all still count as circulating.
+**Foundation buy: 0.** We found no NEAR Foundation program to buy NEAR on the market.
+
+**New long-term lock: 0.** About **608M NEAR** is staked with 326 validators, about 46% of the supply. The US spot NEAR fund, which opened in late September 2026, held about **27.7M NEAR** in late December. Staked coins and fund coins still count as circulating, so neither one lowers the supply.
 
 ## Foundation and overhang
 
-Because NEAR's circulating supply equals its total supply, no NEAR wallet sits outside the float, and the overhang list is about who could sell, not about new coins. The protocol treasury holds about **1.96M NEAR**, up about 808K NEAR in 90 days from its share of new coins. The NEAR Intents fee wallets hold about **5.16M NEAR**, with the main buyback wallet at about **2.94M NEAR**. Small NEAR Foundation accounts hold about **112K NEAR**; the wider Foundation reserve is not published, and holders have asked for a fresh report. We read these balances on-chain at every rebuild. If any of them falls between refreshes, the outflow is noted at the next refresh, but it only adds to sell pressure if the coins ever leave the circulating count.
+The protocol treasury account, treasury.near, held about **2.04M NEAR** on Dec 28 2026. It gained about **807K NEAR** in 90 days from its share of new coins and sent nothing out. Earlier in 2026 it did move large amounts: about **9.8M NEAR** on Apr 15 and about **20.4M NEAR** on May 13.
+
+The NEAR Intents fee wallets held about **5.30M NEAR** together. The main one, buybacks.multisignature.near, went from about **1.82M** to **3.05M NEAR** and sent nothing out in the 90 days. The second, fefundsadmin.sputnik-dao.near, held about **2.25M NEAR**.
+
+An account named nfendowment03.near held about **3.05M NEAR**. A holder on the NEAR forum linked it to the NEAR Foundation on Dec 3 2026 and asked the Foundation to confirm it and to publish its full holdings. There was no answer on the forum by Dec 25 2026. We read these balances on-chain at every check. If one of them falls, we record the outflow, but because all of these coins already circulate, it would mean more selling, not more supply.
 
 ## How NEAR compares to other proof-of-stake Layer 1 chains
 
-Against Ethereum, NEAR prints more and burns less. Ethereum pays validators in new ETH too, but its fee burn takes back a few percent of new supply on a quiet day and much more in a rush, while the NEAR gas burn takes back about 1%. Both chains are uncapped, and in both the net direction depends on how much people use the chain; on NEAR, usage would need to rise many times over before the burn matters.
+NEAR pays stakers with new coins, like most proof-of-stake Layer 1 chains. What stands out is how simple its supply is. There is one source of new coins, one burn, and no locked team or investor share waiting to come out. Many younger chains still have years of unlocks ahead of them.
 
-Against Solana, Cosmos and Avalanche-style staking chains, NEAR is on the low end of issuance. Its 2.5% ceiling is already below most staking chains, and the NEAR House of Stake has voted to lower it to 1.6% over two years. What sets NEAR apart is the NEAR Intents buyback: a revenue-funded buyer that most proof-of-stake chains do not have. Today it holds the coins instead of burning them, which makes it a buyer of NEAR on the market but not a cut to the supply.
+Compared with Ethereum, NEAR makes new coins at a set yearly rate, while Ethereum's rate moves with the amount staked. Both burn fees. Neither burn is close to covering the new coins today, and NEAR's covers only about 1%.
 
-Against fixed-supply coins like Bitcoin after its halvings, NEAR has no cap and no halving. NEAR supply grows every epoch, and the only things that can slow it are a lower inflation ceiling, a bigger burn, or a decision to burn the bought-back coins.
+Compared with chains that buy back and burn, NEAR stops halfway. NEAR Intents fees do buy NEAR on the market, but the coins stay in wallets. If holders ever voted to burn them, NEAR would get a second, much bigger way to lower its supply.
+
+Solana also voted in 2026 to lower its inflation. NEAR already cut its limit once, from 5% to 2.5% in October 2025, and the new vote would take it to 1.6% over two years.
 
 ## What to watch in the next 90 days
 
-The first item is the inflation cut. The House of Stake ratified the 2.5% to 1.6% plan on **Nov 16 2026**, with a 90-day grace period, so the earliest start is around **Feb 16 2027**; it still needs a NEAR software release that validators adopt, and none carries it yet.
+**Around Feb 16 2027: the inflation cut.** NEAR's House of Stake confirmed the plan on **Nov 16 2026**, with a start one quarter later. The limit would then fall a little every few hours until it reaches 1.6% after 24 months. It still needs a software release that validators install, and none has it yet. Even if it starts on time, it would take away at most about **36,000 NEAR** before the end of March 2027.
 
-The second item is the burn rate after the Nov 4 2026 change. With the full gas fee now burned, a rise in NEAR usage shows up in the burn straight away; a burn well above 876 NEAR a day would cut the net number.
+**February and March 2027: quantum-safe upgrades.** NEAR plans to add quantum-safe signatures to the way its validators agree on blocks, with a first step in early February and enforcement in March. This does not change how many coins are made.
 
-The third item is the Intents fee wallets, about 5.16M NEAR as of Dec 19 2026. A decision to burn these coins would turn the buyback into real buy pressure on the supply; a large outflow would put coins back on the market.
+**Jan 22 2027: a filing deadline for SVRN.** This Nasdaq company reported more than **55.5M NEAR** in August 2026, about 4% of supply. It must file its late 2025 annual report by then to keep its listing. Its coins already circulate, but a forced sale would weigh on the price.
 
-The fourth item is the 11.8M NEAR from the October 2026 Binance hack. These coins already count as circulating, but if the hackers start moving them to exchanges, the market will feel it.
+**The NEAR Intents wallets.** About **5.30M NEAR** sits there. A vote to burn them would lower the supply for real, and a large move out would be a warning sign.
 
 ## Summary
 
-NEAR supply grows by about **+0.61%** every 90 days, and the next 90 days look the same. NEAR Protocol creates about **89,500 NEAR a day** for stakers and the treasury at a 2.5% yearly ceiling, while the gas burn removes about one coin for every 95 new ones. The NEAR Intents buyback collected about **1.70M NEAR** in 90 days but keeps the coins, so it does not shrink the supply. The next change to watch is the approved cut of the inflation ceiling to 1.6%, which could start as early as February 2027.
+NEAR supply grew by **+0.60%** in the 90 days to Dec 28 2026, and NEAR Protocol is on course for about the same in the next 90 days. The chain made about **8.03M new NEAR**, while gas fees burned about **80,900 NEAR**. NEAR Intents fees also added **1.68M NEAR** to the project's wallets, but those coins are kept, not burned. There is no supply cap, so the main thing to watch is the voted cut from 2.5% to 1.6% a year, planned to begin around Feb 16 2027.
 
-*MrNasDog Pressure Framework analysis of NEAR, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 19 2026.*
+*MrNasDog Pressure Framework analysis of NEAR, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 28 2026.*

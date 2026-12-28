@@ -1,6 +1,6 @@
 ---
 title:         "FLOKI Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "FLOKI cannot mint new coins. In the 90 days to Dec 18 2026 burns took 2.63B FLOKI, mostly staking exit penalties, so supply fell 0.03%. No unlocks are due."
+description:   "FLOKI supply is roughly steady, down 0.01% in 90 days. Nobody can mint FLOKI, and burns took 1.35B, nearly all from early staking exits. No unlocks due."
 canonical_url: "https://mrnasdog.com/research/floki/inflation"
 tags:          ["crypto", "floki", "tokenomics", "memecoin"]
 published:     true
@@ -12,96 +12,62 @@ Originally published at [FLOKI Inflation Analysis · December 2026 · Mixed flow
 <!-- main-page -->
 The Floki coin page has the score, the price drivers and every question answered — [mrnasdog.com/research/floki](https://mrnasdog.com/research/floki). Below: supply, line by line.
 
-FLOKI supply is shrinking, but only by a sliver. No contract can make new FLOKI, and from Sep 19 to Dec 18 2026 burns destroyed **2.63B FLOKI**, so circulating supply fell **−0.03%** in 90 days. Almost all of that burn came from holders who left staking early and paid a penalty, and an independent tracker reads the same 90 days at **−0.09%**.
+FLOKI supply is roughly steady. Nobody can make new FLOKI, and burns destroyed **1.35B FLOKI** from Sep 29 to Dec 28 2026, so the circulating supply moved **−0.01%** in 90 days. Nearly all of that burn was a penalty paid by holders who left staking early. An independent tracker reads **−0.06%** for the same period.
 
-      
 ## The verdict, in one paragraph
 
-      
-Over the 90 days to Dec 18 2026, FLOKI's circulating supply fell by **0.03%**, from burns alone, and the next 90 days look the same at about **−0.03%**. Nothing was added: the Floki token holds a fixed **10T** on Ethereum and another **10T** on BNB Chain, and its owner key now belongs to the burn address. An independent supply tracker puts the same period at **−0.09%**, a gap of **0.06** points, so the coin page carries no warning note. The label for FLOKI this quarter is a coin with no new supply and a small, steady burn: mixed flows, supply roughly steady.
+In the 90 days to Dec 28 2026, new FLOKI was **zero** and burned FLOKI was **1.35B**, which leaves supply down about **0.01%**. The next 90 days look the same, at about **−0.01%**. An independent supply tracker shows **−0.06%**, a gap of under **0.05** points, so the coin page carries no warning note. In one line, FLOKI is a coin with a closed supply, a very small burn, and a treasury that is busy moving old coins.
 
-      
 ## Sell pressure: where new FLOKI comes from
 
-      
-Protocol inflation is **zero**. The FLOKI contract on each chain was born with exactly 10T coins, it has no function that can create more, and the key that could change its settings was handed to the burn address, so nobody can add a mint later.
+Protocol inflation is **zero**. Floki put **10T FLOKI** on Ethereum and another **10T FLOKI** on BNB Chain at the start, and the contract has no function that makes more. The owner key of both contracts belongs to the burn address, so nobody is left who could change that.
 
-      
-Vesting unlocks are **zero**. FLOKI launched with every coin going to the community and liquidity, so there is no team or investor schedule left to release.
+Vesting unlocks are **zero**. Floki's documents list no vesting schedule, and every FLOKI outside the burn address already circulates. No team or investor cliff is coming.
 
-      
-Foundation and unscheduled unlocks are **zero**, even though the Floki DAO treasury was busy. It sent **57.69B FLOKI** to one outside trading wallet in three batches: **14.00B** on Sep 28, **20.49B** on Oct 30 and **23.20B** on Dec 2 2026. Those coins already counted as circulating, so moving them changed who holds FLOKI, not how much FLOKI exists.
+Foundation and unscheduled unlocks are **zero** as new supply, but this is the row to read twice. The Floki treasury sent **77.69B FLOKI** to one outside wallet in three batches: **20.49B** on Oct 30, **23.20B** on Dec 2 and **34.00B** on Dec 24 2026. Each batch was bigger than the one before. The coins already counted as circulating, so the supply number does not move, although somebody may still have to buy them.
 
-      
-Long-term locked or bankruptcy supply is **zero**. No court estate or long lock holds FLOKI outside the circulating count.
+Long-term locked or bankruptcy supply is **zero**. No court estate and no long lock holds FLOKI outside the circulating count.
 
-      
 ## Buy pressure: where new FLOKI goes
 
-      
-The programmatic buyback burned **39.93M FLOKI**. A quarter of the FlokiFi Locker's fees buys FLOKI on the market and sends it to the burn address. It fired on Sep 21, Sep 27 and Nov 27 2026, worth about **$919** in total, and at today's price the same dollars would buy about **59.58M FLOKI** in the next 90 days.
+The programmatic buyback burned **12.02M FLOKI**. Part of the fees from Floki's own products buys FLOKI on the market and sends it to the burn address. It fired once in the period, on Nov 27 2026, and was worth about **$199**. At today's price the same dollars would buy about **13.91M FLOKI** in the next 90 days.
 
-      
-The protocol fee burn is **zero**. The 0.3% tax on every FLOKI buy and sell pays the DAO treasury; none of it is burned.
+The protocol fee burn is **zero**. FLOKI does carry a 0.3% tax on every on-chain buy and sell, but that money goes to the treasury and is not burned.
 
-      
-Foundation buying is **zero**. The treasury did not buy FLOKI to burn or lock during the period.
+Foundation buying is **zero**. We found no treasury purchase of FLOKI. Its one big inflow, on Dec 1 2026, was a transfer from other wallets.
 
-      
-New long-term locks are **zero**. About **1.57T FLOKI** sits in the staking pool, **840.24B** on Ethereum and **725.91B** on BNB Chain, earning TokenFi rewards. Those coins still count as circulating, and the pool shrank during the period as holders left.
+New long-term locks are **zero**. FLOKI staking is going the other way: the pool shrank by about **126.69B FLOKI** in 90 days and now holds **1.56T**, with **840.60B** on Ethereum and **724.11B** on BNB Chain. Staked FLOKI counts as circulating the whole time, so neither locking nor leaving changes the supply.
 
-      
-The staking exit burn is the big one: **2.59B FLOKI**. Holders who quit staking before their lock ends lose 5% to 20% of the stake, and that slice goes to the burn address. **1.44B** burned on Ethereum and **1.15B** on BNB Chain.
+The staking exit burn is where nearly everything happens: **1.34B FLOKI**. Anyone who leaves before the lock ends loses 5% to 20% of the stake, and that slice is burned. Ethereum burned **309.87M** and BNB Chain burned **1.03B**. A single exit on Oct 6 2026 burned **476.00M FLOKI**, more than a third of the whole period.
 
-      
-Holder burns added **853.50K FLOKI**, mostly two swaps that paid out to the burn address on Sep 27 and Nov 8 2026.
+Holder burns added **625.50K FLOKI**, most of it from one swap on Nov 8 2026.
 
-      
 ## Foundation and overhang
 
-      
-The Floki DAO treasury is the main holder to watch. It holds about **122.60B FLOKI** on Ethereum and **64.31B FLOKI** on BNB Chain, after pulling in **133.51B FLOKI** from five other team wallets on Dec 1 2026. A second team wallet holds **114.65B FLOKI**, a wallet set aside for the Floki exchange-traded product holds **16.31B FLOKI**, and the FlokiFi treasury holds about **78.46M FLOKI**. Together that is about **317.95B FLOKI**, roughly 3.3% of the circulating supply.
+The Floki treasury holds about **88.60B FLOKI** on Ethereum and **64.31B FLOKI** on BNB Chain. A second team wallet holds **114.65B FLOKI**, a wallet set aside for the Floki exchange-traded product holds **16.31B FLOKI**, and the FlokiFi treasury holds **78.46M FLOKI**. Together that is about **283.96B FLOKI**, close to 2.9% of the circulating supply. Only the main treasury moved coins in the period.
 
-      
-Every one of those coins already counts as circulating, so a sale from them is not new supply. It is still selling, though, and the treasury has sent coins to an outside trading wallet roughly once a month since late September. The staking pool's **1.57T FLOKI** belongs to the holders who staked it, not to the team.
+The treasury also got a large refill. On Nov 29 2026 the Floki DAO voted to let wallets blacklisted after the 2022 inflation bug hand their extra coins back late and keep a small share. Two days later, on Dec 1 2026, **133.51B FLOKI** arrived in the treasury from five wallets that had kept the same balance since at least April 2022. The timing fits the vote, but we found no statement from Floki that says whose coins they were.
 
-      
+That refill matters because those coins sat still for more than four years, and now they are in a treasury that spends. If the treasury balance keeps falling, those coins reach the market, even though the supply count stays the same.
+
 ## How FLOKI compares to other meme coins
 
-      
-Among meme coins, FLOKI sits in the fixed-supply camp. Dogecoin is the opposite case: miners receive 10,000 new DOGE in every block forever, so Dogecoin's supply grows every day. Pepe has a fixed supply too, but no burn mechanism of its own, so its count barely moves unless holders burn coins by hand.
+FLOKI and Dogecoin sit at opposite ends. Dogecoin has no cap, and miners receive 10,000 new DOGE with every block, so the DOGE supply grows every day. FLOKI has no miners and no mint, so the FLOKI supply can only stay flat or fall.
 
-      
-Shiba Inu and Bonk are closer to FLOKI: fixed supplies that shrink through burns tied to their own products and to holders. What sets FLOKI apart is where its burn comes from. Its product buy-and-burn is tiny, a few hundred dollars a quarter, while the staking exit penalty does nearly all the work. That makes FLOKI's burn depend on how many stakers give up early, not on how busy its products are.
+Pepe also has a fixed supply, but the Pepe token has no staking penalty or product fee that burns coins. Shiba Inu is closer to FLOKI, because both coins shrink through burns by holders and by their own products. FLOKI's difference is the source: its burn depends on how many stakers give up early, and hardly at all on how busy its products are.
 
-      
 ## What to watch in the next 90 days
 
-      
-First, the treasury. After the batches of Sep 28, Oct 30 and Dec 2 2026, another transfer to a trading wallet before Mar 18 2027 would add more FLOKI to the market, even though it adds no new supply.
+First, the next treasury batch. The last three left on Oct 30, Dec 2 and Dec 24 2026, so another one before Mar 28 2027 would be no surprise. The size is the thing to check.
 
-      
-Second, the coins from the old V1 inflation bug. On Nov 29 2026 Floki DAO voters approved letting blacklisted wallets return their extra coins to the treasury and keep a small share. Any returns move coins between wallets; they do not change the supply count.
+Second, more late returns. The Nov 29 2026 vote set no new deadline, so more bug coins could still come back to the treasury. A return does not change the supply, but it gives the treasury more FLOKI to spend.
 
-      
-Third, staking exits. The current staking program runs for about one more year, so early-exit penalties should keep burning FLOKI through Mar 18 2027, at roughly **2.59B FLOKI** a quarter if holders behave as they did since Sep 19 2026.
+Third, staking exits. In its Nov 2 2026 community call the team said the current staking program ends in about a year. If holders keep leaving early, the burn stays near **1.34B FLOKI** a quarter; if they wait for their locks to end, it shrinks.
 
-      
-Fourth, the replacement trading bot. The old Floki Trading Bot has been offline since an exploit on Nov 5 2026, and the team has said a rebuilt product is coming. If it returns with a buy-and-burn share, the buyback row could grow.
+Fourth, the new trading bot. Floki took its Telegram trading bot offline in November 2026 after an exploit and has promised a rebuilt one, with no date. Half of the old bot's fees were meant to buy and burn FLOKI, so a working replacement could lift the tiny buyback.
 
-      
 ## Summary
 
-      
-FLOKI cannot create new coins, so its supply can only fall, and it fell **0.03%** between Sep 19 and Dec 18 2026.
+FLOKI's supply is closed: nobody can create more FLOKI on Ethereum or BNB Chain, and no unlocks are waiting. Between Sep 29 and Dec 28 2026 burns removed **1.35B FLOKI**, or about **0.01%** of the circulating supply, and nearly all of it came from holders who left staking early. The key risk is not new coins but old ones: the Floki treasury sent out **77.69B FLOKI** in the same 90 days, far more than the burn removed. The next 90 days look the same, with FLOKI supply down about **0.01%**.
 
-      
-The **2.63B FLOKI** burned came mostly from staking exit penalties, with a fee-funded buy-and-burn adding **39.93M FLOKI**.
-
-      
-The Floki DAO treasury and team wallets hold about **317.95B FLOKI** and sent **57.69B** to a trading wallet in the period, which moves coins but adds no supply.
-
-      
-The next 90 days look the same, with supply down about **0.03%** unless stakers stop leaving early.
-
-*MrNasDog Pressure Framework analysis of FLOKI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 18 2026.*
+*MrNasDog Pressure Framework analysis of FLOKI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 28 2026.*

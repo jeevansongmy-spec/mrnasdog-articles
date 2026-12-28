@@ -1,6 +1,6 @@
 ---
-title:         "OKB Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "OKB held at 21M: no OKB created or burned from Sep 20 to Dec 19 2026, net 0.00%. The buyback ended in 2025 and X Layer keeps its gas fees, not burned."
+title: "OKB Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
+description: "OKB supply stayed at 21M from Sep 29 to Dec 28 2026: no mint, no unlock, no buyback, and about 1,401 OKB of gas fees kept, not burned. Net change 0.00%."
 canonical_url: "https://mrnasdog.com/research/okb/inflation"
 tags:          ["crypto", "okb", "okx", "layer2"]
 published:     true
@@ -12,60 +12,62 @@ published:     true
 <!-- main-page -->
 ➜ Start with the OKB coin page for the short answer (should you buy OKB?) and its price drivers: [mrnasdog.com/research/okb](https://mrnasdog.com/research/okb)
 
-OKB supply did not move. From Sep 20 to Dec 19 2026 not one new OKB was created and none was burned, so the net change is **0.00%** on **21.00M** OKB, and an independent tracker reads the same 90 days at **−0.02%**. OKB is the gas coin of X Layer, the chain OKX runs: OKX burned **65.26M** OKB in August 2025, fixed the supply at **21M** and took the mint out of the token contract, so all 21M coins already circulate.
+**TL;DR:** The number of OKB did not change. From Sep 29 to Dec 28 2026 no new OKB was created and none was burned, a net move of **0.00%** on **21.00M** coins, and an independent tracker shows **−0.01%** for the same period. OKX, the exchange behind OKB, burned **65.26M** coins in August 2025, set the total at **21M** and removed the mint, so nobody is waiting for an unlock and nobody is running a burn.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 19 2026, OKB supply changed by a net **0.00%**: zero OKB created and zero OKB removed, on a circulating supply of **21.00M OKB**. An independent market-data tracker puts the same window at **−0.02%**, a gap of about **0.02 percentage points**, so the OKB coin page carries no warning note. Nothing is scheduled to change in the next 90 days either: no unlock, no buyback and no burn is planned, so the next reading should again be **0.00%**. The label that fits OKB today: a **fixed-supply exchange token with no burn left**, where the count stays frozen and the price depends on demand alone.
+In the 90 days to Dec 28 2026, sell pressure from new OKB was **0** and buy pressure from burned or bought-back OKB was **0**, so the net change was **0.00%** on a circulating supply of **21.00M OKB**. An independent tracker reads **−0.01%**, a gap of about **0.01 percentage points**, so the OKB coin page carries no warning note. We found no unlock, buyback or burn planned before Mar 28 2027, so the next 90 days should also land at **0.00%**. Our label for OKB: a **frozen-supply exchange coin**, where price moves come from people buying and selling, not from the coin count.
 
 ## Sell pressure: where new OKB comes from
 
-**Protocol inflation: 0 OKB.** X Layer pays no block reward, so running the chain creates no new OKB. The token contract OKX uses today has no mint function, and no OKB was created anywhere between Sep 20 and Dec 19 2026. OKX can still swap in a new contract, so the 21M cap rests on OKX keeping its word rather than on code that can never change.
+**Protocol inflation: 0 OKB.** OKB pays the gas on X Layer, a chain built by OKX. X Layer gives no block reward, so running the chain does not create coins. The token contract on Ethereum also has no mint any more; the only thing it can do to the total is lower it when coins move over to X Layer.
 
-**Vesting unlocks: 0 OKB.** OKB has no vesting schedule for a team or investors. All 21M coins already count as circulating, so no unlock date is waiting on the calendar.
+**Vesting unlocks: 0 OKB.** There is no team or investor schedule left to run. Every one of the 21M coins already counts as circulating.
 
-**Foundation and unscheduled unlocks: 0 OKB.** OKX holds a very large pile of OKB, but almost all of it belongs to customers who keep their coins on the exchange, and every one of those coins is already part of the 21M in circulation. When OKX or its customers move or sell them, the coins change hands; no new supply appears.
+**Foundation and unscheduled unlocks: 0 OKB.** OKX wallets hold most of the OKB in the world, but those coins are already in the circulating number. If OKX sells some of its own, the market feels a seller, yet the supply stays the same size.
 
-**Long-term locked or bankruptcy: 0 OKB.** No court estate, lost-funds case or long-term lock holds OKB outside the circulating supply.
+**Long-term locked or bankruptcy: 0 OKB.** We found no court case, estate or long-term lock keeping OKB out of circulation.
 
 ## Buy pressure: where new OKB goes
 
-**Programmatic buyback: 0 OKB.** For years OKX bought back OKB with exchange profits every quarter and burned it. That program ended with the one-time burn of **65.26M OKB** on Aug 15 2025, and OKX has not announced a new buyback since.
+**Programmatic buyback: 0 OKB.** OKX used to buy OKB back and burn it, with a report every quarter. The last step was the single burn of **65.26M OKB** on Aug 15 2025. No burn report has come out since June 2025, and we found no plan for a new buyback.
 
-**Protocol fee burn: 0 OKB.** X Layer users pay gas in OKB, but the chain keeps those fees in its fee pots instead of burning them: about **1,349 OKB** of gas piled up there in the 90 days. OKB sent to a burn address is destroyed, yet only about **0.02 OKB** reached one in the window, far too little to count.
+**Protocol fee burn: 0 OKB.** People who use X Layer paid about **1,401 OKB** in gas during the 90 days. Those coins went into the chain's fee pots and stayed there. They were not burned. Burn addresses got about **0.01 OKB**, which is dust.
 
-**Foundation buy: 0 OKB.** OKX has not bought OKB on the open market since its buyback ended.
+**Foundation buy: 0 OKB.** We found no OKX announcement of OKB purchases on the open market in this period.
 
-**New long-term lock: 0 OKB.** No OKB was locked away from the market. About **429.06K OKB** still sits on Ethereum, the coin's old home, waiting to move to X Layer; just one coin made that move in the 90 days, and those Ethereum coins still count as circulating.
+**New long-term lock: 0 OKB.** Since 2026, a team that wants to open its own trading venue on X Layer has to stake OKB first. That can keep some coins off the market for a while, but staked OKB still counts as circulating, so it does not change the supply number.
 
 ## Foundation and overhang
 
-OKX's latest reserves report shows **19.70M OKB** in its wallets against **19.67M OKB** owed to customers, which leaves OKX about **24.86K OKB** of its own. In other words, about 94% of all OKB sits at the exchange, and almost all of it is customer money. The largest OKX cold wallet holds **6.76M OKB**, down **355.78K** over the 90 days as customers moved coins around.
+OKX's reserves report, taken on Dec 3 2026, shows **19.67M OKB** in customer accounts and **19.70M OKB** in OKX wallets. The difference, about **24.86K OKB**, is OKX's own. So close to 94% of all OKB sits on one exchange. That is not new supply, but it does mean most holders are one click away from selling. One large OKX storage wallet went from **7.11M** to **6.68M OKB** in the 90 days; since the coins were already circulating, the supply did not move.
 
-X Layer's fee pots hold about **3.25K OKB** of gas paid by users, and the wallet that collects from them holds **12.85K OKB**, unchanged in the window. The **429.06K OKB** left on Ethereum belongs to holders who have not moved yet. We re-read all of these balances at every rebuild. Because every one of these coins already counts as circulating, a sale from any of them is not new supply; only a coin created outside the 21M, or a coin destroyed, would change the OKB count.
+Two smaller piles belong to X Layer. The fee pots hold **3.41K OKB**, and the wallet set to collect from them holds **12.85K OKB**, the same as 90 days ago. Another **429.06K OKB** still sits on Ethereum, where OKB used to live. Those coins belong to their holders, and only **1 OKB** made the move to X Layer in the period.
+
+The one supply risk we would keep in mind is control. A single wallet can still replace the code of the OKB contract on Ethereum. OKX has promised that the total stays at 21M, and the current code respects that, but it is a promise and not a law of the network.
 
 ## How OKB compares to other exchange tokens
 
-Most exchange tokens still shrink on purpose. BNB burns coins every quarter on a public schedule and is working down toward a smaller target supply, and LEO is bought back with exchange revenue. OKB used to work the same way, then chose a different path in August 2025: one giant burn, a hard cap and no more buybacks. Since then OKB supply has neither grown nor shrunk, so it no longer gets the steady supply squeeze that BNB holders get.
+Many exchange coins sell holders a simple story: the exchange earns money, part of it buys the coin, and the supply shrinks. OKB told that story too, until August 2025. Then OKX did the whole burn in one go and stopped. A holder today gets the smaller supply, but no steady buyer behind it.
 
-The 21M figure invites a comparison with Bitcoin, but the two caps work differently. Bitcoin still pays miners new coins until it reaches 21M; every OKB already exists, so there is no new supply for anyone to absorb at all. The other difference is control: the OKB contract can still be upgraded by OKX, while Bitcoin's cap is set by thousands of independent nodes.
+The 21M total copies Bitcoin's famous number, but the two work in different ways. Bitcoin still pays new coins to miners and will do so for more than a century. OKB has no new coins at all. On the other side, no single company can change Bitcoin's rules, while OKX still controls the OKB contract.
 
-Against other Layer 2 gas coins, OKB is unusual in having no emissions and no unlocks. Many newer chains still release team and investor coins every month, which adds steady new supply. On OKB, the only open question is demand: whether traders, X Layer users and OKX customers want to hold the coin.
+Next to other coins used for gas on Layer 2 chains, OKB is also unusual. Many of those chains are young, and their team and investor coins unlock month after month. OKB has none of that. It also has no gas burn, so a busy X Layer fills the fee pots but does not make OKB scarcer.
 
 ## What to watch in the next 90 days
 
-**Dec 15–23 2026:** X Layer runs the second round of its quantum-safe account tests on its test network. It is a security upgrade and changes no supply, but it is the main thing people are talking about.
+**Early January 2027:** OKX's next reserves report should show how much OKB customers hold and whether OKX's own **24.86K OKB** has changed.
 
-**January 2027:** OKX's next monthly reserves report. If OKX's own share of about 24.86K OKB grows or shrinks sharply, it shows whether the exchange is quietly buying or selling.
+**January 2027:** on-chain perpetual trading on X Layer. OKX opened a live test in December 2026. If more teams open venues, more OKB has to be staked, which helps demand but does not cut supply.
 
-**Any day until Mar 19 2027:** a new buyback or burn announcement from OKX. It would be the first buy pressure on OKB since August 2025 and would enter the buyback row.
+**By Mar 28 2027:** any OKX notice about a new buyback or burn. It would be the first since August 2025, and the first thing to push OKB supply below 21M again.
 
-**Any day until Mar 19 2027:** a change to how X Layer handles gas. If the about 3.25K OKB in the fee pots, or new fees, were burned instead of kept, OKB would start to shrink.
+**By Mar 28 2027:** any change in what happens to X Layer gas. Burning the **3.41K OKB** in the fee pots would remove only about 0.02% of supply, so usage would need to grow a lot before a gas burn mattered.
 
 ## Summary
 
-OKB supply was flat at **0.00%** over the 90 days to Dec 19 2026, with no OKB created and none burned, and an independent tracker agrees within **0.02 percentage points**. OKX fixed OKB at **21M** coins in August 2025, took out the mint and ended its buyback, so every coin already circulates and X Layer keeps its gas fees instead of burning them. The main risk on the supply side is control: OKX can still upgrade the contract, even though it has said the cap is final. With no new supply and no burn, OKB's price now rests almost entirely on demand from OKX customers and X Layer users.
+OKB supply changed **0.00%** in the 90 days to Dec 28 2026: all **21M** coins circulate, none were created and none were burned. OKX removed the mint and ended its OKB buyback in August 2025, and X Layer keeps its gas fees, about **1,401 OKB** in the period. Around 94% of OKB sits on the OKX exchange, so the coin depends heavily on one company and its customers. With the supply frozen, OKB goes up or down on demand alone.
 
 ---
 
-*MrNasDog Pressure Framework analysis of OKB, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 19 2026.*
+*MrNasDog Pressure Framework analysis of OKB, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 28 2026.*

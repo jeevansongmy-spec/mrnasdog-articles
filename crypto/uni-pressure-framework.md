@@ -1,6 +1,6 @@
 ---
 title: "UNI Inflation Analysis · December 2026 · Supply was growing · trend cooling"
-description: "UNI supply rose +2.53% in 90 days: 19.5M UNI let out by Labs and the Foundation vs a 4.19M UNI fee buyback burn. Next 90 days about −0.13%. No new mint."
+description: "UNI supply rose +2.39% in 90 days: 18.5M UNI let out by Labs and the Foundation vs 4.00M burned with trading fees. The next 90 days look flat, near 0%."
 canonical_url: "https://mrnasdog.com/research/uni/inflation"
 tags: ["crypto", "uni", "uniswap", "defi"]
 published: true
@@ -12,56 +12,62 @@ Originally published at [https://mrnasdog.com/research/uni/inflation](https://mr
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Uniswap, see [mrnasdog.com/research/uni](https://mrnasdog.com/research/uni).
 
-**UNI** supply was growing over the last 90 days and is set to turn roughly flat. No new UNI was minted, but the Uniswap Labs growth wallet and the Uniswap Foundation let **19.51M UNI** into the market, while the fee buyback destroyed **4.19M UNI**, so circulating UNI rose **+2.53%**. Other trackers show about **−2.50%** for the same 90 days because of a one-off change in how they count the Foundation's wallets; for the next 90 days the burn of about **5.82M UNI** should outweigh the next **5M UNI** growth slice, about **−0.13%**.
+**UNI** supply was growing over the last 90 days, and the next 90 look close to flat. Uniswap mints no new UNI, but the Uniswap Labs growth wallet and the Uniswap Foundation let out **18.51M UNI**, while trading fees bought and destroyed **4.00M UNI**, so circulating UNI rose **+2.39%**. Other trackers show about **−2.34%** because they changed which wallets they count in November. Next, a **5M UNI** payout from Jan 1 2027 meets about **4.99M UNI** of burning, which leaves supply close to **0%**.
 
 ## The verdict, in one paragraph
 
-From Sep 20 to Dec 19 2026, Uniswap's circulating UNI grew by **+2.53%**: about **19.51M UNI** left wallets that do not count as circulating and reached the market, and about **4.19M UNI** was bought with Uniswap's trading fees and destroyed. Other supply trackers show **−2.50%** for the same 90 days, a gap of **5.02 percentage points**. The gap comes from one dated step: on Nov 3 2026 the supply figure those trackers use fell by 17.3M UNI when the Uniswap Foundation's wallets were taken out of the circulating count, and no UNI was destroyed that day. The UNI coin page carries a warning note that explains this. Looking ahead, the next 90 days hold one scheduled release, a **5M UNI** growth slice from Jan 1 2027, against about **5.82M UNI** of buyback burn, for about **−0.13%**. UNI is a fixed-supply governance token whose float grows only when insiders spend, and shrinks only as fast as trading fees can burn it.
+From Sep 29 to Dec 28 2026, circulating UNI grew by **+2.39%**, or about 14.48M UNI. The Labs growth wallet and the Uniswap Foundation released **18.51M UNI**, the fee buyback destroyed **4.00M UNI**, and about 24K UNI went back into the treasury. Other supply trackers read **−2.34%** for the same 90 days, a gap of **4.74 percentage points**. One day explains it: on Nov 3 2026 their supply figure fell by 17.3M UNI because the Uniswap Foundation's wallets were taken out of the count. Nobody burned those coins. The UNI coin page carries a warning note about this. For the next 90 days, one **5M UNI** payout and about **4.99M UNI** of burning nearly cancel out. In short, UNI has no minting, but its supply still jumps when insiders are paid.
 
 ## Sell pressure: where new UNI comes from
 
-**Protocol inflation is 0.** All 1B UNI were created in September 2020, and the on-chain count is still exactly 1B. The UNI contract does let a vote of holders mint up to 2% more once a year, a right that has been open since Jan 1 2024, but Uniswap governance has never used it and no mint vote is open.
+**Protocol inflation is 0.** All 1B UNI were created in September 2020. UNI holders have been allowed to vote for up to 2% more once a year since Jan 1 2024, but no such vote has ever been held, and none is open now.
 
-**Vesting unlocks were about 18.00M UNI.** Since January 2026 the Uniswap DAO treasury pays Uniswap Labs a growth budget of 5M UNI every quarter, with 40M UNI approved for 2026 and 2027. Each slice first lands in a Labs growth wallet that sits outside the circulating supply, so UNI counts as new only when that wallet pays it out. The growth wallet sent 1M UNI on Sep 22 2026 and about 17M UNI on Oct 6 2026, spending slices it had held since January along with the Oct 1 2026 slice. The wallet is now empty. The next 5M UNI slice can be claimed from Jan 1 2027, and it is counted in full for the next 90 days.
+**Vesting unlocks were about 17.00M UNI.** This is the growth budget that UNI holders approved in December 2025 in the UNIfication vote. The Uniswap treasury pays Uniswap Labs 5M UNI every quarter through 2027. The coins first land in a Labs growth wallet, outside the market. Labs saved up 12M UNI there, received another 5M on Oct 1 2026, and on Oct 6 2026 moved all 17.00M UNI to four new wallets that count as circulating. Those four wallets still hold about 10.49M UNI, so a large part of the payout has not been spent yet. The next 5M UNI slice opens on Jan 1 2027.
 
-**Foundation and unscheduled unlocks were about 1.51M UNI.** On Nov 4 to Nov 6 2026 the Uniswap Foundation's main wallet sent out 3.25M UNI and took 1.75M UNI back, a net release of about 1.51M UNI. The Foundation publishes no sale schedule, so this row is not projected into the next 90 days.
+**Foundation and unscheduled unlocks were about 1.51M UNI.** The Uniswap Foundation's main wallet sent out 3.25M UNI on Nov 4 and Nov 5 2026, and 1.75M came back on Nov 6. The Foundation publishes no selling plan, so nothing is added for the next 90 days.
 
-**Long-term locked or bankruptcy supply is 0.** No estate or long-term lock holds UNI, and the early team and investor vesting finished in 2024.
+**Long-term locked or bankruptcy supply is 0.** No bankruptcy estate holds UNI. But one very old pile did move. When Uniswap gave UNI to its early users in 2020, about 12.5M UNI was never collected. Between Oct 13 and Nov 1 2026, a handful of accounts collected about 12.3M of it on behalf of the owners, and the coins landed in about 30,000 wallets. That UNI was already counted as circulating, so supply did not change. By Dec 28 2026 only about 800 of those wallets had moved any UNI since, about 318K UNI in total.
 
 ## Buy pressure: where new UNI goes
 
-**The programmatic buyback destroyed about 4.19M UNI.** Since the UNIfication vote of December 2025, Uniswap keeps a small protocol fee on trades. The fee piles up in fee jars, and the only way to empty a jar is to destroy UNI in exchange, in lots of 2,000 or 4,000 UNI. Traders therefore buy UNI on the market and send it to a dead address to claim the fees. From Sep 20 to Dec 19 2026 that destroyed 4,188,000 UNI, worth about $26.0M at the time. Because the burn is set by fee dollars, the same money at today's price of about $4.47 buys about **5.82M UNI** over the next 90 days.
+**The programmatic buyback destroyed about 4.00M UNI.** Since December 2025, Uniswap keeps a small part of trading fees. The fees collect in fee jars, and anyone can open a jar by destroying a set amount of UNI, usually 2,000 or 4,000 at a time. So traders buy UNI, send it to a dead address and keep the fees. From Sep 29 to Dec 28 2026 this took out 4,004,153 UNI, worth about $22.6M at the time. The busiest moments were the days of market panic: about 270K UNI was destroyed on Oct 29 and Oct 30 2026, and about 300K on Dec 4 and Dec 5 2026.
 
-**The protocol fee burn is 0.** Uniswap fees are paid in the coins people trade, not in UNI, so no fee is burned directly; fee money reaches UNI only through the buyback.
+One burn will not repeat. Fees on the X Layer network were stuck for months because of a bridge problem, and a vote fixed it on Dec 17 2026. On Dec 22 2026, 86,153 UNI from that backlog was destroyed at once. Without it, the same fee money at today's price of about $4.45 destroys about **4.99M UNI** in the next 90 days.
 
-**Foundation buying is 0.** Neither Uniswap Labs nor the Uniswap Foundation buys UNI on the market.
+**The protocol fee burn is 0.** Traders on Uniswap pay fees in the coins they swap, not in UNI, so no fee is burned directly.
 
-**New long-term locks are 0.** UNI has no staking lock. About 24K UNI went back into the DAO treasury on Dec 16 2026, but it came from a delegation wallet that was already outside the circulating supply.
+**Foundation buying is 0.** Neither Uniswap Labs nor the Uniswap Foundation has a plan to buy UNI on the market.
+
+**New long-term locks are 0.** UNI has no staking lock, and coins used for voting stay free to sell.
+
+**About 24.11K UNI returned to the treasury.** One wallet sent it back on Dec 16 2026. It was a one-time return.
 
 ## Foundation and overhang
 
-The largest UNI holding outside the market is the **Uniswap DAO treasury, about 262.27M UNI**. Of that, 20M UNI is already approved for the four growth slices of 2027; the rest can move only after a holder vote. The **Uniswap Foundation's main wallet holds about 13.31M UNI** after its November release, and a Foundation vault holds about **2.70M UNI** that did not move in the window. The **Labs growth wallet is empty** until the Jan 1 2027 slice arrives. Together these wallets hold about 278.28M UNI that is not yet in the market. Each one is re-read on every rebuild: if any of these balances falls between rebuilds, the outflow enters the Foundation and unscheduled unlocks row at the next rebuild.
+The largest pile of UNI outside the market is the **Uniswap DAO treasury, about 262.27M UNI**. Of that, 20M UNI is approved for the four growth slices of 2027, and the rest needs a vote. The **Uniswap Foundation's main wallet holds about 13.31M UNI**, and the **Foundation's vault holds about 2.70M UNI**, which did not move in the 90 days. The **Labs growth wallet is empty** until the January slice arrives. Together that is about 278.28M UNI that is not in the market yet. The balances are read from the chain at every rebuild of this page. If one of them falls, the coins that left are added to the Foundation and unscheduled unlocks row at the next rebuild.
 
 ## How UNI compares to other DEX tokens
 
-Most exchange tokens on decentralized exchanges pay liquidity providers with newly minted tokens every week, so their supply grows by design and a burn has to chase a moving target. UNI pays no liquidity rewards in new tokens: its supply is fixed at 1B, and the only way to add coins is the unused 2% yearly mint right. That makes UNI's float move for two reasons only: insiders spending tokens that already exist, and the fee buyback destroying tokens.
+Many decentralized exchanges pay the people who supply their trading pools with newly made tokens. Their supply grows every week, and any burn has to catch up first. Uniswap does not do this. The people who supply its pools earn trading fees, and UNI has a fixed 1B supply. So the count of circulating UNI changes for two reasons only: the treasury, Labs or the Foundation releases coins that already exist, or fees destroy some.
 
-The UNI burn is also different from a direct fee burn. Uniswap does not burn the coins people trade; it turns trading fees into UNI purchases through the fee jars, so the size of the burn follows Uniswap's trading volume and the share of pools that pay the protocol fee, and it buys more UNI when the price is low. Exchange tokens with a fixed quarterly buyback burn on a calendar; UNI burns a little every day, in step with fees.
+The way UNI is burned is also unusual. Some exchange tokens run a buyback once a quarter, on a date set by the company. Uniswap has no such date. Anyone can trigger a UNI burn at any hour, as soon as a fee jar is worth more than the UNI needed to open it. Busy days burn more, and a lower UNI price means more coins destroyed for the same fees.
 
-The weak spot is the treasury. Holder-controlled treasuries are common among DEX tokens, but at about 262.27M UNI, Uniswap's is large next to its 605.69M circulating supply, and a quarterly growth budget now draws on it by schedule.
+The weak point is the treasury. A DEX token that mints every week shows its cost openly. With UNI the cost comes in jumps: nothing for months, and then 17.00M UNI in one day. The treasury's 262.27M UNI is also large next to the 605.32M UNI that circulate.
 
 ## What to watch in the next 90 days
 
-**Jan 1 2027:** the first 2027 growth slice of 5M UNI becomes claimable for Uniswap Labs. In 2026 the growth wallet held its slices for months before paying them out, so the real release may come later.
+**Jan 1 2027:** the first 2027 growth slice of 5M UNI opens for Uniswap Labs. In 2026 Labs sometimes kept slices for months, so the coins may reach the market later than that.
 
-**Late December 2026 onward:** the v4 protocol fee upgrade and the v4 fees on Celo, Soneium, X Layer, World Chain and Zora went live on Dec 17 2026. More fee-paying pools mean a faster buyback burn, which the next rebuild will measure.
+**The Labs budget for 2027:** a forum member asked on Dec 23 2026 whether the yearly review of Labs' pay has happened, and whether a report on the 2026 budget will come. A change to the 5M UNI slice would change the supply picture at once.
 
-**The Foundation wallets:** about 13.31M UNI in the main wallet and 2.70M UNI in the vault. A release like the Nov 4–6 2026 one would add to sell pressure.
+**The fee upgrade of Dec 17 2026:** Uniswap's newer v4 pools now pay fees toward the burn on five more networks: Celo, Soneium, X Layer, World Chain and Zora. In the first 10 days the burn did not speed up. It ran at about 32K UNI a day without the X Layer backlog, below the 90-day average of about 44K UNI.
 
-**Around Feb 1 2027:** other trackers' 90-day figure stops including the Nov 3 2026 counting change, and their reading should line up with the on-chain one again.
+**The Foundation wallets:** another release like the one of Nov 4 to Nov 6 2026 would add new UNI to the market.
+
+**Around Feb 1 2027:** the Nov 3 2026 counting change drops out of other trackers' 90-day view, and their figure should match the chain again.
 
 ## Summary
 
-UNI's circulating supply grew **+2.53%** from Sep 20 to Dec 19 2026, because the Uniswap Labs growth wallet and the Uniswap Foundation released **19.51M UNI** while the fee buyback destroyed **4.19M UNI**. No UNI is minted: all 1B were created in 2020, and every UNI sent to the dead address is gone for good. For the next 90 days the buyback burn of about **5.82M UNI** should outweigh the scheduled **5M UNI** growth slice, for about **−0.13%**. The main risk is the 278.28M UNI held by the DAO treasury and the Foundation, which can reach the market faster than fees can burn it.
+Circulating UNI grew **+2.39%** from Sep 29 to Dec 28 2026. Uniswap Labs and the Uniswap Foundation released **18.51M UNI**, and trading fees destroyed **4.00M UNI**. For the next 90 days, a **5M UNI** growth payout and about **4.99M UNI** of burning should almost cancel out, close to **0%**. UNI is capped at 1B unless its holders vote to mint more, which they have never done. The main risk is the 278.28M UNI held by the treasury and the Foundation, because it can reach the market much faster than fees can burn it.
 
-*MrNasDog Pressure Framework analysis of UNI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 19 2026.*
+*MrNasDog Pressure Framework analysis of UNI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 28 2026.*

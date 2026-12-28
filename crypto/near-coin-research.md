@@ -1,28 +1,28 @@
 ---
-title:         "NEAR Protocol (NEAR) Inflation Rate: +0.61% New Supply in 90 Days"
-description:   "NEAR mints about 89,500 new coins a day at a 2.5% yearly ceiling; the gas burn takes back about 1%, and Intents buybacks keep what they buy. Supply grows about 0.61% every 90 days."
+title:         "NEAR Protocol (NEAR) Inflation Rate: +0.60% New Supply in 90 Days"
+description:   "NEAR makes about 89,200 new coins a day and burns about 1% of that. Supply grew 0.60% in 90 days. A voted cut in new coins is planned for around Feb 16 2027."
 canonical_url: "https://mrnasdog.com/research/near"
 content_type:  "coin_hub"
 tags:          ["crypto", "near", "nearprotocol", "should-i-buy"]
 published:     true
 ---
-# NEAR Protocol (NEAR) Inflation Rate: +0.61% New Supply in 90 Days
+# NEAR Protocol (NEAR) Inflation Rate: +0.60% New Supply in 90 Days
 
 *Source: https://mrnasdog.com/research/near — numbers checked Dec 28 2026*
 
-**+0.61%** in 90 days, **+2.46%** in a year: that is how fast NEAR Protocol (NEAR) supply changes as of Dec 19 2026.
+**+0.60%** in 90 days, **+2.45%** in a year: that is how fast NEAR Protocol (NEAR) supply changes as of Dec 28 2026.
 
 - **Long-run signal:** mixed — NEAR, read by supply and demand
 - **Score:** 6.5/10 — supply 2.5/5, demand 4/5
-- **New supply:** +0.61% in 90 days · +2.46% in a year
+- **New supply:** +0.60% in 90 days · +2.45% in a year
 - **Demand:** strong (4/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## Supply — new NEAR in the next 90 days
 
-NEAR mints about 89,500 new coins a day at a 2.5% yearly ceiling; the gas burn takes back about 1%, and Intents buybacks keep what they buy. Supply grows about 0.61% every 90 days.
+NEAR makes about 89,200 new coins a day and burns about 1% of that. Supply grew 0.60% in 90 days. A voted cut in new coins is planned for around Feb 16 2027.
 
-Expect +0.61% more NEAR in 90 days (+2.46% over the year). On supply alone NEAR Protocol gets 2.5/5 — moderate, #51 of 102 for new supply.
+Expect +0.60% more NEAR in 90 days (+2.45% over the year). On supply alone NEAR Protocol gets 2.5/5 — moderate, #51 of 102 for new supply.
 
 ## Who wants NEAR Protocol right now
 
@@ -36,7 +36,7 @@ NEAR Protocol has 2 price drivers. Right now: 2 up, 0 down.
 
 ### ▲ NEAR Intents
 
-About $3.4B swapped in the last 18 days, close to November's total.
+About $4.6B swapped Dec 1-27 2026, already above November's total.
 
 ▲ Price up if: More swaps via NEAR. ▼ Price down if: Swap volume fades. Right now it points up.
 
@@ -49,7 +49,7 @@ About $3.4B swapped in the last 18 days, close to November's total.
 | Oct 2026 | $3.99B |
 | Nov 2026 | $4.2B |
 
-*Checked Dec 19 2026*
+*Checked Dec 28 2026*
 
 ### ▲ NEAR ETFs
 
@@ -67,37 +67,37 @@ ETFs draw buyers → price up · ETF demand flops → price down. Now: ▲ up si
 | Dec 4 2026 | Fidelity files NEAR ETF |
 | No date yet | Grayscale ETF decision (coming) |
 
-*Checked Dec 19 2026*
+*Checked Dec 28 2026*
 
 ## Questions about NEAR supply
 
 ### Is NEAR Protocol (NEAR) inflationary or deflationary?
 
-As of Dec 19 2026, NEAR Protocol (NEAR) supply moves +0.61% in 90 days and +2.46% in a year, so NEAR is inflationary. New NEAR outweighs what is burned or bought back.
+As of Dec 28 2026, NEAR Protocol (NEAR) supply moves +0.60% in 90 days and +2.45% in a year, so NEAR is inflationary. New NEAR outweighs what is burned or bought back.
 
 ### What is the NEAR inflation rate in 2026?
 
-NEAR Protocol (NEAR) supply grows +2.46% over the next 12 months and +0.61% over the next 90 days (checked Dec 19 2026). That puts NEAR #51 of 102 coins we track for new supply (#1 = the most new supply).
+NEAR Protocol (NEAR) supply grows +2.45% over the next 12 months and +0.60% over the next 90 days (checked Dec 28 2026). That puts NEAR #51 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NEAR token unlock?
 
-No dated NEAR Protocol (NEAR) unlock is scheduled in the next 90 days (checked Dec 19 2026). New NEAR still arrives: about 8.06M NEAR in 90 days.
+No dated NEAR Protocol (NEAR) unlock is scheduled in the next 90 days (checked Dec 28 2026). New NEAR still arrives: about 8.03M NEAR in 90 days.
 
 ### Does NEAR Protocol burn or buy back NEAR?
 
-Yes. In our count, about 78.8K NEAR is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 19 2026). How it works: The gas burn is the only thing that destroys NEAR: about 84.6K in 90 days, roughly 1% of the new coins. Swap-fee buybacks added about 1.70M NEAR to their wallets but keep it, so the supply does not shrink.
+Yes. In our count, about 80.2K NEAR is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 28 2026). How it works: Only the gas burn destroys NEAR: about 80.9K in 90 days, about 1% of the new coins. NEAR Intents fees added about 1.68M NEAR to the project's wallets, but those coins are kept, so the supply does not shrink.
 
 ### Where does new NEAR supply come from?
 
-In our count, about 8.06M new NEAR reaches the market over the next 90 days (checked Dec 19 2026). How it works: The network makes new NEAR every epoch, about every seven hours, at 2.5% a year: about 8.06M in 90 days, about 90% to stakers and 10% to the treasury. Nothing vests, and the voted cut to 1.6% has not started.
+In our count, about 8.03M new NEAR reaches the market over the next 90 days (checked Dec 28 2026). How it works: The chain makes new NEAR about every seven hours, at up to 2.5% of supply a year: about 8.03M in 90 days, 90% for people who stake and 10% for the treasury. Nothing is waiting to unlock, and the voted cut to 1.6% has not started.
 
 ### How much NEAR is in circulation?
 
-NEAR Protocol (NEAR) has about 1.31B coins in circulation as of Dec 19 2026; the next 90 days change that by +0.61% (+2.46% over a year).
+NEAR Protocol (NEAR) has about 1.32B coins in circulation as of Dec 28 2026; the next 90 days change that by +0.60% (+2.45% over a year).
 
-### Does NEAR have more new supply than CC, AVAX or UNI?
+### Does NEAR have more new supply than LTC, UNI or AVAX?
 
-Over the next 90 days (checked Dec 19 2026): NEAR +0.61%, CC +1.48%, AVAX +0.88%, UNI −0.13%. NEAR sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 28 2026): NEAR +0.60%, LTC +0.41%, UNI 0.00%, AVAX +0.86%. NEAR sits in the middle of these 4 coins.
 
 ## Go deeper on NEAR Protocol
 
