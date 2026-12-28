@@ -8,7 +8,7 @@ published:     true
 ---
 # CAP Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/cap — numbers checked Dec 24 2026*
+*Source: https://mrnasdog.com/research/cap — numbers checked Dec 28 2026*
 
 **0.00%** in 90 days, **+98.27%** in a year: that is how fast CAP supply changes as of Dec 21 2026.
 
@@ -45,7 +45,7 @@ More dollars deposited → price up · Dollars keep leaving → price down. Righ
 | Sep 30 2026 | $87.1M |
 | Oct 31 2026 | $64.7M |
 | Nov 30 2026 | $53.8M |
-| Dec 24 2026 | $47.5M |
+| Dec 28 2026 | $50.3M |
 
 *Checked Dec 21 2026*
 
@@ -92,9 +92,9 @@ Almost no new CAP reaches the market over the next 90 days (checked Dec 21 2026)
 
 CAP has about 1.56B coins in circulation as of Dec 21 2026; the next 90 days change that by 0.00% (+98.27% over a year).
 
-### Does CAP have more new supply than FLOKI, PENDLE or KITE?
+### Does CAP have more new supply than FLOKI, JTO or PONS?
 
-Over the next 90 days (checked Dec 21 2026): CAP 0.00%, FLOKI −0.03%, PENDLE +2.66%, KITE +10.87%. CAP sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 21 2026): CAP 0.00%, FLOKI −0.03%, JTO −0.01%, PONS −1.90%. CAP has the most new supply of these 4 coins.
 
 ## Go deeper on Cap
 

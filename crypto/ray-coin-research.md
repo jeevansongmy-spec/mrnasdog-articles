@@ -8,7 +8,7 @@ published:     true
 ---
 # Raydium (RAY) Inflation Rate: +0.12% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/ray — numbers checked Dec 24 2026*
+*Source: https://mrnasdog.com/research/ray — numbers checked Dec 28 2026*
 
 **+0.12%** in 90 days, **+0.49%** in a year: that is how fast Raydium (RAY) supply changes as of Dec 19 2026.
 
@@ -90,9 +90,9 @@ In our count, about 329K new RAY reaches the market over the next 90 days (check
 
 Raydium (RAY) has about 270M coins in circulation as of Dec 19 2026; the next 90 days change that by +0.12% (+0.49% over a year).
 
-### Does RAY have more new supply than STRK, ETHFI or AERO?
+### Does RAY have more new supply than KCS, FLR or STX?
 
-Over the next 90 days (checked Dec 19 2026): RAY +0.12%, STRK +9.03%, ETHFI 0.00%, AERO +9.01%. RAY sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 19 2026): RAY +0.12%, KCS 0.00%, FLR +0.98%, STX +1.23%. RAY sits in the middle of these 4 coins.
 
 ## Go deeper on Raydium
 

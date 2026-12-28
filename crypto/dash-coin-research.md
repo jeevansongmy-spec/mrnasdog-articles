@@ -8,7 +8,7 @@ published:     true
 ---
 # DASH Supply & Demand: +0.59% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/dash · checked Dec 24 2026*
+*Live page: https://mrnasdog.com/research/dash · checked Dec 28 2026*
 
 DASH supply changes **+0.59%** over the next 90 days and **+2.33%** over a year (checked Dec 23 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days DASH supply changes +0.59%; across a full year, +2.33%. Th
 
 ## DASH demand
 
-People's appetite for Dash is **weak**: 2/5, ranked #61 of 111.
+People's appetite for Dash is **weak**: 2/5, ranked #60 of 111.
 
 The members-only part of DASH's demand section is not included.
 
@@ -98,9 +98,9 @@ In our count, about 137K new DASH reaches the market over the next 90 days (chec
 
 DASH has about 12.9M coins in circulation as of Dec 23 2026; the next 90 days change that by +0.59% (+2.33% over a year).
 
-### Does DASH have more new supply than FIL, STX or VET?
+### Does DASH have more new supply than BTT, VET or ETHFI?
 
-Over the next 90 days (checked Dec 23 2026): DASH +0.59%, FIL +2.57%, STX +1.24%, VET 0.00%. DASH sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): DASH +0.59%, BTT −2.00%, VET 0.00%, ETHFI 0.00%. DASH has the most new supply of these 4 coins.
 
 ## Read more on DASH
 

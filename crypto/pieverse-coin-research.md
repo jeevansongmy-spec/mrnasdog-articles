@@ -8,7 +8,7 @@ published:     true
 ---
 # Is PIEVERSE Inflationary? +23.25% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pieverse, updated Dec 24 2026*
+*From https://mrnasdog.com/research/pieverse, updated Dec 28 2026*
 
 How much new PIEVERSE is coming? **+23.25%** in the next 90 days, **+121.55%** in the next year — checked Dec 23 2026.
 
@@ -65,7 +65,7 @@ Real users and payments → price up · Products stay unused → price down.
 
 ## Demand: how much people want PIEVERSE
 
-Demand reads **low** (1/5), #91 of 111 coins we track — that is how much people want PIEVERSE now and how much buying could still come.
+Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want PIEVERSE now and how much buying could still come.
 
 The members-only part of PIEVERSE's demand section is not included.
 
@@ -77,7 +77,7 @@ PIEVERSE is inflationary right now: its supply changes +23.25% over the next 90 
 
 ### What is the PIEVERSE inflation rate in 2026?
 
-About +121.55% a year: that is how much PIEVERSE supply changes over the next 12 months, with +23.25% in the next 90 days (checked Dec 23 2026). That puts PIEVERSE #3 of 102 coins we track for new supply (#1 = the most new supply).
+About +121.55% a year: that is how much PIEVERSE supply changes over the next 12 months, with +23.25% in the next 90 days (checked Dec 23 2026). That puts PIEVERSE #4 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next PIEVERSE token unlock?
 

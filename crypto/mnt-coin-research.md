@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Mantle (MNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/mnt, updated Dec 24 2026*
+*From https://mrnasdog.com/research/mnt, updated Dec 28 2026*
 
 How much new MNT is coming? **0.00%** in the next 90 days, **+1.78%** in the next year — checked Dec 21 2026.
 
-- **Long-run signal:** negative for Mantle
-- **Score:** 5/10 — supply 4.5/5, demand 0.5/5
+- **Long-run signal:** mixed for Mantle
+- **Score:** 5.5/10 — supply 4.5/5, demand 1/5
 - **New supply:** 0.00% in 90 days · +1.78% in a year
-- **Demand:** very low (0.5/5)
+- **Demand:** low (1/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## What could move Mantle's price
@@ -45,7 +45,7 @@ Good for the price: More dollars on Mantle. Bad for it: Dollars leave Mantle. Ri
 | Sep 30 2026 | $549M |
 | Oct 31 2026 | $546M |
 | Nov 30 2026 | $504M |
-| Dec 24 2026 | $486M |
+| Dec 28 2026 | $485M |
 
 *Checked Dec 21 2026*
 
@@ -57,7 +57,7 @@ Mantle adds 0.00% new supply in the next 90 days and +1.78% over a year — supp
 
 ## How strong is Mantle demand?
 
-Demand reads **very low** (0.5/5), #100 of 111 coins we track — that is how much people want MNT now and how much buying could still come.
+Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want MNT now and how much buying could still come.
 
 Extra Mantle demand detail for members stays on the live page.
 

@@ -8,11 +8,11 @@ published:     true
 ---
 # Virtuals Protocol (VIRTUAL) Tokenomics: +0.04% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/virtual (checked Dec 25 2026)*
+*Originally published at https://mrnasdog.com/research/virtual (checked Dec 28 2026)*
 
 As of Dec 25 2026, new Virtuals Protocol supply runs at **+0.04%** over 90 days and **+0.04%** over 12 months.
 
-- **Signal:** mixed (Dec 25 2026)
+- **Signal:** mixed (Dec 28 2026)
 - **Score:** 6/10 — supply 3.5/5, demand 2.5/5
 - **Supply growth:** +0.04% in 90 days · +0.04% in a year
 - **How much people want it:** modest (2.5/5)
@@ -26,7 +26,7 @@ New VIRTUAL: +0.04% in 90 days, +0.04% in a year. Supply score 3.5/5, "steady", 
 
 ## Who wants Virtuals Protocol right now
 
-Virtuals Protocol demand: 2.5/5 (**modest**), place #45 among 111 coins — interest today plus the buying that could come later.
+Virtuals Protocol demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
 
 (Members see more VIRTUAL demand detail on the page; it is not repeated here.)
 
@@ -96,9 +96,9 @@ In our count, about 256K new VIRTUAL reaches the market over the next 90 days (c
 
 About 658M VIRTUAL is in circulation (checked Dec 25 2026). Over the next 90 days that changes +0.04%, and over a year +0.04%.
 
-### Does VIRTUAL have more new supply than MON, LUNC or SEI?
+### Does VIRTUAL have more new supply than CRV, XTZ or SEI?
 
-Over the next 90 days (checked Dec 25 2026): VIRTUAL +0.04%, MON +11.60%, LUNC +0.23%, SEI +4.27%. VIRTUAL has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 25 2026): VIRTUAL +0.04%, CRV +1.83%, XTZ +0.69%, SEI +4.27%. VIRTUAL has the least new supply of these 4 coins.
 
 ## Where to read the rest of VIRTUAL
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Polygon (POL) Tokenomics: +0.18% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/pol (checked Dec 24 2026)*
+*Originally published at https://mrnasdog.com/research/pol (checked Dec 28 2026)*
 
 As of Dec 23 2026, new Polygon supply runs at **+0.18%** over 90 days and **+0.76%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 24 2026)
-- **Score:** 5.5/10 — supply 3.5/5, demand 2/5
+- **Long-run signal:** mixed (Dec 28 2026)
+- **Score:** 6/10 — supply 3.5/5, demand 2.5/5
 - **New supply:** +0.18% in 90 days · +0.76% in a year
-- **Demand:** weak (2/5)
+- **Demand:** modest (2.5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## How fast Polygon supply grows
@@ -39,7 +39,7 @@ Dollars on Polygon grew about 2.5x since 2024, slipping since May.
 | Sep 30 2026 | $3.42B |
 | Oct 31 2026 | $3.34B |
 | Nov 30 2026 | $3.34B |
-| Dec 24 2026 | $3.11B |
+| Dec 28 2026 | $2.88B |
 
 *Checked Dec 23 2026*
 
@@ -64,7 +64,7 @@ Good for the price: Payments wins lift POL. Bad for it: Value skips POL holders.
 
 ## Demand today
 
-Polygon demand: 2/5 (**weak**), place #61 among 111 coins — interest today plus the buying that could come later.
+Polygon demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
 
 Extra Polygon demand detail for members stays on the live page.
 
@@ -76,7 +76,7 @@ Polygon (POL) is inflationary right now: its supply changes +0.18% over the next
 
 ### What is the POL inflation rate in 2026?
 
-About +0.76% a year: that is how much Polygon (POL) supply changes over the next 12 months, with +0.18% in the next 90 days (checked Dec 23 2026). That puts POL #69 of 102 coins we track for new supply (#1 = the most new supply).
+About +0.76% a year: that is how much Polygon (POL) supply changes over the next 12 months, with +0.18% in the next 90 days (checked Dec 23 2026). That puts POL #68 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next POL token unlock?
 

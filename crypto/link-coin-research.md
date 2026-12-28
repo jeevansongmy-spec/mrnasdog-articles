@@ -8,7 +8,7 @@ published:     true
 ---
 # Chainlink (LINK) Supply & Demand: +2.44% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/link · checked Dec 27 2026*
+*Live page: https://mrnasdog.com/research/link · checked Dec 28 2026*
 
 Chainlink (LINK) supply changes **+2.44%** over the next 90 days and **+9.00%** over a year (checked Dec 27 2026).
 

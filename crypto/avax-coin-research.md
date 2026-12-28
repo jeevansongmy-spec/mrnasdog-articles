@@ -8,7 +8,7 @@ published:     true
 ---
 # Avalanche (AVAX) Inflation Rate: +0.88% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/avax — numbers checked Dec 24 2026*
+*Source: https://mrnasdog.com/research/avax — numbers checked Dec 28 2026*
 
 **+0.88%** in 90 days, **+3.54%** in a year: that is how fast Avalanche (AVAX) supply changes as of Dec 19 2026.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Lido DAO (LDO) Inflationary? +5.46% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/ldo, updated Dec 26 2026*
+*From https://mrnasdog.com/research/ldo, updated Dec 28 2026*
 
 How much new LDO is coming? **+5.46%** in the next 90 days, **+0.63%** in the next year — checked Dec 26 2026.
 
@@ -33,7 +33,7 @@ Good for the price: More ETH staked. Bad for it: ETH leaves Lido. Right now it p
 | Sep 30 2026 | 9.87 M ETH |
 | Oct 31 2026 | 9.69 M ETH |
 | Nov 30 2026 | 9.69 M ETH |
-| Dec 27 2026 | 9.61 M ETH |
+| Dec 28 2026 | 9.62 M ETH |
 
 *Checked Dec 26 2026*
 
@@ -48,7 +48,7 @@ Staking yield holds up → price up · Staking yield gets cut → price down. To
 | Sep 30 2026 | 2.25% |
 | Oct 31 2026 | 4.16% |
 | Nov 30 2026 | 2.31% |
-| Dec 27 2026 | 2.29% |
+| Dec 28 2026 | 2.27% |
 
 *Checked Dec 26 2026*
 
@@ -90,9 +90,9 @@ In our count, about 48.9M new LDO reaches the market over the next 90 days (chec
 
 About 823M LDO is in circulation (checked Dec 26 2026). Over the next 90 days that changes +5.46%, and over a year +0.63%.
 
-### Does LDO have more new supply than KAIA, WLFI or BONK?
+### Does LDO have more new supply than GNO, WLFI or BONK?
 
-Over the next 90 days (checked Dec 26 2026): LDO +5.46%, KAIA +1.04%, WLFI +0.01%, BONK 0.00%. LDO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 26 2026): LDO +5.46%, GNO 0.00%, WLFI +0.01%, BONK 0.00%. LDO has the most new supply of these 4 coins.
 
 ## Next steps for LDO
 

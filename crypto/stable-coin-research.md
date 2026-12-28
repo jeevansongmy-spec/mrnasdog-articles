@@ -8,7 +8,7 @@ published:     true
 ---
 # Is STABLE Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/stable, updated Dec 24 2026*
+*From https://mrnasdog.com/research/stable, updated Dec 28 2026*
 
 How much new STABLE is coming? **0.00%** in the next 90 days, **+2.02%** in the next year — checked Dec 24 2026.
 
@@ -44,9 +44,9 @@ Almost no new STABLE reaches the market over the next 90 days (checked Dec 24 20
 
 About 18B STABLE is in circulation (checked Dec 24 2026). Over the next 90 days that changes 0.00%, and over a year +2.02%.
 
-### Does STABLE have more new supply than TIA, SPX or MON?
+### Does STABLE have more new supply than MON, CRV or VIRTUAL?
 
-Over the next 90 days (checked Dec 24 2026): STABLE 0.00%, TIA +2.28%, SPX 0.00%, MON +11.60%. STABLE sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 24 2026): STABLE 0.00%, MON +13.21%, CRV +1.83%, VIRTUAL +0.04%. STABLE has the least new supply of these 4 coins.
 
 ## New STABLE hitting the market
 

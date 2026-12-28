@@ -8,14 +8,14 @@ published:     true
 ---
 # Is AAVE Inflationary? +0.12% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/aave, updated Dec 24 2026*
+*From https://mrnasdog.com/research/aave, updated Dec 28 2026*
 
 How much new AAVE is coming? **+0.12%** in the next 90 days, **+0.45%** in the next year — checked Dec 20 2026.
 
 - **Signal:** mixed for Aave
-- **Score:** 8/10 — supply 3.5/5, demand 4.5/5
+- **Score:** 8.5/10 — supply 3.5/5, demand 5/5
 - **Supply growth:** +0.12% in 90 days · +0.45% in a year
-- **How much people want it:** very strong (4.5/5)
+- **How much people want it:** exceptional (5/5)
 - **Price drivers:** 1 ▲ price up · 2 ▼ price down
 
 ## Big wallets, votes and dates behind AAVE
@@ -33,7 +33,7 @@ Deposits hit their lowest level since Jul 10 on Dec 17.
 | Sep 30 2026 | $19.1B |
 | Oct 31 2026 | $16B |
 | Nov 30 2026 | $16.7B |
-| Dec 24 2026 | $13.8B |
+| Dec 28 2026 | $14.5B |
 
 *Checked Dec 20 2026*
 
@@ -82,7 +82,7 @@ Aave adds +0.12% new supply in the next 90 days and +0.45% over a year — suppl
 
 ## Demand today
 
-Demand reads **very strong** (4.5/5), #5 of 111 coins we track — that is how much people want AAVE now and how much buying could still come.
+Demand reads **exceptional** (5/5), #1 of 111 coins we track — that is how much people want AAVE now and how much buying could still come.
 
 Members get the rest of the Aave demand read on mrnasdog.com.
 

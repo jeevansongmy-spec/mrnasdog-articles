@@ -8,7 +8,7 @@ published:     true
 ---
 # Ethereum Classic (ETC) Supply & Demand: +0.59% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/etc · checked Dec 24 2026*
+*Live page: https://mrnasdog.com/research/etc · checked Dec 28 2026*
 
 Ethereum Classic (ETC) supply changes **+0.59%** over the next 90 days and **+2.41%** over a year (checked Dec 23 2026).
 
@@ -60,7 +60,7 @@ More mining power → price up · Miners leave → price down. Today: the price-
 | Sep 30 2026 | 182 TH/s |
 | Oct 31 2026 | 198 TH/s |
 | Nov 30 2026 | 181 TH/s |
-| Dec 24 2026 | 165 TH/s |
+| Dec 28 2026 | 158 TH/s |
 
 *Checked Dec 23 2026*
 

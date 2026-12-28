@@ -8,7 +8,7 @@ published:     true
 ---
 # Solana (SOL) Supply & Demand: +1.20% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/sol · checked Dec 27 2026*
+*Live page: https://mrnasdog.com/research/sol · checked Dec 28 2026*
 
 Solana (SOL) supply changes **+1.20%** over the next 90 days and **+4.82%** over a year (checked Dec 27 2026).
 

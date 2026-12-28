@@ -8,11 +8,11 @@ published:     true
 ---
 # ASTER Tokenomics: +0.18% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aster (checked Dec 24 2026)*
+*Originally published at https://mrnasdog.com/research/aster (checked Dec 28 2026)*
 
 As of Dec 21 2026, new Aster supply runs at **+0.18%** over 90 days and **+2.11%** over 12 months.
 
-- **Signal:** mixed (Dec 24 2026)
+- **Signal:** mixed (Dec 28 2026)
 - **Score:** 6.5/10 — supply 3.5/5, demand 3/5
 - **Supply growth:** +0.18% in 90 days · +2.11% in a year
 - **How much people want it:** moderate (3/5)
@@ -22,7 +22,7 @@ As of Dec 21 2026, new Aster supply runs at **+0.18%** over 90 days and **+2.11%
 
 A capped exchange coin: a 63.38M ASTER airdrop release outweighed a 43.93M buyback burn, so supply rose 0.95% in 90 days; only about 4.5M of staking pay is due next.
 
-New ASTER: +0.18% in 90 days, +2.11% in a year. Supply score 3.5/5, "steady", #68 of 102 for new supply.
+New ASTER: +0.18% in 90 days, +2.11% in a year. Supply score 3.5/5, "steady", #67 of 102 for new supply.
 
 ## What could move Aster's price
 
@@ -39,7 +39,7 @@ Open bets fell in the last 30 days, near their launch low.
 | Sep 30 2026 | $1.41B |
 | Oct 31 2026 | $1.37B |
 | Nov 30 2026 | $1.08B |
-| Dec 24 2026 | $0.806B |
+| Dec 28 2026 | $0.842B |
 
 *Checked Dec 21 2026*
 
@@ -76,7 +76,7 @@ ASTER is inflationary right now: its supply changes +0.18% over the next 90 days
 
 ### What is the ASTER inflation rate in 2026?
 
-About +2.11% a year: that is how much ASTER supply changes over the next 12 months, with +0.18% in the next 90 days (checked Dec 21 2026). That puts ASTER #68 of 102 coins we track for new supply (#1 = the most new supply).
+About +2.11% a year: that is how much ASTER supply changes over the next 12 months, with +0.18% in the next 90 days (checked Dec 21 2026). That puts ASTER #67 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ASTER token unlock?
 

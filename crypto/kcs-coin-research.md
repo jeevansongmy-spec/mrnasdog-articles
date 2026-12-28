@@ -8,14 +8,14 @@ published:     true
 ---
 # KuCoin Token (KCS) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/kcs (checked Dec 24 2026)*
+*Originally published at https://mrnasdog.com/research/kcs (checked Dec 28 2026)*
 
 As of Dec 23 2026, new KuCoin Token supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 24 2026)
-- **Score:** 6.5/10 — supply 4.5/5, demand 2/5
+- **Long-run signal:** mixed (Dec 28 2026)
+- **Score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** weak (2/5)
+- **Demand:** modest (2.5/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Big wallets, votes and dates behind KCS
@@ -64,7 +64,7 @@ New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 83
 
 ## KCS demand
 
-KuCoin Token demand: 2/5 (**weak**), place #61 among 111 coins — interest today plus the buying that could come later.
+KuCoin Token demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
 
 Members get the rest of the KuCoin Token demand read on mrnasdog.com.
 
@@ -94,9 +94,9 @@ Almost no new KCS reaches the market over the next 90 days (checked Dec 23 2026)
 
 About 140M KCS is in circulation (checked Dec 23 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does KCS have more new supply than FLR, STRK or RAY?
+### Does KCS have more new supply than ETHFI, RAY or FLR?
 
-Over the next 90 days (checked Dec 23 2026): KCS 0.00%, FLR +1.00%, STRK +9.03%, RAY +0.12%. KCS has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): KCS 0.00%, ETHFI 0.00%, RAY +0.12%, FLR +0.98%. KCS sits in the middle of these 4 coins.
 
 ## Go deeper on KuCoin Token
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Optimism (OP) Inflation Rate: +0.23% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/optimism — numbers checked Dec 27 2026*
+*Source: https://mrnasdog.com/research/optimism — numbers checked Dec 28 2026*
 
 **+0.23%** in 90 days, **+0.90%** in a year: that is how fast Optimism (OP) supply changes as of Dec 27 2026.
 

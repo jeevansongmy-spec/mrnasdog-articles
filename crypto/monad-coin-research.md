@@ -8,11 +8,11 @@ published:     true
 ---
 # Monad (MON) Tokenomics: +13.21% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/monad (checked Dec 26 2026)*
+*Originally published at https://mrnasdog.com/research/monad (checked Dec 28 2026)*
 
 As of Dec 26 2026, new Monad supply runs at **+13.21%** over 90 days and **+52.93%** over 12 months.
 
-- **Signal:** mixed (Dec 26 2026)
+- **Signal:** mixed (Dec 28 2026)
 - **Score:** 4/10 — supply 0/5, demand 4/5
 - **Supply growth:** +13.21% in 90 days · +52.93% in a year
 - **How much people want it:** strong (4/5)
@@ -39,7 +39,7 @@ Good for the price: More money arrives. Bad for it: Money leaves. Now: ▼ down 
 | Sep 30 2026 | $966M | $701M |
 | Oct 31 2026 | $823M | $656M |
 | Nov 30 2026 | $746M | $549M |
-| Dec 27 2026 | $628M | $455M |
+| Dec 28 2026 | $626M | $454M |
 
 *Checked Dec 26 2026*
 

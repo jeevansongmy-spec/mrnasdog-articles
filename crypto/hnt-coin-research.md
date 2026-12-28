@@ -8,7 +8,7 @@ published:     true
 ---
 # Helium (HNT) Supply & Demand: +8.65% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/hnt · checked Dec 25 2026*
+*Live page: https://mrnasdog.com/research/hnt · checked Dec 28 2026*
 
 Helium (HNT) supply changes **+8.65%** over the next 90 days and **+32.97%** over a year (checked Dec 25 2026).
 
@@ -62,7 +62,7 @@ Good for the price: Plan wins carriers. Bad for it: Plan stalls.
 
 ## How strong is Helium demand?
 
-People's appetite for Helium is **very low**: 0.5/5, ranked #99 of 111.
+People's appetite for Helium is **very low**: 0.5/5, ranked #98 of 111.
 
 Extra Helium demand detail for members stays on the live page.
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Aerodrome (AERO) Tokenomics: +5.84% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aero (checked Dec 24 2026)*
+*Originally published at https://mrnasdog.com/research/aero (checked Dec 28 2026)*
 
 As of Dec 24 2026, new Aerodrome supply runs at **+5.84%** over 90 days and **+23.68%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 24 2026)
-- **Score:** 4/10 — supply 0.5/5, demand 3.5/5
+- **Long-run signal:** mixed (Dec 28 2026)
+- **Score:** 4.5/10 — supply 0.5/5, demand 4/5
 - **New supply:** +5.84% in 90 days · +23.68% in a year
-- **Demand:** strong (3.5/5)
+- **Demand:** strong (4/5)
 - **Price drivers:** 2 ▲ price up · 0 ▼ price down
 
 ## The things that move Aerodrome
@@ -64,7 +64,7 @@ New AERO: +5.84% in 90 days, +23.68% in a year. Supply score 0.5/5, "flooding" (
 
 ## How strong is Aerodrome demand?
 
-Aerodrome demand: 3.5/5 (**strong**), place #23 among 111 coins — interest today plus the buying that could come later.
+Aerodrome demand: 4/5 (**strong**), place #11 among 111 coins — interest today plus the buying that could come later.
 
 A deeper AERO demand breakdown is on the page for members.
 
@@ -94,9 +94,9 @@ In our count, about 94.7M new AERO reaches the market over the next 90 days (che
 
 About 970M AERO is in circulation (checked Dec 24 2026). Over the next 90 days that changes +5.84%, and over a year +23.68%.
 
-### Does AERO have more new supply than FIL, DASH or VET?
+### Does AERO have more new supply than FIL, BTT or DASH?
 
-Over the next 90 days (checked Dec 24 2026): AERO +5.84%, FIL +2.57%, DASH +0.59%, VET 0.00%. AERO has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 24 2026): AERO +5.84%, FIL +2.57%, BTT −2.00%, DASH +0.59%. AERO has the most new supply of these 4 coins.
 
 ## More on Aerodrome
 

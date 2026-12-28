@@ -8,11 +8,11 @@ published:     true
 ---
 # The Graph (GRT) Tokenomics: +1.03% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/grt (checked Dec 26 2026)*
+*Originally published at https://mrnasdog.com/research/grt (checked Dec 28 2026)*
 
 As of Dec 26 2026, new The Graph supply runs at **+1.03%** over 90 days and **+4.16%** over 12 months.
 
-- **Long-run signal:** negative (Dec 26 2026)
+- **Long-run signal:** negative (Dec 28 2026)
 - **Score:** 3.5/10 — supply 2/5, demand 1.5/5
 - **New supply:** +1.03% in 90 days · +4.16% in a year
 - **Demand:** very weak (1.5/5)
@@ -94,9 +94,9 @@ In our count, about 114M new GRT reaches the market over the next 90 days (check
 
 About 11.1B GRT is in circulation (checked Dec 26 2026). Over the next 90 days that changes +1.03%, and over a year +4.16%.
 
-### Does GRT have more new supply than CFX, FF or OP?
+### Does GRT have more new supply than KAIA, FF or OP?
 
-Over the next 90 days (checked Dec 26 2026): GRT +1.03%, CFX +0.42%, FF +16.25%, OP +0.23%. GRT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 26 2026): GRT +1.03%, KAIA +1.04%, FF +16.25%, OP +0.23%. GRT sits in the middle of these 4 coins.
 
 ## Read more on GRT
 

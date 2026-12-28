@@ -8,14 +8,14 @@ published:     true
 ---
 # PONS Inflation Rate: −1.90% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pons — numbers checked Dec 24 2026*
+*Source: https://mrnasdog.com/research/pons — numbers checked Dec 28 2026*
 
 **−1.90%** in 90 days, **−7.62%** in a year: that is how fast PONS supply changes as of Dec 23 2026.
 
 - **Signal:** positive — PONS, read by supply and demand
-- **Score:** 9.5/10 — supply 5/5, demand 4.5/5
+- **Score:** 9/10 — supply 5/5, demand 4/5
 - **Supply growth:** −1.90% in 90 days · −7.62% in a year
-- **How much people want it:** very strong (4.5/5)
+- **How much people want it:** strong (4/5)
 - **Price drivers:** 2 ▲ price up · 1 ▼ price down
 
 ## PONS supply
@@ -26,7 +26,7 @@ Expect −1.90% more PONS in 90 days (−7.62% over the year). On supply alone P
 
 ## Demand today
 
-How much do people want PONS? **very strong** — 4.5 out of 5, #5 of 111.
+How much do people want PONS? **strong** — 4 out of 5, #11 of 111.
 
 A deeper PONS demand breakdown is on the page for members.
 
@@ -60,7 +60,7 @@ Chain meme trading kept cooling in the last 30 days; PONS follows.
 | Sep 30 2026 | $56B |
 | Oct 31 2026 | $27.8B |
 | Nov 30 2026 | $17.3B |
-| Dec 24 2026 | $11.4B |
+| Dec 28 2026 | $9.63B |
 
 *Checked Dec 23 2026*
 
@@ -109,9 +109,9 @@ Almost no new PONS reaches the market over the next 90 days (checked Dec 23 2026
 
 PONS has about 666M coins in circulation as of Dec 23 2026; the next 90 days change that by −1.90% (−7.62% over a year).
 
-### Does PONS have more new supply than KITE, JTO or SYRUP?
+### Does PONS have more new supply than JTO, SYRUP or IMX?
 
-Over the next 90 days (checked Dec 23 2026): PONS −1.90%, KITE +10.87%, JTO −0.02%, SYRUP +0.57%. PONS has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): PONS −1.90%, JTO −0.01%, SYRUP +0.49%, IMX +1.86%. PONS has the least new supply of these 4 coins.
 
 ## Where to read the rest of PONS
 

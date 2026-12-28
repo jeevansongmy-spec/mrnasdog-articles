@@ -8,14 +8,14 @@ published:     true
 ---
 # Render Network (RENDER) Supply & Demand: +0.02% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/render · checked Dec 24 2026*
+*Live page: https://mrnasdog.com/research/render · checked Dec 28 2026*
 
 Render Network (RENDER) supply changes **+0.02%** over the next 90 days and **+0.08%** over a year (checked Dec 19 2026).
 
 - **Signal today:** positive (by the law of supply and demand)
-- **MrNasDog score:** 7.5/10 — supply 3.5/5, demand 4/5
+- **MrNasDog score:** 7/10 — supply 3.5/5, demand 3.5/5
 - **New coins:** +0.02% in 90 days · +0.08% in a year
-- **Demand:** strong (4/5)
+- **Demand:** strong (3.5/5)
 - **Drivers:** 1 ▲ price up · 0 ▼ price down
 
 ## Supply — new RENDER in the next 90 days
@@ -26,7 +26,7 @@ Over the next 90 days RENDER supply changes +0.02%; across a full year, +0.08%. 
 
 ## Demand today
 
-People's appetite for Render Network is **strong**: 4/5, ranked #11 of 111.
+People's appetite for Render Network is **strong**: 3.5/5, ranked #23 of 111.
 
 Members get the rest of the Render Network demand read on mrnasdog.com.
 
@@ -45,7 +45,7 @@ Good for the price: OTOY holds, no selling. Bad for it: OTOY moves more out.
 | Sep 30 2026 | 81.9 M RENDER |
 | Oct 31 2026 | 81.9 M RENDER |
 | Nov 30 2026 | 81.9 M RENDER |
-| Dec 24 2026 | 81.9 M RENDER |
+| Dec 28 2026 | 80.6 M RENDER |
 
 *Checked Dec 19 2026*
 

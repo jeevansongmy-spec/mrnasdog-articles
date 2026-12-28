@@ -8,11 +8,11 @@ published:     true
 ---
 # Conflux (CFX) Tokenomics: +0.42% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/cfx (checked Dec 24 2026)*
+*Originally published at https://mrnasdog.com/research/cfx (checked Dec 28 2026)*
 
 As of Dec 18 2026, new Conflux supply runs at **+0.42%** over 90 days and **+1.70%** over 12 months.
 
-- **Signal:** negative (Dec 24 2026)
+- **Signal:** negative (Dec 28 2026)
 - **Score:** 3/10 — supply 2.5/5, demand 0.5/5
 - **Supply growth:** +0.42% in 90 days · +1.70% in a year
 - **How much people want it:** very low (0.5/5)
@@ -39,7 +39,7 @@ More stablecoins on Conflux → price up · Stablecoins leave → price down. Ri
 | Sep 28 2026 | 38.1 M | 20.1 M |
 | Oct 31 2026 | 31.1 M | 20.1 M |
 | Nov 30 2026 | 31.1 M | 20 M |
-| Dec 24 2026 | 25.2 M | 18.7 M |
+| Dec 28 2026 | 25.2 M | 18.7 M |
 
 *Checked Dec 18 2026*
 
@@ -64,7 +64,7 @@ HK passed a crypto tax break Dec 9 2026; mainland ban stands.
 
 ## Who wants Conflux right now
 
-Conflux demand: 0.5/5 (**very low**), place #100 among 111 coins — interest today plus the buying that could come later.
+Conflux demand: 0.5/5 (**very low**), place #98 among 111 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Conflux demand read on mrnasdog.com.
 
@@ -94,9 +94,9 @@ In our count, about 22M new CFX reaches the market over the next 90 days (checke
 
 About 5.26B CFX is in circulation (checked Dec 18 2026). Over the next 90 days that changes +0.42%, and over a year +1.70%.
 
-### Does CFX have more new supply than VIRTUAL, FF or GRT?
+### Does CFX have more new supply than PENDLE, KAIA or GRT?
 
-Over the next 90 days (checked Dec 18 2026): CFX +0.42%, VIRTUAL +0.04%, FF +16.25%, GRT +1.06%. CFX sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 18 2026): CFX +0.42%, PENDLE +1.60%, KAIA +1.04%, GRT +1.03%. CFX has the least new supply of these 4 coins.
 
 ## More on Conflux
 

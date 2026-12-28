@@ -8,7 +8,7 @@ published:     true
 ---
 # Celestia (TIA) Supply & Demand: +2.28% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/tia · checked Dec 25 2026*
+*Live page: https://mrnasdog.com/research/tia · checked Dec 28 2026*
 
 Celestia (TIA) supply changes **+2.28%** over the next 90 days and **+8.20%** over a year (checked Dec 25 2026).
 
@@ -56,7 +56,7 @@ Over the next 90 days TIA supply changes +2.28%; across a full year, +8.20%. Tha
 
 ## Who wants Celestia right now
 
-People's appetite for Celestia is **very low**: 0.5/5, ranked #99 of 111.
+People's appetite for Celestia is **very low**: 0.5/5, ranked #98 of 111.
 
 (Members see more TIA demand detail on the page; it is not repeated here.)
 

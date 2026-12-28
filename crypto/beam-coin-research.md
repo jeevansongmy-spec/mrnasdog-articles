@@ -8,7 +8,7 @@ published:     true
 ---
 # Is BEAM Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/beam, updated Dec 24 2026*
+*From https://mrnasdog.com/research/beam, updated Dec 28 2026*
 
 How much new BEAM is coming? **0.00%** in the next 90 days, **−0.87%** in the next year — checked Dec 20 2026.
 
@@ -44,9 +44,9 @@ Almost no new BEAM reaches the market over the next 90 days (checked Dec 20 2026
 
 About 57.5B BEAM is in circulation (checked Dec 20 2026). Over the next 90 days that changes 0.00%, and over a year −0.87%.
 
-### Does BEAM have more new supply than XTZ, SENT or SEI?
+### Does BEAM have more new supply than SEI, SENT or LUNC?
 
-Over the next 90 days (checked Dec 20 2026): BEAM 0.00%, XTZ +0.69%, SENT +48.06%, SEI +5.61%. BEAM has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 20 2026): BEAM 0.00%, SEI +4.27%, SENT +44.72%, LUNC +0.13%. BEAM has the least new supply of these 4 coins.
 
 ## How fast Beam supply grows
 

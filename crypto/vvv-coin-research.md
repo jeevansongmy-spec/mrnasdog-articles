@@ -8,14 +8,14 @@ published:     true
 ---
 # Venice Token (VVV) Supply & Demand: +2.10% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/vvv · checked Dec 24 2026*
+*Live page: https://mrnasdog.com/research/vvv · checked Dec 28 2026*
 
 Venice Token (VVV) supply changes **+2.10%** over the next 90 days and **+6.22%** over a year (checked Dec 21 2026).
 
 - **Signal today:** mixed (by the law of supply and demand)
-- **MrNasDog score:** 5/10 — supply 1/5, demand 4/5
+- **MrNasDog score:** 5.5/10 — supply 1/5, demand 4.5/5
 - **New coins:** +2.10% in 90 days · +6.22% in a year
-- **Demand:** strong (4/5)
+- **Demand:** very strong (4.5/5)
 - **Drivers:** 0 ▲ price up · 0 ▼ price down
 
 ## VVV price drivers
@@ -59,11 +59,11 @@ Good for the price: Growth reaches token. Bad for it: Equity keeps growth.
 
 About 1.8M VVV reached the market in 90 days, mostly team vesting and staking pay, against 154K burned with Venice's revenue. Team vesting ends Jan 27 2027.
 
-Over the next 90 days VVV supply changes +2.10%; across a full year, +6.22%. That puts supply at 1/5 (very heavy), #28 of 102 for new supply.
+Over the next 90 days VVV supply changes +2.10%; across a full year, +6.22%. That puts supply at 1/5 (very heavy), #26 of 102 for new supply.
 
 ## Who wants Venice Token right now
 
-People's appetite for Venice Token is **strong**: 4/5, ranked #11 of 111.
+People's appetite for Venice Token is **very strong**: 4.5/5, ranked #6 of 111.
 
 The members-only part of VVV's demand section is not included.
 
@@ -75,7 +75,7 @@ As of Dec 21 2026, Venice Token (VVV) supply moves +2.10% in 90 days and +6.22% 
 
 ### What is the VVV inflation rate in 2026?
 
-Venice Token (VVV) supply grows +6.22% over the next 12 months and +2.10% over the next 90 days (checked Dec 21 2026). That puts VVV #28 of 102 coins we track for new supply (#1 = the most new supply).
+Venice Token (VVV) supply grows +6.22% over the next 12 months and +2.10% over the next 90 days (checked Dec 21 2026). That puts VVV #26 of 102 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VVV token unlock?
 

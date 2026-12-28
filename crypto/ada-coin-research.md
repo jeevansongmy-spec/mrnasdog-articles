@@ -8,7 +8,7 @@ published:     true
 ---
 # Cardano (ADA) Inflation Rate: +0.29% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/ada — numbers checked Dec 24 2026*
+*Source: https://mrnasdog.com/research/ada — numbers checked Dec 28 2026*
 
 **+0.29%** in 90 days, **+1.17%** in a year: that is how fast Cardano (ADA) supply changes as of Dec 19 2026.
 
@@ -33,7 +33,7 @@ Small, careful payouts → price up · Big payouts get sold → price down. Toda
 | Sep 30 2026 | 1.37 B ADA |
 | Oct 31 2026 | 1.39 B ADA |
 | Nov 30 2026 | 1.43 B ADA |
-| Dec 24 2026 | 1.45 B ADA |
+| Dec 28 2026 | 1.46 B ADA |
 
 *Checked Dec 19 2026*
 
@@ -96,7 +96,7 @@ Cardano (ADA) has about 37.6B coins in circulation as of Dec 19 2026; the next 9
 
 ### Does ADA have more new supply than LINK, XLM or BCH?
 
-Over the next 90 days (checked Dec 19 2026): ADA +0.29%, LINK +1.47%, XLM +2.25%, BCH +0.20%. ADA sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 19 2026): ADA +0.29%, LINK +2.44%, XLM +2.25%, BCH +0.20%. ADA sits in the middle of these 4 coins.
 
 ## Next steps for ADA
 

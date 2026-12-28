@@ -8,14 +8,14 @@ published:     true
 ---
 # Polkadot (DOT) Tokenomics: +0.80% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/dot (checked Dec 24 2026)*
+*Originally published at https://mrnasdog.com/research/dot (checked Dec 28 2026)*
 
 As of Dec 21 2026, new Polkadot supply runs at **+0.80%** over 90 days and **+3.26%** over 12 months.
 
-- **Signal today:** negative (Dec 24 2026)
-- **MrNasDog score:** 5/10 — supply 2/5, demand 3/5
+- **Signal today:** mixed (Dec 28 2026)
+- **MrNasDog score:** 5.5/10 — supply 2/5, demand 3.5/5
 - **New coins:** +0.80% in 90 days · +3.26% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** strong (3.5/5)
 - **Drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## How fast Polkadot supply grows
@@ -26,7 +26,7 @@ New DOT: +0.80% in 90 days, +3.26% in a year. Supply score 2/5, "growing", #46 o
 
 ## Demand: how much people want DOT
 
-Polkadot demand: 3/5 (**moderate**), place #33 among 111 coins — interest today plus the buying that could come later.
+Polkadot demand: 3.5/5 (**strong**), place #23 among 111 coins — interest today plus the buying that could come later.
 
 The members-only part of DOT's demand section is not included.
 
@@ -45,7 +45,7 @@ Good for the price: ETF holds more DOT. Bad for it: ETF holders sell. Today: the
 | Oct 12 2026 | 10.2 M DOT |
 | Oct 31 2026 | 10.1 M DOT |
 | Nov 30 2026 | 10 M DOT |
-| Dec 24 2026 | 10 M DOT |
+| Dec 28 2026 | 10 M DOT |
 
 *Checked Dec 21 2026*
 

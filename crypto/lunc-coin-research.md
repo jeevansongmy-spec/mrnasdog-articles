@@ -8,7 +8,7 @@ published:     true
 ---
 # Terra Luna Classic (LUNC) Supply & Demand: +0.13% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/lunc · checked Dec 26 2026*
+*Live page: https://mrnasdog.com/research/lunc · checked Dec 28 2026*
 
 Terra Luna Classic (LUNC) supply changes **+0.13%** over the next 90 days and **+0.51%** over a year (checked Dec 26 2026).
 

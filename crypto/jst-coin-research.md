@@ -8,7 +8,7 @@ published:     true
 ---
 # Is JUST (JST) Inflationary? −1.12% Supply in 90 Days
 
-*From https://mrnasdog.com/research/jst, updated Dec 24 2026*
+*From https://mrnasdog.com/research/jst, updated Dec 28 2026*
 
 How much new JST is coming? **−1.12%** in the next 90 days, **−4.48%** in the next year — checked Dec 21 2026.
 
@@ -33,7 +33,7 @@ More money deposited → price up · Deposits leave → price down. Now: ▼ dow
 | Sep 30 2026 | $3.87B |
 | Oct 31 2026 | $3.59B |
 | Nov 30 2026 | $2.88B |
-| Dec 24 2026 | $2.58B |
+| Dec 28 2026 | $2.65B |
 
 *Checked Dec 21 2026*
 

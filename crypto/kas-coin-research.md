@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Kaspa (KAS) Inflationary? +0.47% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kas, updated Dec 24 2026*
+*From https://mrnasdog.com/research/kas, updated Dec 28 2026*
 
 How much new KAS is coming? **+0.47%** in the next 90 days, **+1.49%** in the next year — checked Dec 23 2026.
 
@@ -52,7 +52,7 @@ Good for the price: Miners return. Bad for it: Miners leave. Now: ▼ down side.
 | Sep 30 2026 | 346 PH/s |
 | Oct 31 2026 | 365 PH/s |
 | Nov 30 2026 | 312 PH/s |
-| Dec 24 2026 | 208 PH/s |
+| Dec 28 2026 | 272 PH/s |
 
 *Checked Dec 23 2026*
 

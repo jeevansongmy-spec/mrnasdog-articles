@@ -8,7 +8,7 @@ published:     true
 ---
 # Is SKY Inflationary? −0.67% Supply in 90 Days
 
-*From https://mrnasdog.com/research/sky, updated Dec 24 2026*
+*From https://mrnasdog.com/research/sky, updated Dec 28 2026*
 
 How much new SKY is coming? **−0.67%** in the next 90 days, **−2.73%** in the next year — checked Dec 21 2026.
 
@@ -33,7 +33,7 @@ More USDS in use → price up · USDS shrinks → price down. Right now it point
 | Dec 2 2026 | — | $4.32B |
 | Dec 12 2026 | — | $4.22B |
 | Dec 21 2026 | — | $4.22B |
-| Dec 24 2026 | $4.5B | — |
+| Dec 28 2026 | $4.76B | — |
 
 *Checked Dec 21 2026*
 

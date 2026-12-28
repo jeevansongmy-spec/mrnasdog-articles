@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Pyth Network (PYTH) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/pyth, updated Dec 24 2026*
+*From https://mrnasdog.com/research/pyth, updated Dec 28 2026*
 
 How much new PYTH is coming? **0.00%** in the next 90 days, **+26.98%** in the next year — checked Dec 24 2026.
 
@@ -44,9 +44,9 @@ Almost no new PYTH reaches the market over the next 90 days (checked Dec 24 2026
 
 About 7.87B PYTH is in circulation (checked Dec 24 2026). Over the next 90 days that changes 0.00%, and over a year +26.98%.
 
-### Does PYTH have more new supply than STX, APT or TRUMP?
+### Does PYTH have more new supply than STX, APT or BSV?
 
-Over the next 90 days (checked Dec 24 2026): PYTH 0.00%, STX +1.23%, APT +2.00%, TRUMP +23.52%. PYTH has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 24 2026): PYTH 0.00%, STX +1.23%, APT +2.00%, BSV +0.20%. PYTH has the least new supply of these 4 coins.
 
 ## New PYTH hitting the market
 

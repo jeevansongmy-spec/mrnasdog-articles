@@ -8,7 +8,7 @@ published:     true
 ---
 # Hyperliquid (HYPE) Supply & Demand: −0.55% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/hype · checked Dec 27 2026*
+*Live page: https://mrnasdog.com/research/hype · checked Dec 28 2026*
 
 Hyperliquid (HYPE) supply changes **−0.55%** over the next 90 days and **−2.19%** over a year (checked Dec 27 2026).
 

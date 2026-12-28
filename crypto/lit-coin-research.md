@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Lighter (LIT) Inflationary? +16.66% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/lit, updated Dec 24 2026*
+*From https://mrnasdog.com/research/lit, updated Dec 28 2026*
 
 How much new LIT is coming? **+16.66%** in the next 90 days, **+66.64%** in the next year — checked Dec 23 2026.
 
@@ -44,9 +44,9 @@ In our count, about 41.7M new LIT reaches the market over the next 90 days (chec
 
 About 250M LIT is in circulation (checked Dec 23 2026). Over the next 90 days that changes +16.66%, and over a year +66.64%.
 
-### Does LIT have more new supply than POL, XDC or ATOM?
+### Does LIT have more new supply than POL, XDC or BLIFE?
 
-Over the next 90 days (checked Dec 23 2026): LIT +16.66%, POL +0.18%, XDC +3.80%, ATOM +2.50%. LIT has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): LIT +16.66%, POL +0.18%, XDC +3.80%, BLIFE 0.00%. LIT has the most new supply of these 4 coins.
 
 ## Where new Lighter comes from
 
@@ -75,7 +75,7 @@ Down about two-thirds since Dec 2025; dropped after Nov 16 key leak.
 | Sep 30 2026 | $656M |
 | Oct 31 2026 | $582M |
 | Nov 30 2026 | $505M |
-| Dec 24 2026 | $519M |
+| Dec 28 2026 | $527M |
 
 *Checked Dec 23 2026*
 
@@ -90,7 +90,7 @@ Good for the price: Robinhood users add money. Bad for it: Robinhood users pull 
 | Sep 30 2026 | $107M |
 | Oct 31 2026 | $112M |
 | Nov 30 2026 | $97M |
-| Dec 24 2026 | $84.2M |
+| Dec 28 2026 | $83.6M |
 
 *Checked Dec 23 2026*
 

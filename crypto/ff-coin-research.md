@@ -8,7 +8,7 @@ published:     true
 ---
 # Falcon Finance (FF) Supply & Demand: +16.25% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ff · checked Dec 26 2026*
+*Live page: https://mrnasdog.com/research/ff · checked Dec 28 2026*
 
 Falcon Finance (FF) supply changes **+16.25%** over the next 90 days and **+64.99%** over a year (checked Dec 26 2026).
 
@@ -26,7 +26,7 @@ Over the next 90 days FF supply changes +16.25%; across a full year, +64.99%. Th
 
 ## Demand: how much people want FF
 
-People's appetite for Falcon Finance is **very low**: 0.5/5, ranked #99 of 111.
+People's appetite for Falcon Finance is **very low**: 0.5/5, ranked #98 of 111.
 
 Members get the rest of the Falcon Finance demand read on mrnasdog.com.
 
@@ -45,7 +45,7 @@ Good for the price: More USDf minted. Bad for it: USDf shrinks. Now: ▼ down si
 | Dec 11 2026 | $1,418M |
 | Dec 16 2026 | $1,343M |
 | Dec 20 2026 | $1,463M |
-| Dec 27 2026 | $1,464M |
+| Dec 28 2026 | $1,464M |
 
 *Checked Dec 26 2026*
 

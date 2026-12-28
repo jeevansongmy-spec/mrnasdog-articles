@@ -8,14 +8,14 @@ published:     true
 ---
 # SUN Supply & Demand: −0.05% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/sun · checked Dec 26 2026*
+*Live page: https://mrnasdog.com/research/sun · checked Dec 28 2026*
 
 SUN supply changes **−0.05%** over the next 90 days and **−0.19%** over a year (checked Dec 26 2026).
 
 - **Signal:** mixed (by the law of supply and demand)
-- **Score:** 6.5/10 — supply 4.5/5, demand 2/5
+- **Score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **Supply growth:** −0.05% in 90 days · −0.19% in a year
-- **How much people want it:** weak (2/5)
+- **How much people want it:** modest (2.5/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Is SUN inflationary? Questions about SUN supply
@@ -56,7 +56,7 @@ Over the next 90 days SUN supply changes −0.05%; across a full year, −0.19%.
 
 ## Demand today
 
-People's appetite for SUN is **weak**: 2/5, ranked #60 of 111.
+People's appetite for SUN is **modest**: 2.5/5, ranked #46 of 111.
 
 Members get the rest of the SUN demand read on mrnasdog.com.
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Sentient (SENT) Inflation Rate: +44.72% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/sent — numbers checked Dec 26 2026*
+*Source: https://mrnasdog.com/research/sent — numbers checked Dec 28 2026*
 
 **+44.72%** in 90 days, **+108.45%** in a year: that is how fast Sentient (SENT) supply changes as of Dec 26 2026.
 

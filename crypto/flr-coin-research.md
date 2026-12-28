@@ -8,14 +8,14 @@ published:     true
 ---
 # Flare (FLR) Inflation Rate: +0.98% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/flr — numbers checked Dec 24 2026*
+*Source: https://mrnasdog.com/research/flr — numbers checked Dec 28 2026*
 
 **+0.98%** in 90 days, **+3.99%** in a year: that is how fast Flare (FLR) supply changes as of Dec 24 2026.
 
 - **Signal:** mixed — FLR, read by supply and demand
-- **Score:** 4.5/10 — supply 2/5, demand 2.5/5
+- **Score:** 4/10 — supply 2/5, demand 2/5
 - **Supply growth:** +0.98% in 90 days · +3.99% in a year
-- **How much people want it:** modest (2.5/5)
+- **How much people want it:** weak (2/5)
 - **Price drivers:** 1 ▲ price up · 0 ▼ price down
 
 ## Questions about FLR supply
@@ -56,7 +56,7 @@ Expect +0.98% more FLR in 90 days (+3.99% over the year). On supply alone Flare 
 
 ## Demand today
 
-How much do people want FLR? **modest** — 2.5 out of 5, #46 of 111.
+How much do people want FLR? **weak** — 2 out of 5, #60 of 111.
 
 (Members see more FLR demand detail on the page; it is not repeated here.)
 
@@ -75,7 +75,7 @@ More XRP comes in → price up · XRP leaves Flare → price down. Now: ▲ up s
 | Oct 31 2026 | 144 M FXRP |
 | Nov 30 2026 | 145 M FXRP |
 | Dec 15 2026 | 136 M FXRP |
-| Dec 25 2026 | 153 M FXRP |
+| Dec 28 2026 | 154 M FXRP |
 
 *Checked Dec 24 2026*
 

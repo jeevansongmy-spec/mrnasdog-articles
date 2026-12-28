@@ -8,11 +8,11 @@ published:     true
 ---
 # Injective (INJ) Tokenomics: +0.79% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/inj (checked Dec 24 2026)*
+*Originally published at https://mrnasdog.com/research/inj (checked Dec 28 2026)*
 
 As of Dec 23 2026, new Injective supply runs at **+0.79%** over 90 days and **+3.18%** over 12 months.
 
-- **Signal today:** mixed (Dec 24 2026)
+- **Signal today:** mixed (Dec 28 2026)
 - **MrNasDog score:** 6/10 — supply 2/5, demand 4/5
 - **New coins:** +0.79% in 90 days · +3.18% in a year
 - **Demand:** strong (4/5)
@@ -94,9 +94,9 @@ In our count, about 1.11M new INJ reaches the market over the next 90 days (chec
 
 About 129M INJ is in circulation (checked Dec 23 2026). Over the next 90 days that changes +0.79%, and over a year +3.18%.
 
-### Does INJ have more new supply than NEXO, BLIFE or CAKE?
+### Does INJ have more new supply than NEXO, CAKE or ZRO?
 
-Over the next 90 days (checked Dec 23 2026): INJ +0.79%, NEXO 0.00%, BLIFE 0.00%, CAKE −1.07%. INJ has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): INJ +0.79%, NEXO 0.00%, CAKE −1.07%, ZRO +11.03%. INJ sits in the middle of these 4 coins.
 
 ## More on Injective
 
