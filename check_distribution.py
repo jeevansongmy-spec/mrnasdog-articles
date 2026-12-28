@@ -162,6 +162,13 @@ def fetch_origin(row):
 def collect(rows, state):
     ev = {"checked_at": datetime.now(timezone.utc).isoformat()}
     s, tree = get(f"https://api.github.com/repos/{REPO}/git/trees/main?recursive=1", as_json=True)
+    if s != 200:  # anonymous limit = 60 calls an hour per IP (used up on Dec 28 2026) → the Mac's gh login
+        try:
+            r = subprocess.run(["gh", "api", f"repos/{REPO}/git/trees/main?recursive=1"], capture_output=True, text=True, timeout=60)
+            if r.returncode == 0:
+                s, tree = 200, json.loads(r.stdout)
+        except (OSError, subprocess.TimeoutExpired):
+            pass
     ev["github_ok"] = s == 200
     ev["github"] = {x["path"]: x.get("sha") for x in (tree or {}).get("tree", [])}
     ids = sorted({v["devto_id"] for v in state.values() if v.get("devto_id")})
