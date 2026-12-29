@@ -1,8 +1,8 @@
 {
  "summary": {
-  "checked_at": "2026-12-28T20:43:31.680654+00:00",
-  "pages": 130,
-  "ok": 130,
+  "checked_at": "2026-12-29T13:54:53.548299+00:00",
+  "pages": 129,
+  "ok": 129,
   "gaps": 0,
   "by_kind": {
    "hub": {
@@ -10,7 +10,7 @@
     "gaps": 0
    },
    "coin": {
-    "pages": 111,
+    "pages": 110,
     "gaps": 0
    },
    "methodology": {
@@ -71,6 +71,7 @@
    "crypto/ethfi-coin-research.md",
    "crypto/fet-coin-research.md",
    "crypto/ff-coin-research.md",
+   "crypto/ff-pressure-framework.md",
    "crypto/fil-coin-research.md",
    "crypto/floki-coin-research.md",
    "crypto/flr-coin-research.md",
@@ -1035,24 +1036,6 @@
    "devto": "off (account suspended)",
    "telegram": "current",
    "telegram_id": 82
-  },
-  {
-   "kind": "coin",
-   "slug": "ff",
-   "path": "/research/ff/inflation",
-   "url": "https://mrnasdog.com/research/ff/inflation",
-   "sitemap_lastmod": "2026-12-26",
-   "issues": [],
-   "title": "Is FF inflationary or deflationary? +16.25% in 90 days · MrNasDog",
-   "page_date": "2026-12-26",
-   "mirror": "crypto/ff-pressure-framework.md",
-   "mirror_date": "2026-12-27",
-   "fresh": true,
-   "github": "current",
-   "devto_id": 4697763,
-   "devto": "off (account suspended)",
-   "telegram": "current",
-   "telegram_id": 209
   },
   {
    "kind": "coin",
