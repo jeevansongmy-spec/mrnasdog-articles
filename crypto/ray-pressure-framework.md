@@ -1,6 +1,6 @@
 ---
 title: "RAY Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description: "Raydium paid 350K RAY to stakers in 90 days and burns nothing, so supply rose +0.13%. The fee buyback bought 3.03M RAY and keeps all of it in a wallet."
+description: "Raydium moved 225K RAY to its staking pool in 90 days and burns nothing, so supply rose +0.08%. The fee buyback took in 2.47M RAY and keeps it in a wallet."
 canonical_url: "https://mrnasdog.com/research/ray/inflation"
 tags: ["crypto", "ray", "raydium", "defi"]
 published: true
@@ -10,58 +10,58 @@ published: true
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Raydium, see [mrnasdog.com/research/ray](https://mrnasdog.com/research/ray).
 
-RAY supply is roughly steady: the circulating count grew **+0.13%** in the 90 days to Dec 19 2026, and should grow about **+0.12%** in the next 90. Raydium can never mint another RAY, so the only new supply is **350,000 RAY** the project moved from a reserve wallet into the stakers' reward pool, while the fee buyback bought about **3.03M RAY** and kept every coin in a wallet that already counts as circulating. Other trackers read **−0.42%** for the same 90 days, so the coin page carries a warning note.
+RAY supply is roughly steady: it grew about **+0.08%** in the 90 days to Dec 29 2026, and should grow about **+0.12%** in the next 90. No new RAY can ever be minted. The only new supply was **225,000 RAY** that Raydium moved from a reserve wallet into the stakers' reward pool, while its fee buyback took in about **2.47M RAY** and kept every coin in a wallet that already counts as circulating. Other trackers read **−0.45%** for the same 90 days, so the coin page carries a warning note.
 
 ## The verdict, in one paragraph
 
-Between Sep 20 and Dec 19 2026 the RAY float grew by **350,000 RAY** on 270.09M circulating, a net change of **+0.13%**, and nothing left the float. The next 90 days look a little smaller, about **328,568 RAY** or **+0.12%**, because Raydium cut the staking reward rate four times between Oct 14 and Dec 11 2026. Other trackers show **−0.42%** for these 90 days, a gap of **0.55 points**. On-chain we found no burn and no lock that could shrink the count; the circulating count itself rose 354,710 RAY in the window. Because the two readings still disagree, the coin page carries a warning note. In one line: RAY is a capped coin whose float creeps up through staking pay, with a large buyback that holds its coins instead of destroying them.
+From Sep 30 to Dec 29 2026, **225,000 RAY** joined a float of 270.09M, a net change of **+0.08%**, and nothing left it. We expect about **328,551 RAY**, or **+0.12%**, in the next 90 days. That is more than the last 90 days even though the reward rate is lower now, because the reward pool lived partly on RAY it had received just before this window and has to be filled again soon. Other trackers show **−0.45%**, a gap of **0.53 points**. On-chain we found no burn and no lock that could shrink the count, and the circulating count itself rose by 229,838 RAY, so the coin page carries a warning note. In one line: RAY is a capped coin with a slow drip of staking pay and a big buyback that saves its coins instead of destroying them.
 
 ## Sell pressure: where new RAY comes from
 
-**Protocol inflation, 350,000 RAY.** RAY has a hard cap of 555M and its mint authority is switched off, so no RAY is ever created. What Raydium calls emissions is RAY that was minted long ago and sat in wallets outside the circulating count. In this window a reserve wallet sent 125,000 RAY on Sep 28, 100,000 RAY on Oct 14 and 125,000 RAY on Dec 11 2026 into the reward pool that pays RAY stakers, and stakers collected about 304,000 RAY from that pool. Each transfer showed up as a step up in the circulating count. The reward rate is now about 3,650 RAY a day, which is where the **328,568 RAY** for the next 90 days comes from.
+**Protocol inflation, 225,000 RAY.** RAY has a hard cap of 555M, and the right to mint more was given up, so no RAY is ever created. What Raydium calls emissions is RAY that was minted long ago and sat in wallets outside the circulating count. A reserve wallet sent 100,000 RAY on Oct 14 and 125,000 RAY on Dec 11 2026 into the pool that pays RAY stakers, and the circulating count stepped up right after each transfer. Stakers collected about 277,000 RAY from the pool in these 90 days, part of it from an earlier top-up on Sep 28 2026.
 
-**Vesting unlocks, 0.** Team and seed vesting for RAY ended on Feb 21 2024, and no other vesting schedule exists.
+The pay itself is shrinking. Raydium lowered the reward rate on Oct 14, Oct 20, Dec 2 and Dec 11 2026. In early October stakers together earned about 5,790 RAY a day; now they earn about 3,650 RAY a day. More people share it, too: about 45.92M RAY is staked, up from 37.34M on Sep 30 2026. At today's pace, 90 days of pay comes to about **328,551 RAY**.
 
-**Foundation and unscheduled unlocks, 0.** Raydium's allocation wallets still hold about 282.66M RAY outside the circulating count, but none of them sent a single RAY out between Sep 20 and Dec 19 2026. Their last releases were in February 2024. Without an outflow, the row stays at zero; the wallets are listed in the overhang section below.
+**Vesting unlocks, 0.** The team and seed coins finished unlocking on Feb 21 2024, and RAY has no other vesting schedule.
+
+**Foundation and unscheduled unlocks, 0.** Raydium's allocation wallets hold about 282.66M RAY outside the circulating count. We read their transfer lists, and none of them sent RAY out from Sep 30 to Dec 29 2026. With no coins leaving, the row stays at zero; the wallets are listed in the overhang section below.
 
 **Long-term locked or bankruptcy, 0.** No bankruptcy estate and no long-term lock holds RAY outside the circulating supply.
 
 ## Buy pressure: where new RAY goes
 
-**Programmatic buyback, 0 counted.** Raydium spends 12% of every swap fee on its classic, concentrated and constant-product pools buying RAY on the open market. From Sep 20 to Dec 19 2026 that bought about **3.03M RAY**, almost nine times the RAY paid to stakers. But the bought RAY is kept in the project's buyback wallet, which now holds **89.79M RAY**, and that wallet already counts as circulating. The circulating count did not drop as the wallet filled, so the buyback moves coins from sellers to the project without removing any from the supply. It is real buying for the price, but it is not a supply cut.
+**Programmatic buyback, 0 counted.** Raydium uses 12% of every swap fee to buy RAY on the open market. From Sep 30 to Dec 29 2026 the buyback wallet took in about **2.47M RAY**, eleven times the new RAY sent to stakers. The wallet now holds **89.98M RAY**, one third of all circulating RAY. But it is part of the circulating count, and that count did not fall as the wallet filled. The buying is real and helps the price; it just does not cut the supply.
 
-**Protocol fee burn, 0.** Raydium burns no fees. Users have burned about 2,764 RAY over RAY's whole life, too little to count.
+**Protocol fee burn, 0.** Raydium burns no fees. Users have burned about 2,774 RAY over RAY's whole life, too little to count.
 
-**Foundation buy, 0.** The Raydium treasury runs no separate RAY purchases; the fee buyback is the only buyer the project operates.
+**Foundation buy, 0.** The Raydium treasury makes no separate RAY purchases. The fee buyback is the only buyer the project runs.
 
-**New long-term lock, 0.** About 45.07M RAY is staked, up from 38.02M on Sep 20 2026. Staked RAY can be withdrawn and still counts as circulating, so staking takes nothing out of the float.
+**New long-term lock, 0.** Staked RAY can be taken out and still counts as circulating, so even the 8.58M RAY rise in staking since Sep 30 2026 takes nothing out of the float.
 
 ## Foundation and overhang
 
-The big RAY overhang is the set of allocation wallets that never left the project: the partnership and ecosystem fund with **138.59M RAY**, the mining reserve with **123.32M RAY**, advisors with 11.10M RAY, team with 7.30M RAY and community and seed with 2.35M RAY. Together they are about 282.66M RAY, more than the whole circulating supply, and none has a published release date. The staking reserve wallet that feeds the reward pool holds only 29,373 RAY after the Dec 11 2026 top-up, so the next top-ups will need fresh RAY from the mining reserve.
+The biggest supply question for RAY is a group of allocation wallets: the partnership and ecosystem fund with **138.59M RAY**, the mining reserve with **123.32M RAY**, advisors with 11.10M RAY, team with 7.30M RAY, and community and seed with 2.35M RAY. Together they hold about 282.66M RAY, more than everything that circulates today, and none has a published release date. The small reserve wallet that feeds the staking pool is down to 29,373 RAY.
 
-Two more project wallets sit inside the circulating count: the buyback wallet with 89.79M RAY and a protocol multisig with 8.87M RAY. Selling from them would not add new supply, but it would add sellers. We read every one of these balances on-chain at each rebuild. If any allocation wallet's balance falls between rebuilds, the outflow enters the Foundation and unscheduled unlocks row at the next rebuild.
+Two more project wallets are already inside the circulating count: the buyback wallet with 89.98M RAY and a protocol multisig with 8.87M RAY. Selling from them would not add new supply, but it would put more RAY on the market. All of these balances are public on-chain, and we read them again at each rebuild. If an allocation wallet's balance falls between rebuilds, the outflow goes into the Foundation and unscheduled unlocks row at the next one.
 
 ## How RAY compares to other DEX tokens
 
-RAY belongs to the group of exchange tokens that turn trading fees into buybacks. Raydium routes a fixed 12% of swap fees into buying RAY and keeps the coins, much like a company holding treasury stock. Jupiter's JUP works the same way: half of Jupiter's revenue buys JUP for a trust that holds it, so JUP's buying also stays inside the circulating count. Uniswap's UNI is the opposite case: pool fees can only be claimed by buying UNI and burning it, so every purchase lowers the UNI supply. Hyperliquid's HYPE sits in between, with a fund that buys HYPE from fees and that validators voted to treat as burned. Measured by the coin count, RAY's buyback does less than a burn would, even though in dollars it is large next to its new supply.
+Several exchange tokens now use trading fees to buy back their own coin. What happens after the purchase is the difference. Raydium keeps the RAY it buys, much like a company holding its own shares. Jupiter's JUP is the closest match: half of its on-chain revenue buys JUP for a trust, which also holds the coins inside the circulating count, and a vote on burning them is planned for early 2027. Uniswap's UNI goes the other way: the fee money can only be claimed by destroying UNI, so each claim lowers the UNI supply. Hyperliquid's HYPE is nearer to UNI, because the coins its fund buys count as burned.
 
-On the issuance side RAY is quieter than most DEX tokens. Its supply is capped at 555M, vesting ended in 2024, and the only new float is staking pay, about 0.13% a quarter. Many newer DEX tokens still carry monthly unlocks of several percent. The weight on RAY is different: a large pile of uncounted allocation RAY, about 282.66M, whose release depends only on project decisions, not on a schedule.
+On new supply, RAY is quiet. It has a hard cap, its vesting ended in 2024, and staking pay adds roughly a tenth of one percent a quarter. The weight on RAY is somewhere else: a very large pile of uncounted coins whose release depends on project decisions, not on a public schedule.
 
 ## What to watch in the next 90 days
 
-**The next reward top-up:** the reward pool held about 97,481 RAY on Dec 19 2026, roughly four weeks of pay at the current rate, and the reserve wallet behind it is nearly empty. A refill from the mining reserve, likely in January 2027, would be the first move out of that wallet since Feb 25 2024.
+**The next reward top-up, likely in January 2027:** the staking pool held about 67,031 RAY on Dec 29 2026, about 18 days of pay at today's rate, and the reserve wallet behind it is nearly empty. We expect a refill from the mining reserve, which last sent RAY out on Feb 25 2024.
 
-**More reward-rate cuts:** Raydium lowered the staking reward rate on Oct 14, Oct 20, Dec 2 and Dec 11 2026. Another cut would lower new RAY supply further; a raise would push it back up.
+**Another change in the reward rate:** the last cut came on Dec 11 2026, nine days after the one before it. One more cut would slow new supply further; a raise would speed it up.
 
-**Fee level and buyback pace:** trading fees fell 32% in the week of Dec 7 to Dec 13 2026, and the buyback shrinks with them. Raydium has said it wants to smooth buyback timing in 2026; any new rule for the 89.79M RAY in the buyback wallet, such as a burn, would change this ledger.
+**Fees and buyback size:** traders paid about $1.69M in fees on Raydium from Dec 22 to Dec 28 2026, up from about $1.53M the week before, but far below the September rush. When fees rise, the buyback buys more RAY.
 
-**The allocation wallets:** any outflow from the partnership and ecosystem fund, the mining reserve or the team, advisor and community wallets would add new float. None has sent RAY out since February 2024.
+**A decision on the buyback wallet:** we found no announced plan to burn or spend the 89.98M RAY. A burn would be the largest supply cut in RAY's history; spending it would add sellers.
 
 ## Summary
 
-RAY supply grew **+0.13%** in the 90 days to Dec 19 2026 and should grow about **+0.12%** in the next 90, all from **350,000 RAY** moved into the staking reward pool. Raydium cannot mint new RAY, so the hard cap of 555M holds, and vesting has been over since 2024. The fee buyback bought about 3.03M RAY in the same 90 days but keeps every coin in a wallet that still counts as circulating, so it supports demand without cutting supply. The main supply risk for RAY is the 282.66M RAY that still sits in allocation wallets with no release schedule.
+RAY supply grew about **+0.08%** in the 90 days to Dec 29 2026 and should grow about **+0.12%** in the next 90, all of it staking pay moved out of a reserve wallet. The 555M cap is firm, because nobody can mint RAY, and vesting ended in 2024. Raydium's fee buyback took in about 2.47M RAY in the same 90 days but keeps the coins in a wallet that still counts as circulating, so it helps demand without cutting supply. The main risk for RAY supply is the 282.66M RAY in allocation wallets, which has no release schedule.
 
----
-
-*MrNasDog Pressure Framework analysis of RAY, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 19 2026.*
+*MrNasDog Pressure Framework analysis of RAY, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 29 2026.*

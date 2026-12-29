@@ -1,6 +1,6 @@
 ---
 title:         "SUI Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description: "SUI supply keeps growing: 23.53M SUI of staking pay and 39.38M SUI in monthly unlocks in 90 days, nothing burned. +1.51% net, about +1.42% in the next 90."
+description: "SUI supply keeps growing: 23.27M SUI of staking pay and 39.38M SUI in monthly unlocks in 90 days, nothing burned. +1.51% net, about +1.42% in the next 90."
 canonical_url: "https://mrnasdog.com/research/sui/inflation"
 tags: ["crypto", "sui", "layer1", "vesting"]
 published: true
@@ -12,15 +12,15 @@ published: true
 
 # SUI Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-**SUI** supply is growing and is set to keep growing: between Sep 21 and Dec 20 2026 the circulating supply of **Sui** rose by a net **+1.51%**, and the next 90 days add about **+1.42%**. All **10B SUI** were created at launch, so nothing new is ever minted; instead **23.53M SUI** of staking pay and **39.38M SUI** of monthly unlocks moved out of locked holdings, and Sui burns **0** fees to take any of it back. The market-wide supply reading for SUI shows **+1.54%** over the same 90 days.
+**SUI** supply is growing and is set to keep growing: between Sep 30 and Dec 29 2026 the circulating supply of **Sui** rose by a net **+1.51%**, and the next 90 days add about **+1.42%**. All **10B SUI** were created at launch, so nothing new is ever minted; instead **23.27M SUI** of staking pay and **39.38M SUI** of monthly unlocks moved out of locked holdings, and Sui burns **0** fees to take any of it back. The market-wide supply reading for SUI shows **+1.96%** over the same 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 20 2026, SUI's circulating supply grew a net **+1.51%**, from new coins of **62.91M SUI** against a circulating base of **4.16B SUI**. The market-wide supply reading for the same window is **+1.54%**, a gap of only **0.03 percentage points**, so the coin page carries no warning note. The next 90 days project **59.14M SUI** of new circulating supply, or **+1.42%**, slightly less because the staking pay rate steps down again around Jan 12 2027 and the early contributor tranches keep shrinking. The label that fits SUI today: **a fixed-supply coin that is still unlocking**, where every month about 21M locked SUI reach the market and no burn offsets them.
+Over the 90 days to Dec 29 2026, SUI's circulating supply grew a net **+1.51%**, from new coins of **62.65M SUI** against a circulating base of **4.16B SUI**. The market-wide supply reading for the same window is **+1.96%**, a gap of **0.45 percentage points**, so the coin page carries no warning note. The next 90 days project **58.91M SUI** of new circulating supply, or **+1.42%**, slightly less because the staking pay rate steps down again around Jan 12 2027 and the early contributor tranches keep shrinking. The label that fits SUI today: **a fixed-supply coin that is still unlocking**, where every month about 21M locked SUI reach the market and no burn offsets them.
 
 ## Sell pressure: where new SUI comes from
 
-**Protocol inflation: 23.53M SUI.** Sui pays its stakers from a stake subsidy pot set aside at launch, not from newly minted coins. Between Sep 21 and Dec 20 2026 that pot paid out **23.53M SUI** and still holds **211.74M SUI**. The pay rate falls by 10% every 90 days: it dropped to about **254,187 SUI a day** on Oct 14 2026 and drops to about **228,768 SUI a day** around Jan 12 2027, so the next 90 days pay about **21.17M SUI**.
+**Protocol inflation: 23.27M SUI.** Sui pays its stakers from a stake subsidy pot set aside at launch, not from newly minted coins. Between Sep 30 and Dec 29 2026 that pot paid out **23.27M SUI** and still holds **209.45M SUI**. The pay rate falls by 10% every 90 days: it dropped to about **254,187 SUI a day** on Oct 14 2026 and drops to about **228,768 SUI a day** around Jan 12 2027, so the next 90 days pay about **20.94M SUI**.
 
 **Vesting unlocks: 21.17M SUI.** Early contributors, the people and funds who backed Mysten Labs before the Sui launch, receive a tranche on the 1st of each month: **7.19M SUI** on Oct 1, **7.08M SUI** on Nov 1 and **6.90M SUI** on Dec 1 2026. The tranches shrink a little every month, to about 6.77M on Jan 1, 6.56M on Feb 1 and 6.43M on Mar 1 2027, which makes **19.76M SUI** in the next 90 days. About **221.88M SUI** is still to come to this group. The Series A and Series B investors finished vesting in May 2026.
 
@@ -30,19 +30,19 @@ Over the 90 days to Dec 20 2026, SUI's circulating supply grew a net **+1.51%**,
 
 ## Buy pressure: where new SUI goes
 
-**Programmatic buyback: 0.** The Sui Foundation does buy SUI every day, paid for with the interest earned on the dollars behind Sui's stablecoins: **762.5K SUI** for about **$621.6K** between Sep 21 and Dec 19 2026. But the Foundation then hands those coins out to DeFi apps, validators and partners instead of burning or keeping them, so the same SUI goes straight back to the market and the row books zero.
+**Programmatic buyback: 0.** The Sui Foundation does buy SUI every day, paid for with the interest earned on the dollars behind Sui's stablecoins: **808K SUI** for about **$618.5K** between Sep 30 and Dec 28 2026. But the Foundation then hands those coins out to DeFi apps, validators and partners instead of burning or keeping them, so the same SUI goes straight back to the market and the row books zero.
 
-**Protocol fee burn: 0.** Sui burns no fees. Gas pays the stakers, and storage fees go into a storage fund that refunds most of them when data is deleted. In the 90 days the storage fund kept **54.02K SUI** for good, but it paid out more in refunds than it took in and shrank by **106.33K SUI** to **2.70M SUI**. Coins in the storage fund still count as circulating, so the row stays at zero.
+**Protocol fee burn: 0.** Sui burns no fees. Gas pays the stakers, and storage fees go into a storage fund that refunds most of them when data is deleted. In the 90 days the storage fund kept **26.29K SUI** for good, but it paid out more in refunds than it took in and shrank by **183.34K SUI** to **2.66M SUI**. Coins in the storage fund still count as circulating, so the row stays at zero.
 
 **Foundation buy: 0.** Apart from the buyback that is handed back out, the Sui Foundation does not buy and hold SUI.
 
-**New long-term lock: 0.** About **7.00B SUI** is staked, more than the whole circulating supply, because locked coins can be staked too. Staked SUI still counts as circulating. The listed company SUI Group, with **109.3M SUI** at Sep 30 2026, and the US spot SUI funds also hold coins that stay inside the circulating supply, so none of them takes SUI out of the float.
+**New long-term lock: 0.** About **6.98B SUI** is staked, more than the whole circulating supply, because locked coins can be staked too. Staked SUI still counts as circulating. The listed company SUI Group, with **109.3M SUI** at Nov 2 2026, and the US spot SUI funds also hold coins that stay inside the circulating supply, so none of them takes SUI out of the float.
 
 ## Foundation and overhang
 
-Of the **10B SUI** in existence, **5.84B SUI** do not yet circulate. The largest block, about **5.22B SUI**, has no release date before mid-2030 under the published plan. On the monthly plan, the Sui Foundation's Community Reserve has about **168.0M SUI** still to release at 4M SUI a month, Mysten Labs has about **84.84M SUI** to come at 2.07M SUI a month, and early contributors have about **221.88M SUI** left. The stake subsidy pot holds **211.74M SUI** and pays out every day. We read the pot on-chain at each rebuild and check the Foundation's release plan about every two weeks.
+Of the **10B SUI** in existence, **5.84B SUI** do not yet circulate. The largest block, about **5.22B SUI**, has no release date before mid-2030 under the published plan. On the monthly plan, the Sui Foundation's Community Reserve has about **168.0M SUI** still to release at 4M SUI a month, Mysten Labs has about **84.84M SUI** to come at 2.07M SUI a month, and early contributors have about **221.88M SUI** left. The stake subsidy pot holds **209.45M SUI** and pays out every day. We read the pot on-chain at each rebuild and check the Foundation's release plan about every two weeks.
 
-The Foundation's $30M investment in DATA Network on Oct 11 2026 did not say how it was paid; any SUI used would come out of the Community Reserve releases already counted above. If any of these holdings shrinks faster than the published plan between refreshes, the extra outflow enters the Foundation and unscheduled unlocks row at the next refresh.
+If any of these holdings shrinks faster than the published plan between refreshes, the extra outflow enters the Foundation and unscheduled unlocks row at the next refresh.
 
 ## How SUI compares to other proof-of-stake Layer 1 chains
 
@@ -62,8 +62,8 @@ The other difference is the buy side. Ethereum takes coins back through its fee 
 
 ## Summary
 
-SUI's circulating supply grew a net **+1.51%** in the 90 days to Dec 20 2026 and is set to grow about **+1.42%** in the next 90, close to the market-wide reading of **+1.54%**. Sui never mints new SUI, but staking pay from a launch pot and monthly unlocks to early contributors, the Sui Foundation and Mysten Labs release about 21M locked SUI every month. Sui burns no fees, and the Foundation's buyback is handed back out, so nothing offsets those releases. The hard cap of **10B SUI** is the ceiling, and with **5.84B SUI** still locked, the unlock calendar remains the main supply risk for SUI holders for years.
+SUI's circulating supply grew a net **+1.51%** in the 90 days to Dec 29 2026 and is set to grow about **+1.42%** in the next 90, a little under the market-wide reading of **+1.96%**. Sui never mints new SUI, but staking pay from a launch pot and monthly unlocks to early contributors, the Sui Foundation and Mysten Labs release about 21M locked SUI every month. Sui burns no fees, and the Foundation's buyback is handed back out, so nothing offsets those releases. The hard cap of **10B SUI** is the ceiling, and with **5.84B SUI** still locked, the unlock calendar remains the main supply risk for SUI holders for years.
 
 ---
 
-*MrNasdog Pressure Framework analysis of SUI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 20 2026.*
+*MrNasdog Pressure Framework analysis of SUI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 29 2026.*
