@@ -1,6 +1,6 @@
 ---
 title:         "BEAM Inflation Analysis · December 2026 · Supply was shrinking · trend softening"
-description:   "No new BEAM was made in 90 days, and the 984.25M BEAM taken in the Oct 29 Binance hack were destroyed, so supply fell 1.71%. The next 90 days look flat."
+description:   "BEAM supply fell 1.71% in 90 days: the Beam Foundation burned 984.25M coins stolen in the Oct 29 2026 hack. No new coins, unlocks or burns are scheduled."
 canonical_url: "https://mrnasdog.com/research/beam/inflation"
 tags:          ["crypto", "beam", "gaming", "tokenomics"]
 published:     true
@@ -10,62 +10,62 @@ published:     true
 <!-- main-page -->
 **Main page:** the full BEAM coin page — signal, price drivers and the buy/sell questions → [mrnasdog.com/research/beam](https://mrnasdog.com/research/beam)
 
-BEAM supply was shrinking over the last 90 days, and the next 90 days look flat. No new BEAM is minted, every one of the **57.49B** coins already counts as circulating, and the token contract shows no supply cap. Between Sep 21 and Dec 20 2026 sell pressure was **0 BEAM**, buy pressure was **984.25M BEAM**, and the net change was **−1.71%**, while other trackers show supply up **12.06%**.
+BEAM supply shrank over the last 90 days because one theft was undone by a burn, and the next 90 days look flat with no new coins or burns scheduled. Beam makes no new coins on a schedule, and the token contract itself sets no supply cap. Between Oct 1 and Dec 30 2026 sell pressure was **0 BEAM**, buy pressure was **984.25M BEAM**, and the net change was **−1.71%**, while other trackers show supply up **11.99%**.
 
 ## The verdict, in one paragraph
 
-BEAM supply fell **1.71%** in the 90 days to Dec 20 2026, and all of that drop came from a single night. On Oct 29 2026 a hacker broke into Binance's hot wallets and took **984.25M BEAM** among other coins; less than an hour later the Beam Foundation destroyed those coins inside the hacker's wallet. Nothing else moved the supply: no coin was minted, nothing unlocked into the market and no burn was paid for out of fees. Other trackers show supply up **12.06%** over the same days, a gap of about **13.77 points**, so the coin page carries a warning note. That gap comes from a recount, not from new coins: on Nov 25 2026 those trackers started counting a **7.17B BEAM** multisig wallet that has not moved since Dec 2023. Label: supply was shrinking, trend softening.
+BEAM supply fell **1.71%** in the 90 days to Dec 30 2026. The whole drop happened on Oct 29 2026, when a hacker took **984.25M BEAM** from Binance and the Beam Foundation destroyed those coins in the hacker's own wallet within the hour. Other trackers show supply up **11.99%** over the same days, a gap of about **13.70 points**, so the coin page carries a warning note. The gap is a recount: on Nov 25 2026 those trackers began to count **7.17B BEAM** in one multisig wallet that has not moved since Dec 2023. One open item is a forum request in Binance's name to make the burned coins again; we could not confirm it comes from Binance. Label: supply was shrinking, trend softening.
 
 ## Sell pressure: where new BEAM comes from
 
-Protocol inflation was **0 BEAM**. BEAM has no block rewards and no staking payouts printed from thin air. The token contract has a mint function, but nobody holds the right to use it today. The Beam Foundation's multisig is the contract's admin and could hand that right out again, so the supply is not fixed forever; it simply did not grow in this window.
+Protocol inflation was **0 BEAM**. Validators on the Beam network earn fees and grants from the treasury, not freshly made coins. Nobody holds the right to mint BEAM today. But the Beam Foundation's multisig wallets are the token's admins, and they can give that right out, use it and take it back in a single step.
 
-Vesting unlocks were **0 BEAM**. Every BEAM already counts as circulating, so an unlock cannot add new coins to the count. One vesting contract is still paying out slowly, from **769.26M BEAM** on Sep 21 2026 down to **713.61M BEAM** on Dec 20 2026, but those coins were counted from the start.
+Vesting unlocks were **0 BEAM**. Beam's token page, dated Nov 25 2026, says every coin is unlocked and none are due to unlock later. One vesting contract is still paying out, from **769.26M BEAM** on Oct 1 2026 to **713.61M BEAM** on Dec 30 2026, but those coins were in the circulating count all along.
 
-Foundation and unscheduled unlocks were **0 BEAM**. The Foundation's wallets moved coins around during the 90 days, but every one of those wallets is already inside the circulating supply.
+Foundation and unscheduled unlocks were **0 BEAM**. The treasury's listed wallets barely moved in the 90 days. One request is open. A post in Binance's name, put on Beam's governance forum on Dec 9 2026, asks for **984.25M** new BEAM, the exact amount that was stolen and burned. It came from an account with no staff mark, some of its details are still blank, and we could not confirm it comes from Binance. By Dec 30 2026 it had no replies, no vote had been opened and no date was set, so nothing is counted for it. If it were real and passed, supply would go up by about **1.71%** and land back where it was before the hack.
 
-Long-term locked or bankruptcy coins were **0 BEAM**. No estate or long-term lock holds BEAM outside the circulating supply.
+Long-term locked or bankruptcy coins added **0 BEAM**. A multisig wallet with **7.17B BEAM** was treated as locked until Beam said in November that all coins are unlocked. The label changed, but not one coin has left that wallet.
 
 ## Buy pressure: where new BEAM goes
 
-The programmatic buyback was **0 BEAM**. Beam says it buys back and burns BEAM, but it gives no size and no dates. The last treasury burn was **500M BEAM** on Sep 20 2026, a few hours before this window opened; the one before that was in Oct 2025. Coins burned this way go to a burner contract and are destroyed, which anyone can check on-chain.
+The stolen coins burned were **984.25M BEAM**. At 20:24 UTC on Oct 29 2026 the hacker moved the coins out of a Binance wallet. At 21:21 UTC the Foundation's multisig gave itself the burn right and destroyed the full amount. None of it was sold. It was a one-time rescue, so the next 90 days count **0 BEAM** for it.
 
-The protocol fee burn was **0 BEAM**. People pay gas on the Beam network in BEAM, but the fees go to a reward wallet. The network's burn address held the same **8.74M BEAM** on Sep 21 and on Dec 20 2026.
+The programmatic buyback was **0 BEAM**. The last burn paid for by the treasury was **40.34M BEAM** in October 2025, and we found none in 2026. There was a **500M BEAM** burn on Ethereum on Sep 20 2026, before this window, but it was not a real cut: the treasury had made the same **500M BEAM** on BNB Chain on Sep 6 2026. The pair moved coins from one chain to another and left the total where it was.
 
-The Foundation buy was **0 BEAM**; no market purchase by the Foundation was found in the 90 days. New long-term locks were also **0 BEAM**; nothing new was locked away from the market.
+The protocol fee burn was **0 BEAM**. Fees on the Beam network are paid in BEAM and shared with validators and stakers. The network's burn address held **8.74M BEAM** on both Oct 1 and Dec 30 2026.
 
-The stolen coins burned were **984.25M BEAM**. At 20:24 UTC on Oct 29 2026 the Binance hacker moved those coins out of a Binance hot wallet. At 21:21 UTC the Beam Foundation's multisig gave itself the burn right on the token and destroyed the whole balance in the hacker's wallet. The thief never sold a single one of them. Binance later covered its users from its own reserves. This was a one-time rescue, so the next 90 days book **0 BEAM** for it.
+The Foundation buy was **0 BEAM**, since no market purchase was found. New long-term locks were also **0 BEAM**, because staked BEAM still counts as circulating.
 
 ## Foundation and overhang
 
-The Beam treasury reported **12.43B BEAM** on Sep 30 2026, spread over Ethereum, the Beam network and BNB Chain. Its main multisig wallet on Ethereum holds **8.25B BEAM**, up from **7.11B BEAM** on Sep 21 2026 as coins were gathered into it.
+The Beam treasury reported **12.43B BEAM** on Sep 30 2026, up from **8.40B BEAM** three months earlier. Its listed wallets held **8.51B BEAM** on Dec 30 2026, and **8.25B BEAM** of that sits in one multisig wallet on Ethereum that was flat through the 90 days.
 
-A second multisig holds **7.17B BEAM**. The treasury filled it on Dec 18 2023, and it has not sent a single coin since. This is the wallet other trackers started counting on Nov 25 2026, which is why their supply line jumped.
+The separate **7.17B BEAM** multisig is not on the treasury's public wallet list, but the treasury filled it on Dec 18 2023. Together the two big multisigs hold **15.42B BEAM**, more than a quarter of all coins. The vesting contract holds another **713.61M BEAM**.
 
-The two multisigs alone hold **15.42B BEAM**, about a quarter of all BEAM. None of them is new supply, because every coin in them is already in the count. But if the Foundation sold from them, those coins would still reach buyers, and with no schedule for sales or burns, that is the one thing a BEAM holder cannot plan around.
+All of these coins already count as circulating, so selling them would not show up as new supply. Buyers would still have to absorb them, and Beam has not published a plan for when they may move.
 
 ## How BEAM compares to other gaming chains
 
-Immutable (IMX), another chain built for games, has a fixed **2B IMX** supply, but only about **904.47M** counts as circulating. Its treasury pays out of wallets that sit outside that count, so every payout shows up as new supply: about **2.04%** is expected in its next 90 days. BEAM is the opposite case. Every BEAM counts as circulating, treasury included, so treasury moves do not add to supply, and the only changes are burns.
+Immutable (IMX) has a hard limit of **2B IMX**, and less than half of it counts as circulating. Its treasury pays out from outside that count, so each payout adds new supply. Beam is built the other way round: treasury coins are already counted, so its payouts change nothing in the total.
 
-Ethereum, the chain BEAM itself lives on, pays validators in new ETH and destroys part of every fee, so its supply moves a little every day. Beam has neither: no new coins for validators and no fee burn on its own network. Its supply changes only when the Foundation decides to burn, which makes it steady for long stretches and then lumpy.
+The bigger difference is control. On chains such as Bitcoin or Ethereum no one can delete coins from a stranger's wallet. On BEAM the Foundation's multisig could, and did. That saved holders from a large sale in October. It also means the supply depends on what a small group of signers and a holder vote decide, not on a fixed rule in the code.
 
 ## What to watch in the next 90 days
 
-The next treasury burn. Beam has burned in Feb, May, Jul and Oct 2025 and on Sep 20 2026, always without warning. A new burn of a similar size, **500M BEAM**, would take about **0.87%** off the supply.
+The forum request in Binance's name, posted Dec 9 2026. The first thing to look for is a word from Binance or the Beam Foundation on whether it is real. Beam's rules ask for at least two days of discussion and a vote of at least two days, so a decision could come quickly if a vote opens. A yes would mean about **984.25M** more BEAM.
 
-The 7.17B BEAM multisig. It has been still since Dec 18 2023. The first coin that leaves it is worth watching, because it would show whether the Foundation plans to spend or sell from it.
+The **7.17B BEAM** multisig, still since Dec 18 2023. Beam called these coins unlocked on Nov 25 2026, so the first transfer out would be real news.
 
-The next treasury report. The Q3 2026 report came out on Oct 23 2026 and said the written report will now be published once a year, with the treasury dashboard updated each quarter. The next update should show the year-end balance after Dec 31 2026.
+The treasury dashboard with Dec 31 2026 figures. Last year's year-end report came out on Jan 29 2026. It should show whether the treasury still holds about **12.43B BEAM**.
 
-The mint right. It has no holder today. If the Foundation's multisig ever grants it again, BEAM could grow, and that would change this whole picture.
+Any new mint or burn right on the token. Before the October burn, the Foundation's multisig first had to give itself that right, and a mint would start the same way.
 
 ## Summary
 
-BEAM supply fell **1.71%** between Sep 21 and Dec 20 2026, because the Beam Foundation destroyed the **984.25M BEAM** taken in the Oct 29 2026 Binance hack.
+BEAM supply fell **1.71%** between Oct 1 and Dec 30 2026, because the Beam Foundation burned the **984.25M BEAM** stolen from Binance on Oct 29 2026.
 
-No new BEAM was minted, nothing unlocked into the market and Beam network fees are not burned, so the next 90 days look flat unless the Foundation burns again.
+A forum request in Binance's name, posted Dec 9 2026, asks for the same **984.25M BEAM** to be minted again. We could not confirm it comes from Binance, and as of Dec 30 2026 it had no vote and no date.
 
-Other trackers show BEAM supply up **12.06%** only because they began counting a still **7.17B BEAM** multisig wallet on Nov 25 2026; no coins were created.
+Other trackers show BEAM supply up **11.99%** only because they began counting a still **7.17B BEAM** wallet on Nov 25 2026. No coins were created.
 
-The Beam treasury, with **12.43B BEAM** reported on Sep 30 2026, and the **7.17B BEAM** multisig are the coins to watch, since they already count as circulating but could still be sold.
+Beam has no scheduled unlock, buyback or fee burn, so any change in BEAM supply would have to come from a decision by its Foundation or its holders.
