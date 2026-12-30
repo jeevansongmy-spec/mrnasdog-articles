@@ -1,6 +1,6 @@
 ---
 title:         "VVV Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "Is VVV inflationary? 1.14M VVV of team vesting and 480K to stakers vs 154K burned with Venice revenue: +3.13% in 90 days, about +2.10% in the next 90."
+description:   "VVV supply is growing: +3.14% in 90 days. 1.25M team coins and 468K staking pay beat 160K burned. About +1.66% comes next; team vesting ends in January."
 canonical_url: "https://mrnasdog.com/research/vvv/inflation"
 tags:          ["crypto", "vvv", "venice", "ai"]
 published:     true
@@ -12,50 +12,56 @@ published:     true
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Venice Token, see [mrnasdog.com/research/vvv](https://mrnasdog.com/research/vvv).
 
-VVV supply is growing, and it should keep growing for now. Venice pays its stakers in newly minted VVV and still releases team coins from vesting, while it burns VVV that it buys with app revenue. From Sep 22 to Dec 21 2026, about **1.80M VVV** reached the market and about **246K VVV** left it, so supply grew about **+3.13%**. The market-wide reading for the same 90 days is about **+3.56%**. VVV has no supply cap.
+VVV supply is still growing, but the largest source of new coins is almost used up. From Oct 1 to Dec 30 2026 about **1.87M VVV** reached the market, mostly from team vesting, and about **304K VVV** left it, so supply grew **+3.14%**. The market-wide reading for the same 90 days is **+3.24%**. VVV has no supply cap, but Venice keeps cutting the pay it gives to stakers and burns VVV that it buys with app revenue.
 
 ## The verdict, in one paragraph
 
-Net supply rose about **+3.13%** in the last 90 days, and we expect about **+2.10%** in the next 90. The market-wide reading is **+3.56%**, a gap of **0.44 points**, close enough that the coin page carries no warning note. The label is clear: VVV is inflationary today. The good news sits in the calendar. The last team vesting streams end on Jan 27 2027, and Venice plans to cut staking pay in three steps to **1M VVV** a year by Mar 5 2027. After that, new supply falls to a fraction of what it is today, while the burns keep growing with Venice's revenue.
+Net VVV supply rose **+3.14%** in the last 90 days, and we expect about **+1.66%** in the next 90. The market-wide reading is **+3.24%**, a gap of **0.10 points**, so the coin page carries no warning note. The label for now is inflationary, with an end date on its biggest part: team vesting stops on Jan 27 2027. If Venice also cuts staking pay to 1M VVV a year by Mar 5 2027 as planned, new supply after the winter will be a small part of what it was this autumn.
 
 ## Sell pressure: where new VVV comes from
 
-Staking pay is the steady source. Venice mints new VVV every day and gives it to the people who stake. In the 90 days stakers received about **480,427 VVV**. The yearly rate was cut from 2.5M to 2M VVV on Oct 1 2026, and Venice has posted three more cuts: 1.8M on Jan 5, 1.5M on Feb 5 and 1M a year from Mar 5 2027. A small share of each day's mint, about **25,862 VVV** over the 90 days, goes to Venice's own treasury rather than to stakers, so it only counts once Venice spends it.
+Team vesting is the main source. Before launch, Venice put team coins into contracts that let them out second by second. In the 90 days **1,249,444 VVV** left these contracts: **1,187,394 VVV** from the team contract and **62,050 VVV** from a newer contract for staff. The team contract held 1.56M VVV on Oct 1 2026 and has only **376,147 VVV** left. All its streams end on Jan 27 2027, so we count the full amount in the next 90 days, plus about **50,028 VVV** from the staff contract.
 
-Team vesting is the biggest source right now. Team and staff coins stream out of two vesting contracts, and **1,143,379 VVV** left them in the 90 days. The team contract still holds **554,266 VVV**, and every team stream ends on Jan 27 2027, so all of it can be claimed in the next 90 days. The staff contract holds **251,783 VVV**, most of it paid out slowly until 2030.
+Staking pay comes second. Venice made **493,151 VVV** in the 90 days, a rate of 2M VVV a year. Stakers received **467,770 VVV**. The other **25,381 VVV** went straight into Venice's treasury, which the market does not count, so it is not new supply yet. With the three cuts Venice has announced, we expect stakers to receive about **348,358 VVV** in the next 90 days.
 
-Venice's treasury also pays its own payroll wallet in VVV about once a month: 25,546 VVV on Sep 29, 46,915 VVV on Oct 30 and 102,833 VVV on Nov 26 2026, **175,294 VVV** in all. No bankruptcy estate or long-term lock holds VVV, so that row is zero.
+Venice's own wallets are the third source. Near the end of most months the treasury sends VVV to a payout wallet: 46,915 VVV on Oct 29 and 102,833 VVV on Nov 25 2026. The liquidity wallet sent out 3,575 VVV more, which makes **153,323 VVV** in all. There were eight such treasury sends since May 2026, 54,222 VVV each on average, so we count three more by the end of March, about **162,666 VVV**. No December send had gone out when we checked. No bankruptcy estate holds VVV, and coins promised to investors stay locked until about July 2027, so the last row is zero.
 
 ## Buy pressure: where new VVV goes
 
-Venice burns VVV in two ways, and both are paid for with revenue. The first runs on its own: part of what people pay for Venice plans and developer credits buys VVV on the market and burns it right away, many times a minute. These automatic burns destroyed about **93,878 VVV** in the 90 days.
+Venice burned **160,016 VVV** in the 90 days, all of it bought with revenue first. Most of that runs by itself. A new Pro plan burns $2 of VVV, Pro+ burns $5 and Max burns $10, and every $100 of AI credits burns $5 more. These small burns happen all day and added up to **100,108 VVV**.
 
-The second is a monthly burn that Venice runs by hand. It buys VVV over the month and burns the whole pile in one go: 16,124 VVV on Oct 7, 21,657 VVV on Nov 9 and 22,127 VVV on Dec 7 2026, **59,908 VVV** in all. Venice has done this every month since December 2025, and it picks the size itself. Together the two burns took **153,786 VVV** out for good.
+The second burn is done by hand once a month. Venice collects VVV for a few weeks, then burns the pile: 16,124 VVV on Oct 7, 21,657 VVV on Nov 9 and 22,127 VVV on Dec 7 2026, **59,908 VVV** together. Venice chooses the size, and there is no promise about future amounts.
 
-One more flow pulled coins back. On Oct 2 2026 one wallet took 80,099 VVV out of staking and sent **80,000 VVV** into Venice's incentive fund, and the liquidity wallet took in about 12,423 VVV more than it sent. Coins in those wallets do not count as circulating, so about **92,423 VVV** left the market this way. It was a one-off. VVV has no separate fee burn, and burning DIEM, Venice's credit token, does not change the VVV count. Staked VVV still counts as circulating, so staking itself takes nothing out.
+Both burns are set in dollars, and that matters now. VVV reached a record of about $38.86 on Dec 29 2026, and the same money buys fewer coins at a higher price. If Venice spends the same dollars again at today's price of $35.68, the burns take out about **108,383 VVV** in the next 90 days: 68,739 VVV from the automatic burns and 39,644 VVV from the monthly ones. More paying users would raise that number.
+
+Some coins also went back to Venice. The incentive fund received 79,999 VVV on Oct 5 2026, Venice collected 45,231 VVV of its own staking pay on Dec 29 2026, and the liquidity wallet took in 18,479 VVV. That is **143,709 VVV** that no longer counts as circulating. It is not burned, so Venice can send it out again, and we expect none of it to repeat on a schedule. VVV has no separate fee burn. Staked VVV, including VVV locked to make DIEM, still counts as circulating, so staking takes nothing out.
 
 ## Foundation and overhang
 
-Venice still holds a large reserve that the market does not count. The main treasury holds **20.62M VVV**, the incentive fund **8.71M VVV** and the liquidity wallet **1.59M VVV**. The two vesting contracts add **554,266 VVV** for the team and **251,783 VVV** for staff. That is about **31.7M VVV** in total, close to two thirds of the 49.68M VVV that circulate today.
+Venice holds far more VVV than it releases. The main treasury has **20.66M VVV**, the incentive fund **8.72M VVV** and the liquidity wallet **1.59M VVV**. With the **376,147 VVV** left for the team and **235,457 VVV** for staff, about **31.57M VVV** sits outside the market count. That equals 63% of the 49.84M VVV that circulate. Venice also stakes about 1.35M VVV from these wallets, and that part already counts as circulating.
 
-Only the vesting contracts follow a public schedule. The treasury's monthly payroll sends are a habit, not a rule, and there is no published plan for the incentive fund or the liquidity wallet. If Venice ever moved a large part of that reserve onto the market, it would dwarf every other row on this page. So far it has not: the treasury's only sends in the 90 days went to its payroll wallet. Further out, investors in Venice's July 2026 funding round were promised up to **6.5M VVV** (a 1.5M grant plus 5M in warrants), locked for a year and then paid out over three years, so none of it can reach the market before about July 2027.
+There is no public release plan for the three big wallets. In the 90 days the treasury only paid its payout wallet, and the incentive fund sent nothing out. Investors in the July 2026 funding round will receive 1.5M VVV and may buy 5M more from Venice, but both parts are locked for a year and then open slowly over three years. If any of these balances falls, the coins that left enter the sell side at the next check.
 
-## How VVV compares to other AI app tokens
+## How VVV compares to other AI and staking tokens
 
-Most AI tokens fall into one of two groups. Some only unlock coins to early backers and do nothing to take coins back. Others pay stakers in new coins and hope usage catches up. VVV mixes both: it pays stakers and still has team vesting, but it also burns coins that it buys with real app revenue, both automatically and once a month.
+Bittensor (TAO) copies Bitcoin: a hard cap of 21M coins and a halving that cuts new supply by rule. VVV has no cap and no rule in the code that lowers its rate. The cuts come from Venice, which can change the rate with its own wallet. So far it has only gone down, from 14M VVV a year at launch in January 2025 to 2M today. A TAO holder trusts the code; a VVV holder trusts the company.
 
-That revenue link is the unusual part. When more people pay for Venice, more VVV is burned, without a vote or a new plan. Staking pay is also shrinking on a set path, from 14M VVV a year at launch to a planned 1M a year by March 2027. The weak spot is the size of the reserve Venice still holds, about 31.7M VVV, which most app tokens of this type also carry in some form.
+Ethereum also pays stakers in new coins and burns part of its fees, but its burn comes from people using the chain. The VVV burn comes from a company's sales. That gives VVV a direct link to paying customers, which most AI tokens do not have. It also means the burn depends on one business, and holders of VVV do not own a part of that business.
+
+Many younger tokens still have years of team unlocks ahead. For VVV the main team schedule ends on Jan 27 2027. After that, staking pay and Venice's own wallets decide how fast supply grows.
 
 ## What to watch in the next 90 days
 
-Jan 5 2027: staking pay is due to drop from 2M to **1.8M VVV** a year. Venice has carried out every cut it has announced so far, but each step needs a new transaction from its treasury wallet.
+**Jan 5 2027:** staking pay should drop from 2M to 1.8M VVV a year. Venice has to change the rate itself, so check that it really happens.
 
-Early January 2027: the next monthly burn. At today's price, the last three months of spending would buy about **15,877 VVV** a month, fewer coins than before because the price has risen.
+**Early January 2027:** the next monthly burn is due. The last three came between the 7th and the 9th. At today's price, the usual spending would burn about 13,215 VVV, less than the 22,127 VVV of December.
 
-Jan 27 2027: the last team vesting streams end, and up to **554,266 VVV** can be claimed. After that, team unlocks shrink to the slow staff streams.
+**Jan 27 2027:** the last team streams end, and the team contract can be fully emptied.
 
-Feb 5 and Mar 5 2027: staking pay is due to fall to **1.5M** and then **1M VVV** a year. Late each month, also watch the treasury's payroll send.
+**Feb 5 and Mar 5 2027:** the next two cuts should take staking pay to 1.5M and then 1M VVV a year.
+
+**Around each month end:** watch the size of the treasury's send. November's 102,833 VVV was more than twice the October one.
 
 ## Summary
 
-VVV supply grew about **+3.13%** from Sep 22 to Dec 21 2026, mostly from team vesting and staking pay. Venice burned **153,786 VVV** bought with its revenue, about a twelfth of what came out. We expect about **+2.10%** in the next 90 days, falling further once team vesting ends on Jan 27 2027 and staking pay is cut to 1M VVV a year by Mar 5 2027. The risk to watch is Venice's own reserve of about 31.7M VVV, which has no public release plan.
+VVV supply grew **+3.14%** from Oct 1 to Dec 30 2026, because 1.25M VVV of team vesting and 468K VVV of staking pay were far larger than the 160K VVV that Venice burned. We expect about **+1.66%** in the next 90 days, as team vesting ends on Jan 27 2027 and staking pay is due to fall to 1M VVV a year by Mar 5 2027. VVV has no supply cap. The main risk is the roughly 31M VVV in Venice's own wallets, which have no public release plan.
