@@ -1,6 +1,6 @@
 ---
 title:         "ASTER Inflation Analysis · December 2026 · Supply was growing · trend cooling"
-description:   "ASTER supply was growing, trend cooling: a 63.38M ASTER airdrop release beat a 43.93M ASTER buyback burn, +0.95% in 90 days; about +0.18% in the next 90."
+description:   "ASTER supply grew +0.95% in 90 days: a 63.38M ASTER airdrop release beat a 43.93M ASTER burn. About +0.27% is next, and a vote could make supply shrink."
 canonical_url: "https://mrnasdog.com/research/aster/inflation"
 tags:                    ["crypto", "aster", "bnbchain", "defi"]
 published:     true
@@ -11,56 +11,56 @@ Originally published at [ASTER Inflation Analysis · December 2026 · Supply was
 
 <!-- main-page -->
 ➜ Start with the Aster coin page for the short answer (should you buy ASTER?) and its price drivers: [mrnasdog.com/research/aster](https://mrnasdog.com/research/aster)
-ASTER supply was growing and the trend is cooling: from Sep 22 to Dec 21 2026 the circulating supply of the Aster token rose by a net **+0.95%**, and the next 90 days add only about **+0.18%**. The growth came from one airdrop release of **63.38M ASTER** on Nov 4 2026 plus **4.50M ASTER** of staking pay, against a one-off burn of **43.93M ASTER** on Dec 8 2026. Aster has a hard cap of 8B ASTER and a stated goal of burning the total down to 3B, but its newest burns take coins from locked reserves, not from the market.
+From Oct 1 to Dec 30 2026 the circulating supply of ASTER grew by **+0.95%**. A delayed airdrop put **63.38M ASTER** on the market, staking pay added **4.50M ASTER**, and one big burn took **43.93M ASTER** away. The next 90 days should be calmer, at about **+0.27%**, and a vote that ends on Jan 6 2027 could turn that into a small decrease later in the quarter.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 21 2026, new ASTER reaching the market came to **67.88M** and ASTER removed from the market came to **43.93M**, a net of **+23.95M ASTER**, or **+0.95%** of the **2.53B** ASTER in circulation. The market-wide 90-day reading shows **−6.68%** instead, a gap of **7.63 points**. That gap has a dated cause: on Oct 23 2026 the market-wide count of circulating ASTER stopped including about 210M ASTER that had already been burned, most of it months earlier, so the count fell in one day while no coins left the market. With that step set aside the two readings agree, so the coin page carries no warning note. Label: **a reserve-funded exchange token whose float grows in steps**.
+In the 90 days to Dec 30 2026, **67.88M ASTER** reached the market and **43.93M ASTER** left it for good. That is a net **+23.95M ASTER**, or **+0.95%** of the **2.53B ASTER** in circulation. The wider market count shows **−6.67%** for the same period, **7.62 points** lower. The reason is one date: on Oct 23 2026 that count stopped including about 210M ASTER that had been burned earlier. The number dropped in a day, but nobody lost or sold a coin. The cause is known, so the coin page carries no warning note. Our label for ASTER: **slow growth that comes in steps**.
 
 ## Sell pressure: where new ASTER comes from
 
-Protocol inflation was **4.50M ASTER**. Aster pays stakers 450,000 ASTER a week, 150,000 as base pay and 300,000 as loyalty pay, and the ecosystem pool funds it in blocks of 2.25M ASTER about every five weeks; two blocks landed in the window, on Oct 26 2026 and Dec 3 2026. These are pre-minted coins leaving a locked pool, not newly created coins, but for the market the effect is the same.
+Protocol inflation was **4.50M ASTER**. Stakers earn a fixed 450,000 ASTER a week, and the coins come from Aster's locked ecosystem pool, which sends out **2.25M ASTER** at a time, enough for five weeks. Two of these blocks left the pool in the window, on Oct 26 and Dec 3 2026. All ASTER was created at the start, so nothing new is minted, but a coin that leaves a locked pool is still a new coin for the market.
 
-Vesting unlocks were **63.38M ASTER**, all on Nov 4 2026, when the airdrop reserve released the Stage 6 airdrop for users who had chosen to take it later. The claim window ran from Nov 4 to Dec 4 2026. This single release is the largest flow in the ledger, and it is the reason ASTER supply grew over the 90 days. Nothing similar is due next: Aster has called Stage 6 its last trading airdrop, and the team's 400M ASTER stays locked until Sep 17 2027.
+Vesting unlocks were **63.38M ASTER**, all in one move on Nov 4 2026. Traders who earned the Stage 6 airdrop could take half in May 2026 and give up the rest, or wait six months for the full amount. The November release paid the people who waited. The claim window closed on Dec 4 2026, and no coins had gone back to the airdrop reserve by Dec 30 2026.
 
-Foundation and unscheduled unlocks were **0**: the treasury, the listing reserve and the team share sent no coins to the market, and the airdrop reserve released nothing beyond Stage 6. Long-term locked or bankruptcy supply was also **0**, because no bankruptcy estate or outside lock holds ASTER.
+Foundation and unscheduled unlocks were **0**, because the treasury and the other reserves sent nothing to the market beyond the two flows above. Long-term locked or bankruptcy supply was also **0**, as no bankruptcy case holds ASTER.
 
 ## Buy pressure: where new ASTER goes
 
-The programmatic buyback removed **43.93M ASTER**. On Dec 8 2026 Aster burned every coin it had bought back in its earlier Stage 6 buyback program, 24.76M ASTER from automatic buys and 19.17M ASTER from larger strategic buys. Those coins had been sitting in Aster wallets that count as circulating, so burning them took them off the market for good. It was a one-time clean-up, and no further burn of bought coins is planned.
+The programmatic buyback took out **43.93M ASTER**. Aster had been holding the coins it bought during its Stage 6 program, and on Dec 8 2026 it burned all of them in two transfers, 24.76M ASTER and 19.17M ASTER. Both wallets are now empty, so this cannot happen again.
 
-The live buyback works differently. Since Jun 17 2026, 99% of the trading fees Aster earns each day buy ASTER on the market, about **23.98M ASTER** in these 90 days, and every bought coin is paid out to veASTER stakers. A coin that moves from a seller to a staker is still on the market, so this steady buying supports demand but does not shrink the circulating supply.
+The buyback that runs today does not shrink the market. Aster spends 99% of its trading fees on ASTER every day and bought about **29.49M ASTER** in its last seven two-week rounds. Every coin is then paid to stakers. The buying is real, but the coins only change hands.
 
-The protocol fee burn books **0**. Every two weeks Aster burns as many ASTER as the fee buyback bought, taking them from the team's locked share: **23.98M ASTER** in six burns between Oct 5 and Dec 14 2026. Those coins were never tradable, so the burn lowers the 8B total, now about 7.73B, but leaves the circulating supply where it was. A foundation buy is also **0**, since all buying runs through the fee buyback, and a new long-term lock is **0**, because staked ASTER, locked for up to 208 weeks, still counts as circulating.
+The protocol fee burn counts as **0**. For every coin bought, Aster burns one from the team's locked share, **29.49M ASTER** in seven burns from Oct 5 to Dec 28 2026. The total supply is now about 7.72B ASTER, down from 8B. But the team's coins were locked, so the market did not get smaller. We found no foundation buying, which is **0**. A new long-term lock is also **0**: about 572M ASTER is staked, and staked coins still count as circulating.
 
 ## Foundation and overhang
 
-Most ASTER is still locked. The airdrop reserve holds about **2.85B ASTER**, the largest single overhang, and no new airdrop round has been announced. The ecosystem pool holds about **1.24B ASTER** and feeds the weekly staking pay. The treasury holds **560M ASTER**, untouched since launch, and Aster says it is released only through governance. The team share holds about **349.54M ASTER**, locked until Sep 17 2027 and shrinking every two weeks through the reserve burns. A listing reserve holds **198.3M ASTER**, also untouched.
+About two thirds of all ASTER has never reached the market. The airdrop reserve is the biggest part, with **2.85B ASTER**, more than everything in circulation today. The ecosystem pool, which pays stakers, holds **1.24B ASTER**. The treasury holds **560M ASTER**, and Aster says it can only be used after a governance vote. The team share is down to **344.03M ASTER** from 400M because of the burns. One more reserve holds **198.3M ASTER** and did not move.
 
-One more team wallet holds about **313.6M ASTER** that already counts as circulating; it passes the staking pay along to stakers. Together the locked reserves come to about 5.20B ASTER, roughly twice the circulating supply. Every one of these balances is tracked on-chain, and if any of them falls between checks, the outflow enters the Foundation and unscheduled unlocks row at the next check.
+A payout wallet that passes staking pay along holds another **313.6M ASTER**. Those coins already count as circulating, so spending them would not add to the supply number, but they could still be sold. If any of the locked reserves falls, we add the coins to the unscheduled unlocks row at the next check.
 
-## How ASTER compares to other perpetual exchange tokens
+## How ASTER compares to other trading-exchange chains
 
-Aster belongs to the group of perpetual exchange tokens that turn trading fees into buying of their own coin. What sets ASTER apart is where the bought coins go. Some exchanges keep their bought coins in a fund, and some burn them, which shrinks the market float directly. Aster pays its bought coins to stakers and pairs that with an equal burn from its locked reserves, so its fee buying rewards holders who lock up, while the burn works on the 8B total rather than on the coins people can trade.
+Many exchange coins use trading fees to buy themselves back. The difference is what happens next. Some projects burn the coins, some keep them in a fund, and Aster hands them to people who stake. Staking rewards bring holders in, but the coins can be sold again. A burn pays nobody directly, but it is final.
 
-The second difference is the size of the locked share. About two thirds of all ASTER still sits in Aster's reserves, and the airdrop reserve alone is larger than the circulating supply. Exchange tokens that launched with most of their supply already in circulation face little release risk; ASTER's float moves in steps whenever a reserve releases coins, as the Stage 6 airdrop showed on Nov 4 2026. Between such steps, ASTER's steady new supply is small: about 450,000 ASTER a week of staking pay, far less than the fee buyback buys.
+Aster may now change sides. If the vote passes, ASTER would work much more like the exchange coins that burn what they buy, and the circulating supply would start to fall in any week when the burn is larger than the staking pay.
 
-The third difference is the stated floor. Aster plans to keep burning from its reserves until the total supply reaches 3B ASTER. Because those burns draw on the team share first and then other reserves, they cut the coins that could ever be released, which lowers the long-run overhang even though the circulating supply does not move.
+The size of the reserves is the other difference. A coin that is already fully in circulation has no such overhang. ASTER has five locked wallets, and its supply jumps when one of them opens, as it did on Nov 4 2026.
 
 ## What to watch in the next 90 days
 
-The next staking pay block of about **2.25M ASTER** is expected around Jan 7 2027, and another around Feb 11 2027, if the five-week rhythm holds; a faster rhythm could bring a third block before Mar 21 2027.
+**Jan 6 2027: the vote on burning bought coins ends.** The plan would burn every ASTER bought with fees and replace the fixed staking pay with a smaller reward from the ecosystem pool, equal to half of what was bought the week before. By Dec 30 2026, 4 of 9 validators had voted, all in favor, with about 251M of the 572M staked ASTER.
 
-The next reserve burn is due around Dec 28 2026 and every two weeks after that; its size shows how much the fee buyback bought, but it does not change the circulating supply.
+**About Feb 5 2027: the first possible start.** The plan begins 30 days after the vote, if it passes. In the two weeks to Dec 28 2026 Aster bought 5.51M ASTER. At that speed it would burn about 2.76M ASTER a week and pay out about 1.38M. We have not counted this in the next 90 days, because it is not approved yet.
 
-Any new airdrop round from the 2.85B ASTER airdrop reserve would be the biggest possible change; none is announced, and Stage 6 was described as the last trading airdrop.
+**About Jan 7, Feb 11 and Mar 18 2027: staking pay.** Three blocks of 2.25M ASTER are expected, 6.75M in total, if the current rules stay.
 
-Any Stage 6 airdrop coins that went unclaimed by Dec 4 2026 could be sent back to the airdrop reserve, which would take them out of circulation again.
+**About Jan 11 2027: the next team burn.** It comes every two weeks and shows how much Aster bought from its fees.
 
-Further out, the team share's lock ends on Sep 17 2027, when 10M ASTER a month is due to start vesting.
+**Any day: a new airdrop.** Aster called Stage 6 its last trading airdrop, and we found no new round. But 2.85B ASTER is still in the airdrop reserve, so a new plan would matter more than anything else on this list.
 
 ## Summary
 
-ASTER supply grew **+0.95%** between Sep 22 and Dec 21 2026, because the 63.38M ASTER Stage 6 airdrop release and 4.50M ASTER of staking pay outweighed the 43.93M ASTER burn of earlier buybacks on Dec 8 2026. Aster spends 99% of its trading fees buying ASTER, but pays those coins to stakers and burns an equal amount from locked reserves, so the circulating supply does not shrink from that buying. The next 90 days look quiet at about **+0.18%**, from staking pay alone. The key risk is the roughly 5.20B ASTER still held in Aster's reserves, led by a 2.85B ASTER airdrop reserve that can start a new round at any time, within a hard cap of 8B ASTER.
+ASTER supply grew **+0.95%** from Oct 1 to Dec 30 2026. The Stage 6 airdrop released 63.38M ASTER and staking pay added 4.50M ASTER, while Aster burned 43.93M ASTER on Dec 8 2026. For the next 90 days we expect about **+0.27%**, from staking pay alone. The vote that ends on Jan 6 2027 is the event that could make ASTER supply shrink. The largest risk is the 2.85B ASTER airdrop reserve, which is bigger than the whole circulating supply.
 
-*MrNasDog Pressure Framework analysis of ASTER, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 21 2026.*
+*MrNasDog Pressure Framework analysis of ASTER, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 30 2026.*
