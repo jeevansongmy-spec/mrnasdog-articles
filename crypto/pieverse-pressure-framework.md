@@ -1,6 +1,6 @@
 ---
 title:         "PIEVERSE Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "PIEVERSE supply is growing: 5M coins left project wallets in 90 days, +1.81%, and delayed team and investor unlocks from Feb 14 2027 add +23.25% next."
+description:   "PIEVERSE supply is growing: 5M coins left project wallets in 90 days, +1.81%, and delayed team and investor unlocks from Feb 14 2027 add +33.51% next."
 canonical_url: "https://mrnasdog.com/research/pieverse/inflation"
 tags:          ["crypto", "pieverse", "tokenomics", "vesting"]
 published:     true
@@ -11,56 +11,66 @@ published:     true
 Looking for the buy-or-sell answer? It is on the PIEVERSE coin page, with demand and price drivers: [mrnasdog.com/research/pieverse](https://mrnasdog.com/research/pieverse)
 # PIEVERSE Inflation Analysis · December 2026 · Supply growing · projected to keep growing
 
-**PIEVERSE** supply is growing, and the next 90 days should bring much more of it than the last 90. Between Sep 24 and Dec 23 2026 one project wallet released **5.00M PIEVERSE**, nothing was bought back or burned, and the circulating supply rose **+1.81%**, against **+0.55%** on the market-data reading. Pieverse has a fixed cap of **1B** coins, but only **276.35M** circulate, and the team, investor and Foundation unlocks that were pushed back on Dec 14 2026 add about **59.25M** on Feb 14 and Mar 14 2027, or about **+23.25%** in the next 90 days.
+**PIEVERSE** supply is growing slowly today and is set to grow fast in February and March 2027. From Oct 2 to Dec 31 2026 one project wallet released **5.00M PIEVERSE**, nothing was bought back or burned, and the circulating supply rose **+1.81%**, against **+0.60%** on the market-data reading. The total can never pass **1B** coins, but only **276.35M** circulate, and two delayed unlocks worth about **92.60M PIEVERSE** are due on Feb 14 and Mar 14 2027, which would add about **+33.51%** in the next 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 23 2026 the PIEVERSE float grew **+1.81%**. The market-data reading for the same days is **+0.55%**, a gap of **1.26** percentage points, so the coin page carries a warning note. The reason is plain: the circulating figure other trackers use stayed at **274.75M** every day from Sep 15 to Dec 22 2026 and was only reset to **276.35M** on Dec 23 2026, while on-chain the float started the window at **271.35M**. Our reading follows the coins that really left project wallets. In one line: Pieverse is a fixed-cap token in an early unlock phase, quiet for three months and about to get loud.
+Over the 90 days to Dec 31 2026 the PIEVERSE float grew **+1.81%**. The market-data reading for the same days is **+0.60%**, a gap of **1.21** percentage points, so the coin page carries a warning note. The two differ because of an old number: the circulating figure most trackers show stayed at **274.75M** from June until Dec 22 2026, while coins kept leaving project wallets, and it was corrected to **276.35M** only on Dec 23 2026. On-chain, the float was **271.35M** at the start of October and **276.35M** at the end of December. In one line: Pieverse is a fixed-cap coin with most of its supply still to come.
 
 ## Sell pressure: where new PIEVERSE comes from
 
-Protocol inflation is zero. Pieverse has a fixed supply of **1B** coins, split between Ethereum and BNB Chain; the total on both chains together read exactly 1B at both ends of the window, and the token refuses to create coins for anyone outside its own permission list. Coins only move between the two chains through the bridge, which removes them on one side as it adds them on the other.
+Protocol inflation is zero. All **1B** PIEVERSE were created at launch, and the coins on Ethereum and BNB Chain together came to exactly 1B on both Oct 2 and Dec 31 2026. When coins cross the bridge, they are removed on one chain and created on the other, so the total does not change.
 
-Vesting unlocks booked zero for the last 90 days. The 12-month lock on team, advisor and investor coins ended on Nov 14 2026, and the schedule then had a monthly tranche on Nov 14 and Dec 14 2026. Neither left the locked wallets. On Dec 14 2026 the Pieverse Foundation said it would push the investor, team and advisor, Foundation Reserve and Ecosystem & Marketing unlocks back by three months, with the same tranche sizes and no catch-up payment. The wallets match that: the four largest locked wallets, holding **150M**, **150M**, **166M** and **100M**, have never sent a single transaction. The first delayed tranche is due on **Feb 14 2027** and the second on **Mar 14 2027**, about **29.63M PIEVERSE** each: **8.33M** for investors, **8.33M** for the team and advisors and **12.96M** for the Foundation Reserve and Ecosystem & Marketing. Together that is about **59.25M** in the next 90 days.
+Vesting unlocks were zero in the last 90 days, but only because the dates moved. Team, advisor and investor coins came out of a one-year lock on Nov 14 2026, and batches were due that day and again on Dec 14 2026. On Dec 14 2026 the Pieverse Foundation announced that the investor, team and advisor, Foundation Reserve and Ecosystem & Marketing unlocks would all slip by three months. Every batch keeps its size, and there is no extra payment to catch up.
 
-Foundation and unscheduled unlocks carry the only flow of the window. On Oct 20 2026 a project multisig sent **5.00M PIEVERSE** to a new wallet, which still holds them. No other locked wallet sent anything in the 90 days. Payouts from these wallets have slowed sharply: about **115.33M** left them between Dec 26 2025 and Sep 24 2026, and **29.75M** in the 90 days before this window. We expect about the same **5.00M** in the next 90 days; the Community Growth share, whose schedule did not change, has so far reached the market through payouts like this one rather than on its cliff dates.
+That puts the big first batch on **Feb 14 2027**. It is about **62.97M PIEVERSE**: **25M** for investors, **25M** for the Foundation Reserve, **8.33M** for the team and advisors, and **4.63M** for Ecosystem & Marketing. The first payment to investors and to the Foundation is three times their normal monthly one, which is why February is the heavy month. The second batch, on **Mar 14 2027**, is about **29.63M PIEVERSE**, the regular monthly size. Together they come to about **92.60M**.
 
-Long-term locks and bankruptcy estates book zero. No court estate, failed lender or long-term lock holds PIEVERSE outside the circulating supply.
+Foundation and unscheduled unlocks hold the only release of the window. On Oct 20 2026 a project wallet for ecosystem incentives sent **5.00M PIEVERSE** to a new wallet, and those coins have not moved since. It had sent the same amount on Sep 18 2026. No project wallet has released anything after Oct 20. We expect no extra payout before Feb 14 2027, because the ecosystem coins are part of the delay.
+
+Long-term locks and bankruptcy estates add nothing. No court case or failed lender holds PIEVERSE.
 
 ## Buy pressure: where new PIEVERSE goes
 
-There is no programmatic buyback. Pieverse has not announced one, and no wallet buys PIEVERSE back on a schedule.
+There is no buyback. Pieverse has not announced one, and no project wallet buys PIEVERSE.
 
-There is no fee burn either. The burn address holds only dust, about **0.01 PIEVERSE**, and the total supply never fell below 1B, so nothing was destroyed in the window.
+There is no burn. The burn address holds about **0.01 PIEVERSE**, and the total supply is still the full 1B.
 
-The Pieverse Foundation does not buy PIEVERSE on the market, and no purchase was announced or seen in the 90 days. Pieverse does run a staking program, but it pays points and staked coins still count as circulating, so it takes nothing out of the float; stakers have been leaving anyway, and the staking pool shrank from about **10.87M** to about **0.46M PIEVERSE** over the 90 days. With all four buy rows at zero, every new coin that reaches the market has to be absorbed by buyers.
+The Pieverse Foundation has not announced any purchase of its own coin, and no coins came back into its wallets in the 90 days.
+
+Staking does not help either. It pays points, not coins, and staked PIEVERSE still counts as circulating. It is also getting smaller: the staking pool held about **10.87M PIEVERSE** on Oct 2 2026 and about **0.46M** on Dec 31 2026, after two large stakers took out **10.4M** on Nov 29 2026.
+
+All four buy rows are zero, so every coin that is unlocked needs a new buyer in the market.
 
 ## Foundation and overhang
 
-Project multisigs outside the circulating count hold **723.65M PIEVERSE**, more than two and a half times the float. Two of them hold **150M** each and one **166M**; one holds **100M** and one **50M**. Their sizes line up with the investor, team, ecosystem and Foundation Reserve shares, and none of these five has ever moved a coin. Five smaller ones hold **30M**, **27.5M**, **20M**, **20M** and **10.15M**; these are the wallets that have been paying coins out over the past year. All ten share one set of signers and need two of three signatures to send.
+Ten project wallets hold **723.65M PIEVERSE** outside the circulating supply. That is **72.36%** of all coins, and more than two and a half times what trades today.
 
-We read every one of these balances at each rebuild. If any of them falls between rebuilds, the coins that left enter the unscheduled-unlock row at the next one; if the delayed tranches leave on Feb 14 and Mar 14 2027, they are booked as vesting unlocks. Because the release rule lives in the multisigs and not in a contract, only the balances can tell us what really reached the market.
+Two wallets hold **200M** for the team and advisors. One holds **150M** for investors, and one holds **100M** for the Foundation. None of these four has ever sent a coin. Three wallets hold **223.5M** for ecosystem incentives: the largest, with **166M**, has never sent a coin, while the two smaller ones, with **30M** and **27.5M**, have made regular payouts since April 2026. Three more wallets hold the last **50.15M**.
+
+Over the last 12 months about **120.33M PIEVERSE** left these wallets, most of it by the end of August. Payouts then slowed to one 5M batch in September, one in October, and none in November or December.
+
+Each wallet needs two signatures out of three to send coins, and nine of the ten share the same three signers. No contract forces a payment on a set date. If a wallet's balance falls, those coins have reached the market and we count them at the next check.
 
 ## How PIEVERSE compares to other AI agent tokens
 
-Most AI agent tokens launched the same way Pieverse did: a fixed cap, a small float at launch and a large share held back for the team, investors and ecosystem. What sets their supply apart is not the cap but how the held-back coins are kept. Some lock them in vesting contracts that pay out on a fixed rule, so anyone can see the next payout coming and no one can delay it. Pieverse keeps them in ordinary multisig wallets, which is why the Foundation could push its unlocks back with one post on Dec 14 2026, and why it could just as easily speed them up.
+Many AI agent tokens start like PIEVERSE, with a fixed cap, a small share trading at launch, and large blocks set aside for the team, investors and growth. The first difference is who controls the release. Some projects put locked coins in vesting contracts, where the code pays out on a fixed date and nobody can change it. Pieverse keeps them in shared wallets, so people decide. That is how the Foundation could delay a batch that had already come due, and it also means a future change could go the other way.
 
-The other difference is the buy side. Chains such as Ethereum burn part of every fee, and some app tokens spend revenue on buybacks, so new supply meets a steady sink. Pieverse has neither. That makes it a pure unlock story: the only thing that changes the float is coins leaving project wallets, and with **72.36%** of all coins still held back, those releases will drive PIEVERSE supply for years.
+The second difference is what takes coins back. Some app tokens spend part of their revenue on buying their own coin back, and Ethereum destroys part of every network fee. Pieverse does neither, even though its Pip agent and payment tools are live products. Until some of that use is linked to the coin, unlocks are the only thing that changes PIEVERSE supply, and they only push it one way.
 
 ## What to watch in the next 90 days
 
-Jan 14 2027 is the next Community Growth date on the unchanged schedule, about 8.30M PIEVERSE; past cliffs on this schedule did not move coins on the day, so watch the smaller multisigs that week.
+Jan 14 2027: the next Community Growth batch, about **8.3M PIEVERSE**. This group was not delayed, but its Dec 14 2026 batch never left the project wallets, so it is not in our forecast. If these batches start to be paid on time, about **24.9M** more would arrive by mid-March.
 
-Feb 14 2027 is the first delayed tranche, about **29.63M PIEVERSE** for investors, the team and advisors, the Foundation Reserve and Ecosystem & Marketing; the first coins ever to leave the two 150M wallets would show up here.
+Feb 14 2027: the first delayed unlock, about **62.97M PIEVERSE**. The thing to check is whether the investor and team wallets send coins for the first time.
 
-Mar 14 2027 brings the second delayed tranche, another **29.63M PIEVERSE**, unless the Foundation changes the schedule again.
+Mar 14 2027: the second delayed unlock, about **29.63M PIEVERSE**.
 
-Any new post from the Pieverse Foundation about the unlock schedule matters more than usual, because the Dec 14 2026 delay showed the dates can move.
+Before Feb 14 2027: any new notice from the Pieverse Foundation. The dates have moved once, and another delay would cut the forecast sharply.
 
 ## Summary
 
-PIEVERSE supply grew **+1.81%** in the 90 days to Dec 23 2026, from a single **5.00M PIEVERSE** payout out of a project multisig, against **+0.55%** on the market-data reading, which kept an old circulating figure for most of the window. Pieverse has a fixed 1B cap, no buyback, no burn, and staking that keeps coins in the float, so the float only grows as project wallets release coins. The key risk sits in February and March 2027, when the unlocks the Foundation delayed on Dec 14 2026 are due to add about **59.25M PIEVERSE**, putting the next 90 days near **+23.25%**. The ceiling is the **723.65M** still held in project wallets, released at whatever pace the Foundation chooses.
+PIEVERSE supply grew **+1.81%** in the 90 days to Dec 31 2026, all of it from one **5.00M PIEVERSE** release on Oct 20 2026, against **+0.60%** on the market-data reading. Pieverse has a fixed cap of 1B coins and no buyback or burn, so its circulating supply can only grow. The main risk is close: delayed unlocks of about **92.60M PIEVERSE** are due on Feb 14 and Mar 14 2027 and would add about **+33.51%** in the next 90 days if they are paid in full. In total **723.65M** still waits in project wallets, and people, not code, decide when it moves.
 
 ---
 
-*MrNasDog Pressure Framework analysis of PIEVERSE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*
+*MrNasDog Pressure Framework analysis of PIEVERSE, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 31 2026.*

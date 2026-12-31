@@ -1,6 +1,6 @@
 ---
 title:         "Is Mantle (MNT) Inflationary? 0.00% Supply in 90 Days"
-description:   "How much new MNT is coming? 0.00% in the next 90 days, +1.78% in the next year — checked Dec 21 2026."
+description:   "How much new MNT is coming? 0.00% in the next 90 days, +1.78% in the next year — checked Dec 31 2026."
 canonical_url: "https://mrnasdog.com/research/mnt"
 content_type:  "coin_hub"
 tags:          ["crypto", "mnt", "mantle", "should-i-buy"]
@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Mantle (MNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/mnt, updated Dec 28 2026*
+*From https://mrnasdog.com/research/mnt, updated Dec 31 2026*
 
-How much new MNT is coming? **0.00%** in the next 90 days, **+1.78%** in the next year — checked Dec 21 2026.
+How much new MNT is coming? **0.00%** in the next 90 days, **+1.78%** in the next year — checked Dec 31 2026.
 
-- **Long-run signal:** mixed for Mantle
-- **Score:** 5.5/10 — supply 4.5/5, demand 1/5
+- **Long-run signal:** negative for Mantle
+- **Score:** 5/10 — supply 4.5/5, demand 0.5/5
 - **New supply:** 0.00% in 90 days · +1.78% in a year
-- **Demand:** low (1/5)
+- **Demand:** very low (0.5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## What could move Mantle's price
@@ -24,40 +24,41 @@ What the score misses: 2 drivers. Today 0 push MNT's price up and 1 push it down
 
 ### • Treasury backing
 
-72% of treasury is MNT; lower spending caps passed Nov 11.
+MNT fell to 55% of treasury; ETH and BTC coins held steady.
 
 ▲ Price up if: Bigger ETH/BTC reserves. ▼ Price down if: Reserves sold or spent.
 
 | When | Who holds what |
 |---|---|
 | Oct 2026 | MNT 72.1% · ETH 12.5% · BTC 10.4% · Stablecoins 4.8% · Other 0.2% |
+| Dec 2026 | MNT 55.2% · ETH 18.8% · BTC 14.6% · Stablecoins 11% · Other 0.4% |
 
-*Checked Dec 21 2026*
+*Checked Dec 31 2026*
 
 ### ▼ Dollars on Mantle
 
-Dollars on Mantle keep slipping, about half the Feb 2026 peak.
+Dollars on Mantle sit at about half the Feb 2026 peak.
 
 Good for the price: More dollars on Mantle. Bad for it: Dollars leave Mantle. Right now it points down.
 
 | Date | Stablecoins on Mantle |
 |---|---|
-| Sep 30 2026 | $549M |
 | Oct 31 2026 | $546M |
 | Nov 30 2026 | $504M |
-| Dec 28 2026 | $485M |
+| Dec 31 2026 | $491M |
+| Jan 1 2027 | $491M |
 
-*Checked Dec 21 2026*
+*Checked Dec 31 2026*
 
 ## Where new Mantle comes from
 
-Mantle mints no MNT, burns none and runs no buyback. One 10M MNT treasury release lifted supply about 0.29% in 90 days; nothing is scheduled next.
+Mantle mints no MNT, burns none and runs no buyback. One 10M MNT treasury move lifted supply about 0.30% in 90 days; nothing is scheduled next.
 
-Mantle adds 0.00% new supply in the next 90 days and +1.78% over a year — supply scores 4.5/5 (flat) (place 85 of 102).
+Mantle adds 0.00% new supply in the next 90 days and +1.78% over a year — supply scores 4.5/5 (flat) (place 85 of 101).
 
 ## How strong is Mantle demand?
 
-Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want MNT now and how much buying could still come.
+Demand reads **very low** (0.5/5), #97 of 110 coins we track — that is how much people want MNT now and how much buying could still come.
 
 Extra Mantle demand detail for members stays on the live page.
 
@@ -65,31 +66,31 @@ Extra Mantle demand detail for members stays on the live page.
 
 ### Is Mantle (MNT) inflationary or deflationary?
 
-Mantle (MNT) is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and +1.78% over the next year (checked Dec 21 2026). New MNT and removed MNT about cancel out.
+Mantle (MNT) is flat, neither inflationary nor deflationary right now: its supply changes 0.00% over the next 90 days and +1.78% over the next year (checked Dec 31 2026). New MNT and removed MNT about cancel out.
 
 ### What is the MNT inflation rate in 2026?
 
-About +1.78% a year: that is how much Mantle (MNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 21 2026). That puts MNT #85 of 102 coins we track for new supply (#1 = the most new supply).
+About +1.78% a year: that is how much Mantle (MNT) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 31 2026). That puts MNT #85 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next MNT token unlock?
 
-No dated Mantle (MNT) unlock is scheduled in the next 90 days (checked Dec 21 2026).
+No dated Mantle (MNT) unlock is scheduled in the next 90 days (checked Dec 31 2026).
 
 ### Does Mantle burn or buy back MNT?
 
-Not in a way that removes MNT today: nothing takes MNT off the market over the next 90 days (checked Dec 21 2026). No buyback and no fee burn. 291K MNT went back to the treasury on Oct 1 2026.
+Not in a way that removes MNT today: nothing takes MNT off the market over the next 90 days (checked Dec 31 2026). No buyback and no fee burn. No MNT went back into the treasury in the 90 days.
 
 ### Where does new MNT supply come from?
 
-Almost no new MNT reaches the market over the next 90 days (checked Dec 21 2026). No mint and no vesting. The treasury released 10.00M MNT on Nov 10 2026; it still holds about 2.91B MNT outside circulation, with no release timetable.
+Almost no new MNT reaches the market over the next 90 days (checked Dec 31 2026). No mint and no vesting. 10.00M MNT moved out of the treasury count on Nov 10 2026; the treasury still holds about 2.91B MNT, with no release timetable.
 
 ### How much MNT is in circulation?
 
-About 3.31B MNT is in circulation (checked Dec 21 2026). Over the next 90 days that changes 0.00%, and over a year +1.78%.
+About 3.31B MNT is in circulation (checked Dec 31 2026). Over the next 90 days that changes 0.00%, and over a year +1.78%.
 
-### Does MNT have more new supply than KAS, PI or NIGHT?
+### Does MNT have more new supply than PI, POL or LIT?
 
-Over the next 90 days (checked Dec 21 2026): MNT 0.00%, KAS +0.47%, PI +3.94%, NIGHT 0.00%. MNT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 31 2026): MNT 0.00%, PI +3.94%, POL +0.18%, LIT +16.66%. MNT has the least new supply of these 4 coins.
 
 ## Next steps for MNT
 

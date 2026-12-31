@@ -1,53 +1,53 @@
 ---
-title:         "CAP Inflation Rate: 0.00% Supply in 90 Days"
-description:   "Cap's lending-app token: no minting, but the lock let out 23.13M CAP in 90 days, supply up 1.48%, with nothing queued next."
+title:         "CAP Inflation Rate: +3.85% New Supply in 90 Days"
+description:   "Cap's lending-app token: no minting, but Cap's reserves paid out 74.42M CAP in 90 days, supply up 5.95%, with about 3.85% more likely next."
 canonical_url: "https://mrnasdog.com/research/cap"
 content_type:  "coin_hub"
 tags:          ["crypto", "cap", "cap", "should-i-buy"]
 published:     true
 ---
-# CAP Inflation Rate: 0.00% Supply in 90 Days
+# CAP Inflation Rate: +3.85% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/cap — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/cap — numbers checked Dec 31 2026*
 
-**0.00%** in 90 days, **+98.27%** in a year: that is how fast CAP supply changes as of Dec 21 2026.
+**+3.85%** in 90 days, **+145.15%** in a year: that is how fast CAP supply changes as of Dec 31 2026.
 
 - **Signal today:** negative — CAP, read by supply and demand
-- **MrNasDog score:** 4.5/10 — supply 4.5/5, demand 0/5
-- **New coins:** 0.00% in 90 days · +98.27% in a year
+- **MrNasDog score:** 0.5/10 — supply 0.5/5, demand 0/5
+- **New coins:** +3.85% in 90 days · +145.15% in a year
 - **Demand:** minimal (0/5)
-- **Drivers:** 0 ▲ price up · 1 ▼ price down
+- **Drivers:** 0 ▲ price up · 0 ▼ price down
 
 ## Supply — new CAP in the next 90 days
 
-Cap's lending-app token: no minting, but the lock let out 23.13M CAP in 90 days, supply up 1.48%, with nothing queued next.
+Cap's lending-app token: no minting, but Cap's reserves paid out 74.42M CAP in 90 days, supply up 5.95%, with about 3.85% more likely next.
 
-Expect 0.00% more CAP in 90 days (+98.27% over the year). On supply alone Cap gets 4.5/5 — flat (place 80 of 102).
+Expect +3.85% more CAP in 90 days (+145.15% over the year). On supply alone Cap gets 0.5/5 — flooding (place 16 of 101).
 
 ## CAP demand
 
-How much do people want CAP? **minimal** — 0 out of 5, #106 of 111.
+How much do people want CAP? **minimal** — 0 out of 5, #106 of 110.
 
 (Members see more CAP demand detail on the page; it is not repeated here.)
 
 ## CAP price drivers the score does not count
 
-Cap has 2 price drivers. Right now: 0 up, 1 down.
+Cap has 2 price drivers. Right now: 0 up, 0 down.
 
-### ▼ cUSD deposits
+### • cUSD deposits
 
-cUSD deposits are down nearly 90% from the Jan 2026 peak.
+cUSD deposits steady near $50M, nearly 90% below Jan 2026 peak.
 
-More dollars deposited → price up · Dollars keep leaving → price down. Right now it points down.
+More dollars deposited → price up · Dollars keep leaving → price down.
 
 | Date | cUSD supply |
 |---|---|
-| Sep 30 2026 | $87.1M |
 | Oct 31 2026 | $64.7M |
 | Nov 30 2026 | $53.8M |
-| Dec 28 2026 | $50.3M |
+| Dec 31 2026 | $52.2M |
+| Jan 1 2027 | $52.2M |
 
-*Checked Dec 21 2026*
+*Checked Dec 31 2026*
 
 ### • Founder trust
 
@@ -64,37 +64,37 @@ Good for the price: Team keeps its promises. Bad for it: More broken promises.
 | Dec 15 2026 | V2 plan announced |
 | Jan 2027 | V2 upgrade goes live (coming) |
 
-*Checked Dec 21 2026*
+*Checked Dec 31 2026*
 
 ## CAP supply: questions people ask
 
 ### Is CAP inflationary or deflationary?
 
-As of Dec 21 2026, CAP supply moves 0.00% in 90 days and +98.27% in a year, so CAP is about flat. What is created and what is removed roughly match.
+As of Dec 31 2026, CAP supply moves +3.85% in 90 days and +145.15% in a year, so CAP is inflationary. New CAP outweighs what is burned or bought back.
 
 ### What is the CAP inflation rate in 2026?
 
-CAP supply grows +98.27% over the next 12 months and 0.00% over the next 90 days (checked Dec 21 2026). That puts CAP #80 of 102 coins we track for new supply (#1 = the most new supply).
+CAP supply grows +145.15% over the next 12 months and +3.85% over the next 90 days (checked Dec 31 2026). That puts CAP #16 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next CAP token unlock?
 
-No dated CAP unlock is scheduled in the next 90 days (checked Dec 21 2026).
+No dated CAP unlock is scheduled in the next 90 days (checked Dec 31 2026). New CAP still arrives: about 48.1M CAP in 90 days.
 
 ### Is any CAP burned or bought back?
 
-Not in a way that removes CAP today: nothing takes CAP off the market over the next 90 days (checked Dec 21 2026). Nothing burns CAP and no buyback has happened. Cap says revenue may fund buybacks one day; today lending fees go to cUSD stakers.
+Not in a way that removes CAP today: nothing takes CAP off the market over the next 90 days (checked Dec 31 2026). Nothing burns CAP and no buyback has happened. Cap says revenue may pay for buybacks when it chooses.
 
 ### Where does new CAP supply come from?
 
-Almost no new CAP reaches the market over the next 90 days (checked Dec 21 2026). No CAP is minted; a lock contract holds 8.43B of the 10B. It let out 23.13M CAP on Oct 1 and Nov 1 2026, nothing is queued, and up to 1.08B unlocks for investors, the team and the Echo sale on Jun 26 2027.
+In our count, about 48.1M new CAP reaches the market over the next 90 days (checked Dec 31 2026). How it works: No CAP is minted. Cap's reserves paid out 74.42M CAP from Oct 2 to Dec 31 2026, and about 48.13M more is likely in the next 90 days. Up to 1.08B unlocks for investors, the team and the Echo sale on Jun 26 2027.
 
 ### How much CAP is in circulation?
 
-CAP has about 1.56B coins in circulation as of Dec 21 2026; the next 90 days change that by 0.00% (+98.27% over a year).
+CAP has about 1.25B coins in circulation as of Dec 31 2026; the next 90 days change that by +3.85% (+145.15% over a year).
 
 ### Does CAP have more new supply than FLOKI, JTO or PONS?
 
-Over the next 90 days (checked Dec 21 2026): CAP 0.00%, FLOKI −0.03%, JTO −0.01%, PONS −1.90%. CAP has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 31 2026): CAP +3.85%, FLOKI −0.01%, JTO −0.01%, PONS −1.90%. CAP has the most new supply of these 4 coins.
 
 ## Go deeper on Cap
 

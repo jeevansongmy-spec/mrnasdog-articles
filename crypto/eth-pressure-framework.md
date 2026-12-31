@@ -1,6 +1,6 @@
 ---
 title:         "ETH Inflation Analysis · December 2026 · Mixed flows · supply roughly steady"
-description:   "ETH burn rate today, live from the chain, plus the 90-day view: 269K new ETH to validators vs an 11.1K ETH fee burn, +0.21% net. No unlocks, no supply cap."
+description:   "ETH burn rate today, live from the chain, plus the 90-day view: 269K new ETH to validators vs a 10.2K ETH fee burn, +0.21% net. No unlocks, no supply cap."
 canonical_url: "https://mrnasdog.com/research/eth/inflation"
 tags:          ["crypto", "eth", "ethereum", "staking"]
 published:     true
@@ -12,62 +12,60 @@ published:     true
 
 # ETH Inflation Analysis · December 2026 · Mixed flows · supply roughly steady
 
-**ETH** supply is roughly steady but still rising: from Sep 24 to Dec 23 2026 Ethereum paid validators **269,147 new ETH** and the fee burn destroyed **11,134 ETH**, so supply grew **+0.21%** in 90 days, against **+0.24%** on the market-data reading. Ethereum has no supply cap, no vesting and no scheduled unlocks; the only brake on new ETH is the burn, and the burn only grows when people rush to use the chain.
+**ETH** supply is roughly steady but still rising. From Oct 2 to Dec 30 2026 Ethereum created **268,895 new ETH** for its validators and burned **10,208 ETH** in fees, so supply grew **+0.21%** in 90 days; the market-data reading is **+0.23%**. There is no supply cap, no vesting and no unlock calendar, so the fee burn is the only thing that takes ETH away.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 23 2026, Ethereum's net supply change was **+0.21%**: about **258,013 ETH** more than at the start, on a circulating supply of **122.33M ETH**. The market-data reading for the same 90 days is **+0.24%**, a gap of **0.03 percentage points**, so the two agree and the coin page carries no warning note. At the same pace the next 90 days add about **+0.21%** again. The label that fits ETH today is **mildly inflationary by design**: a steady validator wage that the burn offsets by about one coin in every 24.
+In the 90 days to Dec 31 2026, the supply of ETH rose by **+0.21%**, or about **258,687 ETH**, on **122.35M ETH** in circulation. Market data shows **+0.23%** for the same stretch, a gap of **0.02 percentage points**, so the ETH coin page carries no warning note. One thing to know: for about an hour on the morning of Dec 31 2026, a market-data feed showed 4.6 million ETH too few. No such burn happened on Ethereum, and the feed went back to normal the same morning. If the pace holds, the next 90 days add about **+0.21%** more. Our label for ETH is **slow, steady inflation**: about 26 coins are made for each one that is burned.
 
 ## Sell pressure: where new ETH comes from
 
-**Protocol inflation: 269,147 ETH.** Ethereum pays its validators in freshly created ETH for proposing blocks and voting on them, close to **2,991 ETH a day** across the window. The Ethereum pay rule grows with the square root of the stake, so more staking means more new ETH: validator balances now hold about **44.67M ETH**, and **3.64M ETH** was deposited to stake during the 90 days, which is why today's pay rate sits a little above the window average.
+**Protocol inflation: 268,895 ETH.** Every new ETH is a wage. Validators lock ETH, check blocks and vote on them, and Ethereum pays them about **2,988 ETH a day** for it. The total wage rises when more ETH is staked, but more slowly than the stake itself. Validators hold about **44.57M ETH** now, more than a third of all ETH.
 
-**Vesting unlocks: 0.** Ethereum has no vesting schedule. There are no locked team, investor or ecosystem coins waiting for a cliff, because every ETH that exists already circulates.
+The line to stop staking is long. About **1.19M ETH** was waiting to leave on Dec 27 2026, down from a 2026 peak of 1.52M ETH on Dec 17, and only about 122K ETH was waiting to join. Even so, **3.60M ETH** was sent to staking over the 90 days. ETH that leaves staking is not new ETH: it was already counted, so it can be sold without changing the supply.
 
-**Foundation and unscheduled unlocks: 0.** The Ethereum Foundation does sell ETH to pay for research and grants, but its wallets are part of the circulating supply already, so a Foundation sale moves coins from one holder to another and creates no new ETH.
-
-**Long-term locked or bankruptcy: 0.** No bankruptcy estate or long-term lock holds ETH outside the circulating supply, so nothing on a court or trustee calendar can release new ETH into the market.
+**Vesting unlocks: 0.** Ethereum has no team or investor coins on a release calendar. **Foundation and unscheduled unlocks: 0.** The Ethereum Foundation does sell ETH, but those coins already circulate. **Long-term locked or bankruptcy: 0.** No estate holds ETH outside the circulating supply.
 
 ## Buy pressure: where new ETH goes
 
-**Programmatic buyback: 0.** Ethereum has no buyback. Fees are either burned or paid to the validators who build blocks; no part of them is used to buy ETH on the market.
+**Protocol fee burn: 10,208 ETH.** Each Ethereum transaction pays a base fee, and the network destroys it. Base fees burned **10,184 ETH** in the window. Blob fees, which layer 2 networks pay to store data on Ethereum, burned only **23.5 ETH**.
 
-**Protocol fee burn: 11,134 ETH.** Ethereum destroys the base fee of every transaction and the blob fee that rollups pay to post data. In the window the base-fee burn took **11,109 ETH** and the blob burn **25 ETH**. The burn is very uneven: about **1,603 ETH** went on Oct 29 2026, the night of the Binance hack, and about **4,205 ETH** in the Dec 3–5 2026 crash, so four panic days made up more than half of the whole 90-day burn. A normal day burns only about **44 ETH**, about one and a half percent of what validators receive that day.
+Fear did most of the burning. On Oct 29 2026, the day of the Binance hack, about **1,620 ETH** was burned. In the crash of Dec 3–5 2026, another **4,204 ETH** went. Those four days made up about **57%** of the whole ETH burn, while a normal day burned about **41 ETH**. A quiet quarter would therefore burn much less than this one did.
 
-**Foundation buy: 0.** The Ethereum Foundation does not buy ETH; it is a small, steady seller that funds its work from its treasury.
-
-**New long-term lock: 0.** Staking is not a lock out of the float here: the **44.67M ETH** held by validators still counts as circulating. Companies that keep ETH on their balance sheet stay inside the float too, including BitMine, which reached about **6.12M ETH**, 5% of all ETH, on Dec 21 2026.
+**Programmatic buyback: 0.** Ethereum has no buyback program; the part of a fee that is not burned goes to validators. **Foundation buy: 0.** The Ethereum Foundation sells ETH to pay for its work and does not buy it. **New long-term lock: 0.** Staked ETH still counts as circulating, and so does the ETH of listed companies. Bitmine, the largest of them, reported **6,117,059 ETH** on Dec 28 2026, 5% of all ETH, and bought none in the week before.
 
 ## Foundation and overhang
 
-The Ethereum Foundation is the one team-like holder of ETH, and its known wallets hold about **93.56K ETH**: a Safe with **68,474 ETH**, a DeFi multisig with **20,176 ETH**, its old main wallet with **4,775 ETH**, and two small wallets with **139 ETH** between them. The old main wallet sent out **999 ETH** during the 90 days. The Foundation has also staked about **70K ETH** since 2026, which earns validator pay like any other stake.
+The Ethereum Foundation's known wallets hold about **93.62K ETH**, less than 0.1% of all ETH. A Safe wallet holds **68,530 ETH**, a DeFi multisig holds **20,176 ETH**, the old main wallet holds **4,775 ETH** after 999 ETH left it in the 90 days, and two small wallets hold **139 ETH** together.
 
-One more wallet is often called a Foundation wallet by trackers: it sent out about **17.29K ETH** in the window and now holds **500 ETH**. The Foundation has disputed that link, and either way the coins were already circulating. All of these balances are read on-chain at every rebuild. If any Foundation wallet's balance falls between refreshes, the outflow is recorded at the next refresh, but because every ETH already circulates, a Foundation sale adds selling, not new supply.
+The Foundation also staked about **69.5K ETH** by April 2026. News reports say it took about **38.3K ETH** of that back in April and May 2026. How much it still has staked today is not confirmed.
+
+Another wallet, which trackers linked to the Foundation, sent out about **17.29K ETH** in the 90 days and has **500 ETH** left. On Dec 4 2026 a former Foundation member said it does not belong to the Foundation. Either way, the ETH was already circulating. If any of these balances falls, that is ETH changing hands, not new ETH; it would count as sell pressure only if someone found ETH held outside the circulating supply, and today there is none.
 
 ## How ETH compares to other proof-of-stake Layer 1 chains
 
-Most proof-of-stake Layer 1 chains pay stakers with new coins, and Ethereum is no exception. The difference is the size: Ethereum's gross issuance runs at about **0.9% a year** of supply, and its pay rule shrinks per staked coin as the stake grows. Chains that set a fixed yearly inflation rate, or that still release large team and investor allocations on a vesting calendar, add far more new supply each quarter than Ethereum does. ETH also has no locked allocation at all, which few younger chains can say.
+Ethereum creates new ETH at about **0.9% a year** before the burn. That is low for a proof-of-stake chain. Cosmos, for example, runs at **10% a year** for ATOM. In Ethereum, each extra staked coin also earns a little less than the one before, which slows new supply as staking grows.
 
-Against Bitcoin, the contrast is the cap. Bitcoin has a fixed 21 million limit and a falling block reward; ETH has no cap and relies on the EIP-1559 fee burn instead. When the Ethereum main chain is busy the burn can outrun issuance and supply shrinks, as it did in some past years; with fees as low as they were in late 2026, the burn covers only about **4%** of new ETH, so ETH behaves like a coin with a small, steady inflation.
+Cardano works in another way. ADA has a hard cap of 45 billion, and stakers are paid from a reserve that gets smaller over time; about 39.1 billion ADA exist so far. Bitcoin, a proof-of-work chain, has a 21 million cap with about 20.12 million BTC already mined. ETH has no cap at all, so its limit is the pay rule plus the fee burn.
 
-Against fee-burning chains that also run buybacks, Ethereum has one tool only. There is no treasury buying ETH and no scheduled burn event; every coin removed from supply is removed by users paying fees in the moment, which is why panic days such as the Binance hack and the December crash move the ETH burn far more than normal weeks do.
+BNB removes coins on a calendar, with a burn every quarter; the 37th took out more than 1.6 million BNB in October 2026. Ethereum has no burn date. ETH is destroyed only when people pay to use the chain. That was enough to shrink the supply between the 2022 move to staking and April 2024, but in the last 90 days the burn covered just **3.8%** of new ETH.
 
 ## What to watch in the next 90 days
 
-**Jan 26 2027 — Glamsterdam on mainnet.** The Ethereum upgrade is set for this date after it went live on the Hoodi test network on Dec 15 2026. It changes gas prices and block building, not the issuance rule or the base-fee burn rule, so it moves no row on its own.
+**Jan 7 2027: a penalty is paused.** Ethereum will stop automatically punishing validators for conflicting votes, a safety step while it moves to quantum-safe signatures. The Foundation expects the penalty to return in the first quarter of 2027. Validator pay does not change.
 
-**A higher gas limit after Glamsterdam.** Developers have discussed raising block space sharply after the upgrade. More room usually means lower fees, which would make the ETH burn smaller still.
+**Jan 26 2027: the Glamsterdam upgrade.** The released mainnet settings put it at 14:40 UTC. It changes how gas is priced and how blocks are built. It leaves the ETH pay rule and the base-fee burn rule alone.
 
-**The stake keeps growing.** With **3.64M ETH** added in the last 90 days, Ethereum's validator pay rises with it; a steady stream of new deposits would push new ETH a little above today's **2,991 a day**.
+**More room in each block.** The same settings aim for a 200 million gas limit, up from about 60 million today. More space often means lower fees, and lower fees mean less ETH burned.
 
-**Staking reward proposals.** A draft plan to burn part of validator pay once a lot of ETH is staked is still only a proposal with no upgrade date; if it were ever scheduled, it would cut new ETH.
+**A faster way out of staking.** Glamsterdam also lets validators leave more quickly. If the ETH stake shrinks, the total validator wage shrinks a little with it.
 
-**Foundation wallets and panic days.** Foundation balances are read at each rebuild, and any new crash or hack would again lift the ETH burn for a few days, as on Oct 29 and Dec 3–5 2026.
+**The fight over validator pay.** A draft plan to burn part of the staking reward was pulled from the next upgrade on Oct 1 2026. It has no date, but if it came back it would cut new ETH.
 
 ## Summary
 
-ETH supply grew **+0.21%** in the 90 days to Dec 23 2026, against **+0.24%** on the market-data reading, so the two agree and Ethereum reads mildly inflationary by design. Ethereum paid validators **269,147 new ETH** while the fee burn destroyed **11,134 ETH**, and more than half of that burn came from four panic days. ETH has no cap, no vesting and no buyback, so the key risk is simple: with fees this low, almost every new coin needs a buyer. The ceiling on new ETH is set by the stake, and at today's pace the next 90 days look the same.
+ETH supply grew **+0.21%** in the 90 days to Dec 31 2026, close to the **+0.23%** that market data shows. Ethereum made **268,895 ETH** for validators and burned **10,208 ETH** in fees, with more than half of the burn in four days of panic. ETH has no cap, no vesting and no buyback, so its key risk is weak fees: when the chain is calm, almost all new ETH stays in the market. At the current pace, the next 90 days bring about **+0.21%** again.
 
 ---
 
-*MrNasDog Pressure Framework analysis of ETH, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*
+*MrNasDog Pressure Framework analysis of ETH, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 31 2026.*

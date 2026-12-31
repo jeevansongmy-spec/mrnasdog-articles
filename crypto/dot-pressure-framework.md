@@ -1,6 +1,6 @@
 ---
 title:         "DOT Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "Polkadot mints about 153,132 DOT a day under a 2.1B cap and burns none: 13.78M new DOT in 90 days, supply +0.80%, and the same pace in the next 90 days."
+description:   "DOT inflation checked Dec 31 2026: Polkadot made 13.78M new DOT in 90 days and burned none. Supply is up 0.80%, the same pace is next, under a 2.1B cap."
 canonical_url: "https://mrnasdog.com/research/dot/inflation"
 tags:          ["crypto", "dot", "polkadot", "layer0"]
 published:     true
@@ -10,60 +10,62 @@ published:     true
 <!-- main-page -->
 ➜ Start with the Polkadot coin page for the short answer (should you buy DOT?) and its price drivers: [mrnasdog.com/research/dot](https://mrnasdog.com/research/dot)
 
-DOT supply is growing, and it is set to keep growing at the same pace. Polkadot mints about **153,132 DOT** a day into a shared pool that pays its stakers, under a hard cap of **2.1B DOT**, and since 2026 it no longer burns any. From Sep 22 to Dec 21 2026 that added **13.78M DOT** while **0 DOT** left the supply, so net supply grew **+0.80%**, and our live supply reading shows **+0.81%** for the same 90 days.
+DOT supply is growing at a steady pace. Polkadot creates about **153,132 DOT** a day to pay its stakers and validators and to fill a shared pool, and the total can never pass **2.1B DOT**. From Oct 2 to Dec 31 2026 it made **13.78M DOT** and took **0 DOT** out of the supply, so net supply grew **+0.80%**. Our live supply reading shows **+0.86%** for the past 90 days.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 21 2026, Polkadot's supply grew by a net **+0.80%**. Our live supply reading shows **+0.81%** for the same stretch, a difference of only **0.004 percentage points**, so the coin page carries no warning note. The next 90 days should look the same, because the mint rate is written into the network's code and does not change until Mar 14 2028. The label for DOT today: **inflationary by design, at a fixed rate, with nothing burned**.
+In the 90 days to Dec 31 2026, Polkadot's supply grew by a net **+0.80%**. Our live supply reading shows **+0.86%**, only **0.06 percentage points** away, so the coin page carries no warning note. The next 90 days should look the same, because the pace is written into the network's code and holds until Mar 14 2028. The label for DOT today: **slow, fixed inflation under a hard cap, with no burn**.
 
 ## Sell pressure: where new DOT comes from
 
-**Protocol inflation: 13.78M DOT.** Since the 2.1B cap vote took effect in March 2026, Polkadot mints new DOT about once a minute into the Dynamic Allocation Pool, which pays stakers and keeps a buffer for other budgets. From Sep 22 to Dec 21 2026 the network minted about **13,781,828 DOT**, close to **153,132 DOT** a day, and each 30-day stretch added almost exactly the same amount, about **4.59M DOT**.
+**Protocol inflation: 13.78M DOT.** Polkadot creates new DOT about once a minute and sends it to the Dynamic Allocation Pool, a shared pot that holders control by vote. From Oct 2 to Dec 31 2026 that came to **13,781,780 DOT**. Each of the three 30-day stretches added almost the same amount, about **4.59M DOT**. Today stakers get **45.2%** of it, validators who put up their own DOT get **12.1%**, and the other **42.7%** stays in the pool as a buffer.
 
-**Vesting unlocks: 0 DOT.** Polkadot has no team or investor unlock calendar. About **23.2M DOT** still sit under old vesting locks on the chain, but those coins already count as circulating, so their release adds nothing new.
+**Vesting unlocks: 0 DOT.** Polkadot has no team or investor unlock calendar left. About **23.14M DOT** still sit under vesting locks on the chain. Those coins already count as circulating, so nothing new reaches the supply when the locks open.
 
-**Foundation and unscheduled unlocks: 0 DOT.** The Polkadot Treasury, the pool's buffer, the Web3 Foundation and Parity all hold DOT that is already part of the circulating count, so when they spend it, no new DOT appears.
+**Foundation and unscheduled unlocks: 0 DOT.** The Treasury and the pool's buffer did move DOT in these 90 days, but every one of those coins was already in the circulating count. Spending them changes who holds DOT, not how much DOT exists.
 
-**Long-term locked or bankruptcy: 0 DOT.** No court case or failed company holds DOT for a later payout, and no long-term lock sits outside the circulating supply.
+**Long-term locked or bankruptcy: 0 DOT.** About **3.01M DOT** from Polkadot's launch were never claimed by their owners. These coins are created only when an owner claims them, and the unclaimed amount has not changed in the past year. No bankruptcy estate holds DOT outside the circulating supply.
 
 ## Buy pressure: where new DOT goes
 
-**Programmatic buyback: 0 DOT.** Polkadot has no buyback. A community wish passed on Aug 21 2026 asks that all future income from JAMKB sales be burned, but no code does this yet, and a follow-up vote to set up a burn account was rejected on Sep 27 2026.
+**Programmatic buyback: 0 DOT.** Polkadot does not buy back DOT. On Aug 21 2026 holders passed a wish to burn all future income from JAMKB, a planned product that sells storage space on Polkadot's next network. JAMKB is not on sale yet, so there is nothing to burn from it. A second wish, to name an official burn account, was rejected on Sep 27 2026.
 
-**Protocol fee burn: 0 DOT.** Polkadot used to burn part of its unspent Treasury, the income from coretime sales and small dust amounts. The Treasury burn stopped in March 2026, the coretime and dust burns ended with the upgrades of Oct 26 and Nov 24 2026, and fees and slashes now flow into the shared pool instead.
+**Protocol fee burn: 0 DOT.** Polkadot once burned part of its unspent Treasury and the income from coretime, the computing time it sells to other chains. The Treasury burn is now set to zero, and upgrades in October and November 2026 ended the last small burns. Fees, slashes and coretime income go into the shared pool instead.
 
-**Foundation buy: 0 DOT.** Neither the Treasury nor the Web3 Foundation buys DOT on the market. A vote still open would let the Treasury add up to **2.09M DOT** to the DOT and dotUSD trading pool, but those coins already circulate.
+**Foundation buy: 0 DOT.** Neither the Treasury nor a foundation runs a program to buy DOT. A plan to put up to **2.09M DOT** from the Treasury into the DOT and dotUSD trading pool failed on Dec 31 2026. It would have moved coins that already circulate, so the supply result is the same either way.
 
-**New long-term lock: 0 DOT.** About **903.80M DOT**, close to **53%** of all DOT, is staked. Staked DOT still counts as circulating, and nominators can now leave in a day or two, so staking takes nothing out of the float. DOT locked behind the dotUSD stablecoin stays inside it too.
+**New long-term lock: 0 DOT.** About **898.52M DOT** is staked, **52%** of all DOT. Staked DOT still counts as circulating, and stakers can now leave in about two days instead of 28. Staking slows selling, but it takes nothing out of the supply.
 
 ## Foundation and overhang
 
-Three groups hold large DOT balances that could reach the market. The on-chain Polkadot Treasury holds about **21.49M DOT**, down from about **24.31M DOT** on Sep 22 2026 after spends approved by holders. The Dynamic Allocation Pool's buffer holds about **9.64M DOT**, up from about **4.61M DOT**, because part of each day's mint waits there for future budgets. The Web3 Foundation and Parity do not publish their wallets, so their balances cannot be read.
+The largest visible balance is the on-chain Polkadot Treasury, with about **21.49M DOT**. It held **24.31M DOT** on Oct 2 2026. Part of the drop paid for the DOT side of the new dotUSD trading pool in October. A software bug then let traders take an estimated **$1.38M** from that position on Oct 24 to 26 2026, and the rest went back to the Treasury. No DOT was created by that bug.
 
-We read the Treasury and the pool buffer on-chain every day and check the Web3 Foundation's statements every two weeks. All of these coins already count as circulating, so their spending is not new supply today. If any of these balances falls between our checks, the outflow is booked under foundation unlocks at the next check.
+The second balance is the shared pool's buffer. It doubled from **5.09M DOT** to **10.24M DOT** in the same 90 days, because a large share of each day's new DOT waits there. Three votes in November 2026 cut the number of validators from 600 to 320 and raised the buffer's share from **32.2%** to **42.7%**. Holders decide how this DOT is spent. Together the Treasury and the buffer hold about **31.73M DOT**, close to 1.8% of supply.
+
+The Web3 Foundation and Parity, the two groups that built Polkadot, also hold DOT, but they do not publish a full list of their wallets, so we cannot give a balance. All of these coins already circulate. If any of them are sold, buyers feel it in the market, but the supply count does not change.
 
 ## How DOT compares to other proof-of-stake Layer 1 chains
 
-Polkadot now sits between the two common designs. Ethereum has no cap: it pays validators with new ETH and burns part of every fee, so its supply can grow or shrink with network use. Polkadot dropped its burn and added a hard cap instead, so its supply only grows, but toward a fixed ceiling of **2.1B DOT**.
+Ethereum has no maximum supply. It pays validators in new ETH and burns part of every fee, so busy months can slow its growth or even reverse it. Polkadot chose the opposite: it gave up the burn and set a hard limit of **2.1B DOT**. DOT supply therefore grows every day, busy or quiet, but the growth gets smaller over time.
 
-The closest match is a slow, stepped schedule like Bitcoin's halvings, but gentler. Every two years Polkadot cuts the yearly mint so that it hands out **26.28%** of the DOT still left under the cap over that period. Today that is about **55.93M DOT** a year; after Mar 14 2028 it falls to about **41.2M DOT** a year. Cardano also has a fixed maximum, but pays from a reserve that shrinks a little each epoch rather than in two-year steps.
+The cuts come in steps, a little like Bitcoin's halvings. Every two years Polkadot releases **26.28%** of the DOT still left under the cap. The current step gives about **55.93M DOT** a year. The next one starts on Mar 14 2028 and gives about **41.23M DOT** a year. Bitcoin cuts its new coins by half every four years, so Polkadot cuts more often but less each time.
 
-What sets DOT apart is where the new coins land. Most proof-of-stake chains pay new coins straight to stakers. Polkadot sends them into one pool that the community budgets, so a vote can shift DOT between stakers, validators and a buffer without changing how much is minted.
+The other difference is the shared pool. Solana, for example, pays its new coins to stakers and validators. Polkadot sends all new DOT to one pot first, and holders vote on the shares. A vote can move DOT from validators to the buffer, as it did three times in November 2026, without changing how much is created.
 
 ## What to watch in the next 90 days
 
-**Runtime upgrade 2.8.0.** A vote opened on Dec 21 2026 on an upgrade that sends the remaining relay-chain and helper-chain fees into the shared pool and empties the old treasury accounts into it. It moves DOT that already exists and does not change how much DOT is minted each day.
+**The Metanode vote.** A vote opened on Dec 28 2026 and is still running. It would let up to 20 validators also build blocks for each of three Polkadot system chains from about Jan 11 2027, and it would change how the pool pays validators. The number of new DOT stays the same.
 
-**The Treasury liquidity vote.** A vote still open would add up to **2.09M DOT** from the Treasury, with up to 2M dotUSD, to the DOT and dotUSD pool in small slices, and only while DOT trades between $0.50 and $1.20.
+**A new plan for the dotUSD pool.** The first plan to refill the trading pool failed on Dec 31 2026. If a new version comes back, Treasury DOT could move into the trading pool. That is trading supply, not new supply.
 
-**The Acala wind-down.** Holders of Acala's staked-DOT token have until Jan 12 2027 to unbond, and Acala plans to stop on Feb 10 2027 if its vote passes. That DOT already circulates.
+**DOT-backed dotUSD.** Today dotUSD is made with another dollar coin. Developers aim to let people make it with locked DOT by the end of March 2027, but the date is not fixed. DOT locked that way would still count as circulating, but it could not be sold while it is locked.
 
-**The JAMKB burn.** A burn would only start once code exists and JAMKB sales begin; neither has a date yet. The next cut to the mint comes on Mar 14 2028, after this window.
+**The Acala closure.** Acala, a Polkadot finance chain, plans to stop on Feb 10 2027 if its vote passes. Holders of its staked-DOT token have until Jan 12 2027 to ask for their DOT back. That DOT already circulates, but some of it may be sold.
 
 ## Summary
 
-Polkadot's DOT supply is growing about **0.80%** every 90 days, from a fixed mint of about **153,132 DOT** a day and no burn. The mint is set in code under a **2.1B DOT** hard cap and does not change until Mar 14 2028, when it steps down. The main thing to watch is spending from the Treasury and the pool buffer, about **31.13M DOT** together, which already counts as circulating. For the next 90 days, expect about **13.78M** new DOT and the same steady growth.
+Polkadot's DOT supply grows about **0.80%** every 90 days, from about **153,132** new DOT a day. No DOT is burned or bought back, so nothing offsets the new coins. The total can never pass **2.1B DOT**, and the pace holds until Mar 14 2028, when it falls by about a quarter. For the next 90 days, expect about **13.78M** new DOT and the same steady growth.
 
 ---
 
-*MrNasDog Pressure Framework analysis of DOT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 21 2026.*
+*MrNasDog Pressure Framework analysis of DOT, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 31 2026.*
