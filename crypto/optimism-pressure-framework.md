@@ -35,7 +35,7 @@ OP has left its heavy unlock years behind. Investors have all their coins, and e
 
 **Foundation buy: 0.** The Optimism Foundation makes no purchases of its own outside the buyback.
 
-**New long-term lock: 0.** After the Oct 29 2026 Binance hack, Optimism's Security Council took **44.23M OP** back from the attacker and froze it. On Dec 23 2026 a vote to return those coins to Binance failed: almost everyone who voted said yes, but too few votes were cast. The frozen OP still counts as circulating, so freezing it did not change the number, and returning it would not either.
+**New long-term lock: 0.** After the Oct 29 2026 Binance hack, Optimism's Security Council took **44.23M OP** back from the attacker and froze it. On Dec 23 2026 a vote to return those coins to Binance passed, but by Dec 31 2026 they had not moved yet. The frozen OP still counts as circulating, so freezing it did not change the number, and returning it will not either.
 
 **Grant tokens counted as locked again: about 8.85M OP.** On Sep 30 2026 the Optimism Foundation's own count moved about 8.85M OP of earlier grants from free back to locked. The public circulating figure followed on Oct 27 2026. No OP was bought and no OP was destroyed. We treat it as a one-time event and count 0 for the next 90 days.
 
@@ -53,7 +53,7 @@ The trade-off is that OP is harder to predict. ARB and STRK holders know the dat
 
 ## What to watch in the next 90 days
 
-**A second vote on the frozen OP.** The Dec 23 2026 vote got about 10.45M yes votes and needed about 16.54M votes in total. A failed proposal can return: a Security Council change passed in November 2026 on its third try. If Binance gets the 44.23M OP back, circulating supply stays the same, but Binance could sell the coins to refill its reserves.
+**The return of the frozen OP.** The Dec 23 2026 vote passed with about 20.97M yes votes; it needed about 16.54M. No date is set for the transfer. When Binance gets the 44.23M OP back, circulating supply stays the same, but Binance could sell the coins to refill its reserves.
 
 **The public circulating figure.** The Optimism Foundation's Nov 25 2026 count is about 5.17M OP higher than the public number. When the public number is updated, supply will seem to jump by about that much in one day.
 
