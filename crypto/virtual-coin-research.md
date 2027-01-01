@@ -8,25 +8,25 @@ published:     true
 ---
 # Virtuals Protocol (VIRTUAL) Tokenomics: +0.04% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/virtual (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/virtual (checked Jan 1 2027)*
 
 As of Dec 25 2026, new Virtuals Protocol supply runs at **+0.04%** over 90 days and **+0.04%** over 12 months.
 
-- **Signal:** mixed (Dec 28 2026)
-- **Score:** 6/10 — supply 3.5/5, demand 2.5/5
+- **Signal:** mixed (Jan 1 2027)
+- **Score:** 5.5/10 — supply 3.5/5, demand 2/5
 - **Supply growth:** +0.04% in 90 days · +0.04% in a year
-- **How much people want it:** modest (2.5/5)
+- **How much people want it:** weak (2/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## How fast Virtuals Protocol supply grows
 
 Virtuals Protocol has a fixed supply of 1B VIRTUAL and no burn. Old payment streams let out about 105K coins in 90 days, +0.02%, and at most about 256K can follow. The 340.65M treasury did not move.
 
-New VIRTUAL: +0.04% in 90 days, +0.04% in a year. Supply score 3.5/5, "steady", #73 of 102 for new supply.
+New VIRTUAL: +0.04% in 90 days, +0.04% in a year. Supply score 3.5/5, "steady", #74 of 101 for new supply.
 
 ## Who wants Virtuals Protocol right now
 
-Virtuals Protocol demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
+Virtuals Protocol demand: 2/5 (**weak**), place #59 among 110 coins — interest today plus the buying that could come later.
 
 (Members see more VIRTUAL demand detail on the page; it is not repeated here.)
 
@@ -78,7 +78,7 @@ Virtuals Protocol (VIRTUAL) is inflationary right now: its supply changes +0.04%
 
 ### What is the VIRTUAL inflation rate in 2026?
 
-About +0.04% a year: that is how much Virtuals Protocol (VIRTUAL) supply changes over the next 12 months, with +0.04% in the next 90 days (checked Dec 25 2026). That puts VIRTUAL #73 of 102 coins we track for new supply (#1 = the most new supply).
+About +0.04% a year: that is how much Virtuals Protocol (VIRTUAL) supply changes over the next 12 months, with +0.04% in the next 90 days (checked Dec 25 2026). That puts VIRTUAL #74 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VIRTUAL token unlock?
 

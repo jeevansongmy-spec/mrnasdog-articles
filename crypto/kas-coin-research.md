@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Kaspa (KAS) Inflationary? +0.47% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kas, updated Dec 28 2026*
+*From https://mrnasdog.com/research/kas, updated Jan 1 2027*
 
 How much new KAS is coming? **+0.47%** in the next 90 days, **+1.49%** in the next year — checked Dec 23 2026.
 
@@ -49,10 +49,10 @@ Good for the price: Miners return. Bad for it: Miners leave. Now: ▼ down side.
 
 | Date | Hashrate |
 |---|---|
-| Sep 30 2026 | 346 PH/s |
 | Oct 31 2026 | 365 PH/s |
 | Nov 30 2026 | 312 PH/s |
-| Dec 28 2026 | 272 PH/s |
+| Dec 31 2026 | 266 PH/s |
+| Jan 1 2027 | 270 PH/s |
 
 *Checked Dec 23 2026*
 
@@ -60,11 +60,11 @@ Good for the price: Miners return. Bad for it: Miners leave. Now: ▼ down side.
 
 Kaspa is a mined coin with no premine. Miners received 154.58M KAS in 90 days, nothing was burned, and supply rose +0.55%; monthly reward cuts bring it to about +0.47% next.
 
-Kaspa adds +0.47% new supply in the next 90 days and +1.49% over a year — supply scores 2.5/5 (moderate) (place 56 of 102).
+Kaspa adds +0.47% new supply in the next 90 days and +1.49% over a year — supply scores 2.5/5 (moderate) (place 56 of 101).
 
 ## Demand: how much people want KAS
 
-Demand reads **moderate** (3/5), #33 of 111 coins we track — that is how much people want KAS now and how much buying could still come.
+Demand reads **moderate** (3/5), #33 of 110 coins we track — that is how much people want KAS now and how much buying could still come.
 
 The members-only part of KAS's demand section is not included.
 
@@ -76,7 +76,7 @@ Kaspa (KAS) is inflationary right now: its supply changes +0.47% over the next 9
 
 ### What is the KAS inflation rate in 2026?
 
-About +1.49% a year: that is how much Kaspa (KAS) supply changes over the next 12 months, with +0.47% in the next 90 days (checked Dec 23 2026). That puts KAS #56 of 102 coins we track for new supply (#1 = the most new supply).
+About +1.49% a year: that is how much Kaspa (KAS) supply changes over the next 12 months, with +0.47% in the next 90 days (checked Dec 23 2026). That puts KAS #56 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KAS token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 130M new KAS reaches the market over the next 90 days (check
 
 About 27.9B KAS is in circulation (checked Dec 23 2026). Over the next 90 days that changes +0.47%, and over a year +1.49%.
 
-### Does KAS have more new supply than JUP, MNT or PI?
+### Does KAS have more new supply than ONDO, JUP or PI?
 
-Over the next 90 days (checked Dec 23 2026): KAS +0.47%, JUP −0.01%, MNT 0.00%, PI +3.94%. KAS sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): KAS +0.47%, ONDO +35.12%, JUP −0.01%, PI +3.94%. KAS sits in the middle of these 4 coins.
 
 ## Where to read the rest of KAS
 

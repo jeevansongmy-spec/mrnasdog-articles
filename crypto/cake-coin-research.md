@@ -8,7 +8,7 @@ published:     true
 ---
 # PancakeSwap (CAKE) Supply & Demand: −1.07% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/cake · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/cake · checked Jan 1 2027*
 
 PancakeSwap (CAKE) supply changes **−1.07%** over the next 90 days and **−4.32%** over a year (checked Dec 23 2026).
 
@@ -22,11 +22,11 @@ PancakeSwap (CAKE) supply changes **−1.07%** over the next 90 days and **−4.
 
 Pancake (formerly PancakeSwap) burns CAKE every week with trading fees: 4.48M CAKE burned in 90 days against about 699K CAKE released, so supply fell about 1.2%.
 
-Over the next 90 days CAKE supply changes −1.07%; across a full year, −4.32%. That puts supply at 5/5 (shrinking), #104 of 102 for new supply.
+Over the next 90 days CAKE supply changes −1.07%; across a full year, −4.32%. That puts supply at 5/5 (shrinking), #103 of 101 for new supply.
 
 ## Demand today
 
-People's appetite for PancakeSwap is **strong**: 3.5/5, ranked #23 of 111.
+People's appetite for PancakeSwap is **strong**: 3.5/5, ranked #20 of 110.
 
 A deeper CAKE demand breakdown is on the page for members.
 

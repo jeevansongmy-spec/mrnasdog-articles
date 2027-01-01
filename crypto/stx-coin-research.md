@@ -8,12 +8,12 @@ published:     true
 ---
 # Is Stacks (STX) Inflationary? +1.23% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/stx, updated Dec 28 2026*
+*From https://mrnasdog.com/research/stx, updated Jan 1 2027*
 
 How much new STX is coming? **+1.23%** in the next 90 days, **+5.42%** in the next year — checked Dec 24 2026.
 
 - **Long-run signal:** negative for Stacks
-- **Score:** 3/10 — supply 1.5/5, demand 1.5/5
+- **Score:** 3.5/10 — supply 2/5, demand 1.5/5
 - **New supply:** +1.23% in 90 days · +5.42% in a year
 - **Demand:** very weak (1.5/5)
 - **Price drivers:** 2 ▲ price up · 1 ▼ price down
@@ -22,11 +22,11 @@ How much new STX is coming? **+1.23%** in the next 90 days, **+5.42%** in the ne
 
 Stacks settles on Bitcoin and creates new STX for miners and for its growth fund. Supply rises about 1.23% every 90 days, with almost no burn.
 
-Stacks adds +1.23% new supply in the next 90 days and +5.42% over a year — supply scores 1.5/5 (heavy), #39 of 102 for new supply.
+Stacks adds +1.23% new supply in the next 90 days and +5.42% over a year — supply scores 2/5 (growing), #39 of 101 for new supply.
 
 ## Demand: how much people want STX
 
-Demand reads **very weak** (1.5/5), #78 of 111 coins we track — that is how much people want STX now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #78 of 110 coins we track — that is how much people want STX now and how much buying could still come.
 
 The members-only part of STX's demand section is not included.
 
@@ -42,10 +42,10 @@ More BTC flows in → price up · BTC leaves Stacks → price down. Right now it
 
 | Date | sBTC supply |
 |---|---|
-| Nov 30 2026 | 2,482 BTC |
 | Dec 3 2026 | 2,493 BTC |
 | Dec 6 2026 | 1,131 BTC |
-| Dec 28 2026 | 1,130 BTC |
+| Dec 31 2026 | 1,131 BTC |
+| Jan 1 2027 | 1,131 BTC |
 
 *Checked Dec 24 2026*
 
@@ -95,7 +95,7 @@ Stacks (STX) is inflationary right now: its supply changes +1.23% over the next 
 
 ### What is the STX inflation rate in 2026?
 
-About +5.42% a year: that is how much Stacks (STX) supply changes over the next 12 months, with +1.23% in the next 90 days (checked Dec 24 2026). That puts STX #39 of 102 coins we track for new supply (#1 = the most new supply).
+About +5.42% a year: that is how much Stacks (STX) supply changes over the next 12 months, with +1.23% in the next 90 days (checked Dec 24 2026). That puts STX #39 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next STX token unlock?
 
@@ -113,9 +113,9 @@ In our count, about 23.3M new STX reaches the market over the next 90 days (chec
 
 About 1.89B STX is in circulation (checked Dec 24 2026). Over the next 90 days that changes +1.23%, and over a year +5.42%.
 
-### Does STX have more new supply than FLR, PYTH or APT?
+### Does STX have more new supply than FLR, RAY or PYTH?
 
-Over the next 90 days (checked Dec 24 2026): STX +1.23%, FLR +0.98%, PYTH 0.00%, APT +2.00%. STX sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 24 2026): STX +1.23%, FLR +0.98%, RAY +0.12%, PYTH 0.00%. STX has the most new supply of these 4 coins.
 
 ## More on Stacks
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Sentient (SENT) Inflation Rate: +44.72% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/sent — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/sent — numbers checked Jan 1 2027*
 
 **+44.72%** in 90 days, **+108.45%** in a year: that is how fast Sentient (SENT) supply changes as of Dec 26 2026.
 
@@ -61,7 +61,7 @@ Expect +44.72% more SENT in 90 days (+108.45% over the year). On supply alone Se
 
 ## Who wants Sentient right now
 
-How much do people want SENT? **minimal** — 0 out of 5, #106 of 111.
+How much do people want SENT? **minimal** — 0 out of 5, #106 of 110.
 
 A deeper SENT demand breakdown is on the page for members.
 
@@ -73,7 +73,7 @@ As of Dec 26 2026, Sentient (SENT) supply moves +44.72% in 90 days and +108.45% 
 
 ### What is the SENT inflation rate in 2026?
 
-Sentient (SENT) supply grows +108.45% over the next 12 months and +44.72% over the next 90 days (checked Dec 26 2026). That puts SENT #1 of 102 coins we track for new supply (#1 = the most new supply).
+Sentient (SENT) supply grows +108.45% over the next 12 months and +44.72% over the next 90 days (checked Dec 26 2026). That puts SENT #1 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SENT token unlock?
 
@@ -91,9 +91,9 @@ In our count, about 3.24B new SENT reaches the market over the next 90 days (che
 
 Sentient (SENT) has about 7.24B coins in circulation as of Dec 26 2026; the next 90 days change that by +44.72% (+108.45% over a year).
 
-### Does SENT have more new supply than BEAM, LUNC or KITE?
+### Does SENT have more new supply than SEI, LUNC or BEAM?
 
-Over the next 90 days (checked Dec 26 2026): SENT +44.72%, BEAM 0.00%, LUNC +0.13%, KITE +10.95%. SENT has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 26 2026): SENT +44.72%, SEI +4.27%, LUNC +0.13%, BEAM 0.00%. SENT has the most new supply of these 4 coins.
 
 ## Where to read the rest of SENT
 

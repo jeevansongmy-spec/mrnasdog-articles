@@ -8,11 +8,11 @@ published:     true
 ---
 # Monero (XMR) Tokenomics: +0.21% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/xmr (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/xmr (checked Jan 1 2027)*
 
 As of Dec 27 2026, new Monero supply runs at **+0.21%** over 90 days and **+0.84%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 28 2026)
+- **Long-run signal:** mixed (Jan 1 2027)
 - **Score:** 6.5/10 — supply 3/5, demand 3.5/5
 - **New supply:** +0.21% in 90 days · +0.84% in a year
 - **Demand:** strong (3.5/5)
@@ -22,11 +22,11 @@ As of Dec 27 2026, new Monero supply runs at **+0.21%** over 90 days and **+0.84
 
 Monero adds about 38.9K new XMR to miners every 90 days (+0.21%) and takes nothing back. No cap, no unlocks, no burn.
 
-New XMR: +0.21% in 90 days, +0.84% in a year. Supply score 3/5, "light" (place 63 of 102).
+New XMR: +0.21% in 90 days, +0.84% in a year. Supply score 3/5, "light" (place 64 of 101).
 
 ## Demand today
 
-Monero demand: 3.5/5 (**strong**), place #23 among 111 coins — interest today plus the buying that could come later.
+Monero demand: 3.5/5 (**strong**), place #20 among 110 coins — interest today plus the buying that could come later.
 
 Extra Monero demand detail for members stays on the live page.
 
@@ -55,18 +55,18 @@ Good for the price: Exchanges list XMR. Bad for it: More delistings. Today: the 
 
 ### ▲ Mining attacks
 
-Hashrate 6.38 GH/s, record 6.86; worst attack was Sep 14 2025.
+Hashrate at a record 7.07 GH/s; worst attack was Sep 14 2025.
 
 Strong, no attacks → price up · An attack → price down. Now: ▲ up side.
 
 | Date | Network hashrate (7-day avg) |
 |---|---|
-| Sep 30 2026 | 6.17 GH/s |
 | Oct 31 2026 | 6.5 GH/s |
 | Nov 30 2026 | 6.86 GH/s |
-| Dec 28 2026 | 6.38 GH/s |
+| Dec 31 2026 | 6.52 GH/s |
+| Jan 1 2027 | 7.07 GH/s |
 
-*Checked Dec 28 2026*
+*Checked Jan 1 2027*
 
 ### • FCMP++ upgrade
 
@@ -94,7 +94,7 @@ Monero (XMR) is inflationary right now: its supply changes +0.21% over the next 
 
 ### What is the XMR inflation rate in 2026?
 
-About +0.84% a year: that is how much Monero (XMR) supply changes over the next 12 months, with +0.21% in the next 90 days (checked Dec 27 2026). That puts XMR #63 of 102 coins we track for new supply (#1 = the most new supply).
+About +0.84% a year: that is how much Monero (XMR) supply changes over the next 12 months, with +0.21% in the next 90 days (checked Dec 27 2026). That puts XMR #64 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XMR token unlock?
 

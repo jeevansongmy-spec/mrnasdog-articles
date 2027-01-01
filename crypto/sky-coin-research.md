@@ -8,7 +8,7 @@ published:     true
 ---
 # Is SKY Inflationary? −0.37% Supply in 90 Days
 
-*From https://mrnasdog.com/research/sky, updated Dec 30 2026*
+*From https://mrnasdog.com/research/sky, updated Jan 1 2027*
 
 How much new SKY is coming? **−0.37%** in the next 90 days, **−1.50%** in the next year — checked Dec 30 2026.
 
@@ -30,10 +30,10 @@ More USDS in use → price up · USDS shrinks → price down. Right now it point
 
 | Date | USDS | DAI |
 |---|---|---|
-| Dec 12 2026 | — | $4.22B |
 | Dec 21 2026 | — | $4.22B |
 | Dec 30 2026 | — | $4.27B |
 | Dec 31 2026 | $4.75B | — |
+| Jan 1 2027 | $4.74B | — |
 
 *Checked Dec 30 2026*
 
@@ -90,9 +90,9 @@ In our count, about 225M new SKY reaches the market over the next 90 days (check
 
 About 23.1B SKY is in circulation (checked Dec 30 2026). Over the next 90 days that changes −0.37%, and over a year −1.50%.
 
-### Does SKY have more new supply than MORPHO, ASTER or ALGO?
+### Does SKY have more new supply than ALGO, ASTER or WLD?
 
-Over the next 90 days (checked Dec 30 2026): SKY −0.37%, MORPHO +1.44%, ASTER +0.27%, ALGO +0.35%. SKY has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 30 2026): SKY −0.37%, ALGO +0.33%, ASTER +0.27%, WLD +3.16%. SKY has the least new supply of these 4 coins.
 
 ## More on Sky
 

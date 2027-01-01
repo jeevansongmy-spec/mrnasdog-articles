@@ -8,7 +8,7 @@ published:     true
 ---
 # Is AAVE Inflationary? +0.11% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/aave, updated Dec 30 2026*
+*From https://mrnasdog.com/research/aave, updated Jan 1 2027*
 
 How much new AAVE is coming? **+0.11%** in the next 90 days, **+0.44%** in the next year — checked Dec 30 2026.
 
@@ -30,10 +30,10 @@ Deposits fell in December; Kelp hack debt on Ethereum is now repaid.
 
 | Date | Money in Aave |
 |---|---|
-| Sep 30 2026 | $19.1B |
 | Oct 31 2026 | $16B |
 | Nov 30 2026 | $16.6B |
 | Dec 31 2026 | $14.1B |
+| Jan 1 2027 | $14.2B |
 
 *Checked Dec 30 2026*
 
@@ -94,7 +94,7 @@ AAVE is inflationary right now: its supply changes +0.11% over the next 90 days 
 
 ### What is the AAVE inflation rate in 2026?
 
-About +0.44% a year: that is how much AAVE supply changes over the next 12 months, with +0.11% in the next 90 days (checked Dec 30 2026). That puts AAVE #71 of 101 coins we track for new supply (#1 = the most new supply).
+About +0.44% a year: that is how much AAVE supply changes over the next 12 months, with +0.11% in the next 90 days (checked Dec 30 2026). That puts AAVE #72 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next AAVE token unlock?
 

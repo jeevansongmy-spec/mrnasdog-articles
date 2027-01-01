@@ -8,11 +8,11 @@ published:     true
 ---
 # Pudgy Penguins (PENGU) Tokenomics: +1.52% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/pengu (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/pengu (checked Jan 1 2027)*
 
 As of Dec 25 2026, new Pudgy Penguins supply runs at **+1.52%** over 90 days and **+6.15%** over 12 months.
 
-- **Signal today:** negative (Dec 28 2026)
+- **Signal today:** negative (Jan 1 2027)
 - **MrNasDog score:** 3/10 — supply 1.5/5, demand 1.5/5
 - **New coins:** +1.52% in 90 days · +6.15% in a year
 - **Demand:** very weak (1.5/5)
@@ -26,7 +26,7 @@ New PENGU: +1.52% in 90 days, +6.15% in a year. Supply score 1.5/5, "meme coin".
 
 ## Demand: how much people want PENGU
 
-Pudgy Penguins demand: 1.5/5 (**very weak**), place #78 among 111 coins — interest today plus the buying that could come later.
+Pudgy Penguins demand: 1.5/5 (**very weak**), place #78 among 110 coins — interest today plus the buying that could come later.
 
 A deeper PENGU demand breakdown is on the page for members.
 

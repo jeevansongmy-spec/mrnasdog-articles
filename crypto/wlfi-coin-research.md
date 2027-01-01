@@ -8,7 +8,7 @@ published:     true
 ---
 # World Liberty Financial (WLFI) Inflation Rate: +0.01% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/wlfi — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/wlfi — numbers checked Jan 1 2027*
 
 **+0.01%** in 90 days, **−19.10%** in a year: that is how fast World Liberty Financial (WLFI) supply changes as of Dec 23 2026.
 
@@ -22,11 +22,11 @@ published:     true
 
 WLFI supply fell about 19.14% in 90 days, almost all from 4.99B WLFI of loan collateral returning to the treasury. No unlock is due before May 2028.
 
-Expect +0.01% more WLFI in 90 days (−19.10% over the year). On supply alone World Liberty Financial gets 3.5/5 — steady, #75 of 102 for new supply.
+Expect +0.01% more WLFI in 90 days (−19.10% over the year). On supply alone World Liberty Financial gets 3.5/5 — steady, #75 of 101 for new supply.
 
 ## Demand today
 
-How much do people want WLFI? **strong** — 4 out of 5, #11 of 111.
+How much do people want WLFI? **strong** — 4 out of 5, #11 of 110.
 
 The members-only part of WLFI's demand section is not included.
 
@@ -42,10 +42,10 @@ USD1 keeps shrinking after its Nov 28 depeg.
 
 | Date | USD1 supply |
 |---|---|
-| Sep 30 2026 | $4.43B |
 | Oct 31 2026 | $3.89B |
 | Nov 30 2026 | $2.59B |
-| Dec 28 2026 | $1.97B |
+| Dec 31 2026 | $1.97B |
+| Jan 1 2027 | $1.97B |
 
 *Checked Dec 23 2026*
 
@@ -76,7 +76,7 @@ As of Dec 23 2026, World Liberty Financial (WLFI) supply moves +0.01% in 90 days
 
 ### What is the WLFI inflation rate in 2026?
 
-World Liberty Financial (WLFI) supply shrinks −19.10% over the next 12 months and +0.01% over the next 90 days (checked Dec 23 2026). That puts WLFI #75 of 102 coins we track for new supply (#1 = the most new supply).
+World Liberty Financial (WLFI) supply shrinks −19.10% over the next 12 months and +0.01% over the next 90 days (checked Dec 23 2026). That puts WLFI #75 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next WLFI token unlock?
 

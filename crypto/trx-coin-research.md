@@ -8,25 +8,25 @@ published:     true
 ---
 # TRON (TRX) Supply & Demand: +0.14% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/trx · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/trx · checked Jan 1 2027*
 
 TRON (TRX) supply changes **+0.14%** over the next 90 days and **+0.58%** over a year (checked Dec 27 2026).
 
-- **Long-run signal:** mixed (by the law of supply and demand)
-- **Score:** 6.5/10 — supply 3.5/5, demand 3/5
+- **Long-run signal:** positive (by the law of supply and demand)
+- **Score:** 7/10 — supply 3.5/5, demand 3.5/5
 - **New supply:** +0.14% in 90 days · +0.58% in a year
-- **Demand:** moderate (3/5)
+- **Demand:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## TRX supply
 
 TRON creates new TRX in every block and destroys the TRX people pay as fees. Fees now cover about 62% of the new coins, so supply grows about 0.14% every 90 days.
 
-Over the next 90 days TRX supply changes +0.14%; across a full year, +0.58%. That puts supply at 3.5/5 (steady), #69 of 102 for new supply.
+Over the next 90 days TRX supply changes +0.14%; across a full year, +0.58%. That puts supply at 3.5/5 (steady), #69 of 101 for new supply.
 
 ## How strong is TRON demand?
 
-People's appetite for TRON is **moderate**: 3/5, ranked #33 of 111.
+People's appetite for TRON is **strong**: 3.5/5, ranked #20 of 110.
 
 A deeper TRX demand breakdown is on the page for members.
 
@@ -36,18 +36,18 @@ Besides supply and demand, we track 2 price drivers for TRON: 1 ▲ and 1 ▼ ri
 
 ### ▼ USDT on Tron
 
-Down 3% in 30 days to 88.9B; up 12% in 365 days.
+Down 3% in 30 days to 88.3B; up 9% in 365 days.
 
 Good for the price: More USDT on Tron. Bad for it: USDT leaves Tron. Right now it points down.
 
 | Date | Tron | Ethereum |
 |---|---|---|
-| Sep 30 2026 | 92.5 B USDT | 73.5 B USDT |
 | Oct 31 2026 | 92.7 B USDT | 71.1 B USDT |
 | Nov 30 2026 | 91.2 B USDT | 65.5 B USDT |
-| Dec 28 2026 | 88.9 B USDT | 64.7 B USDT |
+| Dec 31 2026 | 88.2 B USDT | 65.5 B USDT |
+| Jan 1 2027 | 88.3 B USDT | 65.5 B USDT |
 
-*Checked Dec 27 2026*
+*Checked Dec 31 2026*
 
 ### ▲ Justin Sun
 
@@ -76,7 +76,7 @@ As of Dec 27 2026, TRON (TRX) supply moves +0.14% in 90 days and +0.58% in a yea
 
 ### What is the TRX inflation rate in 2026?
 
-TRON (TRX) supply grows +0.58% over the next 12 months and +0.14% over the next 90 days (checked Dec 27 2026). That puts TRX #69 of 102 coins we track for new supply (#1 = the most new supply).
+TRON (TRX) supply grows +0.58% over the next 12 months and +0.14% over the next 90 days (checked Dec 27 2026). That puts TRX #69 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next TRX token unlock?
 

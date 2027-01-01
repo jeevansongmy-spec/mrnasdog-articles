@@ -8,7 +8,7 @@ published:     true
 ---
 # UNUS SED LEO (LEO) Inflation Rate: 0.00% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/leo — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/leo — numbers checked Jan 1 2027*
 
 **0.00%** in 90 days, **−0.30%** in a year: that is how fast UNUS SED LEO (LEO) supply changes as of Dec 27 2026.
 
@@ -57,11 +57,11 @@ US sends BTC back → price up · Pile stays frozen → price down. Now: ▲ up 
 
 No new LEO is made. Bitfinex bought about 685K LEO in 90 days, but has burned none since Sep 1 2026, so supply is flat.
 
-Expect 0.00% more LEO in 90 days (−0.30% over the year). On supply alone UNUS SED LEO gets 4.5/5 — flat, #84 of 102 for new supply.
+Expect 0.00% more LEO in 90 days (−0.30% over the year). On supply alone UNUS SED LEO gets 4.5/5 — flat, #84 of 101 for new supply.
 
 ## How strong is UNUS SED LEO demand?
 
-How much do people want LEO? **very low** — 0.5 out of 5, #98 of 111.
+How much do people want LEO? **very low** — 0.5 out of 5, #97 of 110.
 
 Extra UNUS SED LEO demand detail for members stays on the live page.
 
@@ -73,7 +73,7 @@ As of Dec 27 2026, UNUS SED LEO (LEO) supply moves 0.00% in 90 days and −0.30%
 
 ### What is the LEO inflation rate in 2026?
 
-UNUS SED LEO (LEO) supply shrinks −0.30% over the next 12 months and 0.00% over the next 90 days (checked Dec 27 2026). That puts LEO #84 of 102 coins we track for new supply (#1 = the most new supply).
+UNUS SED LEO (LEO) supply shrinks −0.30% over the next 12 months and 0.00% over the next 90 days (checked Dec 27 2026). That puts LEO #84 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LEO token unlock?
 

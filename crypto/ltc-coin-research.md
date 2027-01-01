@@ -8,14 +8,14 @@ published:     true
 ---
 # Is Litecoin (LTC) Inflationary? +0.41% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/ltc, updated Dec 28 2026*
+*From https://mrnasdog.com/research/ltc, updated Jan 1 2027*
 
 How much new LTC is coming? **+0.41%** in the next 90 days, **+1.32%** in the next year — checked Dec 28 2026.
 
 - **Long-run signal:** mixed for Litecoin
-- **Score:** 6.5/10 — supply 2.5/5, demand 4/5
+- **Score:** 6/10 — supply 2.5/5, demand 3.5/5
 - **New supply:** +0.41% in 90 days · +1.32% in a year
-- **Demand:** strong (4/5)
+- **Demand:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## The things that move Litecoin
@@ -56,11 +56,11 @@ Good for the price: Keeps or buys LTC. Bad for it: Sells LTC. Today: the price-d
 
 Litecoin has one source of new coins, mining: 321K LTC in 90 days, supply up 0.41%. The reward is cut in half around Jul 30 2027.
 
-Litecoin adds +0.41% new supply in the next 90 days and +1.32% over a year — supply scores 2.5/5 (moderate), #58 of 102 for new supply.
+Litecoin adds +0.41% new supply in the next 90 days and +1.32% over a year — supply scores 2.5/5 (moderate), #58 of 101 for new supply.
 
 ## Demand: how much people want LTC
 
-Demand reads **strong** (4/5), #11 of 111 coins we track — that is how much people want LTC now and how much buying could still come.
+Demand reads **strong** (3.5/5), #20 of 110 coins we track — that is how much people want LTC now and how much buying could still come.
 
 (Members see more LTC demand detail on the page; it is not repeated here.)
 
@@ -72,7 +72,7 @@ Litecoin (LTC) is inflationary right now: its supply changes +0.41% over the nex
 
 ### What is the LTC inflation rate in 2026?
 
-About +1.32% a year: that is how much Litecoin (LTC) supply changes over the next 12 months, with +0.41% in the next 90 days (checked Dec 28 2026). That puts LTC #58 of 102 coins we track for new supply (#1 = the most new supply).
+About +1.32% a year: that is how much Litecoin (LTC) supply changes over the next 12 months, with +0.41% in the next 90 days (checked Dec 28 2026). That puts LTC #58 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LTC token unlock?
 

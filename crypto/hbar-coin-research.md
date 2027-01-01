@@ -8,11 +8,11 @@ published:     true
 ---
 # Hedera (HBAR) Tokenomics: +0.87% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/hbar (checked Dec 29 2026)*
+*Originally published at https://mrnasdog.com/research/hbar (checked Jan 1 2027)*
 
 As of Dec 29 2026, new Hedera supply runs at **+0.87%** over 90 days and **+3.54%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 29 2026)
+- **Long-run signal:** mixed (Jan 1 2027)
 - **Score:** 4.5/10 — supply 2/5, demand 2.5/5
 - **New supply:** +0.87% in 90 days · +3.54% in a year
 - **Demand:** modest (2.5/5)
@@ -22,7 +22,7 @@ As of Dec 29 2026, new Hedera supply runs at **+0.87%** over 90 days and **+3.54
 
 Hedera cannot mint HBAR, but the Council moved a net 516.54M HBAR out of its reserve in 90 days and nothing burns. Supply up about 1.16%, about 0.87% next, with 5.65B HBAR still in the reserve.
 
-New HBAR: +0.87% in 90 days, +3.54% in a year. Supply score 2/5, "growing", #43 of 101 for new supply.
+New HBAR: +0.87% in 90 days, +3.54% in a year. Supply score 2/5, "growing", #44 of 101 for new supply.
 
 ## The things that move Hedera
 
@@ -64,7 +64,7 @@ Four big names joined in 2026; Hitachi left; more changes coming.
 
 ## HBAR demand
 
-Hedera demand: 2.5/5 (**modest**), place #46 among 110 coins — interest today plus the buying that could come later.
+Hedera demand: 2.5/5 (**modest**), place #47 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Hedera demand read on mrnasdog.com.
 
@@ -76,7 +76,7 @@ Hedera (HBAR) is inflationary right now: its supply changes +0.87% over the next
 
 ### What is the HBAR inflation rate in 2026?
 
-About +3.54% a year: that is how much Hedera (HBAR) supply changes over the next 12 months, with +0.87% in the next 90 days (checked Dec 29 2026). That puts HBAR #43 of 101 coins we track for new supply (#1 = the most new supply).
+About +3.54% a year: that is how much Hedera (HBAR) supply changes over the next 12 months, with +0.87% in the next 90 days (checked Dec 29 2026). That puts HBAR #44 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next HBAR token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 388M new HBAR reaches the market over the next 90 days (chec
 
 About 44.3B HBAR is in circulation (checked Dec 29 2026). Over the next 90 days that changes +0.87%, and over a year +3.54%.
 
-### Does HBAR have more new supply than GRAM, OKB or QNT?
+### Does HBAR have more new supply than GRAM, OKB or SHIB?
 
-Over the next 90 days (checked Dec 29 2026): HBAR +0.87%, GRAM +3.45%, OKB 0.00%, QNT 0.00%. HBAR sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 29 2026): HBAR +0.87%, GRAM +3.45%, OKB 0.00%, SHIB 0.00%. HBAR sits in the middle of these 4 coins.
 
 ## Go deeper on Hedera
 

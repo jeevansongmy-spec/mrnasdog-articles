@@ -8,7 +8,7 @@ published:     true
 ---
 # Ethena (ENA) Supply & Demand: +2.07% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ena · checked Dec 29 2026*
+*Live page: https://mrnasdog.com/research/ena · checked Jan 1 2027*
 
 Ethena (ENA) supply changes **+2.07%** over the next 90 days and **+8.28%** over a year (checked Dec 29 2026).
 
@@ -42,10 +42,10 @@ Good for the price: More USDe in use. Bad for it: USDe shrinks. Now: ▲ up side
 
 | Date | USDe supply |
 |---|---|
-| Sep 30 2026 | 4.9 B USDe |
 | Oct 31 2026 | 4.53 B USDe |
 | Nov 30 2026 | 4.94 B USDe |
-| Dec 30 2026 | 5.08 B USDe |
+| Dec 31 2026 | 5.09 B USDe |
+| Jan 1 2027 | 5.08 B USDe |
 
 *Checked Dec 29 2026*
 
@@ -74,7 +74,7 @@ As of Dec 29 2026, Ethena (ENA) supply moves +2.07% in 90 days and +8.28% in a y
 
 ### What is the ENA inflation rate in 2026?
 
-Ethena (ENA) supply grows +8.28% over the next 12 months and +2.07% over the next 90 days (checked Dec 29 2026). That puts ENA #26 of 101 coins we track for new supply (#1 = the most new supply).
+Ethena (ENA) supply grows +8.28% over the next 12 months and +2.07% over the next 90 days (checked Dec 29 2026). That puts ENA #25 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ENA token unlock?
 
@@ -92,9 +92,9 @@ In our count, about 281M new ENA reaches the market over the next 90 days (check
 
 Ethena (ENA) has about 13.6B coins in circulation as of Dec 29 2026; the next 90 days change that by +2.07% (+8.28% over a year).
 
-### Does ENA have more new supply than CRO, PEPE or AAVE?
+### Does ENA have more new supply than QNT, PEPE or AAVE?
 
-Over the next 90 days (checked Dec 29 2026): ENA +2.07%, CRO −8.43%, PEPE 0.00%, AAVE +0.12%. ENA has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 29 2026): ENA +2.07%, QNT 0.00%, PEPE 0.00%, AAVE +0.11%. ENA has the most new supply of these 4 coins.
 
 ## Where to read the rest of ENA
 

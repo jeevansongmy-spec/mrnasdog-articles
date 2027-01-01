@@ -8,7 +8,7 @@ published:     true
 ---
 # Is MemeCore (M) Inflationary? +1.44% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/memecore, updated Dec 30 2026*
+*From https://mrnasdog.com/research/memecore, updated Jan 1 2027*
 
 How much new M is coming? **+1.44%** in the next 90 days, **+5.84%** in the next year — checked Dec 30 2026.
 
@@ -22,7 +22,7 @@ How much new M is coming? **+1.44%** in the next 90 days, **+5.84%** in the next
 
 MemeCore makes 30 new M every block, about 33.33M in 90 days, while the burn takes back almost nothing. Seven team wallets still hold 3.14B M: supply up 1.44%.
 
-MemeCore adds +1.44% new supply in the next 90 days and +5.84% over a year — supply scores 1.5/5 (heavy) (place 34 of 101).
+MemeCore adds +1.44% new supply in the next 90 days and +5.84% over a year — supply scores 1.5/5 (heavy) (place 35 of 101).
 
 ## Demand today
 
@@ -69,7 +69,7 @@ MemeCore (M) is inflationary right now: its supply changes +1.44% over the next 
 
 ### What is the M inflation rate in 2026?
 
-About +5.84% a year: that is how much MemeCore (M) supply changes over the next 12 months, with +1.44% in the next 90 days (checked Dec 30 2026). That puts M #34 of 101 coins we track for new supply (#1 = the most new supply).
+About +5.84% a year: that is how much MemeCore (M) supply changes over the next 12 months, with +1.44% in the next 90 days (checked Dec 30 2026). That puts M #35 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next M token unlock?
 
@@ -89,7 +89,7 @@ About 2.31B M is in circulation (checked Dec 30 2026). Over the next 90 days tha
 
 ### Does M have more new supply than PUMP, PIEVERSE or MORPHO?
 
-Over the next 90 days (checked Dec 30 2026): M +1.44%, PUMP −3.70%, PIEVERSE +23.25%, MORPHO +1.44%. M sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 30 2026): M +1.44%, PUMP −3.70%, PIEVERSE +33.51%, MORPHO +1.44%. M sits in the middle of these 4 coins.
 
 ## Where to read the rest of M
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # ether.fi (ETHFI) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/ethfi · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/ethfi · checked Jan 1 2027*
 
 ether.fi (ETHFI) supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 24 2026).
 
@@ -22,11 +22,11 @@ ether.fi (ETHFI) supply changes **0.00%** over the next 90 days and **0.00%** ov
 
 ether.fi's token has a fixed supply of 998.54M and made no new coins in 90 days. It bought back 6.45M ETHFI and paid out 10.77M to card users as cashback.
 
-Over the next 90 days ETHFI supply changes 0.00%; across a full year, 0.00%. That puts supply at 4.5/5 (flat), #81 of 102 for new supply.
+Over the next 90 days ETHFI supply changes 0.00%; across a full year, 0.00%. That puts supply at 4.5/5 (flat), #81 of 101 for new supply.
 
 ## Demand today
 
-People's appetite for ether.fi is **strong**: 4/5, ranked #11 of 111.
+People's appetite for ether.fi is **strong**: 4/5, ranked #11 of 110.
 
 Extra ether.fi demand detail for members stays on the live page.
 
@@ -57,10 +57,10 @@ Good for the price: More money in Cash. Bad for it: Users pull money. Now: ▲ u
 
 | Date | Money in ether.fi Cash |
 |---|---|
-| Sep 30 2026 | $242M |
 | Oct 31 2026 | $242M |
 | Nov 30 2026 | $237M |
-| Dec 28 2026 | $241M |
+| Dec 31 2026 | $264M |
+| Jan 1 2027 | $269M |
 
 *Checked Dec 24 2026*
 
@@ -72,7 +72,7 @@ As of Dec 24 2026, ether.fi (ETHFI) supply moves 0.00% in 90 days and 0.00% in a
 
 ### What is the ETHFI inflation rate in 2026?
 
-ether.fi (ETHFI) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 24 2026). That puts ETHFI #81 of 102 coins we track for new supply (#1 = the most new supply).
+ether.fi (ETHFI) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 24 2026). That puts ETHFI #81 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ETHFI token unlock?
 
@@ -90,9 +90,9 @@ Almost no new ETHFI reaches the market over the next 90 days (checked Dec 24 202
 
 ether.fi (ETHFI) has about 999M coins in circulation as of Dec 24 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does ETHFI have more new supply than VET, KCS or RAY?
+### Does ETHFI have more new supply than VET, KCS or FLR?
 
-Over the next 90 days (checked Dec 24 2026): ETHFI 0.00%, VET 0.00%, KCS 0.00%, RAY +0.12%. ETHFI sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 24 2026): ETHFI 0.00%, VET 0.00%, KCS 0.00%, FLR +0.98%. ETHFI sits in the middle of these 4 coins.
 
 ## Read more on ETHFI
 

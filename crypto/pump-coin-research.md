@@ -8,7 +8,7 @@ published:     true
 ---
 # Pump.fun (PUMP) Inflation Rate: −3.70% Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/pump — numbers checked Dec 30 2026*
+*Source: https://mrnasdog.com/research/pump — numbers checked Jan 1 2027*
 
 **−3.70%** in 90 days, **−1.51%** in a year: that is how fast Pump.fun (PUMP) supply changes as of Dec 30 2026.
 
@@ -93,7 +93,7 @@ Pump.fun (PUMP) has about 347B coins in circulation as of Dec 30 2026; the next 
 
 ### Does PUMP have more new supply than JST, M or PIEVERSE?
 
-Over the next 90 days (checked Dec 30 2026): PUMP −3.70%, JST −1.16%, M +1.44%, PIEVERSE +23.25%. PUMP has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 30 2026): PUMP −3.70%, JST −1.16%, M +1.44%, PIEVERSE +33.51%. PUMP has the least new supply of these 4 coins.
 
 ## Go deeper on Pump.fun
 

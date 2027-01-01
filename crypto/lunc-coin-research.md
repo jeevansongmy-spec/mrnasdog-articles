@@ -8,7 +8,7 @@ published:     true
 ---
 # Terra Luna Classic (LUNC) Supply & Demand: +0.13% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/lunc · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/lunc · checked Jan 1 2027*
 
 Terra Luna Classic (LUNC) supply changes **+0.13%** over the next 90 days and **+0.51%** over a year (checked Dec 26 2026).
 
@@ -58,11 +58,11 @@ Good for the price: Upgrades pass, USTC revives. Bad for it: Votes stall or fail
 
 Burns removed 13.24B LUNC in 90 days, yet LUNC's trading supply still rose 0.15% because even more coins left staking.
 
-Over the next 90 days LUNC supply changes +0.13%; across a full year, +0.51%. That puts supply at 3.5/5 (steady) (place 70 of 102).
+Over the next 90 days LUNC supply changes +0.13%; across a full year, +0.51%. That puts supply at 3.5/5 (steady) (place 70 of 101).
 
 ## LUNC demand
 
-People's appetite for Terra Luna Classic is **weak**: 2/5, ranked #60 of 111.
+People's appetite for Terra Luna Classic is **weak**: 2/5, ranked #59 of 110.
 
 Members get the rest of the Terra Luna Classic demand read on mrnasdog.com.
 
@@ -74,7 +74,7 @@ As of Dec 26 2026, Terra Luna Classic (LUNC) supply moves +0.13% in 90 days and 
 
 ### What is the LUNC inflation rate in 2026?
 
-Terra Luna Classic (LUNC) supply grows +0.51% over the next 12 months and +0.13% over the next 90 days (checked Dec 26 2026). That puts LUNC #70 of 102 coins we track for new supply (#1 = the most new supply).
+Terra Luna Classic (LUNC) supply grows +0.51% over the next 12 months and +0.13% over the next 90 days (checked Dec 26 2026). That puts LUNC #70 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LUNC token unlock?
 
@@ -92,9 +92,9 @@ In our count, about 22.3B new LUNC reaches the market over the next 90 days (che
 
 Terra Luna Classic (LUNC) has about 5.52T coins in circulation as of Dec 26 2026; the next 90 days change that by +0.13% (+0.51% over a year).
 
-### Does LUNC have more new supply than SENT, KITE or FET?
+### Does LUNC have more new supply than SENT, BEAM or KITE?
 
-Over the next 90 days (checked Dec 26 2026): LUNC +0.13%, SENT +44.72%, KITE +10.95%, FET +1.60%. LUNC has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 26 2026): LUNC +0.13%, SENT +44.72%, BEAM 0.00%, KITE +10.95%. LUNC sits in the middle of these 4 coins.
 
 ## Read more on LUNC
 

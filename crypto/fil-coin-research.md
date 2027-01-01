@@ -8,11 +8,11 @@ published:     true
 ---
 # Filecoin (FIL) Tokenomics: +2.57% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/fil (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/fil (checked Jan 1 2027)*
 
 As of Dec 23 2026, new Filecoin supply runs at **+2.57%** over 90 days and **+8.52%** over 12 months.
 
-- **Signal:** negative (Dec 28 2026)
+- **Signal:** negative (Jan 1 2027)
 - **Score:** 2.5/10 — supply 1/5, demand 1.5/5
 - **Supply growth:** +2.57% in 90 days · +8.52% in a year
 - **How much people want it:** very weak (1.5/5)
@@ -22,11 +22,11 @@ As of Dec 23 2026, new Filecoin supply runs at **+2.57%** over 90 days and **+8.
 
 Filecoin's launch vesting is over, but Protocol Labs and the Foundation still paid out 16.70M FIL in 90 days and shrinking storage freed 8.63M more, so supply grew about 3.49% against a small burn.
 
-New FIL: +2.57% in 90 days, +8.52% in a year. Supply score 1/5, "very heavy", #21 of 102 for new supply.
+New FIL: +2.57% in 90 days, +8.52% in a year. Supply score 1/5, "very heavy", #20 of 101 for new supply.
 
 ## Demand: how much people want FIL
 
-Filecoin demand: 1.5/5 (**very weak**), place #78 among 111 coins — interest today plus the buying that could come later.
+Filecoin demand: 1.5/5 (**very weak**), place #78 among 110 coins — interest today plus the buying that could come later.
 
 Extra Filecoin demand detail for members stays on the live page.
 
@@ -42,10 +42,10 @@ More data stored → price up · Storage keeps shrinking → price down. Now: �
 
 | Date | Storage capacity |
 |---|---|
-| Oct 31 2026 | 1.21 EiB |
 | Nov 30 2026 | 1.1 EiB |
 | Dec 22 2026 | 1.07 EiB |
-| Dec 28 2026 | 1.03 EiB |
+| Dec 31 2026 | 1.04 EiB |
+| Jan 1 2027 | 1.04 EiB |
 
 *Checked Dec 23 2026*
 
@@ -75,7 +75,7 @@ Filecoin (FIL) is inflationary right now: its supply changes +2.57% over the nex
 
 ### What is the FIL inflation rate in 2026?
 
-About +8.52% a year: that is how much Filecoin (FIL) supply changes over the next 12 months, with +2.57% in the next 90 days (checked Dec 23 2026). That puts FIL #21 of 102 coins we track for new supply (#1 = the most new supply).
+About +8.52% a year: that is how much Filecoin (FIL) supply changes over the next 12 months, with +2.57% in the next 90 days (checked Dec 23 2026). That puts FIL #20 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FIL token unlock?
 

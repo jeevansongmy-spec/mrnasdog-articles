@@ -8,7 +8,7 @@ published:     true
 ---
 # Is XDC Network (XDC) Inflationary? +3.80% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/xdc, updated Dec 28 2026*
+*From https://mrnasdog.com/research/xdc, updated Jan 1 2027*
 
 How much new XDC is coming? **+3.80%** in the next 90 days, **+4.04%** in the next year — checked Dec 23 2026.
 
@@ -22,11 +22,11 @@ How much new XDC is coming? **+3.80%** in the next 90 days, **+4.04%** in the ne
 
 XDC supply grew 4.51% in 90 days, mostly from a 1.00B XDC team reserve release on Oct 29 2026; the network reward is a fixed 5,000 XDC per epoch and nothing is burned.
 
-XDC Network adds +3.80% new supply in the next 90 days and +4.04% over a year — supply scores 0.5/5 (flooding), #19 of 102 for new supply.
+XDC Network adds +3.80% new supply in the next 90 days and +4.04% over a year — supply scores 0.5/5 (flooding), #17 of 101 for new supply.
 
 ## Who wants XDC Network right now
 
-Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want XDC now and how much buying could still come.
+Demand reads **low** (1/5), #89 of 110 coins we track — that is how much people want XDC now and how much buying could still come.
 
 A deeper XDC demand breakdown is on the page for members.
 
@@ -61,10 +61,10 @@ Good for the price: More dollars settle on XDC. Bad for it: Dollars leave XDC. T
 
 | Date | USDC |
 |---|---|
-| Sep 30 2026 | $57.7M |
 | Oct 31 2026 | $60.4M |
 | Nov 30 2026 | $57.5M |
-| Dec 28 2026 | $53.1M |
+| Dec 31 2026 | $53.1M |
+| Jan 1 2027 | $53M |
 
 *Checked Dec 23 2026*
 
@@ -76,7 +76,7 @@ XDC Network (XDC) is inflationary right now: its supply changes +3.80% over the 
 
 ### What is the XDC inflation rate in 2026?
 
-About +4.04% a year: that is how much XDC Network (XDC) supply changes over the next 12 months, with +3.80% in the next 90 days (checked Dec 23 2026). That puts XDC #19 of 102 coins we track for new supply (#1 = the most new supply).
+About +4.04% a year: that is how much XDC Network (XDC) supply changes over the next 12 months, with +3.80% in the next 90 days (checked Dec 23 2026). That puts XDC #17 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XDC token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 858M new XDC reaches the market over the next 90 days (check
 
 About 22.6B XDC is in circulation (checked Dec 23 2026). Over the next 90 days that changes +3.80%, and over a year +4.04%.
 
-### Does XDC have more new supply than LIT, BLIFE or ATOM?
+### Does XDC have more new supply than LIT, BLIFE or RENDER?
 
-Over the next 90 days (checked Dec 23 2026): XDC +3.80%, LIT +16.66%, BLIFE 0.00%, ATOM +2.50%. XDC sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): XDC +3.80%, LIT +16.66%, BLIFE 0.00%, RENDER +0.07%. XDC sits in the middle of these 4 coins.
 
 ## More on XDC Network
 

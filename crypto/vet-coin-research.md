@@ -8,11 +8,11 @@ published:     true
 ---
 # VeChain (VET) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/vet (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/vet (checked Jan 1 2027)*
 
 As of Dec 23 2026, new VeChain supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Signal today:** positive (Dec 28 2026)
+- **Signal today:** positive (Jan 1 2027)
 - **MrNasDog score:** 7/10 — supply 4.5/5, demand 2.5/5
 - **New coins:** 0.00% in 90 days · 0.00% in a year
 - **Demand:** modest (2.5/5)
@@ -22,7 +22,7 @@ As of Dec 23 2026, new VeChain supply runs at **0.00%** over 90 days and **0.00%
 
 VeChain cannot make new VET: stakers earn VTHO and fees burn VTHO, so the 85.99B VET supply did not move in 90 days, with 727.58M stolen VET frozen since 2020.
 
-New VET: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 93 of 102).
+New VET: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 93 of 101).
 
 ## Big wallets, votes and dates behind VET
 
@@ -61,7 +61,7 @@ Good for the price: Upgrades ship smoothly. Bad for it: Delays or bugs. Today: t
 
 ## Demand today
 
-VeChain demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
+VeChain demand: 2.5/5 (**modest**), place #47 among 110 coins — interest today plus the buying that could come later.
 
 Extra VeChain demand detail for members stays on the live page.
 
@@ -73,7 +73,7 @@ VeChain (VET) is flat, neither inflationary nor deflationary right now: its supp
 
 ### What is the VET inflation rate in 2026?
 
-About 0.00% a year: that is how much VeChain (VET) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 23 2026). That puts VET #93 of 102 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much VeChain (VET) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 23 2026). That puts VET #93 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VET token unlock?
 

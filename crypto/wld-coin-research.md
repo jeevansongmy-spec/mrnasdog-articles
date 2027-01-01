@@ -8,7 +8,7 @@ published:     true
 ---
 # Is World (WLD) Inflationary? +3.16% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/wld, updated Dec 30 2026*
+*From https://mrnasdog.com/research/wld, updated Jan 1 2027*
 
 How much new WLD is coming? **+3.16%** in the next 90 days, **+23.27%** in the next year — checked Dec 30 2026.
 
@@ -22,7 +22,7 @@ How much new WLD is coming? **+3.16%** in the next 90 days, **+23.27%** in the n
 
 World (WLD) is capped at 10B until 2038, but daily team and investor unlocks and Foundation payments lifted the circulating supply +4.20% in 90 days, with no buyback or burn against them.
 
-World adds +3.16% new supply in the next 90 days and +23.27% over a year — supply scores 0.5/5 (flooding) (place 18 of 101).
+World adds +3.16% new supply in the next 90 days and +23.27% over a year — supply scores 0.5/5 (flooding) (place 19 of 101).
 
 ## The things that move World
 
@@ -36,10 +36,10 @@ More humans verify → price up · Sign-ups stall → price down. Right now it p
 
 | Date | Orb-verified humans |
 |---|---|
-| Sep 29 2026 | 18.2 M people |
 | Oct 31 2026 | 18.2 M people |
 | Nov 30 2026 | 18.2 M people |
 | Dec 31 2026 | 18.2 M people |
+| Jan 1 2027 | 18.2 M people |
 
 *Checked Dec 30 2026*
 
@@ -60,7 +60,7 @@ Eightco holds about 302M WLD, flat since Jul 27 2026.
 
 ## Who wants World right now
 
-Demand reads **weak** (2/5), #58 of 110 coins we track — that is how much people want WLD now and how much buying could still come.
+Demand reads **weak** (2/5), #59 of 110 coins we track — that is how much people want WLD now and how much buying could still come.
 
 A deeper WLD demand breakdown is on the page for members.
 
@@ -72,7 +72,7 @@ World (WLD) is inflationary right now: its supply changes +3.16% over the next 9
 
 ### What is the WLD inflation rate in 2026?
 
-About +23.27% a year: that is how much World (WLD) supply changes over the next 12 months, with +3.16% in the next 90 days (checked Dec 30 2026). That puts WLD #18 of 101 coins we track for new supply (#1 = the most new supply).
+About +23.27% a year: that is how much World (WLD) supply changes over the next 12 months, with +3.16% in the next 90 days (checked Dec 30 2026). That puts WLD #19 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next WLD token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 122M new WLD reaches the market over the next 90 days (check
 
 About 3.86B WLD is in circulation (checked Dec 30 2026). Over the next 90 days that changes +3.16%, and over a year +23.27%.
 
-### Does WLD have more new supply than ALGO, DOT or BGB?
+### Does WLD have more new supply than ASTER, DOT or BGB?
 
-Over the next 90 days (checked Dec 30 2026): WLD +3.16%, ALGO +0.35%, DOT +0.80%, BGB 0.00%. WLD has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 30 2026): WLD +3.16%, ASTER +0.27%, DOT +0.80%, BGB 0.00%. WLD has the most new supply of these 4 coins.
 
 ## Read more on WLD
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # KuCoin Token (KCS) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/kcs (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/kcs (checked Jan 1 2027)*
 
 As of Dec 23 2026, new KuCoin Token supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 28 2026)
-- **Score:** 7/10 — supply 4.5/5, demand 2.5/5
+- **Long-run signal:** mixed (Jan 1 2027)
+- **Score:** 6.5/10 — supply 4.5/5, demand 2/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** weak (2/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Big wallets, votes and dates behind KCS
@@ -60,11 +60,11 @@ Users bring BTC in → price up · Users pull BTC out → price down. Now: ▼ d
 
 KuCoin's exchange token: no new coins, no burns in 2026, and a 47.5M KCS lock wallet that has not moved since 2022.
 
-New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 83 of 102).
+New KCS: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat" (place 83 of 101).
 
 ## KCS demand
 
-KuCoin Token demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
+KuCoin Token demand: 2/5 (**weak**), place #59 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the KuCoin Token demand read on mrnasdog.com.
 
@@ -76,7 +76,7 @@ KuCoin Token (KCS) is flat, neither inflationary nor deflationary right now: its
 
 ### What is the KCS inflation rate in 2026?
 
-About 0.00% a year: that is how much KuCoin Token (KCS) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 23 2026). That puts KCS #83 of 102 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much KuCoin Token (KCS) supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 23 2026). That puts KCS #83 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KCS token unlock?
 
@@ -94,9 +94,9 @@ Almost no new KCS reaches the market over the next 90 days (checked Dec 23 2026)
 
 About 140M KCS is in circulation (checked Dec 23 2026). Over the next 90 days that changes 0.00%, and over a year 0.00%.
 
-### Does KCS have more new supply than ETHFI, RAY or FLR?
+### Does KCS have more new supply than ETHFI, FLR or STX?
 
-Over the next 90 days (checked Dec 23 2026): KCS 0.00%, ETHFI 0.00%, RAY +0.12%, FLR +0.98%. KCS sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): KCS 0.00%, ETHFI 0.00%, FLR +0.98%, STX +1.23%. KCS sits in the middle of these 4 coins.
 
 ## Go deeper on KuCoin Token
 

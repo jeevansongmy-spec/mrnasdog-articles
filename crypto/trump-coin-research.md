@@ -8,7 +8,7 @@ published:     true
 ---
 # Official Trump (TRUMP) Inflation Rate: +23.52% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/trump — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/trump — numbers checked Jan 1 2027*
 
 **+23.52%** in 90 days, **+94.09%** in a year: that is how fast Official Trump (TRUMP) supply changes as of Dec 24 2026.
 
@@ -56,7 +56,7 @@ Expect +23.52% more TRUMP in 90 days (+94.09% over the year). On supply alone Of
 
 ## Who wants Official Trump right now
 
-How much do people want TRUMP? **weak** — 2 out of 5, #60 of 111.
+How much do people want TRUMP? **weak** — 2 out of 5, #59 of 110.
 
 (Members see more TRUMP demand detail on the page; it is not repeated here.)
 

@@ -8,14 +8,14 @@ published:     true
 ---
 # Starknet (STRK) Supply & Demand: +8.92% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/strk · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/strk · checked Jan 1 2027*
 
 Starknet (STRK) supply changes **+8.92%** over the next 90 days and **+18.87%** over a year (checked Dec 24 2026).
 
 - **Signal today:** negative (by the law of supply and demand)
-- **MrNasDog score:** 2.5/10 — supply 0/5, demand 2.5/5
+- **MrNasDog score:** 3/10 — supply 0/5, demand 3/5
 - **New coins:** +8.92% in 90 days · +18.87% in a year
-- **Demand:** modest (2.5/5)
+- **Demand:** moderate (3/5)
 - **Drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## Questions about STRK supply
@@ -26,7 +26,7 @@ As of Dec 24 2026, Starknet (STRK) supply moves +8.92% in 90 days and +18.87% in
 
 ### What is the STRK inflation rate in 2026?
 
-Starknet (STRK) supply grows +18.87% over the next 12 months and +8.92% over the next 90 days (checked Dec 24 2026). That puts STRK #10 of 102 coins we track for new supply (#1 = the most new supply).
+Starknet (STRK) supply grows +18.87% over the next 12 months and +8.92% over the next 90 days (checked Dec 24 2026). That puts STRK #9 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next STRK token unlock?
 
@@ -52,11 +52,11 @@ Over the next 90 days (checked Dec 24 2026): STRK +8.92%, ATOM +2.50%, NEXO 0.00
 
 Starknet's STRK added about 720M coins in 90 days, +8.92%: monthly contributor and investor unlocks, Foundation payouts, StarkWare's release and staking pay, with nothing burned.
 
-Over the next 90 days STRK supply changes +8.92%; across a full year, +18.87%. That puts supply at 0/5 (extreme) (place 10 of 102).
+Over the next 90 days STRK supply changes +8.92%; across a full year, +18.87%. That puts supply at 0/5 (extreme) (place 9 of 101).
 
 ## How strong is Starknet demand?
 
-People's appetite for Starknet is **modest**: 2.5/5, ranked #46 of 111.
+People's appetite for Starknet is **moderate**: 3/5, ranked #33 of 110.
 
 (Members see more STRK demand detail on the page; it is not repeated here.)
 

@@ -8,7 +8,7 @@ published:     true
 ---
 # Is BEAM Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/beam, updated Dec 30 2026*
+*From https://mrnasdog.com/research/beam, updated Jan 1 2027*
 
 How much new BEAM is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 30 2026.
 
@@ -26,7 +26,7 @@ BEAM is flat, neither inflationary nor deflationary right now: its supply change
 
 ### What is the BEAM inflation rate in 2026?
 
-About 0.00% a year: that is how much BEAM supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 30 2026). That puts BEAM #77 of 101 coins we track for new supply (#1 = the most new supply).
+About 0.00% a year: that is how much BEAM supply changes over the next 12 months, with 0.00% in the next 90 days (checked Dec 30 2026). That puts BEAM #78 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next BEAM token unlock?
 
@@ -52,7 +52,7 @@ Over the next 90 days (checked Dec 30 2026): BEAM 0.00%, LUNC +0.13%, KITE +10.9
 
 The coin of Beam's network: the Foundation burned 984.25M BEAM stolen in the Binance hack, so supply fell 1.71% in 90 days, with no new coins made.
 
-Beam adds 0.00% new supply in the next 90 days and 0.00% over a year — supply scores 4.5/5 (flat), #77 of 101 for new supply.
+Beam adds 0.00% new supply in the next 90 days and 0.00% over a year — supply scores 4.5/5 (flat), #78 of 101 for new supply.
 
 ## How strong is Beam demand?
 

@@ -8,11 +8,11 @@ published:     true
 ---
 # Arbitrum (ARB) Tokenomics: +4.46% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/arb (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/arb (checked Jan 1 2027)*
 
 As of Dec 23 2026, new Arbitrum supply runs at **+4.46%** over 90 days and **+4.78%** over 12 months.
 
-- **Signal:** negative (Dec 28 2026)
+- **Signal:** negative (Jan 1 2027)
 - **Score:** 5/10 — supply 0.5/5, demand 4.5/5
 - **Supply growth:** +4.46% in 90 days · +4.78% in a year
 - **How much people want it:** very strong (4.5/5)
@@ -26,7 +26,7 @@ New ARB: +4.46% in 90 days, +4.78% in a year. Supply score 0.5/5, "flooding".
 
 ## ARB demand
 
-Arbitrum demand: 4.5/5 (**very strong**), place #6 among 111 coins — interest today plus the buying that could come later.
+Arbitrum demand: 4.5/5 (**very strong**), place #6 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Arbitrum demand read on mrnasdog.com.
 
@@ -42,10 +42,10 @@ Robinhood Chain grows → price up · Robinhood Chain fades → price down. Toda
 
 | Date | Robinhood Chain TVL |
 |---|---|
-| Sep 30 2026 | $1.01B |
 | Oct 31 2026 | $1.09B |
 | Nov 30 2026 | $1B |
-| Dec 28 2026 | $1.02B |
+| Dec 31 2026 | $1.02B |
+| Jan 1 2027 | $1.03B |
 
 *Checked Dec 23 2026*
 
@@ -76,7 +76,7 @@ Arbitrum (ARB) is inflationary right now: its supply changes +4.46% over the nex
 
 ### What is the ARB inflation rate in 2026?
 
-About +4.78% a year: that is how much Arbitrum (ARB) supply changes over the next 12 months, with +4.46% in the next 90 days (checked Dec 23 2026). That puts ARB #15 of 102 coins we track for new supply (#1 = the most new supply).
+About +4.78% a year: that is how much Arbitrum (ARB) supply changes over the next 12 months, with +4.46% in the next 90 days (checked Dec 23 2026). That puts ARB #13 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ARB token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 321M new ARB reaches the market over the next 90 days (check
 
 About 7.21B ARB is in circulation (checked Dec 23 2026). Over the next 90 days that changes +4.46%, and over a year +4.78%.
 
-### Does ARB have more new supply than ETC, ONDO or GT?
+### Does ARB have more new supply than ICP, ETC or GT?
 
-Over the next 90 days (checked Dec 23 2026): ARB +4.46%, ETC +0.59%, ONDO +35.12%, GT −2.03%. ARB sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): ARB +4.46%, ICP +0.60%, ETC +0.59%, GT −2.03%. ARB has the most new supply of these 4 coins.
 
 ## Next steps for ARB
 

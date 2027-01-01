@@ -8,11 +8,11 @@ published:     true
 ---
 # Dogecoin (DOGE) Tokenomics: +0.78% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/doge (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/doge (checked Jan 1 2027)*
 
 As of Dec 27 2026, new Dogecoin supply runs at **+0.78%** over 90 days and **+3.17%** over 12 months.
 
-- **Signal:** mixed (Dec 28 2026)
+- **Signal:** mixed (Jan 1 2027)
 - **Score:** 5/10 — supply 1.5/5, demand 3.5/5
 - **Supply growth:** +0.78% in 90 days · +3.17% in a year
 - **How much people want it:** strong (3.5/5)
@@ -42,18 +42,18 @@ X Money now open to all US users, still no DOGE.
 
 ### • Robinhood's wallet
 
-Down 5.8B DOGE since Jan 2024; flat for 454 days.
+Down 5.8B DOGE since Jan 2024; flat for 458 days.
 
 Good for the price: Wallet grows. Bad for it: Wallet shrinks.
 
 | Date | Robinhood cold wallet |
 |---|---|
-| Sep 30 2026 | 27.2 B DOGE |
 | Oct 31 2026 | 27.2 B DOGE |
 | Nov 30 2026 | 27.2 B DOGE |
-| Dec 28 2026 | 27.2 B DOGE |
+| Dec 31 2026 | 27.2 B DOGE |
+| Jan 1 2027 | 27.2 B DOGE |
 
-*Checked Dec 27 2026*
+*Checked Dec 31 2026*
 
 ## How fast Dogecoin supply grows
 
@@ -63,7 +63,7 @@ New DOGE: +0.78% in 90 days, +3.17% in a year. Supply score 1.5/5, "meme coin".
 
 ## Demand today
 
-Dogecoin demand: 3.5/5 (**strong**), place #23 among 111 coins — interest today plus the buying that could come later.
+Dogecoin demand: 3.5/5 (**strong**), place #20 among 110 coins — interest today plus the buying that could come later.
 
 (Members see more DOGE demand detail on the page; it is not repeated here.)
 

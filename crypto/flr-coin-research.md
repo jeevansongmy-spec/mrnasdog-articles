@@ -8,7 +8,7 @@ published:     true
 ---
 # Flare (FLR) Inflation Rate: +0.98% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/flr — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/flr — numbers checked Jan 1 2027*
 
 **+0.98%** in 90 days, **+3.99%** in a year: that is how fast Flare (FLR) supply changes as of Dec 24 2026.
 
@@ -26,7 +26,7 @@ As of Dec 24 2026, Flare (FLR) supply moves +0.98% in 90 days and +3.99% in a ye
 
 ### What is the FLR inflation rate in 2026?
 
-Flare (FLR) supply grows +3.99% over the next 12 months and +0.98% over the next 90 days (checked Dec 24 2026). That puts FLR #43 of 102 coins we track for new supply (#1 = the most new supply).
+Flare (FLR) supply grows +3.99% over the next 12 months and +0.98% over the next 90 days (checked Dec 24 2026). That puts FLR #43 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FLR token unlock?
 
@@ -44,19 +44,19 @@ In our count, about 898M new FLR reaches the market over the next 90 days (check
 
 Flare (FLR) has about 88.2B coins in circulation as of Dec 24 2026; the next 90 days change that by +0.98% (+3.99% over a year).
 
-### Does FLR have more new supply than RAY, STX or PYTH?
+### Does FLR have more new supply than KCS, STX or RAY?
 
-Over the next 90 days (checked Dec 24 2026): FLR +0.98%, RAY +0.12%, STX +1.23%, PYTH 0.00%. FLR sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 24 2026): FLR +0.98%, KCS 0.00%, STX +1.23%, RAY +0.12%. FLR sits in the middle of these 4 coins.
 
 ## Supply: how much new FLR is coming
 
 Flare mints 3% a year and pays app users in rFLR. Three launch-era wallets also sent out 385M FLR this quarter: supply +1.43% in 90 days, about +0.98% next.
 
-Expect +0.98% more FLR in 90 days (+3.99% over the year). On supply alone Flare gets 2/5 — growing, #43 of 102 for new supply.
+Expect +0.98% more FLR in 90 days (+3.99% over the year). On supply alone Flare gets 2/5 — growing, #43 of 101 for new supply.
 
 ## Demand today
 
-How much do people want FLR? **weak** — 2 out of 5, #60 of 111.
+How much do people want FLR? **weak** — 2 out of 5, #59 of 110.
 
 (Members see more FLR demand detail on the page; it is not repeated here.)
 
@@ -72,10 +72,10 @@ More XRP comes in → price up · XRP leaves Flare → price down. Now: ▲ up s
 
 | Date | FXRP supply |
 |---|---|
-| Oct 31 2026 | 144 M FXRP |
 | Nov 30 2026 | 145 M FXRP |
 | Dec 15 2026 | 136 M FXRP |
-| Dec 28 2026 | 154 M FXRP |
+| Dec 31 2026 | 155 M FXRP |
+| Jan 1 2027 | 155 M FXRP |
 
 *Checked Dec 24 2026*
 

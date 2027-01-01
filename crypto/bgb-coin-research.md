@@ -8,11 +8,11 @@ published:     true
 ---
 # Bitget Token (BGB) Tokenomics: 0.00% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/bgb (checked Dec 31 2026)*
+*Originally published at https://mrnasdog.com/research/bgb (checked Jan 1 2027)*
 
 As of Dec 31 2026, new Bitget Token supply runs at **0.00%** over 90 days and **0.00%** over 12 months.
 
-- **Signal:** mixed (Dec 31 2026)
+- **Signal:** mixed (Jan 1 2027)
 - **Score:** 5.5/10 — supply 4.5/5, demand 1/5
 - **Supply growth:** 0.00% in 90 days · 0.00% in a year
 - **How much people want it:** low (1/5)
@@ -26,7 +26,7 @@ New BGB: 0.00% in 90 days, 0.00% in a year. Supply score 4.5/5, "flat".
 
 ## How strong is Bitget Token demand?
 
-Bitget Token demand: 1/5 (**low**), place #88 among 110 coins — interest today plus the buying that could come later.
+Bitget Token demand: 1/5 (**low**), place #89 among 110 coins — interest today plus the buying that could come later.
 
 A deeper BGB demand breakdown is on the page for members.
 

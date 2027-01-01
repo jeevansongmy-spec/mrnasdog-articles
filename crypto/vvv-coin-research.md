@@ -8,7 +8,7 @@ published:     true
 ---
 # Venice Token (VVV) Supply & Demand: +1.66% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/vvv · checked Dec 30 2026*
+*Live page: https://mrnasdog.com/research/vvv · checked Jan 1 2027*
 
 Venice Token (VVV) supply changes **+1.66%** over the next 90 days and **+5.86%** over a year (checked Dec 30 2026).
 
@@ -59,7 +59,7 @@ Good for the price: Growth reaches token. Bad for it: Equity keeps growth.
 
 About 1.87M VVV reached the market in 90 days, mostly team vesting, against 160K burned with Venice's revenue. The team streams end on Jan 27 2027.
 
-Over the next 90 days VVV supply changes +1.66%; across a full year, +5.86%. That puts supply at 1.5/5 (heavy), #29 of 101 for new supply.
+Over the next 90 days VVV supply changes +1.66%; across a full year, +5.86%. That puts supply at 1.5/5 (heavy), #30 of 101 for new supply.
 
 ## Who wants Venice Token right now
 
@@ -75,7 +75,7 @@ As of Dec 30 2026, Venice Token (VVV) supply moves +1.66% in 90 days and +5.86% 
 
 ### What is the VVV inflation rate in 2026?
 
-Venice Token (VVV) supply grows +5.86% over the next 12 months and +1.66% over the next 90 days (checked Dec 30 2026). That puts VVV #29 of 101 coins we track for new supply (#1 = the most new supply).
+Venice Token (VVV) supply grows +5.86% over the next 12 months and +1.66% over the next 90 days (checked Dec 30 2026). That puts VVV #30 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next VVV token unlock?
 

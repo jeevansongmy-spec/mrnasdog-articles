@@ -8,11 +8,11 @@ published:     true
 ---
 # Cosmos Hub (ATOM) Tokenomics: +2.50% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/atom (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/atom (checked Jan 1 2027)*
 
 As of Dec 23 2026, new Cosmos Hub supply runs at **+2.50%** over 90 days and **+10.53%** over 12 months.
 
-- **Long-run signal:** negative (Dec 28 2026)
+- **Long-run signal:** negative (Jan 1 2027)
 - **Score:** 3/10 — supply 1/5, demand 2/5
 - **New supply:** +2.50% in 90 days · +10.53% in a year
 - **Demand:** weak (2/5)
@@ -64,11 +64,11 @@ Staker reward vote now set for early 2027.
 
 Cosmos Hub pays stakers about 16.35M new ATOM every 90 days and burns almost none. A Dec 11 2026 vote cut the rate back to 10% a year; supply still grows about 2.5% a quarter.
 
-New ATOM: +2.50% in 90 days, +10.53% in a year. Supply score 1/5, "very heavy" (place 22 of 102).
+New ATOM: +2.50% in 90 days, +10.53% in a year. Supply score 1/5, "very heavy" (place 21 of 101).
 
 ## Demand today
 
-Cosmos Hub demand: 2/5 (**weak**), place #60 among 111 coins — interest today plus the buying that could come later.
+Cosmos Hub demand: 2/5 (**weak**), place #59 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Cosmos Hub demand read on mrnasdog.com.
 
@@ -80,7 +80,7 @@ Cosmos Hub (ATOM) is inflationary right now: its supply changes +2.50% over the 
 
 ### What is the ATOM inflation rate in 2026?
 
-About +10.53% a year: that is how much Cosmos Hub (ATOM) supply changes over the next 12 months, with +2.50% in the next 90 days (checked Dec 23 2026). That puts ATOM #22 of 102 coins we track for new supply (#1 = the most new supply).
+About +10.53% a year: that is how much Cosmos Hub (ATOM) supply changes over the next 12 months, with +2.50% in the next 90 days (checked Dec 23 2026). That puts ATOM #21 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ATOM token unlock?
 
@@ -98,9 +98,9 @@ In our count, about 13.7M new ATOM reaches the market over the next 90 days (che
 
 About 549M ATOM is in circulation (checked Dec 23 2026). Over the next 90 days that changes +2.50%, and over a year +10.53%.
 
-### Does ATOM have more new supply than BLIFE, STRK or NEXO?
+### Does ATOM have more new supply than RENDER, STRK or NEXO?
 
-Over the next 90 days (checked Dec 23 2026): ATOM +2.50%, BLIFE 0.00%, STRK +8.92%, NEXO 0.00%. ATOM sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): ATOM +2.50%, RENDER +0.07%, STRK +8.92%, NEXO 0.00%. ATOM sits in the middle of these 4 coins.
 
 ## Where to read the rest of ATOM
 

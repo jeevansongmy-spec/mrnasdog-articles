@@ -8,7 +8,7 @@ published:     true
 ---
 # Chainlink (LINK) Supply & Demand: +2.44% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/link · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/link · checked Jan 1 2027*
 
 Chainlink (LINK) supply changes **+2.44%** over the next 90 days and **+9.00%** over a year (checked Dec 27 2026).
 
@@ -22,11 +22,11 @@ Chainlink (LINK) supply changes **+2.44%** over the next 90 days and **+9.00%** 
 
 Chainlink's 1B LINK is fixed, but the team still releases about 70M a year: 30M LINK in the last 90 days (+3.86%) and about 19M (+2.44%) expected in the next.
 
-Over the next 90 days LINK supply changes +2.44%; across a full year, +9.00%. That puts supply at 1/5 (very heavy) (place 23 of 102).
+Over the next 90 days LINK supply changes +2.44%; across a full year, +9.00%. That puts supply at 1/5 (very heavy) (place 22 of 101).
 
 ## Demand: how much people want LINK
 
-People's appetite for Chainlink is **very strong**: 4.5/5, ranked #6 of 111.
+People's appetite for Chainlink is **very strong**: 4.5/5, ranked #6 of 110.
 
 Members get the rest of the Chainlink demand read on mrnasdog.com.
 
@@ -76,7 +76,7 @@ As of Dec 27 2026, Chainlink (LINK) supply moves +2.44% in 90 days and +9.00% in
 
 ### What is the LINK inflation rate in 2026?
 
-Chainlink (LINK) supply grows +9.00% over the next 12 months and +2.44% over the next 90 days (checked Dec 27 2026). That puts LINK #23 of 102 coins we track for new supply (#1 = the most new supply).
+Chainlink (LINK) supply grows +9.00% over the next 12 months and +2.44% over the next 90 days (checked Dec 27 2026). That puts LINK #22 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next LINK token unlock?
 
@@ -96,7 +96,7 @@ Chainlink (LINK) has about 778M coins in circulation as of Dec 27 2026; the next
 
 ### Does LINK have more new supply than XMR, ADA or XLM?
 
-Over the next 90 days (checked Dec 27 2026): LINK +2.44%, XMR +0.21%, ADA +0.29%, XLM +2.25%. LINK has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 27 2026): LINK +2.44%, XMR +0.21%, ADA +0.29%, XLM +2.15%. LINK has the most new supply of these 4 coins.
 
 ## Next steps for LINK
 

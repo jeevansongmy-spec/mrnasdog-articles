@@ -8,11 +8,11 @@ published:     true
 ---
 # Aerodrome (AERO) Tokenomics: +5.84% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/aero (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/aero (checked Jan 1 2027)*
 
 As of Dec 24 2026, new Aerodrome supply runs at **+5.84%** over 90 days and **+23.68%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 28 2026)
+- **Long-run signal:** mixed (Jan 1 2027)
 - **Score:** 4.5/10 — supply 0.5/5, demand 4/5
 - **New supply:** +5.84% in 90 days · +23.68% in a year
 - **Demand:** strong (4/5)
@@ -60,11 +60,11 @@ Aero pools handled about 59% of Base trading in 30 days
 
 Aero pays its trading pools in new AERO, far more than its fund buys back. Free supply rose 3.35% in 90 days, and about 5.84% more is due in the next 90.
 
-New AERO: +5.84% in 90 days, +23.68% in a year. Supply score 0.5/5, "flooding" (place 12 of 102).
+New AERO: +5.84% in 90 days, +23.68% in a year. Supply score 0.5/5, "flooding" (place 11 of 101).
 
 ## How strong is Aerodrome demand?
 
-Aerodrome demand: 4/5 (**strong**), place #11 among 111 coins — interest today plus the buying that could come later.
+Aerodrome demand: 4/5 (**strong**), place #11 among 110 coins — interest today plus the buying that could come later.
 
 A deeper AERO demand breakdown is on the page for members.
 
@@ -76,7 +76,7 @@ Aerodrome (AERO) is inflationary right now: its supply changes +5.84% over the n
 
 ### What is the AERO inflation rate in 2026?
 
-About +23.68% a year: that is how much Aerodrome (AERO) supply changes over the next 12 months, with +5.84% in the next 90 days (checked Dec 24 2026). That puts AERO #12 of 102 coins we track for new supply (#1 = the most new supply).
+About +23.68% a year: that is how much Aerodrome (AERO) supply changes over the next 12 months, with +5.84% in the next 90 days (checked Dec 24 2026). That puts AERO #11 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next AERO token unlock?
 

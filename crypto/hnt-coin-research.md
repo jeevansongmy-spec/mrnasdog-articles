@@ -8,12 +8,12 @@ published:     true
 ---
 # Helium (HNT) Supply & Demand: +8.65% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/hnt · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/hnt · checked Jan 1 2027*
 
 Helium (HNT) supply changes **+8.65%** over the next 90 days and **+32.97%** over a year (checked Dec 25 2026).
 
 - **Long-run signal:** negative (by the law of supply and demand)
-- **Score:** 1/10 — supply 0.5/5, demand 0.5/5
+- **Score:** 0.5/10 — supply 0/5, demand 0.5/5
 - **New supply:** +8.65% in 90 days · +32.97% in a year
 - **Demand:** very low (0.5/5)
 - **Price drivers:** 0 ▲ price up · 1 ▼ price down
@@ -22,7 +22,7 @@ Helium (HNT) supply changes **+8.65%** over the next 90 days and **+32.97%** ove
 
 Helium mints 196,000 HNT a day for Nova Labs' growth fund on top of network pay, while the burn takes back about 8%. Supply up 8.65% in 90 days.
 
-Over the next 90 days HNT supply changes +8.65%; across a full year, +32.97%. That puts supply at 0.5/5 (flooding).
+Over the next 90 days HNT supply changes +8.65%; across a full year, +32.97%. That puts supply at 0/5 (extreme).
 
 ## HNT price drivers
 
@@ -62,7 +62,7 @@ Good for the price: Plan wins carriers. Bad for it: Plan stalls.
 
 ## How strong is Helium demand?
 
-People's appetite for Helium is **very low**: 0.5/5, ranked #98 of 111.
+People's appetite for Helium is **very low**: 0.5/5, ranked #97 of 110.
 
 Extra Helium demand detail for members stays on the live page.
 
@@ -74,7 +74,7 @@ As of Dec 25 2026, Helium (HNT) supply moves +8.65% in 90 days and +32.97% in a 
 
 ### What is the HNT inflation rate in 2026?
 
-Helium (HNT) supply grows +32.97% over the next 12 months and +8.65% over the next 90 days (checked Dec 25 2026). That puts HNT #11 of 102 coins we track for new supply (#1 = the most new supply).
+Helium (HNT) supply grows +32.97% over the next 12 months and +8.65% over the next 90 days (checked Dec 25 2026). That puts HNT #10 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next HNT token unlock?
 

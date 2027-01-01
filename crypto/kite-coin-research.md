@@ -8,7 +8,7 @@ published:     true
 ---
 # Is KITE Inflationary? +10.95% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/kite, updated Dec 28 2026*
+*From https://mrnasdog.com/research/kite, updated Jan 1 2027*
 
 How much new KITE is coming? **+10.95%** in the next 90 days, **+97.37%** in the next year — checked Dec 25 2026.
 
@@ -22,11 +22,11 @@ How much new KITE is coming? **+10.95%** in the next 90 days, **+97.37%** in the
 
 Kite is a payment network for AI agents. All 10B KITE already exist and 2.99B circulate. Supply grew 15.97% in 90 days from unlocks, and about 326.91M KITE more is planned by March 2027.
 
-Kite adds +10.95% new supply in the next 90 days and +97.37% over a year — supply scores 0/5 (extreme) (place 9 of 102).
+Kite adds +10.95% new supply in the next 90 days and +97.37% over a year — supply scores 0/5 (extreme) (place 8 of 101).
 
 ## Demand today
 
-Demand reads **low** (1/5), #90 of 111 coins we track — that is how much people want KITE now and how much buying could still come.
+Demand reads **low** (1/5), #89 of 110 coins we track — that is how much people want KITE now and how much buying could still come.
 
 A deeper KITE demand breakdown is on the page for members.
 
@@ -45,7 +45,7 @@ Kite had only 88 transactions on Dec 24 2026, then restarted.
 | Dec 21 2026 | 21,456 txs |
 | Dec 22 2026 | 19,454 txs |
 | Dec 23 2026 | 14,314 txs |
-| Dec 26 2026 | 11,814 txs |
+| Dec 30 2026 | 103 txs |
 
 *Checked Dec 25 2026*
 
@@ -76,7 +76,7 @@ KITE is inflationary right now: its supply changes +10.95% over the next 90 days
 
 ### What is the KITE inflation rate in 2026?
 
-About +97.37% a year: that is how much KITE supply changes over the next 12 months, with +10.95% in the next 90 days (checked Dec 25 2026). That puts KITE #9 of 102 coins we track for new supply (#1 = the most new supply).
+About +97.37% a year: that is how much KITE supply changes over the next 12 months, with +10.95% in the next 90 days (checked Dec 25 2026). That puts KITE #8 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next KITE token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 327M new KITE reaches the market over the next 90 days (chec
 
 About 2.99B KITE is in circulation (checked Dec 25 2026). Over the next 90 days that changes +10.95%, and over a year +97.37%.
 
-### Does KITE have more new supply than LUNC, FET or PENGU?
+### Does KITE have more new supply than BEAM, FET or PENGU?
 
-Over the next 90 days (checked Dec 25 2026): KITE +10.95%, LUNC +0.13%, FET +1.60%, PENGU +1.52%. KITE has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 25 2026): KITE +10.95%, BEAM 0.00%, FET +1.60%, PENGU +1.52%. KITE has the most new supply of these 4 coins.
 
 ## More on Kite
 

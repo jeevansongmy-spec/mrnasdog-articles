@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Mantle (MNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/mnt, updated Dec 31 2026*
+*From https://mrnasdog.com/research/mnt, updated Jan 1 2027*
 
 How much new MNT is coming? **0.00%** in the next 90 days, **+1.78%** in the next year — checked Dec 31 2026.
 

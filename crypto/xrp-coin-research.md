@@ -8,7 +8,7 @@ published:     true
 ---
 # XRP Supply & Demand: +1.41% New Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/xrp · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/xrp · checked Jan 1 2027*
 
 XRP supply changes **+1.41%** over the next 90 days and **+5.65%** over a year (checked Dec 26 2026).
 
@@ -30,12 +30,12 @@ Besides supply and demand, we track 3 price drivers for XRP: 0 ▲ and 2 ▼ rig
 
 | Date | Ripple escrow |
 |---|---|
-| Sep 30 2026 | 31.7 B XRP |
 | Oct 31 2026 | 31.4 B XRP |
 | Nov 30 2026 | 31.1 B XRP |
-| Dec 28 2026 | 30.8 B XRP |
+| Dec 31 2026 | 30.8 B XRP |
+| Jan 1 2027 | 30.8 B XRP |
 
-*Checked Dec 28 2026*
+*Checked Jan 1 2027*
 
 ### ▼ US crypto law
 
@@ -75,11 +75,11 @@ ETFs hold more → price up · ETFs hold less → price down. Today: the price-d
 
 No XRP is ever minted, but Ripple paid 882M XRP out of its wallets in 90 days, lifting supply 1.38%. It still holds 30.8B XRP in escrow, with 1B opening each month.
 
-Over the next 90 days XRP supply changes +1.41%; across a full year, +5.65%. That puts supply at 1.5/5 (heavy) (place 38 of 102).
+Over the next 90 days XRP supply changes +1.41%; across a full year, +5.65%. That puts supply at 1.5/5 (heavy) (place 37 of 101).
 
 ## How strong is XRP demand?
 
-People's appetite for XRP is **strong**: 4/5, ranked #11 of 111.
+People's appetite for XRP is **strong**: 4/5, ranked #11 of 110.
 
 (Members see more XRP demand detail on the page; it is not repeated here.)
 
@@ -91,7 +91,7 @@ As of Dec 26 2026, XRP supply moves +1.41% in 90 days and +5.65% in a year, so X
 
 ### What is the XRP inflation rate in 2026?
 
-XRP supply grows +5.65% over the next 12 months and +1.41% over the next 90 days (checked Dec 26 2026). That puts XRP #38 of 102 coins we track for new supply (#1 = the most new supply).
+XRP supply grows +5.65% over the next 12 months and +1.41% over the next 90 days (checked Dec 26 2026). That puts XRP #37 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next XRP token unlock?
 

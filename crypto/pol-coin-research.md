@@ -8,11 +8,11 @@ published:     true
 ---
 # Polygon (POL) Tokenomics: +0.18% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/pol (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/pol (checked Jan 1 2027)*
 
 As of Dec 23 2026, new Polygon supply runs at **+0.18%** over 90 days and **+0.76%** over 12 months.
 
-- **Long-run signal:** mixed (Dec 28 2026)
+- **Long-run signal:** mixed (Jan 1 2027)
 - **Score:** 6/10 — supply 3.5/5, demand 2.5/5
 - **New supply:** +0.18% in 90 days · +0.76% in a year
 - **Demand:** modest (2.5/5)
@@ -36,10 +36,10 @@ Dollars on Polygon grew about 2.5x since 2024, slipping since May.
 
 | Date | USD stablecoins on Polygon |
 |---|---|
-| Sep 30 2026 | $3.42B |
 | Oct 31 2026 | $3.34B |
 | Nov 30 2026 | $3.34B |
-| Dec 28 2026 | $2.88B |
+| Dec 31 2026 | $2.85B |
+| Jan 1 2027 | $2.87B |
 
 *Checked Dec 23 2026*
 
@@ -64,7 +64,7 @@ Good for the price: Payments wins lift POL. Bad for it: Value skips POL holders.
 
 ## Demand today
 
-Polygon demand: 2.5/5 (**modest**), place #46 among 111 coins — interest today plus the buying that could come later.
+Polygon demand: 2.5/5 (**modest**), place #47 among 110 coins — interest today plus the buying that could come later.
 
 Extra Polygon demand detail for members stays on the live page.
 
@@ -76,7 +76,7 @@ Polygon (POL) is inflationary right now: its supply changes +0.18% over the next
 
 ### What is the POL inflation rate in 2026?
 
-About +0.76% a year: that is how much Polygon (POL) supply changes over the next 12 months, with +0.18% in the next 90 days (checked Dec 23 2026). That puts POL #68 of 102 coins we track for new supply (#1 = the most new supply).
+About +0.76% a year: that is how much Polygon (POL) supply changes over the next 12 months, with +0.18% in the next 90 days (checked Dec 23 2026). That puts POL #68 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next POL token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 52.5M new POL reaches the market over the next 90 days (chec
 
 About 10.6B POL is in circulation (checked Dec 23 2026). Over the next 90 days that changes +0.18%, and over a year +0.76%.
 
-### Does POL have more new supply than RENDER, LIT or XDC?
+### Does POL have more new supply than MNT, LIT or XDC?
 
-Over the next 90 days (checked Dec 23 2026): POL +0.18%, RENDER +0.02%, LIT +16.66%, XDC +3.80%. POL sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): POL +0.18%, MNT 0.00%, LIT +16.66%, XDC +3.80%. POL sits in the middle of these 4 coins.
 
 ## Next steps for POL
 

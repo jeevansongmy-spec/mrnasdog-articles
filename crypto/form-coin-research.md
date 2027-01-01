@@ -8,7 +8,7 @@ published:     true
 ---
 # Four (FORM) Inflation Rate: +0.01% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/form — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/form — numbers checked Jan 1 2027*
 
 **+0.01%** in 90 days, **+0.04%** in a year: that is how fast Four (FORM) supply changes as of Dec 28 2026.
 
@@ -45,10 +45,10 @@ Good for the price: More trading. Bad for it: Less trading. Now: ▼ down side.
 
 | Date | 30-day volume |
 |---|---|
-| Sep 30 2026 | $33.4M |
 | Oct 31 2026 | $21.8M |
 | Nov 30 2026 | $19.6M |
-| Dec 29 2026 | $17.6M |
+| Dec 31 2026 | $18M |
+| Jan 1 2027 | $18.6M |
 
 *Checked Dec 28 2026*
 
@@ -56,11 +56,11 @@ Good for the price: More trading. Bad for it: Less trading. Now: ▼ down side.
 
 Four's FORM pays no new coins. Monthly team payouts and old-coin swaps added 38,303 in 90 days, and no buyback ran, so supply grew 0.01%.
 
-Expect +0.01% more FORM in 90 days (+0.04% over the year). On supply alone Four gets 3.5/5 — steady, #76 of 102 for new supply.
+Expect +0.01% more FORM in 90 days (+0.04% over the year). On supply alone Four gets 3.5/5 — steady, #76 of 101 for new supply.
 
 ## Demand: how much people want FORM
 
-How much do people want FORM? **minimal** — 0 out of 5, #106 of 111.
+How much do people want FORM? **minimal** — 0 out of 5, #106 of 110.
 
 The members-only part of FORM's demand section is not included.
 
@@ -72,7 +72,7 @@ As of Dec 28 2026, Four (FORM) supply moves +0.01% in 90 days and +0.04% in a ye
 
 ### What is the FORM inflation rate in 2026?
 
-Four (FORM) supply grows +0.04% over the next 12 months and +0.01% over the next 90 days (checked Dec 28 2026). That puts FORM #76 of 102 coins we track for new supply (#1 = the most new supply).
+Four (FORM) supply grows +0.04% over the next 12 months and +0.01% over the next 90 days (checked Dec 28 2026). That puts FORM #76 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next FORM token unlock?
 

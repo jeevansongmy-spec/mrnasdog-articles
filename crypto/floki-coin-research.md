@@ -8,11 +8,11 @@ published:     true
 ---
 # FLOKI Tokenomics: −0.01% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/floki (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/floki (checked Jan 1 2027)*
 
 As of Dec 28 2026, new Floki supply runs at **−0.01%** over 90 days and **−0.06%** over 12 months.
 
-- **Signal today:** negative (Dec 28 2026)
+- **Signal today:** negative (Jan 1 2027)
 - **MrNasDog score:** 3/10 — supply 1.5/5, demand 1.5/5
 - **New coins:** −0.01% in 90 days · −0.06% in a year
 - **Demand:** very weak (1.5/5)
@@ -63,7 +63,7 @@ More ways for big buyers → price up · Delistings → price down.
 
 ## How strong is Floki demand?
 
-Floki demand: 1.5/5 (**very weak**), place #78 among 111 coins — interest today plus the buying that could come later.
+Floki demand: 1.5/5 (**very weak**), place #78 among 110 coins — interest today plus the buying that could come later.
 
 Extra Floki demand detail for members stays on the live page.
 
@@ -93,9 +93,9 @@ Almost no new FLOKI reaches the market over the next 90 days (checked Dec 28 202
 
 About 9.64T FLOKI is in circulation (checked Dec 28 2026). Over the next 90 days that changes −0.01%, and over a year −0.06%.
 
-### Does FLOKI have more new supply than CAP, JTO or PONS?
+### Does FLOKI have more new supply than OP, CAP or JTO?
 
-Over the next 90 days (checked Dec 28 2026): FLOKI −0.01%, CAP 0.00%, JTO −0.01%, PONS −1.90%. FLOKI sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 28 2026): FLOKI −0.01%, OP +0.23%, CAP +3.85%, JTO −0.01%. FLOKI has the least new supply of these 4 coins.
 
 ## More on Floki
 

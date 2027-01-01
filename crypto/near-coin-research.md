@@ -8,7 +8,7 @@ published:     true
 ---
 # NEAR Protocol (NEAR) Inflation Rate: +0.60% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/near — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/near — numbers checked Jan 1 2027*
 
 **+0.60%** in 90 days, **+2.45%** in a year: that is how fast NEAR Protocol (NEAR) supply changes as of Dec 28 2026.
 
@@ -22,11 +22,11 @@ published:     true
 
 NEAR makes about 89,200 new coins a day and burns about 1% of that. Supply grew 0.60% in 90 days. A voted cut in new coins is planned for around Feb 16 2027.
 
-Expect +0.60% more NEAR in 90 days (+2.45% over the year). On supply alone NEAR Protocol gets 2.5/5 — moderate, #51 of 102 for new supply.
+Expect +0.60% more NEAR in 90 days (+2.45% over the year). On supply alone NEAR Protocol gets 2.5/5 — moderate, #51 of 101 for new supply.
 
 ## Who wants NEAR Protocol right now
 
-How much do people want NEAR? **strong** — 4 out of 5, #11 of 111.
+How much do people want NEAR? **strong** — 4 out of 5, #11 of 110.
 
 (Members see more NEAR demand detail on the page; it is not repeated here.)
 
@@ -77,7 +77,7 @@ As of Dec 28 2026, NEAR Protocol (NEAR) supply moves +0.60% in 90 days and +2.45
 
 ### What is the NEAR inflation rate in 2026?
 
-NEAR Protocol (NEAR) supply grows +2.45% over the next 12 months and +0.60% over the next 90 days (checked Dec 28 2026). That puts NEAR #51 of 102 coins we track for new supply (#1 = the most new supply).
+NEAR Protocol (NEAR) supply grows +2.45% over the next 12 months and +0.60% over the next 90 days (checked Dec 28 2026). That puts NEAR #51 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next NEAR token unlock?
 

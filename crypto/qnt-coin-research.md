@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Quant (QNT) Inflationary? 0.00% Supply in 90 Days
 
-*From https://mrnasdog.com/research/qnt, updated Dec 30 2026*
+*From https://mrnasdog.com/research/qnt, updated Jan 1 2027*
 
 How much new QNT is coming? **0.00%** in the next 90 days, **0.00%** in the next year — checked Dec 30 2026.
 
@@ -26,7 +26,7 @@ Quant adds 0.00% new supply in the next 90 days and 0.00% over a year — supply
 
 ## How strong is Quant demand?
 
-Demand reads **very weak** (1.5/5), #77 of 110 coins we track — that is how much people want QNT now and how much buying could still come.
+Demand reads **very weak** (1.5/5), #78 of 110 coins we track — that is how much people want QNT now and how much buying could still come.
 
 The members-only part of QNT's demand section is not included.
 
@@ -42,10 +42,10 @@ Good for the price: Coins stay put. Bad for it: Coins leave wallets. Today: the 
 
 | Date | Wallet 0x48E9 | Wallet 0x8266 |
 |---|---|---|
-| Oct 31 2026 | 600 K QNT | 600 K QNT |
 | Nov 29 2026 | 600 K QNT | — |
 | Nov 30 2026 | 600 K QNT | 600 K QNT |
 | Dec 31 2026 | 600 K QNT | 600 K QNT |
+| Jan 1 2027 | 600 K QNT | 600 K QNT |
 
 *Checked Dec 30 2026*
 

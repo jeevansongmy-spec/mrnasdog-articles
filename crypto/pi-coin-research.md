@@ -8,21 +8,21 @@ published:     true
 ---
 # Is Pi Network (PI) Inflationary? +3.94% New Supply in 90 Days
 
-*From https://mrnasdog.com/research/pi, updated Dec 28 2026*
+*From https://mrnasdog.com/research/pi, updated Jan 1 2027*
 
 How much new PI is coming? **+3.94%** in the next 90 days, **+15.98%** in the next year — checked Dec 23 2026.
 
 - **Signal today:** negative for Pi Network
-- **MrNasDog score:** 2.5/10 — supply 0.5/5, demand 2/5
+- **MrNasDog score:** 3/10 — supply 0.5/5, demand 2.5/5
 - **New coins:** +3.94% in 90 days · +15.98% in a year
-- **Demand:** weak (2/5)
+- **Demand:** modest (2.5/5)
 - **Drivers:** 0 ▲ price up · 1 ▼ price down
 
 ## How fast Pi Network supply grows
 
 Pi Network created all 100B PI at the start. Supply grows as mined PI migrates on-chain and team wallets pay out: +4.01% in 90 days, with 48.65B PI still in the mining pool.
 
-Pi Network adds +3.94% new supply in the next 90 days and +15.98% over a year — supply scores 0.5/5 (flooding), #17 of 102 for new supply.
+Pi Network adds +3.94% new supply in the next 90 days and +15.98% over a year — supply scores 0.5/5 (flooding), #15 of 101 for new supply.
 
 ## Big wallets, votes and dates behind PI
 
@@ -68,7 +68,7 @@ Good for the price: Real uses go live. Bad for it: Upgrades bring no use.
 
 ## Who wants Pi Network right now
 
-Demand reads **weak** (2/5), #60 of 111 coins we track — that is how much people want PI now and how much buying could still come.
+Demand reads **modest** (2.5/5), #47 of 110 coins we track — that is how much people want PI now and how much buying could still come.
 
 (Members see more PI demand detail on the page; it is not repeated here.)
 
@@ -80,7 +80,7 @@ Pi Network (PI) is inflationary right now: its supply changes +3.94% over the ne
 
 ### What is the PI inflation rate in 2026?
 
-About +15.98% a year: that is how much Pi Network (PI) supply changes over the next 12 months, with +3.94% in the next 90 days (checked Dec 23 2026). That puts PI #17 of 102 coins we track for new supply (#1 = the most new supply).
+About +15.98% a year: that is how much Pi Network (PI) supply changes over the next 12 months, with +3.94% in the next 90 days (checked Dec 23 2026). That puts PI #15 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next PI token unlock?
 
@@ -98,9 +98,9 @@ In our count, about 458M new PI reaches the market over the next 90 days (checke
 
 About 11.5B PI is in circulation (checked Dec 23 2026). Over the next 90 days that changes +3.94%, and over a year +15.98%.
 
-### Does PI have more new supply than MNT, NIGHT or RENDER?
+### Does PI have more new supply than JUP, MNT or POL?
 
-Over the next 90 days (checked Dec 23 2026): PI +3.94%, MNT 0.00%, NIGHT 0.00%, RENDER +0.02%. PI has the most new supply of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): PI +3.94%, JUP −0.01%, MNT 0.00%, POL +0.18%. PI has the most new supply of these 4 coins.
 
 ## Where to read the rest of PI
 

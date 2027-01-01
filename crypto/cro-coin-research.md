@@ -8,7 +8,7 @@ published:     true
 ---
 # Cronos (CRO) Supply & Demand: −8.43% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/cro · checked Dec 29 2026*
+*Live page: https://mrnasdog.com/research/cro · checked Jan 1 2027*
 
 Cronos (CRO) supply changes **−8.43%** over the next 90 days and **−8.45%** over a year (checked Dec 29 2026).
 
@@ -111,9 +111,9 @@ In our count, about 21.3M new CRO reaches the market over the next 90 days (chec
 
 Cronos (CRO) has about 53.2B coins in circulation as of Dec 29 2026; the next 90 days change that by −8.43% (−8.45% over a year).
 
-### Does CRO have more new supply than SHIB, ENA or PEPE?
+### Does CRO have more new supply than VVV, QNT or ENA?
 
-Over the next 90 days (checked Dec 29 2026): CRO −8.43%, SHIB 0.00%, ENA +2.07%, PEPE 0.00%. CRO has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 29 2026): CRO −8.43%, VVV +1.66%, QNT 0.00%, ENA +2.07%. CRO has the least new supply of these 4 coins.
 
 ## Read more on CRO
 

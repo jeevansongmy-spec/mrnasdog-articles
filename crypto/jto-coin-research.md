@@ -8,11 +8,11 @@ published:     true
 ---
 # Jito (JTO) Tokenomics: −0.01% Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/jto (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/jto (checked Jan 1 2027)*
 
 As of Dec 27 2026, new Jito supply runs at **−0.01%** over 90 days and **−0.04%** over 12 months.
 
-- **Signal today:** mixed (Dec 28 2026)
+- **Signal today:** mixed (Jan 1 2027)
 - **MrNasDog score:** 7.5/10 — supply 4.5/5, demand 3/5
 - **New coins:** −0.01% in 90 days · −0.04% in a year
 - **Demand:** moderate (3/5)
@@ -22,11 +22,11 @@ As of Dec 27 2026, new Jito supply runs at **−0.01%** over 90 days and **−0.
 
 Jito's team and investor unlocks ended on Dec 7 2026. Supply rose 4.54% in 90 days, but no new JTO can be made and little is left to come, so the next 90 days should be almost flat.
 
-New JTO: −0.01% in 90 days, −0.04% in a year. Supply score 4.5/5, "shrinking" (place 97 of 102).
+New JTO: −0.01% in 90 days, −0.04% in a year. Supply score 4.5/5, "shrinking" (place 97 of 101).
 
 ## JTO demand
 
-Jito demand: 3/5 (**moderate**), place #33 among 111 coins — interest today plus the buying that could come later.
+Jito demand: 3/5 (**moderate**), place #33 among 110 coins — interest today plus the buying that could come later.
 
 Extra Jito demand detail for members stays on the live page.
 
@@ -88,7 +88,7 @@ Jito (JTO) is deflationary right now: its supply changes −0.01% over the next 
 
 ### What is the JTO inflation rate in 2026?
 
-About −0.04% a year: that is how much Jito (JTO) supply changes over the next 12 months, with −0.01% in the next 90 days (checked Dec 27 2026). That puts JTO #97 of 102 coins we track for new supply (#1 = the most new supply).
+About −0.04% a year: that is how much Jito (JTO) supply changes over the next 12 months, with −0.01% in the next 90 days (checked Dec 27 2026). That puts JTO #97 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next JTO token unlock?
 
@@ -108,7 +108,7 @@ About 552M JTO is in circulation (checked Dec 27 2026). Over the next 90 days th
 
 ### Does JTO have more new supply than CAP, PONS or SYRUP?
 
-Over the next 90 days (checked Dec 27 2026): JTO −0.01%, CAP 0.00%, PONS −1.90%, SYRUP +0.49%. JTO sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 27 2026): JTO −0.01%, CAP +3.85%, PONS −1.90%, SYRUP +0.49%. JTO sits in the middle of these 4 coins.
 
 ## Next steps for JTO
 

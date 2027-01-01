@@ -8,25 +8,25 @@ published:     true
 ---
 # Aptos (APT) Tokenomics: +2.00% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/apt (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/apt (checked Jan 1 2027)*
 
 As of Dec 24 2026, new Aptos supply runs at **+2.00%** over 90 days and **+8.01%** over 12 months.
 
-- **Signal today:** negative (Dec 28 2026)
-- **MrNasDog score:** 4.5/10 — supply 1/5, demand 3.5/5
+- **Signal today:** negative (Jan 1 2027)
+- **MrNasDog score:** 4/10 — supply 1/5, demand 3/5
 - **New coins:** +2.00% in 90 days · +8.01% in a year
-- **Demand:** strong (3.5/5)
+- **Demand:** moderate (3/5)
 - **Drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## How fast Aptos supply grows
 
 Aptos supply grew 2.75% in 90 days: 20.40M APT unlocked and 4.70M paid to stakers, against a 456.93K APT gas burn. The team's unlocks ended on Oct 11 2026, so the next 90 days slow to about 2.00%.
 
-New APT: +2.00% in 90 days, +8.01% in a year. Supply score 1/5, "very heavy" (place 28 of 102).
+New APT: +2.00% in 90 days, +8.01% in a year. Supply score 1/5, "very heavy" (place 26 of 101).
 
 ## Demand today
 
-Aptos demand: 3.5/5 (**strong**), place #23 among 111 coins — interest today plus the buying that could come later.
+Aptos demand: 3/5 (**moderate**), place #33 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Aptos demand read on mrnasdog.com.
 
@@ -42,10 +42,10 @@ Good for the price: More dollars on Aptos. Bad for it: Dollars leave Aptos. Righ
 
 | Date | USDT | USDC |
 |---|---|---|
-| Sep 30 2026 | $522M | $358M |
 | Oct 31 2026 | $377M | $246M |
 | Nov 30 2026 | $460M | $476M |
-| Dec 28 2026 | $460M | $193M |
+| Dec 31 2026 | $355M | $114M |
+| Jan 1 2027 | $355M | $126M |
 
 *Checked Dec 24 2026*
 
@@ -74,7 +74,7 @@ Aptos (APT) is inflationary right now: its supply changes +2.00% over the next 9
 
 ### What is the APT inflation rate in 2026?
 
-About +8.01% a year: that is how much Aptos (APT) supply changes over the next 12 months, with +2.00% in the next 90 days (checked Dec 24 2026). That puts APT #28 of 102 coins we track for new supply (#1 = the most new supply).
+About +8.01% a year: that is how much Aptos (APT) supply changes over the next 12 months, with +2.00% in the next 90 days (checked Dec 24 2026). That puts APT #26 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next APT token unlock?
 

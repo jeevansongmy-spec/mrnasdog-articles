@@ -8,11 +8,11 @@ published:     true
 ---
 # Sei Network (SEI) Tokenomics: +4.27% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/sei (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/sei (checked Jan 1 2027)*
 
 As of Dec 25 2026, new Sei Network supply runs at **+4.27%** over 90 days and **+12.75%** over 12 months.
 
-- **Long-run signal:** negative (Dec 28 2026)
+- **Long-run signal:** negative (Jan 1 2027)
 - **Score:** 1/10 — supply 0.5/5, demand 0.5/5
 - **New supply:** +4.27% in 90 days · +12.75% in a year
 - **Demand:** very low (0.5/5)
@@ -26,7 +26,7 @@ Sei Network (SEI) is inflationary right now: its supply changes +4.27% over the 
 
 ### What is the SEI inflation rate in 2026?
 
-About +12.75% a year: that is how much Sei Network (SEI) supply changes over the next 12 months, with +4.27% in the next 90 days (checked Dec 25 2026). That puts SEI #16 of 102 coins we track for new supply (#1 = the most new supply).
+About +12.75% a year: that is how much Sei Network (SEI) supply changes over the next 12 months, with +4.27% in the next 90 days (checked Dec 25 2026). That puts SEI #14 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next SEI token unlock?
 
@@ -44,9 +44,9 @@ In our count, about 287M new SEI reaches the market over the next 90 days (check
 
 About 6.73B SEI is in circulation (checked Dec 25 2026). Over the next 90 days that changes +4.27%, and over a year +12.75%.
 
-### Does SEI have more new supply than XTZ, BEAM or SENT?
+### Does SEI have more new supply than XTZ, SENT or LUNC?
 
-Over the next 90 days (checked Dec 25 2026): SEI +4.27%, XTZ +0.69%, BEAM 0.00%, SENT +44.72%. SEI sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 25 2026): SEI +4.27%, XTZ +0.69%, SENT +44.72%, LUNC +0.13%. SEI sits in the middle of these 4 coins.
 
 ## How fast Sei Network supply grows
 
@@ -56,7 +56,7 @@ New SEI: +4.27% in 90 days, +12.75% in a year. Supply score 0.5/5, "flooding".
 
 ## Demand: how much people want SEI
 
-Sei Network demand: 0.5/5 (**very low**), place #98 among 111 coins — interest today plus the buying that could come later.
+Sei Network demand: 0.5/5 (**very low**), place #97 among 110 coins — interest today plus the buying that could come later.
 
 The members-only part of SEI's demand section is not included.
 
@@ -109,10 +109,10 @@ Dollars on Sei are down more than half since Dec 31 2025.
 
 | Date | Stablecoins on Sei |
 |---|---|
-| Sep 30 2026 | $48M |
 | Oct 31 2026 | $34.6M |
 | Nov 30 2026 | $39.6M |
-| Dec 28 2026 | $35.4M |
+| Dec 31 2026 | $35.3M |
+| Jan 1 2027 | $35.2M |
 
 *Checked Dec 25 2026*
 

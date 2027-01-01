@@ -8,7 +8,7 @@ published:     true
 ---
 # Is Gate (GT) Inflationary? −2.03% Supply in 90 Days
 
-*From https://mrnasdog.com/research/gt, updated Dec 28 2026*
+*From https://mrnasdog.com/research/gt, updated Jan 1 2027*
 
 How much new GT is coming? **−2.03%** in the next 90 days, **−8.12%** in the next year — checked Dec 23 2026.
 
@@ -22,11 +22,11 @@ How much new GT is coming? **−2.03%** in the next 90 days, **−8.12%** in the
 
 Gate's exchange token. A quarterly burn takes out about 19 GT for every new GT its chain makes, so supply keeps shrinking.
 
-Gate adds −2.03% new supply in the next 90 days and −8.12% over a year — supply scores 5/5 (shrinking) (place 109 of 102).
+Gate adds −2.03% new supply in the next 90 days and −8.12% over a year — supply scores 5/5 (shrinking) (place 108 of 101).
 
 ## Demand: how much people want GT
 
-Demand reads **very low** (0.5/5), #98 of 111 coins we track — that is how much people want GT now and how much buying could still come.
+Demand reads **very low** (0.5/5), #97 of 110 coins we track — that is how much people want GT now and how much buying could still come.
 
 The members-only part of GT's demand section is not included.
 
@@ -42,10 +42,10 @@ Gate's reserves slid in the last 30 days, under $5B.
 
 | Date | Gate reserves |
 |---|---|
-| Sep 30 2026 | $7.51B |
 | Oct 31 2026 | $6.02B |
 | Nov 30 2026 | $5.27B |
-| Dec 28 2026 | $4.76B |
+| Dec 31 2026 | $4.62B |
+| Jan 1 2027 | $4.59B |
 
 *Checked Dec 23 2026*
 
@@ -94,9 +94,9 @@ In our count, about 103K new GT reaches the market over the next 90 days (checke
 
 About 117M GT is in circulation (checked Dec 23 2026). Over the next 90 days that changes −2.03%, and over a year −8.12%.
 
-### Does GT have more new supply than ONDO, JUP or KAS?
+### Does GT have more new supply than ETC, NIGHT or ONDO?
 
-Over the next 90 days (checked Dec 23 2026): GT −2.03%, ONDO +35.12%, JUP −0.01%, KAS +0.47%. GT has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 23 2026): GT −2.03%, ETC +0.59%, NIGHT 0.00%, ONDO +35.12%. GT has the least new supply of these 4 coins.
 
 ## More on Gate
 

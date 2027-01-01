@@ -8,7 +8,7 @@ published:     true
 ---
 # Avalanche (AVAX) Inflation Rate: +0.86% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/avax — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/avax — numbers checked Jan 1 2027*
 
 **+0.86%** in 90 days, **+3.49%** in a year: that is how fast Avalanche (AVAX) supply changes as of Dec 28 2026.
 
@@ -60,7 +60,7 @@ US funds' AVAX rose to about 5.4M by Sep 30 2026.
 
 ## Who wants Avalanche right now
 
-How much do people want AVAX? **moderate** — 3 out of 5, #33 of 111.
+How much do people want AVAX? **moderate** — 3 out of 5, #33 of 110.
 
 A deeper AVAX demand breakdown is on the page for members.
 
@@ -72,7 +72,7 @@ As of Dec 28 2026, Avalanche (AVAX) supply moves +0.86% in 90 days and +3.49% in
 
 ### What is the AVAX inflation rate in 2026?
 
-Avalanche (AVAX) supply grows +3.49% over the next 12 months and +0.86% over the next 90 days (checked Dec 28 2026). That puts AVAX #45 of 102 coins we track for new supply (#1 = the most new supply).
+Avalanche (AVAX) supply grows +3.49% over the next 12 months and +0.86% over the next 90 days (checked Dec 28 2026). That puts AVAX #45 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next AVAX token unlock?
 
@@ -90,9 +90,9 @@ In our count, about 3.99M new AVAX reaches the market over the next 90 days (che
 
 Avalanche (AVAX) has about 447M coins in circulation as of Dec 28 2026; the next 90 days change that by +0.86% (+3.49% over a year).
 
-### Does AVAX have more new supply than UNI, SUI or GRAM?
+### Does AVAX have more new supply than UNI, SUI or TAO?
 
-Over the next 90 days (checked Dec 28 2026): AVAX +0.86%, UNI 0.00%, SUI +1.42%, GRAM +3.85%. AVAX sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 28 2026): AVAX +0.86%, UNI 0.00%, SUI +1.42%, TAO +1.95%. AVAX sits in the middle of these 4 coins.
 
 ## More on Avalanche
 

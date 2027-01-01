@@ -8,7 +8,7 @@ published:     true
 ---
 # PEPE Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/pepe · checked Dec 29 2026*
+*Live page: https://mrnasdog.com/research/pepe · checked Jan 1 2027*
 
 PEPE supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 29 2026).
 
@@ -44,9 +44,9 @@ Almost no new PEPE reaches the market over the next 90 days (checked Dec 29 2026
 
 PEPE has about 421T coins in circulation as of Dec 29 2026; the next 90 days change that by 0.00% (0.00% over a year).
 
-### Does PEPE have more new supply than ENA, AAVE or VVV?
+### Does PEPE have more new supply than ENA, AAVE or JST?
 
-Over the next 90 days (checked Dec 29 2026): PEPE 0.00%, ENA +2.07%, AAVE +0.12%, VVV +2.10%. PEPE has the least new supply of these 4 coins.
+Over the next 90 days (checked Dec 29 2026): PEPE 0.00%, ENA +2.07%, AAVE +0.11%, JST −1.16%. PEPE sits in the middle of these 4 coins.
 
 ## Supply: how much new PEPE is coming
 
@@ -56,7 +56,7 @@ Over the next 90 days PEPE supply changes 0.00%; across a full year, 0.00%. That
 
 ## Who wants Pepe right now
 
-People's appetite for Pepe is **moderate**: 3/5, ranked #32 of 110.
+People's appetite for Pepe is **moderate**: 3/5, ranked #33 of 110.
 
 A deeper PEPE demand breakdown is on the page for members.
 

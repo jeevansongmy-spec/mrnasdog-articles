@@ -8,14 +8,14 @@ published:     true
 ---
 # Gnosis (GNO) Supply & Demand: 0.00% Supply in 90 Days
 
-*Live page: https://mrnasdog.com/research/gno · checked Dec 28 2026*
+*Live page: https://mrnasdog.com/research/gno · checked Jan 1 2027*
 
 Gnosis (GNO) supply changes **0.00%** over the next 90 days and **0.00%** over a year (checked Dec 26 2026).
 
-- **Long-run signal:** mixed (by the law of supply and demand)
-- **Score:** 5.5/10 — supply 4.5/5, demand 1/5
+- **Long-run signal:** negative (by the law of supply and demand)
+- **Score:** 5/10 — supply 4.5/5, demand 0.5/5
 - **New supply:** 0.00% in 90 days · 0.00% in a year
-- **Demand:** low (1/5)
+- **Demand:** very low (0.5/5)
 - **Price drivers:** 0 ▲ price up · 2 ▼ price down
 
 ## Gnosis supply questions, answered
@@ -26,7 +26,7 @@ As of Dec 26 2026, Gnosis (GNO) supply moves 0.00% in 90 days and 0.00% in a yea
 
 ### What is the GNO inflation rate in 2026?
 
-Gnosis (GNO) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 26 2026). That puts GNO #82 of 102 coins we track for new supply (#1 = the most new supply).
+Gnosis (GNO) supply grows 0.00% over the next 12 months and 0.00% over the next 90 days (checked Dec 26 2026). That puts GNO #82 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next GNO token unlock?
 
@@ -56,7 +56,7 @@ Over the next 90 days GNO supply changes 0.00%; across a full year, 0.00%. That 
 
 ## GNO demand
 
-People's appetite for Gnosis is **low**: 1/5, ranked #90 of 111.
+People's appetite for Gnosis is **very low**: 0.5/5, ranked #97 of 110.
 
 Extra Gnosis demand detail for members stays on the live page.
 
@@ -74,10 +74,10 @@ Good for the price: Backing per GNO grows. Bad for it: Backing shrinks. Right no
 |---|---|---|
 | Oct 31 2026 | 105 USD | 123 USD |
 | Nov 30 2026 | 86.2 USD | 105 USD |
-| Dec 27 2026 | — | 97.7 USD |
-| Dec 28 2026 | 67.6 USD | — |
+| Dec 31 2026 | 66.3 USD | 100 USD |
+| Jan 1 2027 | 67.1 USD | — |
 
-*Checked Dec 28 2026*
+*Checked Jan 1 2027*
 
 ### • Rollup switch
 

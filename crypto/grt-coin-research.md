@@ -8,11 +8,11 @@ published:     true
 ---
 # The Graph (GRT) Tokenomics: +1.03% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/grt (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/grt (checked Jan 1 2027)*
 
 As of Dec 26 2026, new The Graph supply runs at **+1.03%** over 90 days and **+4.16%** over 12 months.
 
-- **Long-run signal:** negative (Dec 28 2026)
+- **Long-run signal:** negative (Jan 1 2027)
 - **Score:** 3.5/10 — supply 2/5, demand 1.5/5
 - **New supply:** +1.03% in 90 days · +4.16% in a year
 - **Demand:** very weak (1.5/5)
@@ -22,11 +22,11 @@ As of Dec 26 2026, new The Graph supply runs at **+1.03%** over 90 days and **+4
 
 The Graph mints 120.73 GRT every block and a Foundation lock opens 12.92M a month, while burns barely register: supply up about 1.03% in 90 days.
 
-New GRT: +1.03% in 90 days, +4.16% in a year. Supply score 2/5, "growing" (place 42 of 102).
+New GRT: +1.03% in 90 days, +4.16% in a year. Supply score 2/5, "growing" (place 42 of 101).
 
 ## How strong is The Graph demand?
 
-The Graph demand: 1.5/5 (**very weak**), place #78 among 111 coins — interest today plus the buying that could come later.
+The Graph demand: 1.5/5 (**very weak**), place #78 among 110 coins — interest today plus the buying that could come later.
 
 A deeper GRT demand breakdown is on the page for members.
 
@@ -76,7 +76,7 @@ The Graph (GRT) is inflationary right now: its supply changes +1.03% over the ne
 
 ### What is the GRT inflation rate in 2026?
 
-About +4.16% a year: that is how much The Graph (GRT) supply changes over the next 12 months, with +1.03% in the next 90 days (checked Dec 26 2026). That puts GRT #42 of 102 coins we track for new supply (#1 = the most new supply).
+About +4.16% a year: that is how much The Graph (GRT) supply changes over the next 12 months, with +1.03% in the next 90 days (checked Dec 26 2026). That puts GRT #42 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next GRT token unlock?
 
@@ -94,9 +94,9 @@ In our count, about 114M new GRT reaches the market over the next 90 days (check
 
 About 11.1B GRT is in circulation (checked Dec 26 2026). Over the next 90 days that changes +1.03%, and over a year +4.16%.
 
-### Does GRT have more new supply than KAIA, FF or OP?
+### Does GRT have more new supply than KAIA, CFX or OP?
 
-Over the next 90 days (checked Dec 26 2026): GRT +1.03%, KAIA +1.04%, FF +16.25%, OP +0.23%. GRT sits in the middle of these 4 coins.
+Over the next 90 days (checked Dec 26 2026): GRT +1.03%, KAIA +1.04%, CFX +0.42%, OP +0.23%. GRT sits in the middle of these 4 coins.
 
 ## Read more on GRT
 

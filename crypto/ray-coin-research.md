@@ -8,7 +8,7 @@ published:     true
 ---
 # Raydium (RAY) Inflation Rate: +0.12% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/ray — numbers checked Dec 29 2026*
+*Source: https://mrnasdog.com/research/ray — numbers checked Jan 1 2027*
 
 **+0.12%** in 90 days, **+0.49%** in a year: that is how fast Raydium (RAY) supply changes as of Dec 29 2026.
 
@@ -72,7 +72,7 @@ As of Dec 29 2026, Raydium (RAY) supply moves +0.12% in 90 days and +0.49% in a 
 
 ### What is the RAY inflation rate in 2026?
 
-Raydium (RAY) supply grows +0.49% over the next 12 months and +0.12% over the next 90 days (checked Dec 29 2026). That puts RAY #70 of 101 coins we track for new supply (#1 = the most new supply).
+Raydium (RAY) supply grows +0.49% over the next 12 months and +0.12% over the next 90 days (checked Dec 29 2026). That puts RAY #71 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next RAY token unlock?
 

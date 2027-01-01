@@ -8,7 +8,7 @@ published:     true
 ---
 # Is JUST (JST) Inflationary? −1.16% Supply in 90 Days
 
-*From https://mrnasdog.com/research/jst, updated Dec 30 2026*
+*From https://mrnasdog.com/research/jst, updated Jan 1 2027*
 
 How much new JST is coming? **−1.16%** in the next 90 days, **−4.64%** in the next year — checked Dec 30 2026.
 
@@ -30,10 +30,10 @@ More money deposited → price up · Deposits leave → price down. Now: ▼ dow
 
 | Date | JustLend |
 |---|---|
-| Sep 30 2026 | $3.87B |
 | Oct 31 2026 | $3.59B |
 | Nov 30 2026 | $2.88B |
 | Dec 31 2026 | $2.59B |
+| Jan 1 2027 | $2.62B |
 
 *Checked Dec 30 2026*
 
@@ -64,7 +64,7 @@ JUST adds −1.16% new supply in the next 90 days and −4.64% over a year — s
 
 ## Demand: how much people want JST
 
-Demand reads **modest** (2.5/5), #46 of 110 coins we track — that is how much people want JST now and how much buying could still come.
+Demand reads **modest** (2.5/5), #47 of 110 coins we track — that is how much people want JST now and how much buying could still come.
 
 A deeper JST demand breakdown is on the page for members.
 

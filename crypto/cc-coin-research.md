@@ -8,7 +8,7 @@ published:     true
 ---
 # Canton Coin (CC) Inflation Rate: +1.24% New Supply in 90 Days
 
-*Source: https://mrnasdog.com/research/cc — numbers checked Dec 28 2026*
+*Source: https://mrnasdog.com/research/cc — numbers checked Jan 1 2027*
 
 **+1.24%** in 90 days, **+5.03%** in a year: that is how fast Canton Coin (CC) supply changes as of Dec 28 2026.
 
@@ -60,11 +60,11 @@ Listed firm grew its pile to 3.83B CC by Sep 30 2026.
 
 Canton Coin pays rewards in new CC and burns CC for network traffic: 1.97B minted and 1.39B burned in 90 days, so supply grew 1.43%, with about 1.24% expected next.
 
-Expect +1.24% more CC in 90 days (+5.03% over the year). On supply alone Canton Coin gets 1.5/5 — heavy (place 38 of 102).
+Expect +1.24% more CC in 90 days (+5.03% over the year). On supply alone Canton Coin gets 1.5/5 — heavy (place 38 of 101).
 
 ## How strong is Canton Coin demand?
 
-How much do people want CC? **strong** — 4 out of 5, #11 of 111.
+How much do people want CC? **strong** — 4 out of 5, #11 of 110.
 
 (Members see more CC demand detail on the page; it is not repeated here.)
 
@@ -76,7 +76,7 @@ As of Dec 28 2026, Canton Coin (CC) supply moves +1.24% in 90 days and +5.03% in
 
 ### What is the CC inflation rate in 2026?
 
-Canton Coin (CC) supply grows +5.03% over the next 12 months and +1.24% over the next 90 days (checked Dec 28 2026). That puts CC #38 of 102 coins we track for new supply (#1 = the most new supply).
+Canton Coin (CC) supply grows +5.03% over the next 12 months and +1.24% over the next 90 days (checked Dec 28 2026). That puts CC #38 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next CC token unlock?
 

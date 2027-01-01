@@ -8,21 +8,21 @@ published:     true
 ---
 # Monad (MON) Tokenomics: +13.21% New Supply in 90 Days
 
-*Originally published at https://mrnasdog.com/research/monad (checked Dec 28 2026)*
+*Originally published at https://mrnasdog.com/research/monad (checked Jan 1 2027)*
 
 As of Dec 26 2026, new Monad supply runs at **+13.21%** over 90 days and **+52.93%** over 12 months.
 
-- **Signal:** mixed (Dec 28 2026)
-- **Score:** 4/10 — supply 0/5, demand 4/5
+- **Signal:** negative (Jan 1 2027)
+- **Score:** 3.5/10 — supply 0/5, demand 3.5/5
 - **Supply growth:** +13.21% in 90 days · +52.93% in a year
-- **How much people want it:** strong (4/5)
+- **How much people want it:** strong (3.5/5)
 - **Price drivers:** 1 ▲ price up · 1 ▼ price down
 
 ## New MON hitting the market
 
 Monad's insider lock ended on Nov 24 2026, and 13.71B MON has come free since then, so the market supply more than doubled in 90 days. About 1.05B MON more comes every month, and the fee burn is tiny.
 
-New MON: +13.21% in 90 days, +52.93% in a year. Supply score 0/5, "extreme", #7 of 102 for new supply.
+New MON: +13.21% in 90 days, +52.93% in a year. Supply score 0/5, "extreme", #6 of 101 for new supply.
 
 ## The things that move Monad
 
@@ -36,10 +36,10 @@ Good for the price: More money arrives. Bad for it: Money leaves. Now: ▼ down 
 
 | Date | DeFi TVL | Stablecoins |
 |---|---|---|
-| Sep 30 2026 | $966M | $701M |
 | Oct 31 2026 | $823M | $656M |
 | Nov 30 2026 | $746M | $549M |
-| Dec 28 2026 | $626M | $454M |
+| Dec 31 2026 | $626M | $456M |
+| Jan 1 2027 | $627M | $451M |
 
 *Checked Dec 26 2026*
 
@@ -58,7 +58,7 @@ Foundation keeps holding → price up · Foundation sells → price down. Right 
 
 ## MON demand
 
-Monad demand: 4/5 (**strong**), place #11 among 111 coins — interest today plus the buying that could come later.
+Monad demand: 3.5/5 (**strong**), place #20 among 110 coins — interest today plus the buying that could come later.
 
 Members get the rest of the Monad demand read on mrnasdog.com.
 
@@ -70,7 +70,7 @@ Monad (MON) is inflationary right now: its supply changes +13.21% over the next 
 
 ### What is the MON inflation rate in 2026?
 
-About +52.93% a year: that is how much Monad (MON) supply changes over the next 12 months, with +13.21% in the next 90 days (checked Dec 26 2026). That puts MON #7 of 102 coins we track for new supply (#1 = the most new supply).
+About +52.93% a year: that is how much Monad (MON) supply changes over the next 12 months, with +13.21% in the next 90 days (checked Dec 26 2026). That puts MON #6 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next MON token unlock?
 
