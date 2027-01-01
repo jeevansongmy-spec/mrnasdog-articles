@@ -1,6 +1,6 @@
 ---
 title:         "Cosmos Hub (ATOM) Tokenomics: +2.50% New Supply in 90 Days"
-description:   "As of Dec 23 2026, new Cosmos Hub supply runs at +2.50% over 90 days and +10.53% over 12 months."
+description:   "As of Jan 1 2027, new Cosmos Hub supply runs at +2.50% over 90 days and +10.53% over 12 months."
 canonical_url: "https://mrnasdog.com/research/atom"
 content_type:  "coin_hub"
 tags:          ["crypto", "atom", "cosmoshub", "should-i-buy"]
@@ -10,7 +10,7 @@ published:     true
 
 *Originally published at https://mrnasdog.com/research/atom (checked Jan 1 2027)*
 
-As of Dec 23 2026, new Cosmos Hub supply runs at **+2.50%** over 90 days and **+10.53%** over 12 months.
+As of Jan 1 2027, new Cosmos Hub supply runs at **+2.50%** over 90 days and **+10.53%** over 12 months.
 
 - **Long-run signal:** negative (Jan 1 2027)
 - **Score:** 3/10 — supply 1/5, demand 2/5
@@ -24,7 +24,7 @@ As of Dec 23 2026, new Cosmos Hub supply runs at **+2.50%** over 90 days and **+
 
 ### ▼ Hacks and halts
 
-Hub closed open contract uploads Dec 21; Eureka bridge still paused.
+No new Hub halt since Dec 1; Eureka bridge reopening not announced.
 
 No new hacks or halts → price up · More hacks, more halts → price down. Today: the price-down case.
 
@@ -39,11 +39,11 @@ No new hacks or halts → price up · More hacks, more halts → price down. Tod
 | Dec 10 2026 | Eureka bridge paused |
 | Dec 21 2026 | Wasm uploads locked down |
 
-*Checked Dec 23 2026*
+*Checked Jan 1 2027*
 
 ### ▲ Hub value votes
 
-Staker reward vote now set for early 2027.
+Staker reward plan goes to forum talks in January 2027.
 
 ▲ Price up if: Votes add ATOM value. ▼ Price down if: Value plans voted down. Now: ▲ up side.
 
@@ -58,11 +58,11 @@ Staker reward vote now set for early 2027.
 | Early 2027 (talks in Jan) | Staker reward vote (coming) |
 | Feb 2027 (may slip) | Revenue rule vote (coming) |
 
-*Checked Dec 23 2026*
+*Checked Jan 1 2027*
 
 ## How fast Cosmos Hub supply grows
 
-Cosmos Hub pays stakers about 16.35M new ATOM every 90 days and burns almost none. A Dec 11 2026 vote cut the rate back to 10% a year; supply still grows about 2.5% a quarter.
+Cosmos Hub created about 16.07M new ATOM for stakers in 90 days and burned almost none. After a Dec 11 2026 vote slowed it, supply still grows about 2.5% a quarter.
 
 New ATOM: +2.50% in 90 days, +10.53% in a year. Supply score 1/5, "very heavy" (place 21 of 101).
 
@@ -76,31 +76,31 @@ Members get the rest of the Cosmos Hub demand read on mrnasdog.com.
 
 ### Is Cosmos Hub (ATOM) inflationary or deflationary?
 
-Cosmos Hub (ATOM) is inflationary right now: its supply changes +2.50% over the next 90 days and +10.53% over the next year (checked Dec 23 2026). More ATOM is added than removed.
+Cosmos Hub (ATOM) is inflationary right now: its supply changes +2.50% over the next 90 days and +10.53% over the next year (checked Jan 1 2027). More ATOM is added than removed.
 
 ### What is the ATOM inflation rate in 2026?
 
-About +10.53% a year: that is how much Cosmos Hub (ATOM) supply changes over the next 12 months, with +2.50% in the next 90 days (checked Dec 23 2026). That puts ATOM #21 of 101 coins we track for new supply (#1 = the most new supply).
+About +10.53% a year: that is how much Cosmos Hub (ATOM) supply changes over the next 12 months, with +2.50% in the next 90 days (checked Jan 1 2027). That puts ATOM #21 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ATOM token unlock?
 
-No dated Cosmos Hub (ATOM) unlock is scheduled in the next 90 days (checked Dec 23 2026). New ATOM still arrives: about 13.7M ATOM in 90 days.
+No dated Cosmos Hub (ATOM) unlock is scheduled in the next 90 days (checked Jan 1 2027). New ATOM still arrives: about 13.7M ATOM in 90 days.
 
 ### Does Cosmos Hub burn or buy back ATOM?
 
-Yes. In our count, about 836 ATOM is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 23 2026). How it works: Almost nothing leaves: penalties on offline validators burned about 836 ATOM and a withdrawn proposal burned 250.5. Fees are kept in a network account, not burned, and there is no buyback.
+Yes. In our count, about 944 ATOM is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Jan 1 2027). How it works: Almost nothing leaves. Penalties on offline validators burned about 944 ATOM and one cancelled vote burned 250.5. Fees are not burned, and there is no buyback.
 
 ### Where does new ATOM supply come from?
 
-In our count, about 13.7M new ATOM reaches the market over the next 90 days (checked Dec 23 2026). How it works: Stakers earned 16.35M new ATOM in 90 days. A Dec 11 2026 vote cut new ATOM per block by 22%, back to the 10% ceiling, so about 13.71M should follow in the next 90. Nothing vests.
+In our count, about 13.7M new ATOM reaches the market over the next 90 days (checked Jan 1 2027). How it works: Stakers earned 16.07M new ATOM in 90 days. A Dec 11 2026 vote cut new ATOM per block by 22%, so about 13.74M should come in the next 90. Nothing vests, and there is no supply cap.
 
 ### How much ATOM is in circulation?
 
-About 549M ATOM is in circulation (checked Dec 23 2026). Over the next 90 days that changes +2.50%, and over a year +10.53%.
+About 550M ATOM is in circulation (checked Jan 1 2027). Over the next 90 days that changes +2.50%, and over a year +10.53%.
 
-### Does ATOM have more new supply than RENDER, STRK or NEXO?
+### Does ATOM have more new supply than RENDER, STRK or XDC?
 
-Over the next 90 days (checked Dec 23 2026): ATOM +2.50%, RENDER +0.07%, STRK +8.92%, NEXO 0.00%. ATOM sits in the middle of these 4 coins.
+Over the next 90 days (checked Jan 1 2027): ATOM +2.50%, RENDER +0.07%, STRK +8.92%, XDC +3.80%. ATOM sits in the middle of these 4 coins.
 
 ## Where to read the rest of ATOM
 

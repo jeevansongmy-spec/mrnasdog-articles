@@ -1,67 +1,69 @@
 ---
-title: "PI Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description: "PI supply grew +4.01% in 90 days with no minting: 295.51M mined PI moved on-chain and team wallets paid out 171.07M PI, against 4.05M PI taken by fees."
+title: "PI Inflation Analysis · January 2027 · Supply growing · projected to keep growing"
+description: "PI supply grew +4.60% in 90 days with no minting: 350.14M mined PI reached users and team wallets paid out 187.36M PI, against 4.03M PI taken by fees."
 canonical_url: "https://mrnasdog.com/research/pi/inflation"
 tags: ["crypto", "pi", "pinetwork", "layer1"]
 published: true
 ---
-> Originally published at **[mrnasdog.com/research/pi/inflation](https://mrnasdog.com/research/pi/inflation)** — the MrNasDog Pressure Framework. Checked Dec 23 2026.
+> Originally published at **[mrnasdog.com/research/pi/inflation](https://mrnasdog.com/research/pi/inflation)** — the MrNasDog Pressure Framework. Checked Jan 1 2027.
 
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Pi Network, see [mrnasdog.com/research/pi](https://mrnasdog.com/research/pi).
 
-# PI Inflation Analysis · December 2026 · Supply growing · projected to keep growing
+# PI Inflation Analysis · January 2027 · Supply growing · projected to keep growing
 
-PI supply is growing: the circulating count of **Pi Network** rose by about **4.01%** in the 90 days to Dec 23 2026, and about **3.94%** is likely in the next 90. Pi Network mints nothing new, because all **100B PI** were created at the start; supply grows as mined PI moves on-chain (**295.51M PI**) and Core Team and project wallets pay out (**171.07M PI**), while transaction fees take back only **4.05M PI**. Market data shows **+2.28%**, because it counts only the mined PI.
+PI supply is growing, and faster than market data shows. In the 90 days to Jan 1 2027 the supply of **Pi Network** grew by about **4.60%**, and about **4.36%** is likely in the next 90. Nothing new is minted, because all **100B PI** were created at the start. Supply grows as mined PI reaches users (**350.14M PI**) and as Core Team and project wallets pay out (**187.36M PI**), while fees took back only **4.03M PI**. Market data shows **+3.10%**, because it counts only the mined PI.
 
 ## The verdict, in one paragraph
 
-Over the 90 days from Sep 24 to Dec 23 2026, PI supply grew by a net **4.01%**, from about 466.58M PI of new selling supply against 4.05M PI removed. Market data puts the same 90 days at **+2.28%**, a gap of **1.73 points**, so the coin page carries a warning note. The note explains the gap: market data counts only mined PI moved on-chain, and the 171.07M PI that Core Team and project wallets paid out is not in that count. The label that fits Pi Network today: **a pre-minted coin whose float grows by migration and by project payouts**.
+From Oct 3 2026 to Jan 1 2027, PI supply grew by a net **4.60%**: about 537.51M PI came out and 4.03M PI went into the fee pool. Market data puts the same 90 days at **+3.10%**, a gap of **1.50 points**, so the coin page carries a warning note. The reason is simple: market data follows mined PI only, and the 187.36M PI paid out by Core Team and project wallets is not in it. The label that fits Pi Network today: **a coin made all at once, now leaving the project's wallets month by month**.
 
 ## Sell pressure: where new PI comes from
 
-The first and largest source is mined PI. Pi Network's mining app has credited users for years, and those balances move to the Pi mainnet only after a user passes identity checks and migrates. Between Sep 24 and Dec 23 2026 about **295.51M PI** arrived this way, roughly 3.28M PI a day. The pace was not even: about 1.6M PI a day from late September to late October, about 2.8M a day into early December, and about 8M a day after Dec 10 2026, when first-time migrations jumped. About **48.65B PI** still waits in the mining-rewards pool, so this source has a long way to run.
+The largest source is mined PI. People earned it in the Pi app over the years, and it reaches their own mainnet wallet after an identity check. About **350.14M PI** arrived this way in the 90 days. The months were very different: about 82M PI in October, about 78M PI in November, and about **183M PI** in December 2026. On Dec 23 2026 alone, close to 45M PI moved. In December most of it went to people who were migrating for the first time, while in October and November most went to people collecting a second transfer.
 
-The second source is the Core Team's share. The Pi Network white paper gives the Core Team 20% of all PI and says it unlocks at the same pace as the community mines. That share sits in 10,004 wallets that hold about **17.74B PI**. From Sep 24 to Dec 23 2026, 31 of them paid out a total of **41.22M PI**, mostly in lots of about 2M PI on Oct 20, Oct 25 and Nov 22 2026. Users' own lockups are a different thing: about 5.99B PI of mined PI is locked by choice today, but those coins were already counted as circulating the day they migrated, so an unlock does not raise the count.
+The second source is the Core Team. The Pi Network white paper gives the team 20% of all PI, released at the pace that the community mines. Team wallets paid out **64.28M PI** in the 90 days. Most of it, 55.22M PI, left in four batches: 14.11M PI on Oct 20, 14.11M on Oct 25, 12.90M on Nov 22 and 14.11M on Dec 26 2026. Similar batches left in June, July, August and early September, so this looks like a monthly habit, and the next 90 days count three more, about **42.32M PI**. The other 9.06M PI came from older team wallets, set up in December 2021, and went to exchanges, almost all of it between Nov 20 and Dec 15 2026.
 
-The third source is the other project wallets. A wallet funded from the Pi Network liquidity reserve sent about **121.76M PI** to an exchange between Sep 29 and Dec 16 2026, in steady drips of about 2.39M PI a day, and then stopped with almost nothing left. Two smaller wallets set up by the Pi Foundation paid out about **8.09M PI**, mostly to exchanges, on Sep 30 and Oct 20 2026. Together these wallets put **129.85M PI** onto the market in 90 days. The Foundation payouts have no schedule, so the next 90 days count only the liquidity drip.
+The third source is the project's other wallets, which paid out **123.09M PI**. One wallet, filled from the Pi Network liquidity reserve, sent **114.78M PI** to an exchange, close to 2.39M PI on most days, until it ran empty on Dec 16 2026. Wallets of the Pi Foundation paid out about **8.31M PI**: 8.00M PI to exchanges on Oct 20 and Dec 28 2026, and the rest as small grants and app-invite rewards. We cannot see whether the PI sent to an exchange was sold or is used there to help trading.
 
-No bankruptcy estate or court-held PI exists, so the fourth sell row is zero.
+One number that often makes headlines adds nothing here. About 6.00B PI is locked by the users who own it, and some of those locks end every day. Those coins were counted as circulating on the day they reached the user, so the end of a lock does not raise the supply, although it does let the owner sell. No bankruptcy estate or court holds PI, so the fourth sell row is zero.
 
 ## Buy pressure: where new PI goes
 
-Pi Network has no buyback; no fee or revenue is used to buy PI back. The only steady sink is the fee pool. Every transaction pays a small fee, usually 0.01 PI per action, into a pool that no wallet can spend. That pool grew by about **4.05M PI** in the 90 days and now holds about 15.01M PI. The pace was uneven: the window averaged about 45K PI a day, and today runs closer to 13K PI a day.
+Very little PI is taken away. Pi Network has no buyback, and we found no PI bought by the Pi Foundation. The one steady outflow is the fee pool: every action on the chain costs at least 0.01 PI, and the fee goes into a pool that no wallet can spend today. The pool grew by about **4.03M PI** in the 90 days and holds about 15.38M PI.
 
-The Pi Foundation does not buy PI, so the Foundation buy row is zero. New lockups also book zero: a user who locks freshly migrated PI still holds coins that count as circulating, so nothing leaves the float.
+This is not a burn. The coins still exist, and the original Pi white paper talks about sharing fees with the people who run nodes. Part of the growth also comes from bots. In one block on Dec 12 2026, reports say 500 transactions raced to claim the same coins, 499 of them failed, and all of them paid a fee.
+
+New lockups count as zero too. Many users lock their PI when it arrives, but locked PI stays in the circulating count, so nothing leaves it.
 
 ## Foundation and overhang
 
-The Pi Network white paper names three project wallets. The mining-rewards pool holds about **48.65B PI**, the coins still owed to miners now and in the future; it last sent a batch of 500M PI to the migration wallet on Sep 8 2026. The Pi Foundation wallet holds about **9.50B PI** and has not moved since October 2025; five smaller wallets it funded with 100M PI each in August 2025 hold about 0.45B PI between them. The liquidity reserve holds about **4.00B PI**, and a second wallet it created holds about **772M PI**; that second wallet is the one that refilled the exchange drip with 100M PI on Oct 21 2026.
+Most PI is still in the project's hands. The mining wallets hold about **53.39B PI** for users, now and in the future; the main one last sent out a batch of 500M PI on Sep 8 2026. The Core Team's wallets hold about **19.59B PI**: about 17.72B PI in 10,004 first wallets, and most of the rest in wallets set up in December 2021.
 
-The Core Team's share is the largest overhang after the mining pool: about **17.74B PI** across 10,004 wallets, of which only 31 moved in the last 90 days. If any of these balances falls between checks, the outflow enters the sell rows at the next check.
+The Pi Foundation wallet holds about **9.50B PI**, and five smaller wallets that it funded in August 2025 hold about 0.44B PI. The liquidity reserve holds about **4.00B PI**, and a second wallet next to it holds **772M PI**. That second wallet is the one to know: it refilled the wallet that pays the exchange with 50M PI on Sep 3 and 100M PI on Oct 21 2026. We read all of these balances on Jan 1 2027.
 
 ## How PI compares to other pre-minted Layer 1 chains
 
-Pi Network runs on a Stellar-style ledger, and like Stellar's XLM every PI was created at the start. Neither chain pays block rewards; the float grows only when coins leave reserve wallets. Stellar shrank its reserve in 2019 by burning about 55B XLM from its foundation. Pi Network still holds about 88% of its total supply in reserve wallets, so its float can keep growing for years without a single new coin being made.
+Pi Network is built on Stellar's technology, and the two coins share one idea: every coin was made on the first day, and nobody earns new coins for running the chain. Stellar later destroyed about half of its supply in 2019. Pi Network has not destroyed any, and reports say that the team has turned down calls to do so.
 
-Against staking chains such as Ethereum or Solana, Pi Network's supply growth does not come from paying validators. It comes from human decisions: how fast users clear identity checks and migrate, and how fast the Core Team and project wallets pay out. Both can speed up or slow down with no protocol change, which is why the last 90 days swung from 1.6M to 8M PI a day of migration. And unlike Ethereum, Pi Network burns nothing: its fees sit in a pool, and they are tiny next to the inflow.
+That makes PI different from Ethereum or Solana, where new coins are paid to validators at a rate written in the code. For PI, supply depends on people: how fast users pass the identity check, and how much the Core Team, the Foundation and the liquidity wallets decide to send. This is why one month can bring 78M mined PI and the next one 183M, with no change in the rules.
 
 ## What to watch in the next 90 days
 
-First, the migration pace. After Dec 10 2026 first-time migrations ran near 8M PI a day; if that holds into January 2027, the next 90 days will grow faster than the 3.94% shown here.
+First, the liquidity wallet. It ran dry on Aug 23 and on Oct 9 2026, and each time a refill came within 12 days. It has been empty since Dec 16 2026, and no refill had come by Jan 1 2027. Our 4.36% for the next 90 days expects the payouts to go on; if they stop for good, it would be about **3.37%**.
 
-Second, the liquidity drip. The exchange wallet ran dry on Dec 16 2026. Its last two refills came on Sep 3 and Oct 21 2026 from a wallet that still holds 772M PI; a new refill would restart the payouts.
+Second, the pace of migration. December brought more than twice as much mined PI as November. If January stays that fast, supply would grow more than we show here.
 
-Third, the Core Team wallets. Their payouts came in clusters on Oct 20, Oct 25 and Nov 22 2026; another cluster in the next 90 days would repeat the 41.22M PI counted here.
+Third, the next Core Team batch. The last four batches came on Oct 20, Oct 25, Nov 22 and Dec 26 2026, each between 12.90M and 14.11M PI. A late January batch would fit the pattern.
 
-Fourth, the decentralized exchange and AMM that Pi Network plans for its mainnet in Q1 2027. The liquidity reserve of about 4.00B PI exists for that launch, and any coins moved into trading pools would add to the float.
+Fourth, the new trading tools. Pi Network plans to open its exchange (DEX), its trading pools and its Launchpad on mainnet in the first quarter of 2027, with no exact day yet. Coins moved from the 4.00B PI liquidity reserve into those pools would add to supply, while people who put their own PI in could take some off the market for a while.
 
-Fifth, exchange access. CEX.IO plans to delist PI spot trading on Jan 11 2027, after OKX ended PI margin trading on Dec 18 2026. Neither changes the supply count, but both change where new PI can be sold.
+Fifth, CEX.IO ends its support for PI on Jan 11 2027. That changes where PI can be traded, not how much of it exists.
 
 ## Summary
 
-Pi Network's PI supply grew by a net **4.01%** in the 90 days to Dec 23 2026, with no new coins minted. The growth came from **295.51M PI** of mined PI moving on-chain, **41.22M PI** paid out of Core Team wallets and **129.85M PI** paid out of other project wallets, against only 4.05M PI taken into the fee pool. The key risk is the size of what is still waiting: about 48.65B PI in the mining pool, 9.50B PI with the Pi Foundation, 4.77B PI in the liquidity wallets and 17.74B PI with the Core Team. The hard ceiling is 100B PI, and the circulating count is only about 11.53B PI of it today.
+Pi Network's supply grew by a net **4.60%** in the 90 days to Jan 1 2027, without a single new coin being minted. Mined PI brought **350.14M PI**, Core Team wallets **64.28M PI** and other project wallets **123.09M PI**, while only 4.03M PI went into the fee pool. The next 90 days look similar, at about **4.36%**, if the liquidity wallet is filled again. The maximum is 100B PI and about 11.59B PI counts as circulating today, so what the project does with the rest matters more for PI than any single unlock date.
 
 ---
 
-*MrNasDog Pressure Framework analysis of PI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*
+*MrNasDog Pressure Framework analysis of PI, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Jan 1 2027.*

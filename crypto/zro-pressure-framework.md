@@ -1,68 +1,70 @@
 ---
-title:         "ZRO Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description:   "ZRO supply grew +11.92% in 90 days: 69.85M ZRO of monthly unlocks, 7.64M for Stargate swaps and new Zero staking pay, with no burn. Next 90 days: +11.03%."
+title:         "ZRO Inflation Analysis · January 2027 · Supply growing · projected to keep growing"
+description:   "ZRO supply grew +10.79% in 90 days: 69.85M ZRO of monthly unlocks and 0.88M of new Zero staking pay, with no ATLAS burn yet. Next 90 days: about +11.03%."
 canonical_url: "https://mrnasdog.com/research/zro/inflation"
 tags:          ["crypto", "zro", "layerzero", "interoperability"]
 published:     true
 ---
-Originally published at [ZRO Inflation Analysis · December 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/zro/inflation).
+Originally published at [ZRO Inflation Analysis · January 2027 · Supply growing · projected to keep growing](https://mrnasdog.com/research/zro/inflation).
 
-# ZRO Inflation Analysis · December 2026 · Supply growing · projected to keep growing
+# ZRO Inflation Analysis · January 2027 · Supply growing · projected to keep growing
 
 <!-- main-page -->
 Looking for the buy-or-sell answer? It is on the ZRO coin page, with demand and price drivers: [mrnasdog.com/research/zro](https://mrnasdog.com/research/zro)
-ZRO supply is growing fast, and almost all of it comes from a fixed calendar. From Sep 24 to Dec 23 2026 monthly unlocks released **69.85M ZRO**, Stargate swaps paid out **7.64M ZRO** and the new Zero chain paid stakers **630,137 ZRO**, while nothing was burned, so supply rose a net **+11.92%** in 90 days. ZRO started with **1B** coins; the unlocks end on Jun 20 2027, after which only staking pay of about **10M ZRO** a year and future burns change the count. Other trackers show **+85.08%** because their count caught up late on earlier unlocks.
+ZRO supply is still growing fast, and a fixed calendar does nearly all of it. From Oct 3 2026 to Jan 1 2027 three monthly unlocks released **69.85M ZRO** and the new Zero chain paid stakers about **876,712 ZRO**, while nothing was taken out, so supply grew a net **+10.79%** in 90 days. The unlocks stop on Jun 20 2027; after that only staking pay of about **10M ZRO** a year adds coins. Other trackers show **+85.61%** because the circulating figure they use counted older unlocks late.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 23 2026, ZRO supply grew by a net **+11.92%**: about **78.12M ZRO** reached the market, and **0 ZRO** left it, on a circulating supply of **655.42M ZRO**. An independent market-data tracker puts the same window at **+85.08%**, a gap of **73.16 percentage points**, so the ZRO coin page carries a warning note. The gap is not hidden selling: the circulating figure that tracker uses jumped by **44.72M ZRO** on Oct 6 2026 and by **255.71M ZRO** on Dec 7 2026 as it added coins that had unlocked months earlier. The next 90 days look much the same, about **+11.03%**, from three more monthly releases and a full quarter of staking pay. The label that fits ZRO today: an **unlock-driven supply**, with a burn that is promised but not yet running.
+ZRO supply grew by a net **+10.79%** in the 90 days to Jan 1 2027. About **70.73M ZRO** was added and **0 ZRO** was removed, on a circulating supply of **655.42M ZRO**. An independent market tracker shows **+85.61%** for the same time, a gap of **74.82 percentage points**, so the ZRO coin page carries a warning note. We found the reason, and it is not secret selling. The circulating figure behind that tracker rose by about **46.7M ZRO** in October 2026 and by **255.4M ZRO** on Dec 7 2026, when it caught up with coins that had unlocked before the window began. The next 90 days should bring about **+11.03%**. In short, ZRO is a coin with **supply on a calendar**: large, known in advance, and close to its end date.
 
 ## Sell pressure: where new ZRO comes from
 
-Protocol inflation is new for ZRO. Since Nov 30 2026 the Zero chain pays people who stake ZRO with freshly created coins, about **10M ZRO** a year, of which validators keep 10%. From Nov 30 to Dec 23 2026 that made about **630,137 ZRO**, and the next 90 days add about **2.47M ZRO**. The new coins stay locked with the stake until the Zero upgrade planned for Mar 31 2027, so stakers cannot sell them before then.
+Protocol inflation is the newest source. Since Nov 30 2026 Zero, the blockchain LayerZero built, pays people who stake ZRO in newly created ZRO, about **10M ZRO** a year. By Jan 1 2027 that came to about **876,712 ZRO**, and a full 90 days adds about **2.47M ZRO**. Validators keep 10% of it. Nobody can sell these coins yet, because rewards stay locked with the stake until the upgrade planned for Mar 31 2027.
 
-Vesting unlocks are the big source. Strategic partners and core contributors receive about **23.28M ZRO** on the 20th of each month, and three releases fell inside the window, on Oct 20, Nov 20 and Dec 20 2026, for about **69.85M ZRO**. The schedule does not slow down before it ends: Jan 20, Feb 20 and Mar 20 2027 bring another **69.85M ZRO**, and the final release is on Jun 20 2027.
+Vesting unlocks are the main source. On the 20th of each month, strategic partners and core contributors receive about **23.28M ZRO**. The releases of Oct 20, Nov 20 and Dec 20 2026 added about **69.85M ZRO**, and those of Jan 20, Feb 20 and Mar 20 2027 add the same again. Not every unlocked coin is sold: LayerZero said in June 2026 that early investors still held 63.8% of the ZRO unlocked to them by May 31 2026.
 
-The Foundation row is zero this time. The LayerZero Foundation had promised to keep part of its share locked until Zero went live, and that lock ended on Nov 30 2026, but its wallets did not sell any ZRO in the 90 days. No bankruptcy estate holds ZRO either, so the long-term-lock row is zero too.
+The Foundation row is zero. The LayerZero Foundation had promised not to touch **183M ZRO** until Zero went live. That promise ran out on Nov 30 2026, yet the Foundation holds the same total today as on Oct 3 2026. It moved **100M ZRO** into staking and **29.00M ZRO** into a new wallet, and sold none of it. The row for bankruptcy and long-term locks is zero as well, because no estate holds ZRO outside the count.
 
-One more flow is now finished. Holders of Stargate's old STG coin could swap it for ZRO at **0.08634 ZRO** per STG until Dec 15 2026. From Sep 24 to the close, **1,462 wallets** swapped and received about **7.64M ZRO**, many of them in the rush before the deadline. The swap is closed, so this source adds nothing from here on.
+One more flow is over. People who held STG, the old coin of the Stargate bridge, could swap it for ZRO until Dec 15 2026, and about **6.13M ZRO** was paid out from Oct 3 to the close. Those coins were already part of the circulating count, so they add no new supply, but some holders may have sold them.
 
 ## Buy pressure: where new ZRO goes
 
-ZRO has a buyback, but it does not shrink the supply. Stargate's revenue buys ZRO every month, and from October to December 2026 it bought **500,093 ZRO** for about **$784K**. Those coins sit in the Foundation's buyback wallet, which now holds about **2.88M ZRO**; they are kept, not burned, so they still count as circulating and the buyback row books zero.
+The buyback is real, but small, and it does not shrink supply. Stargate's revenue buys ZRO every month: **500,093 ZRO** from October to December 2026, for about **$784K**. The Foundation keeps these coins in one wallet, which now holds about **2.88M ZRO**. They are not destroyed and still count as circulating, so the row is zero.
 
-The burn row is zero because no ZRO was destroyed in the 90 days. Since Dec 4 2026, 75% of what the ATLAS trading engine keeps in fees is meant to buy ZRO and send it to a burn address, but the buying is done by hand at the start, and no burn has been seen yet. The bigger switch, a fee on every LayerZero message that would be turned into ZRO and burned, is still off after four votes that won large majorities but missed the turnout rule.
+The burn row is zero too. ATLAS, the trading engine that opened on Dec 2 2026, is meant to change that: after the trading apps take their share of the fees, 75% of the rest should buy ZRO and send it to a burn address. So far LayerZero has not published such a burn, and we could not find one. Gas paid on Zero is burned as well, but the amounts are tiny. The fee switch, which would add a burn on every LayerZero message, is still off after four votes that missed the turnout rule.
 
-The Foundation did not buy ZRO on the market in the window; its last large purchase was **50M ZRO** from early investors in Sep 2025. Staking is not a lock that removes coins either: about **210M ZRO** is staked on Zero until Mar 31 2027, including the Foundation's own **100M ZRO**, but holders' staked coins still count as circulating.
+The Foundation itself bought no ZRO in the window; its last big purchase was **50M ZRO** from early investors in Sep 2025. Staking does not remove coins from the count either. About **217.08M ZRO** is staked on Zero. The Foundation's 100M was never in the circulating count, and the other **117.08M ZRO** still is.
 
 ## Foundation and overhang
 
-The LayerZero Foundation is the one large holder that could add supply outside the schedule. Its known wallets hold about **175.61M ZRO** that the circulating count leaves out: a Safe with **69.55M ZRO** that did not move in the 90 days, a second Safe with **6.06M ZRO**, and the **100M ZRO** it staked on Zero, which stays locked until Mar 31 2027. A wallet that took the **5.70M ZRO** left in the Stargate swap after it closed now holds **5.73M ZRO**, and the buyback wallet holds **2.88M ZRO**. On top of that, about **162.98M ZRO** of partner and contributor coins is still waiting in the monthly schedule.
+The LayerZero Foundation is the holder to watch, because no calendar tells us when it will use its coins. It has about **204.61M ZRO** outside the circulating count: **69.55M ZRO** in a Safe that did not move in the 90 days, **6.06M ZRO** in a second Safe, **29.00M ZRO** in a third wallet, and the **100M ZRO** it staked on Zero. LayerZero says the coins will be used conservatively to grow its network.
 
-If the balance of any of these Foundation wallets falls between two checks, the coins that left are added to the Foundation row at the next check.
+Two smaller wallets matter too, although their coins already count as circulating. The buyback wallet holds **2.88M ZRO**, and the wallet that took the leftovers of the Stargate swap holds **5.73M ZRO**. Partners and contributors still wait for about **139.70M ZRO** in six monthly releases.
+
+If the balance of a Foundation wallet falls between two checks, the coins that left enter the Foundation row at the next check.
 
 ## How ZRO compares to other young infrastructure chains
 
-Most young infrastructure tokens look like ZRO for their first three years: a fixed launch supply, a large share held by investors and the team, and a monthly release that sets the pace of new supply. What makes ZRO different today is that the release is still large, about **3.6%** of the circulating supply every month, and that it ends on a known date, Jun 20 2027. After that, ZRO behaves more like a staking chain coin, with small issuance of about 1% of the launch supply a year.
+Many young infrastructure coins follow the same pattern: a fixed launch supply, a big share for investors and the team, and a monthly release for about three years. ZRO is in the last part of that road. Each release is still about **3.6%** of the circulating supply, which is heavy, but only six are left.
 
-Compared with proof-of-stake chains such as Ethereum, ZRO's staking pay is small, but Ethereum has no unlock calendar and a live fee burn, while ZRO's burn exists only on paper so far. Compared with exchange tokens that burn every quarter, ZRO's buyback keeps the coins instead of destroying them, so it supports the price without lowering the supply.
+Ethereum is a useful comparison for what comes next. Ethereum has no unlocks, pays validators nonstop and burns part of every fee. From July 2027 ZRO will look similar on paper: staking pay of about 1% of the launch supply a year, and burns from ATLAS, Zero and maybe LayerZero messages. The difference is that Ethereum's burn is already running, and ZRO's is mostly still a plan.
 
-LayerZero's plan is that trading on ATLAS and fees on Zero will one day burn more ZRO than staking creates; the Foundation's own example puts that line near **$12B** of ATLAS trading a month. Until that happens, ZRO is a coin whose supply grows with the calendar, not with use.
+Exchange coins with regular burns work in another way. They destroy the coins they buy, so their supply falls. ZRO's Stargate buyback keeps the coins, so it can support demand but cannot lower supply. By LayerZero's own example, ATLAS would need about **$12B** of trading a month for its burn to cancel staking pay, and far more to cancel the unlocks.
 
 ## What to watch in the next 90 days
 
-Jan 20 2027 brings the next monthly release of about **23.28M ZRO** to partners and contributors.
+Jan 20 2027: the next release of about **23.28M ZRO** to partners and contributors.
 
-Feb 20 2027 and Mar 20 2027 bring two more releases of the same size, for about **69.85M ZRO** in the 90 days.
+Feb 20 and Mar 20 2027: two more releases of the same size, which bring the 90-day total to about **69.85M ZRO**.
 
-The first ATLAS burn: once LayerZero sends bought ZRO to the burn address, the burn row stops being zero.
+The first ATLAS burn: no date has been given, but it would be the first real number in the burn row.
 
-The Zero upgrade planned for Mar 31 2027, just after this window, unlocks all staked ZRO and its rewards, and the next fee switch vote will be held on Zero after it with no turnout rule.
+Mar 31 2027: the planned Zero upgrade lets stakers leave, and unstaking takes up to seven days. About **217.08M ZRO** plus its rewards becomes free to move, including the Foundation's **100M ZRO**.
 
-The Foundation's wallets, including the **69.55M ZRO** Safe and the coins left from the Stargate swap, for any first outflow.
+After Mar 31 2027: the next fee switch vote, held on Zero and without the turnout rule that stopped the first four. It has no date yet.
 
 ## Summary
 
-ZRO supply grew **+11.92%** in the 90 days to Dec 23 2026, mostly from three monthly unlocks of **23.28M ZRO**, plus **7.64M ZRO** from the now-closed Stargate swap and new staking pay on Zero. Nothing was burned, and the Stargate buyback keeps the coins it buys, so no ZRO left the market. The next 90 days look much the same at about **+11.03%**, and the main risk is that each release meets thin demand while the promised ATLAS burn has not started. The monthly schedule ends on Jun 20 2027, which caps how much more ZRO the calendar can add.
+ZRO supply grew a net **+10.79%** in the 90 days to Jan 1 2027, because partners and contributors receive about **23.28M ZRO** every month. Nothing was removed: the Stargate buyback keeps its coins, and the ATLAS burn has not shown up yet. The main risk sits around Mar 31 2027, when three more unlocks will have landed and all staked ZRO can start to leave. The good part is the end date: the last monthly unlock is on Jun 20 2027, and after that supply grows only by about **10M ZRO** a year, minus whatever gets burned.
 
-*MrNasdog Pressure Framework analysis of ZRO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*
+*MrNasdog Pressure Framework analysis of ZRO, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Jan 1 2027.*

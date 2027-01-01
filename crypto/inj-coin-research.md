@@ -1,20 +1,20 @@
 ---
-title:         "Injective (INJ) Tokenomics: +0.79% New Supply in 90 Days"
-description:   "As of Dec 23 2026, new Injective supply runs at +0.79% over 90 days and +3.18% over 12 months."
+title:         "Injective (INJ) Tokenomics: +0.80% New Supply in 90 Days"
+description:   "As of Jan 1 2027, new Injective supply runs at +0.80% over 90 days and +3.30% over 12 months."
 canonical_url: "https://mrnasdog.com/research/inj"
 content_type:  "coin_hub"
 tags:          ["crypto", "inj", "injective", "should-i-buy"]
 published:     true
 ---
-# Injective (INJ) Tokenomics: +0.79% New Supply in 90 Days
+# Injective (INJ) Tokenomics: +0.80% New Supply in 90 Days
 
 *Originally published at https://mrnasdog.com/research/inj (checked Jan 1 2027)*
 
-As of Dec 23 2026, new Injective supply runs at **+0.79%** over 90 days and **+3.18%** over 12 months.
+As of Jan 1 2027, new Injective supply runs at **+0.80%** over 90 days and **+3.30%** over 12 months.
 
 - **Signal today:** mixed (Jan 1 2027)
 - **MrNasDog score:** 5.5/10 — supply 2/5, demand 3.5/5
-- **New coins:** +0.79% in 90 days · +3.18% in a year
+- **New coins:** +0.80% in 90 days · +3.30% in a year
 - **Demand:** strong (3.5/5)
 - **Drivers:** 2 ▲ price up · 0 ▼ price down
 
@@ -39,11 +39,11 @@ Good for the price: ETF launches, new buyers. Bad for it: Delayed or denied. Rig
 | Nov 3 2026 | Nasdaq OKs INJC listing |
 | Nov 5 2026 | INJC starts trading |
 
-*Checked Dec 23 2026*
+*Checked Jan 1 2027*
 
 ### ▲ Pineapple INJ pile
 
-Holds about 7.7M INJ, none sold; annual report still late.
+Last reported 7.7M INJ, none sold; annual report due January 2027.
 
 Keeps adding INJ → price up · Sells or gets liquidated → price down. Today: the price-up case.
 
@@ -54,13 +54,13 @@ Keeps adding INJ → price up · Sells or gets liquidated → price down. Today:
 | May 31 2026 | 7,561,000 INJ |
 | Jul 20 2026 | 7,746,789 INJ |
 
-*Checked Dec 23 2026*
+*Checked Jan 1 2027*
 
 ## Where new Injective comes from
 
-Injective pays stakers about 13 new INJ for every INJ its monthly buyback burns, so supply grows about 0.80% in 90 days.
+Injective creates about 20 new INJ for every INJ its buyback burns, so supply grew about 0.82% in 90 days.
 
-New INJ: +0.79% in 90 days, +3.18% in a year. Supply score 2/5, "growing", #47 of 101 for new supply.
+New INJ: +0.80% in 90 days, +3.30% in a year. Supply score 2/5, "growing", #47 of 101 for new supply.
 
 ## How strong is Injective demand?
 
@@ -72,31 +72,31 @@ Members get the rest of the Injective demand read on mrnasdog.com.
 
 ### Is Injective (INJ) inflationary or deflationary?
 
-Injective (INJ) is inflationary right now: its supply changes +0.79% over the next 90 days and +3.18% over the next year (checked Dec 23 2026). More INJ is added than removed.
+Injective (INJ) is inflationary right now: its supply changes +0.80% over the next 90 days and +3.30% over the next year (checked Jan 1 2027). More INJ is added than removed.
 
 ### What is the INJ inflation rate in 2026?
 
-About +3.18% a year: that is how much Injective (INJ) supply changes over the next 12 months, with +0.79% in the next 90 days (checked Dec 23 2026). That puts INJ #47 of 101 coins we track for new supply (#1 = the most new supply).
+About +3.30% a year: that is how much Injective (INJ) supply changes over the next 12 months, with +0.80% in the next 90 days (checked Jan 1 2027). That puts INJ #47 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next INJ token unlock?
 
-No dated Injective (INJ) unlock is scheduled in the next 90 days (checked Dec 23 2026). New INJ still arrives: about 1.11M INJ in 90 days.
+No dated Injective (INJ) unlock is scheduled in the next 90 days (checked Jan 1 2027). New INJ still arrives: about 1.11M INJ in 90 days.
 
 ### Does Injective burn or buy back INJ?
 
-Yes. In our count, about 95.7K INJ is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Dec 23 2026). How it works: Monthly Community BuyBack burn: 83,478 INJ in four rounds; about 95,661 INJ expected in the next 90 days.
+Yes. In our count, about 79.8K INJ is expected to leave the market over the next 90 days through burns, buybacks or locks (checked Jan 1 2027). How it works: Community BuyBack burn: 54,232 INJ in three rounds; about 79,829 INJ expected in the next 90 days.
 
 ### Where does new INJ supply come from?
 
-In our count, about 1.11M new INJ reaches the market over the next 90 days (checked Dec 23 2026). How it works: Staking mint at the 4.4% ceiling: about 1.11M new INJ in 90 days. Nothing left to vest.
+In our count, about 1.11M new INJ reaches the market over the next 90 days (checked Jan 1 2027). How it works: About 1.11M new INJ in 90 days, mostly for stakers, with the yearly rate at its 4.4% maximum. Nothing left to unlock.
 
 ### How much INJ is in circulation?
 
-About 129M INJ is in circulation (checked Dec 23 2026). Over the next 90 days that changes +0.79%, and over a year +3.18%.
+About 129M INJ is in circulation (checked Jan 1 2027). Over the next 90 days that changes +0.80%, and over a year +3.30%.
 
 ### Does INJ have more new supply than NEXO, CAKE or ZRO?
 
-Over the next 90 days (checked Dec 23 2026): INJ +0.79%, NEXO 0.00%, CAKE −1.07%, ZRO +11.03%. INJ sits in the middle of these 4 coins.
+Over the next 90 days (checked Jan 1 2027): INJ +0.80%, NEXO 0.00%, CAKE −0.61%, ZRO +11.03%. INJ sits in the middle of these 4 coins.
 
 ## More on Injective
 

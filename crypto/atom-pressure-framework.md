@@ -1,6 +1,6 @@
 ---
-title: "ATOM Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description: "Cosmos Hub paid 16.35M new ATOM to stakers in 90 days and burned about 1,087. A Dec 11 2026 vote cut new ATOM per block by 22%: +2.98% now, +2.50% next."
+title: "ATOM Inflation Analysis · January 2027 · Supply growing · projected to keep growing"
+description: "Cosmos Hub stakers got 16.07M new ATOM in 90 days; about 1,195 ATOM was burned. Supply is up 2.92%, and about 2.50% comes next after a Dec 11 2026 vote."
 canonical_url: "https://mrnasdog.com/research/atom/inflation"
 tags: ["crypto", "atom", "cosmos", "staking"]
 published: true
@@ -10,54 +10,56 @@ published: true
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Cosmos Hub, see [mrnasdog.com/research/atom](https://mrnasdog.com/research/atom).
 
-# ATOM Inflation Analysis · December 2026 · Supply growing · projected to keep growing
+# ATOM Inflation Analysis · January 2027 · Supply growing · projected to keep growing
 
-**ATOM** is inflationary by design. Cosmos Hub created about **16.35M** new ATOM for stakers between Sep 24 and Dec 23 2026 and destroyed only about **1,087 ATOM**, so the supply grew about **2.98%** in 90 days. A governance vote on Dec 11 2026 cut the ATOM created per block by 22%, so the next 90 days should bring about **13.71M** new ATOM, or about **2.50%**, with no supply cap above it.
+**ATOM** is an inflationary coin. In the last 90 days of 2026, Cosmos Hub created about **16.07M** new ATOM for stakers and destroyed only about **1,195 ATOM**, so supply grew about **2.92%**; market data shows **+3.09%**. A vote on Dec 11 2026 slowed the new coins, so the next 90 days should bring about **2.50%**. There is no supply cap.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 23 2026, the Cosmos Hub ledger shows **16.35M ATOM** created and **1,087 ATOM** destroyed, a net change of **+2.98%** of the **548.72M** ATOM in circulation. Market data for the same period reads **+3.17%**, a gap of **0.19 points**, small enough that the coin page carries no warning note. For the next 90 days the reading falls to **+2.50%**, because the Dec 11 2026 fix brought ATOM issuance back to the 10% a year that ATOM holders voted for in 2023. In one line: ATOM is a staking-rewards chain that prints new supply every block and burns almost none of it.
+ATOM supply rose by a net **+2.92%** between Oct 3 and Dec 31 2026, on a circulating supply of **550.08M ATOM**. Market data for the same stretch reads **+3.09%**, a gap of **0.17 points**, so the coin page carries no warning note. The next 90 days should be calmer, at about **+2.50%**, because ATOM holders fixed a setting that had been creating too many coins. The label that fits is steady staking inflation: a little slower than before, with almost nothing on the other side to balance it.
 
 ## Sell pressure: where new ATOM comes from
 
-**Protocol inflation** is the only real source of new ATOM, and it is large: **16.35M ATOM** in 90 days. Cosmos Hub creates new ATOM in every block and pays it to stakers, with 2% sent to the community pool. The yearly rate floats between 7% and 10% and climbs to the top whenever less than 67% of all ATOM is staked. About 63.6% is staked today, so ATOM inflation sits at the 10% ceiling.
+Staking rewards are the only source of new ATOM. Each block creates a small amount, 2% of it goes to the community pool, and the rest goes to the people who stake and their validators. From Oct 3 to Dec 31 2026 that added up to about **16.07M ATOM**.
 
-For most of the window Cosmos Hub actually created about **12.8%** a year, not 10%. The chain turns its yearly rate into a fixed amount per block using a setting for how many blocks arrive in a year. That setting was last changed in November 2020. Blocks now arrive every 5.6 to 5.7 seconds, far faster than the setting assumed, so each block paid out too much ATOM. Proposal 1063 passed on Dec 11 2026 and raised the setting from 4.36M to 5.6M blocks a year. New ATOM per block fell from about **12.54** to about **9.76**, a cut of 22%. At the new pace about **13.71M ATOM** is due in the next 90 days.
+The pace changed near the end. In 2023 ATOM holders voted for a ceiling of **10%** new ATOM a year. But the chain sizes each block's reward by guessing how many blocks a year will have, and that guess had not been touched since 2020. Blocks got faster, so the real figure drifted up to about **12.8%** a year. Proposal 1063 passed on **Dec 11 2026** and corrected the guess. New ATOM per block fell by **22%**, from about 12.54 to 9.76 ATOM.
 
-**Vesting unlocks** add nothing. The ATOM launch allocations from 2019 finished unlocking years ago, so no ATOM vesting schedule is left. **Foundation and unscheduled unlocks** add nothing either: every ATOM held by the community pool or the Interchain Foundation already counts as circulating, so moving or selling it cannot add new supply. **Long-term locked or bankruptcy** supply is zero. The 1.23M ATOM recovered after the Sep 22 2026 Neutron exploit sat in a recovery wallet and was sent back to Neutron after a Hub vote, but those ATOM were already part of the circulating supply.
+At the corrected pace, about **13.74M ATOM** should be created in the next 90 days. The chain sits at the 10% ceiling because **63.5%** of ATOM is staked, below the 67% it aims for. Inflation would only start to fall if more than 67% were staked.
+
+The other sell rows are zero. Vesting is zero because every ATOM already counts as circulating. Foundation and treasury sales are zero as new supply, because those coins circulate too. No bankruptcy estate or long lock is waiting to release ATOM.
 
 ## Buy pressure: where new ATOM goes
 
-Very little ATOM leaves the market. Cosmos Hub has **no programmatic buyback**: no part of its fees or revenue buys ATOM back. A plan that would lower inflation as the Hub earns revenue is set for a vote around Feb 10 2027, and by its own design it changes nothing until that revenue exists.
+Very little ATOM ever disappears. Cosmos Hub has **no buyback**, and network fees are **not burned**: they collect in an account on the chain, which held about **64.33K ATOM** at the start of Jan 1 2027, up from 60.99K ninety days earlier.
 
-There is **no protocol fee burn** on Cosmos Hub. The base fee of each transaction is collected into a module account instead of being destroyed. That account grew from about 60.82K to about **64.13K ATOM** in the 90 days, and those ATOM still count as circulating. There is **no Foundation buy**: the Interchain Foundation delegates the ATOM it holds to validators and does not buy ATOM on the market. **Staking is not a long-term lock** either. About 349.2M ATOM is staked, but staked ATOM still counts as circulating and can be unstaked in 21 days.
+Two small burns do exist. Validators that stay offline too long lose 0.01% of the ATOM staked with them, and those penalties destroyed about **944 ATOM**. The largest, about 246 ATOM, came on Dec 2 2026, just after the Hub restarted from a 12-hour halt. The second burn was a one-off: cancelling an upgrade vote on Dec 1 2026 destroyed half of its deposit, **250.5 ATOM**. Together they come to about **1,195 ATOM**, which the chain creates again in about 11 minutes.
 
-Two small burns do destroy ATOM. The **validator penalty burn** took about **836 ATOM** in 90 days: validators that go offline lose a small slice of their stake, and that slice is destroyed. Penalties landed in every month of the window, the largest 159 ATOM on Oct 9 2026. The **proposal deposit burn** took **250.5 ATOM** on Dec 1 2026, when a governance proposal was withdrawn and half of its deposit was destroyed. Together the two burns removed about **1,087 ATOM**, roughly one ATOM for every 15,000 ATOM created.
+The Interchain Foundation made no ATOM purchases that we could find. Staking is not a lock that shrinks supply either: the **349.12M** staked ATOM can leave after a 21-day wait and still counts as circulating.
 
 ## Foundation and overhang
 
-Two large pools of ATOM are controlled by groups rather than by individual holders. The **Cosmos Hub community pool**, which ATOM holders control by vote, holds about **11.69M ATOM**, up from about 11.38M at the end of September because 2% of new ATOM flows in. On Dec 22 2026 a forum post suggested selling about 10M of the pool's ATOM for stablecoins over 3 to 6 months. That idea has not reached a vote. The **Interchain Foundation** reported about **14.47M ATOM** delegated to 50 validators in its Q3 2026 delegation round.
+Two large holders are worth knowing. The community pool, a treasury that ATOM holders control by vote, has about **11.72M ATOM**. The Interchain Foundation reported about **14.47M ATOM** staked with 50 validators on Nov 2 2026, and the Hub team said in October 2026 that the foundation no longer sells ATOM. The fee account, with 64.33K ATOM, is small beside them.
 
-Both pools already count as circulating ATOM. A sale from either one would move ATOM from one holder to another inside the market rather than add new supply, so the ledger books both at zero. The community pool balance is public on-chain, and the Foundation publishes its delegation rounds. If either balance falls between checks, the outflow will show in the foundation row at the next check.
+The pool is the one being argued about. A forum post on Dec 22 2026 suggests turning about **10M** of its ATOM into stablecoins over 3 to 6 months. No vote has started. A sale like that would not raise the supply count, because the coins already circulate, but it would still be real selling on the market.
 
 ## How ATOM compares to other proof-of-stake Layer 1 chains
 
-Most proof-of-stake Layer 1 chains pay stakers in new coins, but they differ in how much they take back. Ethereum burns the base fee of every transaction, which cancels part of its staking issuance. Cosmos Hub collects its base fee instead of burning it, so almost nothing offsets ATOM issuance. Chains on a falling emission schedule cut their yearly rate a little each year. ATOM has no such schedule: its rate is set by how much ATOM is staked, and it stays at the 10% ceiling while staking runs below the 67% goal.
+ATOM and Ethereum both pay stakers in new coins and neither has a supply cap. The difference is the other side: Ethereum burns part of every fee, while Cosmos Hub burns no fees at all. ATOM also pays far more for its security. Its ceiling is 10% new coins a year, and holders who do not stake lose share to those who do.
 
-The Dec 11 2026 fix also shows a weak point that block-paid chains share. When the reward is paid per block, faster blocks quietly raise inflation unless someone updates the setting, and on Cosmos Hub that setting went five years without an update. Chains that pay rewards by elapsed time do not drift this way. Proposal 1063 commits Cosmos Hub governance to review the setting at least once a year.
-
-Against chains that pair issuance with a burn, a buyback or a falling schedule, ATOM is the plain case: no supply cap, no vesting left, no fee burn and no buyback, so its 90-day reading is almost exactly its staking issuance. Any change to that picture has to come from governance, which is what the Hub's tokenomics roadmap for early 2027 is about.
+Research paid for by the Interchain Foundation adds a second difference. Claimed ATOM rewards run at about **0.153%** of supply a week, roughly 3.6 times NEAR and 5.7 times Ethereum. Between January and March 2026, **42.6%** of claimed ATOM rewards reached an exchange within a week. So ATOM inflation is not only a number on paper; a good part of it is sold.
 
 ## What to watch in the next 90 days
 
-The first watch item is **Tokenomics Proposal 2**, a reward pool for stakers who stay staked and restake. Its forum post was planned for the week of Jan 10 2027, and the team said on Dec 16 2026 that the design is being reworked; it shares out existing rewards and does not change how much ATOM is created.
+**Week of Jan 10 2027 · the staking bonus.** The Hub team plans to post a proposal that sets aside part of staking rewards for people who keep restaking, with a vote aimed at the week of Jan 24. It would change who gets new ATOM, not how much is created.
 
-The second is **Tokenomics Proposal 3**, a rule that would lower ATOM inflation only as Cosmos Hub revenue replaces it, with a vote targeted for Feb 10 2027. It is the first item that could lower the 90-day figure, but only once the Hub earns that revenue. The third is **the community pool sale idea** posted on Dec 22 2026: a vote would move ATOM inside the market but would not change total supply.
+**Around Feb 10 2027 · income instead of inflation.** A vote is planned on a rule that would lower ATOM inflation as the Hub earns income to pay stakers, and raise it again if that income falls. Nothing changes until the income arrives.
 
-The last is **the staking ratio**. If more than 67% of ATOM is staked, the yearly rate starts to fall from 10% toward 7%. At about 63.6% staked, that is unlikely within 90 days. Cosmos Hub also plans a post-quantum key migration from early 2027, which affects security work and does not touch supply.
+**Week of Feb 24 2027 · the product plan.** Holders are due to vote on what the Hub should build, which is where that income would have to come from.
+
+**No date yet · the community pool sale.** If the 10M ATOM idea reaches a vote and passes, buyers would have those coins to absorb on top of the new ATOM.
 
 ## Summary
 
-ATOM supply grew about **2.98%** in the 90 days to Dec 23 2026, almost all of it new ATOM paid to Cosmos Hub stakers, and about **2.50%** is expected in the next 90 days after proposal 1063 cut new ATOM per block by 22% on Dec 11 2026. Cosmos Hub burns almost nothing: about **1,087 ATOM** from validator penalties and one withdrawn proposal, against **16.35M** ATOM created. The main risk is that ATOM issuance has no cap and holds at the 10% ceiling while staking stays below 67%. The only planned way down is a 2027 governance rule that trades inflation for Hub revenue, and that revenue does not exist yet.
+ATOM supply grew about **2.92%** in the 90 days to Dec 31 2026, from about **16.07M ATOM** of staking rewards. ATOM burns were only about **1,195 ATOM**, and Cosmos Hub has no buyback. Proposal 1063 cut new ATOM per block by 22% on Dec 11 2026, so ATOM supply should grow about **2.50%** in the next 90 days. ATOM has no supply cap, and no vote planned for early 2027 lowers its inflation straight away.
 
-*MrNasDog Pressure Framework analysis of ATOM, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*
+*MrNasDog Pressure Framework analysis of ATOM, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Jan 1 2027.*

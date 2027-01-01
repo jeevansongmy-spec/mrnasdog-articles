@@ -1,64 +1,75 @@
 ---
-title: "INJ Inflation Analysis · December 2026 · Supply growing · projected to keep growing"
-description: "Injective paid stakers 1.11M new INJ in 90 days while four monthly buyback rounds burned 83,478 INJ, so supply rose +0.80%. No supply cap, no vesting left."
+title: "INJ Inflation Analysis · January 2027 · Supply growing · projected to keep growing"
+description: "Injective created 1,111,561 new INJ in 90 days while three buyback rounds burned 54,232 INJ, so supply rose +0.82%. No supply cap, and no unlocks are left."
 canonical_url: "https://mrnasdog.com/research/inj/inflation"
 tags: ["crypto", "inj", "injective", "staking"]
 published: true
 ---
-Originally published at [INJ Inflation Analysis · December 2026 · Supply growing · projected to keep growing](https://mrnasdog.com/research/inj/inflation).
+Originally published at [INJ Inflation Analysis · January 2027 · Supply growing · projected to keep growing](https://mrnasdog.com/research/inj/inflation).
 
-# INJ Inflation Analysis · December 2026 · Supply growing · projected to keep growing
+# INJ Inflation Analysis · January 2027 · Supply growing · projected to keep growing
 
 <!-- main-page -->
 This is the long supply read. For the signal, the price drivers and the questions people ask about Injective, see [mrnasdog.com/research/inj](https://mrnasdog.com/research/inj).
-INJ supply is growing. Injective pays stakers in newly minted INJ every block, and between Sep 24 and Dec 23 2026 that mint created **1,111,741 INJ**, while the monthly Community BuyBack burned **83,478 INJ**. Net, the INJ supply across Injective and the original Ethereum token grew **+0.80%** in 90 days and is set to grow about **+0.79%** in the next 90, with no supply cap and nothing left to vest.
+
+INJ supply is growing. Every block on Injective creates new INJ for stakers, and from Oct 3 to Dec 31 2026 that added **1,111,561 INJ**. The monthly Community BuyBack burned **54,232 INJ** in the same 90 days. Net, all the INJ on Injective and Ethereum together grew **+0.82%**, and we expect about **+0.80%** in the next 90 days. INJ has no supply cap, and no launch coins are left to unlock.
 
 ## The verdict, in one paragraph
 
-Over the 90 days to Dec 23 2026, the INJ supply grew by **+0.80%**, as new staking coins far outran the buyback burn. Outside trackers show only **+0.20%**, a gap of **0.60 percentage points**, because they count INJ as a fixed 100M, the size of the original Ethereum token, so neither the new staking coins nor the burns ever reach their figure. That gap is large enough that the INJ coin page carries a warning note explaining it. The next 90 days look much the same: **+0.79%**. Injective is an inflationary-by-design staking chain whose mint runs about thirteen times faster than its burn.
+INJ supply rose **+0.82%** in the 90 days to Jan 1 2027, because stakers received about 20 new coins for every coin burned. Outside trackers show **−0.12%** for the same time, a gap of **0.93 percentage points**. They list INJ as a fixed 100M, the size of the first Ethereum token, so their figure only wobbles with the price and never sees a new or burned coin. The INJ coin page carries a warning note about that gap. For the next 90 days we expect about **+0.80%**. INJ is a steadily inflating staking coin with a real but small burn.
 
 ## Sell pressure: where new INJ comes from
 
-Protocol inflation is the whole of INJ's sell side. Injective mints new INJ in every block and pays it to the people who stake, with 5% going to the Injective community pool. From Sep 24 to Dec 23 2026 that came to **1,111,741 INJ**, roughly **12,353 INJ a day**. The rate is set by how much INJ is staked: below a 60% staking target the yearly rate climbs, above it the rate falls, within a band of **2.2% to 4.4%** that Injective holders voted in during January 2026 under the name "Supply Squeeze". Only about **45%** of INJ is staked today, so the rate sits at the **4.4%** ceiling. Because Injective pays a fixed amount per block and its blocks arrive a little slower than the setting assumes, the real yearly mint works out nearer 3.65% of the supply on the chain.
+Protocol inflation is the only source of new INJ. The Injective chain created **1,111,561 INJ** from Oct 3 to Dec 31 2026, about **12,351 INJ a day**. Stakers and validators received 95% of it, and 5% went to the community pool.
 
-Vesting unlocks add **0**: every INJ launch allocation, for the team, advisors, investors and the ecosystem, finished vesting in January 2024. Foundation and unscheduled unlocks also add **0**, because every INJ the Injective Foundation or the community pool holds is already part of the supply count, so a sale moves an existing coin rather than adding a new one. Long-term locks and bankruptcy estates add **0**: no court estate or lock contract holds INJ outside the count.
+The yearly rate moves with staking. INJ holders approved a band of **2.2% to 4.4%** in January 2026, in a vote called the INJ Supply Squeeze. The chain aims for 60% of INJ to be staked, and it pays more when staking is below that line. Only about **45%** of the INJ on Injective is staked, so the rate is stuck at the **4.4%** top of the band. New coins are paid per block, and blocks arrive about every 0.60 seconds instead of the 0.50 seconds the setting expects. That is why the real pace is closer to **3.65%** a year.
 
-One flow looks like supply but is not. INJ lives in two forms, the native coin on Injective and the original ERC-20 token on Ethereum, joined by a bridge. When INJ crosses from Ethereum to Injective, the Ethereum token is locked and a native coin is created; the reverse destroys the native coin and frees the token. About **83,549 INJ** crossed onto Injective in the 90 days. That changes which chain an INJ sits on, not how many INJ exist, so the INJ ledger books it at zero.
+Vesting unlocks added **0 INJ**. The team, the early investors, the advisors and the ecosystem funds have all finished vesting, so no unlock date is left on the calendar. Foundation and unscheduled unlocks also added **0 INJ**, since coins held by the Injective Foundation or the community pool are already counted in the supply. Long-term locks and bankruptcy estates added **0 INJ**, because we found no lock or court estate holding INJ outside the count.
+
+The bridge can confuse people here. About **97,745 INJ** moved from Ethereum to Injective in the 90 days. Each of those coins was locked on Ethereum and then appeared on Injective, so the same coin changed its home and no extra INJ was born.
 
 ## Buy pressure: where new INJ goes
 
-The Community BuyBack is INJ's only buyer, and it ends in a burn. Each month Injective collects a share of the fees its apps earn into a basket. People commit INJ to win a slice of that basket, and every committed INJ is destroyed when the round closes. Four rounds closed in the window: **29,246 INJ** on Sep 30, **24,007 INJ** on Oct 28, **21,375 INJ** on Nov 25 and **8,850 INJ** on Dec 23 2026, for **83,478 INJ** in all. Each round was smaller in dollars than the one before, falling from about $228K to about $42K, so the burn shrinks when app fees fall or when the INJ price falls. Counting the older burn auctions it replaced, Injective has burned about **7.33M INJ** since 2021.
+The Community BuyBack is the one thing that destroys INJ. Once every 28 days, people hand in INJ and receive a share of a pot filled by fees from Injective apps. All the INJ they hand in is burned. Three rounds closed in this window: **24,007 INJ** on Oct 28, **21,375 INJ** on Nov 25 and **8,850 INJ** on Dec 23 2026. Together they burned **54,232 INJ**, which is only **4.9%** of the new coins.
 
-Looking forward, three rounds fall in the next 90 days, on Jan 20, Feb 17 and Mar 17 2027. If the fee basket holds at the last four months' dollar average and INJ stays near today's price, they would burn about **95,661 INJ**, around 31,887 INJ a round. The protocol fee burn adds **0**: gas fees on Injective are paid to stakers, not destroyed, and app fees reach the burn only through the BuyBack. The Injective Foundation does not buy INJ on the market, so the Foundation buy row is **0**. New long-term locks are also **0**: about **55.70M INJ** is staked, but staked INJ still counts in the supply and can leave after a 21-day wait. The staked INJ fund that began trading on Nasdaq on Nov 5 2026 and companies that hold INJ as a treasury buy coins that already exist, so they change who owns INJ, not how much INJ there is.
+December was weak because the pot was small. It held about 9,931 INJ and a little over $1,300 in dollar coins, compared with about 28,312 INJ in October. The pot for the January round already looks better: it holds about **26,663 INJ**. Since 2021 Injective has burned about **7.33M INJ**, most of it in the older auctions.
+
+Three more rounds are due in the next 90 days. If they bring in the same dollars as the last three, at today's price of about $5.08 they would burn about **79,829 INJ**, or about 26,610 INJ a round. This is an estimate, because nobody knows the size of a round before it closes.
+
+The other buy rows are zero. The protocol fee burn is **0 INJ**, because gas fees go to stakers. The Foundation buy is **0 INJ**, because we found no sign of the Injective Foundation buying INJ on the market. New long-term locks are **0 INJ**: about **55.40M INJ** is staked, but staked coins still count in the supply and can leave after 21 days. The staked INJ fund on Nasdaq and the listed company Pineapple Financial hold coins that already existed, so they change the owner and not the supply.
 
 ## Foundation and overhang
 
-The largest holder that could add selling is the Injective Foundation. It kept about **46.33M INJ** from the launch supply, the ecosystem development and community growth allocations, and it does not publish a wallet list, so its balance today is not known. We check it by its own reports and news every two weeks. Those coins are fully vested and already inside the INJ supply count, so they add nothing to the ledger unless the Foundation's selling becomes visible and regular.
+The Injective Foundation is the biggest known holder that could sell. Its own white paper says it kept about **46.33M INJ** from the launch: 36.33M for building the ecosystem and 10M for community growth. The same paper says that on May 31 2026 its treasury was mostly INJ, stablecoins, dollar investments and cash. It gives no wallet addresses and no current INJ balance, so we cannot say how much of the 46.33M is left.
 
-The Injective community pool holds about **24,647 INJ**, refilled by the 5% share of the staking mint and paid out by governance votes as liquidity rewards, such as **11,852 INJ** approved on Nov 30 2026. Those coins were counted once, when they were minted, so a payout is not counted again. The BuyBack has no holding wallet: committed INJ is burned at the end of each round. If the community pool or a Foundation balance falls between our checks and the coins reach the market, that outflow enters the Foundation and unscheduled unlocks row at the next check.
+The community pool is small and easy to follow. It held about **30,239 INJ** on Jan 1 2027. INJ holders approved three payouts to market makers in the window: about 24,850 INJ in October, 18,991 INJ and 11,852 INJ in November. Those coins came from the 5% share of new INJ, so they are already inside the 1,111,561 INJ above and we do not count them twice.
 
-## How INJ compares to other Cosmos proof-of-stake chains
+The BuyBack leaves no stockpile behind, since the INJ handed in is burned when each round closes. If the Foundation publishes a sale, or if the community pool starts paying out more than it takes in, we will show it in the Foundation row at the next check.
 
-INJ uses the same staking-target mint as many Cosmos chains: the yearly rate rises when too little of the coin is staked and falls when enough is. What sets Injective apart is the narrow, low band of 2.2% to 4.4% and the fact that a share of app fees comes back as a burn. Other Cosmos chains with this mint, such as the Cosmos Hub's ATOM, have no buyback burn at all, so every new coin stays in the supply. INJ's burn offsets about **7.5%** of its mint in this window, which slows the growth but does not reverse it.
+## How INJ compares to other proof-of-stake Layer 1 chains
 
-Compared with Ethereum, INJ has the opposite balance of power. Ethereum burns part of every transaction fee, so a busy day destroys more ETH; Injective burns nothing from gas and relies on a monthly round whose size follows app revenue and price. Compared with exchange coins such as BNB, which burn on a quarterly schedule and have a falling supply target, INJ has no target and no cap. The result is a coin whose supply grows steadily with staking and shrinks only in monthly steps, and those steps were getting smaller through late 2026.
+Injective and the Cosmos Hub share the same basic design: the yearly rate goes up when too few coins are staked and down when enough are. Injective's band is narrow, and its top is 4.4%. This also means weak staking does not just lower security on Injective. It keeps the creation of new coins at the highest speed the rules allow.
 
-INJ also differs from most chains in counting. Because the original token still lives on Ethereum at a fixed 100M, outside figures that follow it see no growth at all, while the coins on Injective itself, plus the Ethereum tokens outside the bridge, now come to about **129.23M INJ**.
+Ethereum handles the burn in a different way. It burns the base fee of every transaction, so the burn follows network use minute by minute. Injective gives gas fees to stakers and burns only through the 28-day BuyBack, so the burn comes in steps and depends on two things: how much its apps earn, and how much INJ people are willing to hand in.
+
+Solana lowers its inflation rate on a fixed yearly path, whatever the staking level is. Injective has no such path. Its rate would fall only if staking passed 60% or if INJ holders voted for a lower band, as they did in January 2026.
+
+INJ also needs more care when you count it. The first token on Ethereum is fixed at 100M, and most trackers still show that number. Counting the coins on Injective plus the Ethereum tokens outside the bridge, there are about **129.33M INJ** today.
 
 ## What to watch in the next 90 days
 
-**Jan 20 2027**: the next Community BuyBack round closes. Its size shows whether the late-2026 slide in app fees has stopped; the Dec 23 round burned only 8,850 INJ.
+**Jan 2 2027**: voting ends on the next market-maker payout, about 13,689 INJ from the community pool. It spends coins already counted, so it does not change our supply number.
 
-**Feb 17 and Mar 17 2027**: the two following rounds. Together with January they would burn about 95,661 INJ at today's price; a lower INJ price buys more INJ with the same fees, a higher price fewer.
+**Jan 20 2027**: the next Community BuyBack round closes. With a pot of about 26,663 INJ, it should show whether December's 8,850 INJ burn was a one-time low.
 
-**The staking share**: about 45% of INJ is staked against a 60% target. If staking rose above 60%, the mint rate would start to fall toward 2.2%; the staked INJ fund adds steady staking demand.
+**Feb 17 and Mar 17 2027**: two more rounds close. Small burns on both dates would push supply growth slightly above our estimate.
 
-**Block speed**: the Dec 7 2026 vote cut the validator set from 45 to 43 to speed up blocks. Because Injective mints per block, faster blocks would mean more new INJ each day unless the setting changes too.
+**Block speed**: in December 2026 INJ holders voted to keep only the top 43 validators, with faster blocks as the goal. We have not seen faster blocks so far. If they come and the settings stay the same, more INJ would be created each day.
 
-**Injective Foundation reports**: any disclosed sale or grant from the 46.33M launch allocation would be the first sign of new selling outside the mint.
+**Staking**: about 45% of the INJ on Injective is staked. The 4.4% rate can only start to fall after staking passes 60%, which would take roughly 19M more staked INJ.
 
 ## Summary
 
-Injective's INJ supply grew **+0.80%** in the 90 days to Dec 23 2026 and is set to grow about **+0.79%** in the next 90 days. The staking mint created **1,111,741 INJ**, pinned at the 4.4% ceiling because less than 60% of INJ is staked, while four monthly Community BuyBack burns removed **83,478 INJ**. The key risk is that the burn depends on app fees and price, and each round in late 2026 was smaller than the last. INJ has no supply cap and no vesting left, so its supply only shrinks if the buyback grows to about thirteen times its current size.
+INJ supply grew **+0.82%** in the 90 days to Jan 1 2027. Injective created **1,111,561 INJ** for stakers and the community pool, while three Community BuyBack rounds burned **54,232 INJ**. We expect about **+0.80%** in the next 90 days. The main risk is a weak burn: it depends on app fees, and December burned only 8,850 INJ. INJ has no supply cap, so supply will keep growing unless staking rises a lot, the rules change, or the burn becomes about 20 times larger.
 
-*MrNasDog Pressure Framework analysis of INJ, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Dec 23 2026.*
+*MrNasDog Pressure Framework analysis of INJ, Metric 1 — Inflation. Data + explanation only. Not financial advice. Checked Jan 1 2027.*

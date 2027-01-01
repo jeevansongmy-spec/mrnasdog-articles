@@ -1,6 +1,6 @@
 ---
 title:         "Arbitrum (ARB) Tokenomics: +4.46% New Supply in 90 Days"
-description:   "As of Dec 23 2026, new Arbitrum supply runs at +4.46% over 90 days and +4.78% over 12 months."
+description:   "As of Jan 1 2027, new Arbitrum supply runs at +4.46% over 90 days and +4.58% over 12 months."
 canonical_url: "https://mrnasdog.com/research/arb"
 content_type:  "coin_hub"
 tags:          ["crypto", "arb", "arbitrum", "should-i-buy"]
@@ -10,19 +10,19 @@ published:     true
 
 *Originally published at https://mrnasdog.com/research/arb (checked Jan 1 2027)*
 
-As of Dec 23 2026, new Arbitrum supply runs at **+4.46%** over 90 days and **+4.78%** over 12 months.
+As of Jan 1 2027, new Arbitrum supply runs at **+4.46%** over 90 days and **+4.58%** over 12 months.
 
-- **Signal:** negative (Jan 1 2027)
+- **Signal:** mixed (Jan 1 2027)
 - **Score:** 5/10 — supply 0.5/5, demand 4.5/5
-- **Supply growth:** +4.46% in 90 days · +4.78% in a year
+- **Supply growth:** +4.46% in 90 days · +4.58% in a year
 - **How much people want it:** very strong (4.5/5)
-- **Price drivers:** 0 ▲ price up · 1 ▼ price down
+- **Price drivers:** 0 ▲ price up · 0 ▼ price down
 
 ## New ARB hitting the market
 
-Arbitrum's ARB grew 5.77% in 90 days from monthly team and investor unlocks, Foundation vesting and a 100M DAO payout. The last three unlocks come before Mar 16 2027.
+ARB supply grew 5.82% in 90 days from team and investor unlocks, the Foundation's vesting and a 100M ARB DAO payout. Three big unlocks are left, the last on Mar 16 2027.
 
-New ARB: +4.46% in 90 days, +4.78% in a year. Supply score 0.5/5, "flooding".
+New ARB: +4.46% in 90 days, +4.58% in a year. Supply score 0.5/5, "flooding".
 
 ## ARB demand
 
@@ -32,22 +32,22 @@ Members get the rest of the Arbitrum demand read on mrnasdog.com.
 
 ## What could move Arbitrum's price
 
-2 things outside the score can move ARB's price — today 0 ▲ up, 1 ▼ down.
+2 things outside the score can move ARB's price — today 0 ▲ up, 0 ▼ down.
 
-### ▼ Robinhood Chain
+### • Robinhood Chain
 
-Robinhood Chain TVL hovered near $1B in the last 30 days.
+Robinhood Chain TVL dipped in early December, then climbed back to $1B.
 
-Robinhood Chain grows → price up · Robinhood Chain fades → price down. Today: the price-down case.
+Robinhood Chain grows → price up · Robinhood Chain fades → price down.
 
 | Date | Robinhood Chain TVL |
 |---|---|
 | Oct 31 2026 | $1.09B |
 | Nov 30 2026 | $1B |
 | Dec 31 2026 | $1.02B |
-| Jan 1 2027 | $1.03B |
+| Jan 2 2027 | $1.04B |
 
-*Checked Dec 23 2026*
+*Checked Jan 1 2027*
 
 ### • DAO's USDG bet
 
@@ -66,37 +66,37 @@ Frozen 74.56M ARB went back to Binance on Dec 21.
 | Dec 10 2026 | Morpho USDG loans live |
 | Dec 21 2026 | Frozen ARB sent back |
 
-*Checked Dec 23 2026*
+*Checked Jan 1 2027*
 
 ## Questions about ARB supply
 
 ### Is Arbitrum (ARB) inflationary or deflationary?
 
-Arbitrum (ARB) is inflationary right now: its supply changes +4.46% over the next 90 days and +4.78% over the next year (checked Dec 23 2026). More ARB is added than removed.
+Arbitrum (ARB) is inflationary right now: its supply changes +4.46% over the next 90 days and +4.58% over the next year (checked Jan 1 2027). More ARB is added than removed.
 
 ### What is the ARB inflation rate in 2026?
 
-About +4.78% a year: that is how much Arbitrum (ARB) supply changes over the next 12 months, with +4.46% in the next 90 days (checked Dec 23 2026). That puts ARB #13 of 101 coins we track for new supply (#1 = the most new supply).
+About +4.58% a year: that is how much Arbitrum (ARB) supply changes over the next 12 months, with +4.46% in the next 90 days (checked Jan 1 2027). That puts ARB #13 of 101 coins we track for new supply (#1 = the most new supply).
 
 ### When is the next ARB token unlock?
 
-The next Arbitrum (ARB) unlock we track is on Jan 14 2027: about 92.7M ARB, 1.29% of the ARB in circulation (Team + investor unlock (34 of 36)). Checked Dec 23 2026.
+The next Arbitrum (ARB) unlock we track is on Jan 14 2027: about 92.7M ARB, 1.29% of the ARB in circulation (Team + investor unlock (34 of 36)). Checked Jan 1 2027.
 
 ### Does Arbitrum burn or buy back ARB?
 
-Not in a way that removes ARB today: nothing takes ARB off the market over the next 90 days (checked Dec 23 2026). No buyback and no burn: gas is paid in ETH. Only 1.94M ARB of unspent grants went back to the DAO treasury in November 2026.
+Not in a way that removes ARB today: nothing takes ARB off the market over the next 90 days (checked Jan 1 2027). No buyback and no burn: fees are paid in ETH. Only 1.94M ARB of unspent grants went back to the DAO treasury in November 2026.
 
 ### Where does new ARB supply come from?
 
-In our count, about 321M new ARB reaches the market over the next 90 days (checked Dec 23 2026). How it works: Monthly team and investor unlocks of about 92.65M ARB (277.94M in 90 days, the last on Mar 16 2027), the Foundation's vesting claims (39.74M; 43.09M next) and a 100M ARB DAO treasury payout to the DRIP rewards budget on Nov 19 2026.
+In our count, about 321M new ARB reaches the market over the next 90 days (checked Jan 1 2027). How it works: Team and investor unlocks of about 92.65M ARB a month (277.94M in 90 days; three left, the last on Mar 16 2027), the Foundation's vesting (43.64M; 43.09M next) and a 100M ARB DAO treasury payout to the DRIP rewards program on Nov 19 2026.
 
 ### How much ARB is in circulation?
 
-About 7.21B ARB is in circulation (checked Dec 23 2026). Over the next 90 days that changes +4.46%, and over a year +4.78%.
+About 7.21B ARB is in circulation (checked Jan 1 2027). Over the next 90 days that changes +4.46%, and over a year +4.58%.
 
-### Does ARB have more new supply than ICP, ETC or GT?
+### Does ARB have more new supply than PI, NIGHT or ONDO?
 
-Over the next 90 days (checked Dec 23 2026): ARB +4.46%, ICP +0.60%, ETC +0.59%, GT −2.03%. ARB has the most new supply of these 4 coins.
+Over the next 90 days (checked Jan 1 2027): ARB +4.46%, PI +4.36%, NIGHT 0.00%, ONDO +35.12%. ARB sits in the middle of these 4 coins.
 
 ## Next steps for ARB
 
